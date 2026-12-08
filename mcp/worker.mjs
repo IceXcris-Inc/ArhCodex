@@ -1,0 +1,136 @@
+// ArhCodex public, read-only MCP. No credentials, writes, AI or arbitrary URLs.
+const BASE = "https://icexcris-inc.github.io/ArhCodex/library/";
+const VERSIONS = ["2025-11-25","2025-06-18","2025-03-26"];
+const ID = /^[A-Z][A-Z0-9-]{1,79}$/;
+const SHA = /^[a-f0-9]{64}$/;
+const ANNOTATIONS = {readOnlyHint:true,destructiveHint:false,idempotentHint:true,openWorldHint:true};
+const str = (maxLength,description)=>({type:"string",maxLength,description});
+const int = (minimum,maximum,description)=>({type:"integer",minimum,maximum,description});
+const tool = (name,title,description,properties,required)=>({name,title,description,inputSchema:{type:"object",properties,required,additionalProperties:false},annotations:{...ANNOTATIONS,title}});
+export const TOOLS = [
+ tool("search_documents","Caută în catalog","Caută după indicativ, titlu, domeniu și categorie în catalogul public ArhCodex. Nu caută în textul integral. Fără query, listează documentele.",{query:str(200,"Cuvinte sau indicativ; diacritice opționale"),limit:int(1,30,"Număr maxim de rezultate, implicit 20"),offset:int(0,10000,"Offset de paginare, implicit 0")},[]),
+ tool("read_document","Consultă textul aprobat","Returnează un fragment exact din documentul public verificat SHA-256, cu sursa și ediția. Opțional caută o expresie exactă fără diferențe de majuscule, pornind de la offset. Offset este index UTF-16 (nu pagină). Continuă folosind next_offset. Nu certifică aplicabilitatea juridică.",{id:str(80,"Indicativul exact din catalog"),query:str(200,"Expresie de căutat, opțională"),offset:int(0,2000000,"Poziția de început, implicit 0"),max_chars:int(500,12000,"Dimensiune maximă fragment, implicit 8000")},["id"]),
+ tool("get_figure","Consultă planșe","Listează planșele aprobate din catalog pentru un document sau returnează URL-ul public și hashul planșei alese. Nu interpretează cotele și nu livrează octeți de imagine.",{id:str(80,"Indicativul exact"),filename:str(160,"Numele exact al planșei, opțional"),offset:int(0,10000,"Offset de paginare"),limit:int(1,30,"Număr maxim de planșe, implicit 20")},["id"]),
+ tool("get_document_status","Verifică ediția și statutul documentat","Returnează ediția, statutul documentat și data verificării din catalog. Nu verifică în timp real legislația și nu garantează aplicabilitatea.",{id:str(80,"Indicativul exact")},["id"])
+];
+const json=(obj,status=200)=>Response.json(obj,{status,headers:{"Cache-Control":"no-store","X-Content-Type-Options":"nosniff"}});
+const err=(id,code,message,status=200)=>json({jsonrpc:"2.0",id,error:{code,message}},status);
+const ok=(id,result)=>json({jsonrpc:"2.0",id,result});
+const output=(value)=>({content:[{type:"text",text:JSON.stringify(value)}]});
+const problem=(message)=>({content:[{type:"text",text:message}],isError:true});
+const normalize=(s)=>s.normalize("NFD").replace(/\p{M}/gu,"").toLowerCase().replace(/[-/]/g," ").replace(/\s+/g," ").trim();
+function validArgs(schema,a) {
+ if(!a || typeof a!=="object" || Array.isArray(a)) return false;
+ if(schema.required.some(k=>!Object.hasOwn(a,k))) return false;
+ return Object.entries(a).every(([k,v])=>{
+  if(!Object.hasOwn(schema.properties,k))return false;
+  const p=schema.properties[k];
+  return p.type==="string"?typeof v==="string"&&v.length<=p.maxLength:
+   Number.isInteger(v)&&v>=p.minimum&&v<=p.maximum;
+ });
+}
+async function bounded(response,max){
+ if(!response.body)throw Error("Răspuns fără conținut.");
+ const size=Number(response.headers.get("content-length"));
+ if(size>max)throw Error("Dimensiune peste limita serviciului.");
+ const reader=response.body.getReader(), chunks=[];
+ let n=0;
+ try{
+  while(true){const {done,value}=await reader.read();if(done)break;n+=value.byteLength;
+   if(n>max)throw Error("Dimensiune peste limita serviciului.");chunks.push(value);}
+ }catch(e){await reader.cancel();throw e;}
+ const bytes=new Uint8Array(n);let p=0;for(const c of chunks){bytes.set(c,p);p+=c.length;}
+ return bytes;
+}
+async function publicBytes(path,max){
+ // Only internal callers supply paths, checked against catalog or exact catalog filename.
+ const url=new URL(path,BASE);
+ if(url.origin!==new URL(BASE).origin || !url.href.startsWith(BASE))throw Error("Sursă nepermisă.");
+ const r=await fetch(url.href,{redirect:"error",headers:{Accept:"*/*"},signal:AbortSignal.timeout(10000)});
+ if(!r.ok)throw Error("Biblioteca publică este indisponibilă.");
+ return bounded(r,max);
+}
+const decode=(b)=>new TextDecoder("utf-8",{fatal:true}).decode(b);
+async function digest(b){return Array.from(new Uint8Array(await crypto.subtle.digest("SHA-256",b)),x=>x.toString(16).padStart(2,"0")).join("");}
+function accepted(d){
+ return d&&typeof d.id==="string"&&ID.test(d.id)&&d.path==="documents/"+d.id+".md"&&SHA.test(d.sha256)&&d.integrity==="complet"&&d.redistribution==="approved"&&["title","domain","category","edition","legal_status","legal_checked_at","source_url"].every(k=>typeof d[k]==="string"&&d[k].length<=5000)&&d.source_url.startsWith("https://");
+}
+async function catalog(){
+ const raw=await publicBytes("catalog.json",2000000);
+ const c=JSON.parse(decode(raw));
+ if(c.schema_version!==1||!Array.isArray(c.documents)||c.documents.length>10000)throw Error("Catalog incompatibil.");
+ const docs=c.documents.filter(accepted);
+ if(new Set(docs.map(x=>x.id)).size!==docs.length)throw Error("Catalog ambiguu.");
+ return {docs,catalog_sha256:await digest(raw)};
+}
+const meta=d=>({id:d.id,title:d.title,category:d.category,domain:d.domain,edition:d.edition,legal_status:d.legal_status,legal_checked_at:d.legal_checked_at,source_url:d.source_url,url:BASE+d.path,sha256:d.sha256,integrity:d.integrity});
+const assets=d=>(Array.isArray(d.assets)?d.assets:[]).filter(a=>a&&typeof a.path==="string"&&a.path.startsWith("documents/"+d.id+"/")&&/^[A-Za-z0-9_.-]+\.(png|jpe?g)$/i.test(a.path.split("/").pop())&&a.path.split("/").length===3&&SHA.test(a.sha256)).map(a=>({filename:a.path.split("/").pop(),url:BASE+a.path,sha256:a.sha256}));
+function startSafe(t,n){return n>0&&n<t.length&&/[\uDC00-\uDFFF]/.test(t[n])?n-1:n;}
+function endSafe(t,n){return n>0&&n<t.length&&/[\uDC00-\uDFFF]/.test(t[n])?n-1:n;}
+async function call(name,a){
+ const {docs,catalog_sha256}=await catalog();
+ if(name==="search_documents"){
+  const terms=normalize(a.query??"").split(" ").filter(Boolean);
+  const hits=docs.filter(d=>{const s=normalize([d.id,d.title,d.domain,d.category].join(" "));return terms.every(q=>s.includes(q));});
+  const offset=a.offset??0,limit=a.limit??20;
+  return {catalog_sha256,total:hits.length,next_offset:offset+limit<hits.length?offset+limit:null,documents:hits.slice(offset,offset+limit).map(meta)};
+ }
+ const d=docs.find(x=>x.id===a.id);
+ if(!d)throw Error("Indicativ absent din catalogul public aprobat.");
+ if(name==="get_document_status")return {catalog_sha256,document:meta(d),warning:"Statut documentat la data indicată, nu confirmare juridică în timp real."};
+ if(name==="get_figure"){
+  const all=assets(d),offset=a.offset??0,limit=a.limit??20;
+  if(a.filename!==undefined){const f=all.find(x=>x.filename===a.filename);if(!f)throw Error("Planșă absentă din catalog.");return {catalog_sha256,document:meta(d),figure:f};}
+  return {catalog_sha256,document:meta(d),total:all.length,next_offset:offset+limit<all.length?offset+limit:null,figures:all.slice(offset,offset+limit)};
+ }
+ const bytes=await publicBytes(d.path,2000000);
+ if(await digest(bytes)!==d.sha256)throw Error("Hash neconcordant. Reîncearcă după sincronizarea catalogului.");
+ const t=decode(bytes);
+ let offset=a.offset??0;
+ if(offset>t.length)throw Error("Offset în afara documentului.");
+ // A literal case-insensitive Unicode regexp preserves original match offsets.
+ if(a.query?.length){
+  const literal=a.query.replace(/[.*+?^\x24{}()|[\]\\]/g,"\\$&");
+  const re=new RegExp(literal,"giu");re.lastIndex=offset;const match=re.exec(t);
+  if(!match)return {catalog_sha256,document:meta(d),found:false,next_offset:null};
+  offset=Math.max(offset,match.index-Math.min(400,(a.max_chars??8000)-match[0].length));
+ }
+ offset=startSafe(t,offset);
+ const end=endSafe(t,Math.min(t.length,offset+(a.max_chars??8000)));
+ return {catalog_sha256,document:meta(d),offset,end_offset:end,next_offset:end<t.length?end:null,text:t.slice(offset,end),warning:"Fragment exact; pentru context consultă continuarea și planșele originale."};
+}
+export default {async fetch(request,env={}){
+ const u=new URL(request.url);
+ // The domain verification token is intentionally public. No arbitrary env values are exposed.
+ if(u.pathname==="/.well-known/openai-apps-challenge"&&request.method==="GET"){
+  const token=env.OPENAI_DOMAIN_CHALLENGE;
+  if(typeof token!=="string"||!token.length||token.length>2048||/[\r\n]/.test(token))return new Response("Not found",{status:404});
+  return new Response(token,{headers:{"Content-Type":"text/plain; charset=utf-8","Cache-Control":"no-store","X-Content-Type-Options":"nosniff"}});
+ }
+ if(u.pathname==="/health"&&request.method==="GET")return json({service:"ArhCodex MCP",version:"0.1.0",mode:"read-only",protocols:VERSIONS});
+ if(u.pathname!=="/mcp")return new Response("Not found",{status:404});
+ const origin=request.headers.get("origin");
+ if(origin&&![u.origin,"https://chatgpt.com","https://chat.openai.com"].includes(origin))return new Response("Forbidden origin",{status:403});
+ if(request.method!=="POST")return new Response(null,{status:405,headers:{Allow:"POST"}});
+ if(!request.headers.get("content-type")?.toLowerCase().startsWith("application/json"))return new Response("JSON required",{status:415});
+ const protocol=request.headers.get("MCP-Protocol-Version");
+ if(protocol&&!VERSIONS.includes(protocol))return err(null,-32022,"Unsupported protocol version",400);
+ let m;
+ try{m=JSON.parse(decode(await bounded(request,16384)));}catch{return err(null,-32700,"Invalid or oversized JSON",400);}
+ if(!m||typeof m!=="object"||Array.isArray(m)||m.jsonrpc!=="2.0"||typeof m.method!=="string")return err(null,-32600,"Invalid request",400);
+ const hasId=Object.hasOwn(m,"id"),id=m.id??null;
+ if(hasId&&typeof id!=="string"&&typeof id!=="number")return err(null,-32600,"Invalid request id",400);
+ if(!hasId){if(m.method.startsWith("notifications/"))return new Response(null,{status:202});return err(null,-32600,"Request id required",400);}
+ if(m.method==="initialize"){
+  const proposed=m.params?.protocolVersion;
+  return ok(id,{protocolVersion:VERSIONS.includes(proposed)?proposed:VERSIONS[0],capabilities:{tools:{listChanged:false}},serverInfo:{name:"arhcodex-mcp",version:"0.1.0"},instructions:"Corpus public aprobat. Citează sursa, ediția și data verificării. Nu presupune statut juridic actual. Nu căuta în afara corpusului."});
+ }
+ if(m.method==="ping")return ok(id,{});
+ if(m.method==="tools/list")return ok(id,{tools:TOOLS});
+ if(m.method!=="tools/call")return err(id,-32601,"Method not found");
+ const t=TOOLS.find(x=>x.name===m.params?.name),a=m.params?.arguments??{};
+ if(!t)return err(id,-32602,"Unknown tool");
+ if(!validArgs(t.inputSchema,a))return err(id,-32602,"Invalid arguments");
+ try{return ok(id,output(await call(t.name,a)));}
+ catch(e){return ok(id,problem(e instanceof Error&&/^(Indicativ|Planșă|Hash|Offset|Catalog|Biblioteca|Dimensiune|Sursă)/.test(e.message)?e.message:"Biblioteca publică este temporar indisponibilă."));}
+}};
