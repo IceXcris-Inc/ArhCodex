@@ -21,8 +21,13 @@ def sha256(data):
     return hashlib.sha256(data).hexdigest()
 
 def https_url(value):
-    p = urlsplit(value)
-    return p.scheme == "https" and bool(p.hostname) and not p.username and not p.password
+    if not isinstance(value, str) or re.search(r"[\x00-\x20\x7f\\]", value):
+        return False
+    try:
+        p = urlsplit(value)
+        return p.scheme == "https" and bool(p.hostname) and not p.username and not p.password and p.port in (None, 443)
+    except ValueError:
+        return False
 
 def checked_file(lib, rel, expected_hash):
     require(HASH_RE.fullmatch(expected_hash), f"Invalid hash: {rel}")
@@ -40,11 +45,17 @@ def check_markdown(text, rel, allowed):
     require("icexcris-inc/archilex-ro" not in text.lower(), f"Private repository reference: {rel}")
     require(not re.search(r"<\s*/?\s*(script|iframe|object|embed|form|img|a|link|style)\b", text, re.I), f"Active or unreviewable HTML: {rel}")
     require(not re.search(r"^\s*\[[^\]]+\]:\s*\S", text, re.M), f"Use explicit inline links: {rel}")
-    for destination in re.findall(r"!?\[[^\]]*\]\(([^)]+)\)", text):
-        target = destination.strip().split()[0].strip("<>")
+    # Reject active attributes on otherwise permitted formatting tags.
+    require(not re.search(r"<\s*[A-Za-z][^>]*\s(?:on[a-z]+|srcdoc|style)\s*=", text, re.I), f"Active HTML attribute: {rel}")
+    for image, destination in re.findall(r"(!?)\[[^\]]*\]\(([^)]+)\)", text):
+        parts = destination.strip().split()
+        require(bool(parts), f"Empty link: {rel}")
+        target = parts[0].strip("<>")
         if target.startswith("#"):
+            require(not image, f"Invalid image anchor: {rel}")
             continue
         if https_url(target):
+            require(not image, f"External image not approved: {rel}: {target}")
             continue
         p = urlsplit(target)
         require(not p.scheme and not p.netloc and not p.query and not target.startswith("/"), f"Invalid link: {rel}: {target}")
