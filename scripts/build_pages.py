@@ -4,7 +4,7 @@ from pathlib import Path
 import re
 import sys
 ROOT = Path(__file__).resolve().parents[1]
-PAGES = {"METHODOLOGY.md":"methodology.html","PRIVACY.md":"privacy.html","TERMS.md":"terms.html","SUPPORT.md":"support.html"}
+PAGES = {"METHODOLOGY.md":"methodology.html","PRIVACY.md":"privacy.html","TERMS.md":"terms.html","SUPPORT.md":"support.html","library/ACCESS-CHECK.md":"access.html"}
 
 def inline(text):
     text = escape(text)
@@ -47,4 +47,4 @@ for source, target in PAGES.items():
         assert dest.read_text(encoding="utf-8") == expected, f"Out of sync: {target}"
     else:
         dest.write_text(expected, encoding="utf-8")
-print("PASS: 4 policy pages")
+print("PASS: policy and access pages")
