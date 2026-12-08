@@ -62,6 +62,1067 @@
       "rights_evidence": "Text oficial legislativ, Legea 8/1996 art. 9 lit. b); sursa oficială și textul extras au hashuri în fișa editorială; fără materiale private sau elemente de interfață."
     },
     {
+      "id": "NP-010-2022",
+      "title": "Normativ privind proiectarea, realizarea și exploatarea construcțiilor pentru școli și licee",
+      "domain": "Școli și licee",
+      "category": "Normative",
+      "edition": "OMDLPA 1203/16.06.2022; Monitorul Oficial 604 și 604 bis/21.06.2022",
+      "source_url": "https://uefiscdi.gov.ro/resource-864543-OMDLPA-nr_1203_2022-Normativ-privind-proic_-realiz_si_expl_constr.pdf",
+      "legal_status": "În vigoare potrivit listei MDLPA reconfirmate la 08.12.2026 și fișelor Portalului disponibile fără acțiuni suferite înregistrate; aplicabilitate punctuală și istoric necertificate exhaustiv",
+      "legal_checked_at": "2026-12-08",
+      "integrity": "complet",
+      "path": "documents/NP-010-2022.md",
+      "sha256": "203da0efc1716c4e96e3fabc788f25cd626a6f86b94f4df6f9f1037c641b3fb7",
+      "redistribution": "approved",
+      "rights_evidence": "Anexă oficială aprobată prin ordin; Legea 8/1996 art. 9 lit. b), metodologia Ordinului 3363/2020 art. 3 alin. (2) și art. 22 alin. (1); evaluare documentară a provenienței și a imaginilor, fără certificarea autonomă a drepturilor terților. Publicare numai în contextul actului și după aprobare explicită a manifestului. Proprietarul proiectului a aprobat explicit manifestul exact SHA-256 7e9b7bf90f7d07ef2cca180a4cf1fd3ebfd72bb83f2b89228a815a07181b355a.",
+      "assets": [
+        {
+          "path": "documents/NP-010-2022/p-009.png",
+          "sha256": "526d5b87ef8c78eba64792c630de905e058e721e0246878b2d709ff311f5551f",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-010-2022/p-010.png",
+          "sha256": "a5265e008720484dd3c424ea98cff6a77dcc48152a8176d5b918eafde145ff4e",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-010-2022/p-011.png",
+          "sha256": "d7fe38a01b3b29c2a7fdc359d13841ef065e5aa2323f954af94949b9c7ac6d6a",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-010-2022/p-023.png",
+          "sha256": "62f9c8528d8943579d582187e3bea58194361000559f7c1223b1fd914724385e",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-010-2022/p-024.png",
+          "sha256": "8f6935c2dcd8d32a29ac6f115ddba7a63cf489cf03a2755418ed96c73dd02b78",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-010-2022/p-025.png",
+          "sha256": "34e9cbaad8ad875ed64b795a197731c3fe4b2ef0024063a05ad71059e29bf511",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-010-2022/p-026.png",
+          "sha256": "1f67bd6cb232baaa548f33095ba7b14c36d97483daa4d1426231ea2b7a14209b",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-010-2022/p-027.png",
+          "sha256": "0d622bec0af6f578456a61ea13db1a287628b6b9c929cf0daaf7edd5e3f13eba",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-010-2022/p-030.png",
+          "sha256": "a4fb1f0f8944c670cb0379ff594cce51b93e9d83385a8ac35bb33fcda0ce4e44",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-010-2022/p-031.png",
+          "sha256": "95842548e323fc84400ef526db6540802e99a594a4e5da66c9d9cc58e6db9853",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-010-2022/p-032.png",
+          "sha256": "959785f5aead14b06c3d5aeea2bcb2aba3476e8557221f3122871bf9df416da7",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-010-2022/p-035.png",
+          "sha256": "3a64315ad7da56002fe231c055712959094963e26fbbb61e9826a53f4eded767",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-010-2022/p-036.png",
+          "sha256": "dea5cc40840c05e3f92bf75560e87a7fb93a9a09e50c25f1fc2c5af6ab40f6fc",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-010-2022/p-037.png",
+          "sha256": "d8361ab8fcae52a6159cb59777da797019433b389afb328c2c93abb0a4320dd6",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-010-2022/p-038.png",
+          "sha256": "0032096c84c4038e27e5d1b34fbc174d12c5ed58cd4fbbe6400faf165d953384",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-010-2022/p-039.png",
+          "sha256": "38882c8761e04974e97062fe1f98831b5596ef80755e354380d4420d6ccece89",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-010-2022/p-043.png",
+          "sha256": "6da3d19609d1d9079dcc560d220acf832eba02a17b01eb4834e2aa9b9bccd8ad",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-010-2022/p-044.png",
+          "sha256": "553cbe0511d1e039436719658d59c47621df310db0fc4d5cbce90a1f5e04a540",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-010-2022/p-046.png",
+          "sha256": "546f09b56c9b262e892f575c4aba265da9e1d10f798dac4597a9cec88325072b",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-010-2022/p-047.png",
+          "sha256": "114e4aab73ee77d0d8cea3679ed3a66f64818b6a4aae445a5dbb7272590c915e",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-010-2022/p-048.png",
+          "sha256": "5a97b88008ba1257de8bc1f6b991587d69216f3de8a955e405fb58a31736801b",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-010-2022/p-050.png",
+          "sha256": "2c6964323a601d4ef5ae14b45eb2006a973c4bd7b4affaf983fc53735e8c070c",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-010-2022/p-051.png",
+          "sha256": "cc5eae854d53b286dbf0d037280ca10edd6171cb2687c763ab42eb414bbbaf7e",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-010-2022/p-052.png",
+          "sha256": "53e6328d34f5f643b7e4a22fa6221d8e1c092eeab212f0c4bb8a85261996c5ff",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-010-2022/p-055.png",
+          "sha256": "6b61e42a71edfcf057b640e448be1972268bebd189927f0ff77e1006075d4da4",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-010-2022/p-056.png",
+          "sha256": "f40224f9fe7f4c89a691fa9aab8d6e4422875032b131b34bf31856eb9420f800",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-010-2022/p-057.png",
+          "sha256": "a00e085bb4c560c6b132b68e1c1802c00d88af0669a611c2c14ca36beb23c8e8",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-010-2022/p-058.png",
+          "sha256": "c8df84bedc0781122f9faccd0f7512c087b0c617c3499c770c888a6478c42c3d",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-010-2022/p-059.png",
+          "sha256": "c2d747183985db29e951ca729052b267e8647298e33255b0c0f6afb2cc4b2a0f",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-010-2022/p-060.png",
+          "sha256": "83df87e4f0e3ac1f7fe404ca6a1fbe3c3d27c3a2504cf8c40806af8a9f0c9755",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-010-2022/p-061.png",
+          "sha256": "bdd9ee8d52d38fe613aa09a1a1dfa26e64e08667523e5e7feb99bf0a8624fdd4",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-010-2022/p-064.png",
+          "sha256": "1ad51ace2db4d8128c3acb04962e7b875974217448db10ec67da782dd7237ff1",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-010-2022/p-065.png",
+          "sha256": "d3a07f4a0ece43e8b55c84fe457f6eb36f1da19bcc7f200155725ce7e0bdb592",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-010-2022/p-066.png",
+          "sha256": "fca4a5b7753dd0853bc526a781d48ffbd0c9bf2cba51d587a16f5d34c3205980",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-010-2022/p-067.png",
+          "sha256": "aae4e9599abb56961e10264c45ccdce9e2190ac48615ea3b2f32c1fea20d445c",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-010-2022/p-068.png",
+          "sha256": "57f2d5a2475cdb2dd7b80e3ddb68dacb17ed70d820d38c6d2ec219811211d6ee",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-010-2022/p-069-fig-01.jpeg",
+          "sha256": "1166dd74f4d9a67a28d50e58de4129a5ae3b321d205abfb3b7c05a724f19d1f4",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-010-2022/p-069.png",
+          "sha256": "94aeb5197daa90938387feb2c67a465f63f8e62ef37830e29e3a58946217d93b",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-010-2022/p-070-fig-01.jpeg",
+          "sha256": "710032aba77da9fe7d4567ac9b76005f84a9ffe79fae6464c5a1491b00bd7333",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-010-2022/p-070.png",
+          "sha256": "3e570b42a587b7796197e73969c1ae51b52e2b1dfddc91569beafc980129d71f",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-010-2022/p-071-fig-01.jpeg",
+          "sha256": "5cdae94067af398e4b33a570abb562ca28baefe0afb61222024cd5cbb97f0e57",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-010-2022/p-071.png",
+          "sha256": "4d5569bba8053852817fcd3197067a36325c850a039870c67a4e97b74cd22a65",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-010-2022/p-072-fig-01.png",
+          "sha256": "a028242f46fa7b9ca3ac697371b424b2ae00142460a1e421cd7c22c912c8187e",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-010-2022/p-072.png",
+          "sha256": "8b4f1e1d868afd56e8f9be65e1605b09ca62980bb92d2b98e5752b268ca5b269",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-010-2022/p-073-fig-01.png",
+          "sha256": "0e28406eceba428006ce1f29f3abba6135679fd19abb5eaec18ff1caf6c265e0",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-010-2022/p-073.png",
+          "sha256": "e8fd91a5810dc1798d9ef8e7612cc955040d577bbaad69d780a8bff8d520f78b",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-010-2022/p-074-fig-01.png",
+          "sha256": "ec2b49afc117135d1dd68ba7b78bdc7bd8b9519fdeb1acde14bd85f05b29ed93",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-010-2022/p-074.png",
+          "sha256": "2b7f96b5c6c6801d91fc8158b84ce38478b4fa2cf941873233a2981d4274b8d6",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-010-2022/p-075-fig-01.png",
+          "sha256": "4827668f038739c16916420aa080d9f2608e03a25d1ac47fe6e9f399401b615c",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-010-2022/p-075.png",
+          "sha256": "6207aefaeb191d0b444d66c9860e9ef4c37bb376b6f8c9b0bc1fa0372a2df742",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-010-2022/p-076-fig-01.png",
+          "sha256": "d948bfcbd88e32fc4392fc71325f9781155b759c0fc6c4a1fc02225f8977eff2",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-010-2022/p-076.png",
+          "sha256": "66dec780a5d3f4740cd79e81622a2f234f877f39bc77602638c345998eabf5d6",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-010-2022/p-077-fig-01.png",
+          "sha256": "367098c5246d91530f0e26ca939fce054662e9fdae71ead8fb83c2b5913e8603",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-010-2022/p-077.png",
+          "sha256": "db538cbfdc4c41a44ab66f004e34847f2f184c02c9b51741df98713a064c61c7",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-010-2022/p-078-fig-01.png",
+          "sha256": "775fe0ff207cb274681a9f95a314ae334f055e6d9fb892930064356e84f4a437",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-010-2022/p-078.png",
+          "sha256": "b82122555c7752425e4d13d4aebbff15f2a6aba4906d3764ef467da0fc1dad50",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-010-2022/p-079-fig-01.png",
+          "sha256": "6b7b1b4e83e5ca0a41ecca56ccf7b39f4c28b1674549931752d213a5f6ed5253",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-010-2022/p-079.png",
+          "sha256": "a315d07e65471e624546de8d8f8b29fce0977bdc1510a24c2e5f2e6369c79948",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-010-2022/p-080-fig-01.png",
+          "sha256": "7a2fb2079005ad8e7aa56a5d0acea038b85858baeb3487af1628b0fa96c5eb54",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-010-2022/p-080.png",
+          "sha256": "4b0e1888a384e79d34471e2b5d780a1cb100203fa29fc93ef631cefd351f2dbf",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-010-2022/p-081-fig-01.png",
+          "sha256": "301de9c113188a0cf2de1868c96617e0ef75c4826a27766869ed6886702900b0",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-010-2022/p-081.png",
+          "sha256": "7709cd6b9bd6fc72dd5dadbbbacf98ca553805ca0e3cde9d3723d73f65da30cc",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-010-2022/p-082-fig-01.png",
+          "sha256": "7a6b82cee29396793635477f4f3a541fcc0c2de5e0cb2aa37a82ca09ec2b09bf",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-010-2022/p-082.png",
+          "sha256": "738c88c0c26c7d0c8529155cd56dfb72a32c3670334c3e2af44933de3b3ad0fa",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-010-2022/p-083-fig-01.png",
+          "sha256": "6e1e6b8015356813785715038e197afceadfb5e062e424068c9445cd0c628cf2",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-010-2022/p-083.png",
+          "sha256": "0e991fd5e0d316c4b046369ea67473a2a11cd17ee9d217afd1e8b820db33f9a6",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-010-2022/p-084-fig-01.png",
+          "sha256": "d8b99e3be4cde59b687fddcc4e8712cf57270f31466d07e3a8f1d4d764cb9c35",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-010-2022/p-084.png",
+          "sha256": "5ac02097887e77632e7c6507e90fc61e38e26cbb5ff4137cabb8ed087aaa8cb1",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-010-2022/p-085-fig-01.png",
+          "sha256": "e1267c2bf35b8d555e28b3de8ecf5f8a8c0c8a825fbd1083755f653c5f03f965",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-010-2022/p-085.png",
+          "sha256": "ed80c0019020dcc2ed8213c0fabe555dc79767cf0a03f80f227389cb7845a70f",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-010-2022/p-086-fig-01.png",
+          "sha256": "79fab701d7cc3d82ec399169f2daf94863023727674c08d6dc63ebd7123eb1dc",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-010-2022/p-086.png",
+          "sha256": "725ec7211e674037f8c7d735e9750d8d20b4a4f8fa1df8a4432b6b68ad37b253",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-010-2022/p-087-fig-01.png",
+          "sha256": "95e53f9bf94d9e12301d34f095adddb7309ca9863b04a142a98981f4fa3166d2",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-010-2022/p-087.png",
+          "sha256": "3603cbe438bbd46542537b3df5fc12572621bd6f5f95bcd5884147a07d9756eb",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-010-2022/p-088-fig-01.png",
+          "sha256": "e9a3523aa4d6256b3f87fce6a270fc66c62acb6705f6ffddaab53cb658366508",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-010-2022/p-088.png",
+          "sha256": "bb5a674731381843acd2cb07899b44931ed34719931e4f772c3c13f9040b7498",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-010-2022/p-089-fig-01.png",
+          "sha256": "d6230c061d74d3416d185c525c6fec02eec35aff8eb5023da9471dbd592b7454",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-010-2022/p-089.png",
+          "sha256": "850c169ed0f4b7475df550586656b3ee00770200a98cb5dc18abfb39213e0370",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-010-2022/p-090-fig-01.png",
+          "sha256": "c73d023e0dd4d79c36a804f5e504751d6d9b463bb62e89ced056be786deb0578",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-010-2022/p-090.png",
+          "sha256": "07bb1286530cf98146219d0295b1336f3f4ed11f30dfcd1eb797180a76b59ba7",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-010-2022/p-091-fig-01.png",
+          "sha256": "1699a8dfd9da06f31178bd1f58c5bc84a9a09b547c9519a799fe762e38602b24",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-010-2022/p-091.png",
+          "sha256": "ab86ce5bea648c4e489bafbd3a7d5ce66379d2234de181fdbe0e80ee3e7b4b09",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-010-2022/p-092-fig-01.png",
+          "sha256": "da2c2dd0f338a4900c1b8407d581a77fe69d4694568073835473f26316924d83",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-010-2022/p-092.png",
+          "sha256": "ff88a5e510d5ff5271a6fc364449c70cf8d7a53cda16e240f39d2db8b345c784",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-010-2022/p-093-fig-01.png",
+          "sha256": "13880ec02d95d2a7fc882ff96c5528389c4ff4b36df2d8c71fd51d8fefa2d154",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-010-2022/p-093.png",
+          "sha256": "91d90dc7accdceead49a06705831bd2d7b1bf9714d83d8523d172e41721a64c8",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-010-2022/p-094-fig-01.png",
+          "sha256": "f319c6355ee6b5534ce49c065e113b949b1cf9241ef8c6d34742bb5ba9d74827",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-010-2022/p-094.png",
+          "sha256": "c99f3bdfb8bfe3f62069a370e6ec58bfb58e2568eb271ed538e30e59a86266de",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-010-2022/p-095-fig-01.png",
+          "sha256": "e5bcf6e691610a461b3f39f89c47c4e63420bc51ecdfdf59b3dddd20ce5b7c60",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-010-2022/p-095.png",
+          "sha256": "83e20b64feb1439377e288c8612525dd9b0217d9828e5c563c09e04206ace68e",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-010-2022/p-096-fig-01.png",
+          "sha256": "1a830d1aaaffa212c322b9dd298f06d8dad86883fa7ba86e18df4b1af7804058",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-010-2022/p-096.png",
+          "sha256": "0d9e0512b718bf77374c26c2fcb8e230c39f15578f77cb2beff4716e5266ae7c",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-010-2022/p-097-fig-01.jpeg",
+          "sha256": "42ac2fafd5f0ab75cfbe46d41e93a7fe70d496e6d832b270ab405377a6fff054",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-010-2022/p-097-fig-02.jpeg",
+          "sha256": "c188a5fe29073e604afcfe4931273ea510e0a6e0aff140937035da1c3f53edbd",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-010-2022/p-097.png",
+          "sha256": "58c9800310c883f15592dcdc862d2543711b8367d868ad9dfc135cc0a17817cb",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        }
+      ]
+    },
+    {
+      "id": "NP-011-2022",
+      "title": "Normativ privind cerințe de calitate specifice construcțiilor pentru grădinițe de copii",
+      "domain": "Grădinițe",
+      "category": "Normative",
+      "edition": "OMDLPA 2487/20.09.2022; Monitorul Oficial 950 și 950 bis/29.09.2022",
+      "source_url": "https://legislatie.just.ro/Public/DetaliiDocument/259738",
+      "legal_status": "În vigoare potrivit listei MDLPA reconfirmate la 08.12.2026 și fișelor Portalului disponibile fără acțiuni suferite înregistrate; aplicabilitate punctuală și istoric necertificate exhaustiv",
+      "legal_checked_at": "2026-12-08",
+      "integrity": "complet",
+      "path": "documents/NP-011-2022.md",
+      "sha256": "149f6f9a404afa8c9d5643a1f19d90c2d3c7e76d187e0c6f6ffa18f93c72f877",
+      "redistribution": "approved",
+      "rights_evidence": "Anexă oficială aprobată prin ordin; Legea 8/1996 art. 9 lit. b), metodologia Ordinului 3363/2020 art. 3 alin. (2) și art. 22 alin. (1); evaluare documentară a provenienței și a imaginilor, fără certificarea autonomă a drepturilor terților. Publicare numai în contextul actului și după aprobare explicită a manifestului. Proprietarul proiectului a aprobat explicit manifestul exact SHA-256 c16af6dbff507cf408015741a34f3d0207ff7f6f1327629f08a13051baee807e.",
+      "assets": [
+        {
+          "path": "documents/NP-011-2022/anexa-A-nativ.png",
+          "sha256": "de3aa5d486ac20b889defcbcc0605efed51f077b52c202541c239dddc45331de",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        }
+      ]
+    },
+    {
+      "id": "NP-051-2012",
+      "title": "Normativ privind adaptarea clădirilor civile și spațiului urban la nevoile individuale ale persoanelor cu handicap",
+      "domain": "Accesibilitate",
+      "category": "Normative",
+      "edition": "OMDRAP 189/12.02.2013; Monitorul Oficial 121 bis/05.03.2013",
+      "source_url": "https://www.mdlpa.ro/userfiles/reglementari/Domeniul_XVII/17_23_NP_051_2012.pdf",
+      "legal_status": "În vigoare potrivit listei MDLPA reconfirmate la 08.12.2026 și fișelor Portalului disponibile fără acțiuni suferite înregistrate; aplicabilitate punctuală și istoric necertificate exhaustiv",
+      "legal_checked_at": "2026-12-08",
+      "integrity": "complet",
+      "path": "documents/NP-051-2012.md",
+      "sha256": "b4a273ac02dad8bb8f80592b546fa064498c8978cc535bfa8fde67151a926cd4",
+      "redistribution": "approved",
+      "rights_evidence": "Anexă oficială aprobată prin Ordinul 189/2013, Legea 8/1996 art. 9 lit. b); PDF MDLPA reconfirmat identic; metodologia Ordinului 3363/2020 este ulterioară și nu se invocă retroactiv. Evaluare documentară, fără certificarea autonomă a drepturilor terților. Proprietarul proiectului a aprobat explicit manifestul exact SHA-256 69dd780eabb0b86adf4b1eb52e2013a5b83c491ea5dd32428ee9b8267def6822.",
+      "assets": [
+        {
+          "path": "documents/NP-051-2012/p-013.png",
+          "sha256": "a15c50998a208c1319ea3f7a592e593363975d756ae440d536b0d286670b8830",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-051-2012/p-014.png",
+          "sha256": "99f3b37bae7a0428665360a57b362cebefb49cc027d3c8fd6140164f8dc97483",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-051-2012/p-015.png",
+          "sha256": "3ca55830e8fc3f301fde76c5481eaf0750fa95686ab9fd4ff7d4c574a6e4085f",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-051-2012/p-016.png",
+          "sha256": "e383897fbc4e11f48a027d40e8d13b5874d6d9081ab69802841de4e5864ea5eb",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-051-2012/p-017.png",
+          "sha256": "0bdf120b7f57a5ae93cd7d056d3d9049d3ebb41bf37b4331f6cf2dce1fc4dd26",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-051-2012/p-018.png",
+          "sha256": "58d37c6b262dac07ec7e953f922fc2bcf4d96a78bdc5393e29778f030c540a3b",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-051-2012/p-020.png",
+          "sha256": "e410c5b6a55831ad7413a71b6dbcca15d7ba548faf9a92e83c644a42f7b3f9f6",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-051-2012/p-021.png",
+          "sha256": "e34fb29bb23902c4a89e02deb1164a539584ecdfc6891167e2e5ee6be30f7d2a",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-051-2012/p-022.png",
+          "sha256": "0fb1fa59fc4286d436b84c9d7b3ea00da34b4e4652a0ad1635cc8790d2eabcd4",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-051-2012/p-023.png",
+          "sha256": "908f215cb8cfe60baacc2d7b099340c51d4a1c43a44d369acd1650995bfb5fb0",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-051-2012/p-024.png",
+          "sha256": "ef7d3166e95df29322a3983c1271255561ae90dd7d8b0725669e4477e48660c7",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-051-2012/p-025.png",
+          "sha256": "8b71f4a2a9fc77c422acbdb63b2397a21c874a9b1f94d552882e3fdac8fbc179",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-051-2012/p-026.png",
+          "sha256": "0d4cece20088c200ebc5dd9041e88879a5655cffdeadfc17052e43aee6afc86f",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-051-2012/p-027.png",
+          "sha256": "1f093995f3a988ab511bd3131ac2f7abcb3c8cd7359527603714f2c0d8cd2dad",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-051-2012/p-028.png",
+          "sha256": "866768dced6ca0b8679ee80ad6eba950aeeabdf7dc601623bd48063c0231f939",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-051-2012/p-029.png",
+          "sha256": "ee4c1213fab9b919162e49cec14ad112c828facd82feb05e6cebe7cf41978938",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-051-2012/p-030.png",
+          "sha256": "5a274211f4a877fb3bcd2a2778be95cfb9bcce1bd343d1fc894bbc899c2894b4",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-051-2012/p-031.png",
+          "sha256": "6ea66cbf3850ea0a8eefbb7497b7f7c16d734378a80656a95876944f7ec57ee3",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-051-2012/p-032.png",
+          "sha256": "cd4bb3ac72cbb8eb1015e1a05d241cc59a6ed3a6c153dab4689d2bb8e182252c",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-051-2012/p-033.png",
+          "sha256": "dc999020cd14c343f47f1b6007a087911d36f577339b6916504d4e15cdd8e221",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-051-2012/p-034.png",
+          "sha256": "549c1cee7ef7ca25dde294824b333ec6f431b0b517fbb80bb78199052f081174",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-051-2012/p-036.png",
+          "sha256": "5350c95ac2978cc1f3fd7c1c2c3d44e34f31d3932fb574cf20f004bc97d3fcdd",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-051-2012/p-037.png",
+          "sha256": "20b81b01c5c7d1f066c11b663dfbf39856f45bcfec0ceb49f4840a3e5e0f8c21",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-051-2012/p-038.png",
+          "sha256": "1cbee182f406ea3b241cd6a0b36ba2ccbba8ee880162cb2bdb271b3ff497b6bb",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-051-2012/p-040.png",
+          "sha256": "aa77fc0e9adf60d8498028c477b35965ebf0dcdf4e34f5fe4bad9f90cde586e2",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-051-2012/p-042.png",
+          "sha256": "4c239cd18993377df54118764bb08c5a0d4745bf3ec4f6e12ef510c912bb6e12",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-051-2012/p-043.png",
+          "sha256": "37526ad04262a0e8a874de7065aa030bf8f958d2dd237cc6bfa8045eb96f8b2d",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-051-2012/p-045.png",
+          "sha256": "ad34524f7eba3fabe508b037684006b0de5da0b6b8b4e9423c52167b3de726a2",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-051-2012/p-046.png",
+          "sha256": "7a31b983827e4a44b451ca99d8bfc7a602582b4d9fa1a7f7ee6a2add4cd23a25",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-051-2012/p-047.png",
+          "sha256": "d33faf4831b1770b47e906ada6adcc6e0b26fbf389553bf550f57ed540d29965",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-051-2012/p-048.png",
+          "sha256": "49880e1a8d56f992f2b7bfe9ae4c89ce7b19f92633168ddec7055589da0a6e5e",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-051-2012/p-050.png",
+          "sha256": "c17dbafb07716d9bab577f6da2e733259911d3fb0272caee1b1cf665050feb93",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-051-2012/p-051.png",
+          "sha256": "9c9ed3d8b02842892d09a186dc83ae201587e7aec85b78d3173dc63b1074d484",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-051-2012/p-052.png",
+          "sha256": "39933f861c40dc8bb19172a662d36f8f4b0c0999c6c17d7c0220b8075331a18c",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-051-2012/p-053.png",
+          "sha256": "c285b560032415645aa8420bb405c4e8553f984a5fc922fba28c08a2eea4629e",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-051-2012/p-055.png",
+          "sha256": "d0bba4ef11f8b9bf8fe7ca0ce1430a6096f093713aceecd48dd26ccba833a5c1",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-051-2012/p-056.png",
+          "sha256": "7d0d92731b77409d9a35ebe2719a42f77cd802bcdc3e23da9f3cabbe20e39221",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-051-2012/p-057.png",
+          "sha256": "08c0d11b5668a9630887e8ffc9c87fd037db14114afdd1c7837dd676cfef816e",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-051-2012/p-058.png",
+          "sha256": "013b4bc34673d81628dee73d65e95c308f0412f8e9e3331d5b44a11085336dde",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-051-2012/p-059.png",
+          "sha256": "ca3f2bb4854f4bddd4479be4165cb5881b8f742ba3157b6be6ac8681a26ffed6",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-051-2012/p-060.png",
+          "sha256": "6b248435d83801fd680574a91db53c2e885c07602bbdee95bdc6da3ecc0064d0",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-051-2012/p-062.png",
+          "sha256": "495c91241c4fb5ac0d124c44599cf07110eb3b5a76af7f87b2390e2514d6deca",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-051-2012/p-063.png",
+          "sha256": "a885dc7e50a758cd6e07726b233cab1985abdc3f269add77ba3cbec2fccbfa20",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-051-2012/p-064.png",
+          "sha256": "3ff3c8dfd7bf955f5e073ca1f842aec83eb15c6a45859495057084b81362d414",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-051-2012/p-065.png",
+          "sha256": "4517e512e68f94ceec2de2876453520f1a676c97942adf2600c3812b42628d4a",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-051-2012/p-066.png",
+          "sha256": "7e0cae0a7cfb831ef767899a00cc3ae11d7436295e3cbc3a61997745220739cb",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-051-2012/p-067.png",
+          "sha256": "f211452d0fb31f77510e5704c451afd5eca4879b966715c259529bb4b4263449",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-051-2012/p-068.png",
+          "sha256": "bb3ace2200f4bc615071530c227fe3cce6d2541ab93d81a486007656a8a0a8f2",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-051-2012/p-069.png",
+          "sha256": "1ec7ae059adeeb8d2e852364a61ca16d452169d1d65a88b205dea306c5855b76",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-051-2012/p-070.png",
+          "sha256": "2cc6b8f9949a7cc21e386919acf1773d29018dbbf6592b4777bd1045d9c74713",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-051-2012/p-072.png",
+          "sha256": "cdf8daff6bcb0ccc830e569982386edd01e680f98ff1a9cc6db2df436b436d34",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-051-2012/p-074.png",
+          "sha256": "c38781aab6c4ff2dcd3ea26acf9bf68e7aed040d46e6769be69f3ce096df2240",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-051-2012/p-075.png",
+          "sha256": "5cea8cca6a5ecbd2cf7eca63875c1514e76d5d374744825c932e56845c0d8522",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-051-2012/p-076.png",
+          "sha256": "3cfb8241845cb427fd4ef8043b82f2ae35e0444c43429860fa85dc94ce4172e7",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-051-2012/p-077.png",
+          "sha256": "0d4b862573de2363033cd2c57d0ee2f5804933dbd5f7e94e78afd971296f5d7d",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-051-2012/p-078.png",
+          "sha256": "967b58b837bdda529b46269914a007131f972bc8428eb3ee1666302615ac7718",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-051-2012/p-080.png",
+          "sha256": "557f26d88a740a5ddc657b4d309755c893a2b20fb31273a224ff51da50a984ae",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-051-2012/p-081.png",
+          "sha256": "5dcaa9281a4a5d6eb85ab807cbf1b1cda5092efc0f54e527978b1bc8db76291d",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-051-2012/p-082.png",
+          "sha256": "25cf1e8b6f34c66064b4e610613512a7d5b63280dcdcbc483dec59701c74888f",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-051-2012/p-083.png",
+          "sha256": "6d44a47aaf3ea69ae00ec4aad02962a5b78c0573d6597376b55d2cd3f8c10ae0",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-051-2012/p-084.png",
+          "sha256": "6ee99059f104d55cbbd2380173ed92056340556eea5d26d0b2aec59f9e7e72fd",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-051-2012/p-085.png",
+          "sha256": "235730618ca58aaffee912475db64338e909fcb3a5add74e601a253b65998f54",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-051-2012/p-087.png",
+          "sha256": "035a9f451d13b69999433ab53f7d7fc353f5b6de2908b5b5a3050dca9b841a44",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-051-2012/p-088.png",
+          "sha256": "055ea0d882e3c5475e2fe95196e125cec2550eaa10113d43e2086bd9d402eb75",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-051-2012/p-089.png",
+          "sha256": "793a85f13a2046a51a8ad79db1342902e2fafadf616c85206f9c13349661bfab",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-051-2012/p-090.png",
+          "sha256": "46a3e6d721f11853b4172a754c4d4079c1235dc723767762f69da036a83a4ead",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-051-2012/p-091.png",
+          "sha256": "0ee23d22143634fe1d95fe4cf5f91d327c0a55285223630c8b977db74fc865b1",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-051-2012/p-092.png",
+          "sha256": "a86191db65c68220ba947025a5020aeb40ded0debf9212b785157098170c0769",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-051-2012/p-093.png",
+          "sha256": "a396cf682bab7da182691b5d48ee0c48ed4ec151ab2c1422a73dafb0d1d763ee",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-051-2012/p-094.png",
+          "sha256": "7b63efb1b3aa2356ba3a8f07f6fcb7cbaf681aee1930083f53b90631be36168a",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-051-2012/p-095.png",
+          "sha256": "e4b5443730e3cdefe02edd392237894c317669060721a43c044ee80a460bcb0e",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-051-2012/p-096.png",
+          "sha256": "8b294e46015a63fb63bdf2bd5bf4ca369da0666032d478f38d2e6e4b9e45390f",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-051-2012/p-097.png",
+          "sha256": "02c44fe32afd04704b12e0e93c3cb9d2119542e3852fb5c994addc43107f6068",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-051-2012/p-099.png",
+          "sha256": "4deed9709b360ad6d55e5dab6ab3135644a67244c854f2f0670aadab1e20c7da",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-051-2012/p-100.png",
+          "sha256": "b3af84159e0f4fa271ffff4e96dbdbb7d45d44f80e29cd3ce3ac6e83138f34b0",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-051-2012/p-101.png",
+          "sha256": "2e397237912a18d14511e961fd313fbc01a27f1a1da51f459eea5636a239761a",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-051-2012/p-102.png",
+          "sha256": "14220244ed553b38b5a12756db01157ceaac56cdbfa1bc5e6e06d18817de6408",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-051-2012/p-103.png",
+          "sha256": "b7452a3ef065e16251bd82f7be3f0226d67d594d5e2034a45de55e6700e8b1ec",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-051-2012/p-105.png",
+          "sha256": "3cf05fa2d7243b0d73f66e0bfe60efccc9c76da13d29e594416519dadfd455b2",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-051-2012/p-106.png",
+          "sha256": "d407feab867a68689221199632452a113735f91e2802be19478f8fde7bf4406f",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-051-2012/p-107.png",
+          "sha256": "ca867a3365a2fc8cec3af630c81194c4cb853ca93329c598c7e466922814bb6f",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-051-2012/p-108.png",
+          "sha256": "3eb139dea6410bdcc34d4f31efe100915e307af9df51b94ae5302c108b9f4edb",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-051-2012/p-109.png",
+          "sha256": "a1cee2068494a7f0d9430b240d3a318e969dacfd267c3e19c01243fc216fb0c2",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-051-2012/p-110.png",
+          "sha256": "8f899d499052c29e49e085861a6ec05fd1cba2fd10e7a7ba240013e87ed20c4f",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-051-2012/p-111.png",
+          "sha256": "92d44f8d99811c294c99cb6365aee08e2b53df933319fffb2fd2d3f2494f8755",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-051-2012/p-112.png",
+          "sha256": "4c49ae1f7fe6315cab827b43f2545ee60360a16ad607532b2b0d57471f51008c",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-051-2012/p-117.png",
+          "sha256": "061779dc2994d6850b46702cbc1f4471dd98a4c530c05efb11e405dcfba49404",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-051-2012/p-118.png",
+          "sha256": "719fe95cc2d8302f71a008ef0a84e0939be562038f0c25f966b0d5aacca2fbe6",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-051-2012/p-121.png",
+          "sha256": "c7300666722a825dd10d172ccaf45128aa129ea3443216bc54784ea711750f75",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-051-2012/p-122.png",
+          "sha256": "ea8622143d994d54c91eeb92a61bc21e705e6a9e7ac41d4901e85f2630e94a83",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-051-2012/p-123.png",
+          "sha256": "7c45e205486e47e5e02309c16f2a56a8dec2a37db0f3dc32d4b59a8dce48c497",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-051-2012/p-124.png",
+          "sha256": "693bbb3b6ec6f4f70ceef80a57bc9eb2226f18f4b8dbdb5789c3ddc0371a583f",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-051-2012/p-125.png",
+          "sha256": "f4b3eed41f4becb0f588dcf7d08c14e256af7da2723724a8c04f4f446604bdbe",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-051-2012/p-127.png",
+          "sha256": "d1a67c35583c9830281a988c20138aea6cb131ad7843b3a8362a42c6e1e698b5",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-051-2012/p-128.png",
+          "sha256": "942dbd8ad966d235a8b34ae8a24657a0ef2efdc60024c622a1768dad4188291e",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-051-2012/p-129.png",
+          "sha256": "5287b797601c69363206de8042e120359c88c2bc6789e28d2a385a0f5bd7e8ad",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-051-2012/p-130.png",
+          "sha256": "58e58592bbfeead9ddbd907779d91bc614c3a3fdc7ed7a0003218c7e7a710508",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-051-2012/p-131.png",
+          "sha256": "2b224d48213636408accf0b60cbb672ca0980e8d0399daca46fa2106377ab9d4",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-051-2012/p-132.png",
+          "sha256": "ede459cfb294d5718852569a00f424c08dd1ba5574b0cd4228a32fcf5c4a64c7",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-051-2012/p-133.png",
+          "sha256": "a27f055cb81c09bf144997ba7755e89851bd4c5ea06f0fe4d3d6c0c07c6fb9f1",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-051-2012/p-141.png",
+          "sha256": "e023c3d9b1026af0d19e633bb88ab519cf2bd035a40e596d6b3fade02cd1c250",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-051-2012/p-142.png",
+          "sha256": "9cc4878e3c86a237fdd7e095000195f0d1725cb7d4fc0a4e1b1ac0f266bd1eeb",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-051-2012/p-143.png",
+          "sha256": "a024a053116d96d6a7dc1dedc8485cf5feace6dfd1aea417680915473f3c0045",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-051-2012/p-144.png",
+          "sha256": "af2e81cc84430acc53c6980c8de067e663146b97e265e57a9d0251052796051c",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-051-2012/p-145.png",
+          "sha256": "3dff8ede5284d1e625b53c06cbd431a116b38d51225202bceee8c78f0660fac1",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-051-2012/p-146.png",
+          "sha256": "b16bc81755f7fee125f385e6fdb314b1135fe4faf5130a02494bf8a4b930dbf0",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        }
+      ]
+    },
+    {
       "id": "NP-057-2002",
       "title": "Normativ privind proiectarea clădirilor de locuințe (revizuire NP 016-96)",
       "category": "Normative",
@@ -75,6 +1136,113 @@
       "source_url": "https://www.mdlpa.ro/userfiles/reglementari/Domeniul_XVII/17_18%20_NP_057_2002.pdf",
       "redistribution": "approved",
       "rights_evidence": "Text normativ oficial: Legea 8/1996 art. 9 lit. b), Metodologia aprobată prin Ordinul 3363/2020 art. 3 alin. (2) și art. 22 alin. (1), https://legislatie.just.ro/Public/DetaliiDocument/227872; aprobare explicită pentru SHA-256 exact. Exclusiv text verificat și fișă editorială, fără PDF sau copie secundară."
+    },
+    {
+      "id": "NP-24-2022",
+      "title": "Normativ pentru proiectarea parcajelor",
+      "domain": "Parcaje",
+      "category": "Normative",
+      "edition": "OMDLPA 172/01.02.2023; Monitorul Oficial 110 bis/08.02.2023",
+      "source_url": "https://legislatie.just.ro/Public/DetaliiDocument/264751",
+      "legal_status": "În vigoare potrivit listei MDLPA reconfirmate la 08.12.2026 și fișelor Portalului disponibile fără acțiuni suferite înregistrate; aplicabilitate punctuală și istoric necertificate exhaustiv",
+      "legal_checked_at": "2026-12-08",
+      "integrity": "complet",
+      "path": "documents/NP-24-2022.md",
+      "sha256": "0099b2128287502ea7edb19d2208d069d069a3649d25c5c45d7e7a3c0795351b",
+      "redistribution": "approved",
+      "rights_evidence": "Anexă oficială aprobată prin ordin; Legea 8/1996 art. 9 lit. b), metodologia Ordinului 3363/2020 art. 3 alin. (2) și art. 22 alin. (1); evaluare documentară a provenienței și a imaginilor, fără certificarea autonomă a drepturilor terților. Publicare numai în contextul actului și după aprobare explicită a manifestului. Proprietarul proiectului a aprobat explicit manifestul exact SHA-256 d40cdfd51537c74c24a61a499a4065e2b61140932472f6b9690aa8f93a605a8a.",
+      "assets": [
+        {
+          "path": "documents/NP-24-2022/fig-5-1.png",
+          "sha256": "ad5cc56d92ebde55302a8e6c997e62465493441ef24487edf7ae387521ed9409",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-24-2022/fig-5-10.png",
+          "sha256": "bdac484d8083d07fcd0bf3c60dfd38900d338bea96be727c488386f17fe5aa96",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-24-2022/fig-5-2.png",
+          "sha256": "bacbaadca2d62e069f047c186d5c20ee20e3bda430f0f4008fb3dd8031f165d1",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-24-2022/fig-5-3.png",
+          "sha256": "30bcf66efe9bf1a4822d76fedfa03a22ce3de761fa8f2424184d5d3df83ab4a8",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-24-2022/fig-5-4.png",
+          "sha256": "5e76fd8b697471e840fe3bbb43c33c9a8b4fe9d563d04c89053a1d0cbe5568ff",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-24-2022/fig-5-5.png",
+          "sha256": "f10c057a996fbd310e9a1ba47a646cd13e2b17b23fa16af8a36ee843fd38f768",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-24-2022/fig-5-6.png",
+          "sha256": "45f0157d3b4eef826b92453844f4f4f839fb1717af027220b582783342b08b01",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-24-2022/fig-5-7.png",
+          "sha256": "8d0378c096bd355904ad41ba2d980ce68a194cee56b75d27e0b3f73caf0a689a",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-24-2022/fig-5-8.png",
+          "sha256": "11af274d3273751e727ae2924295f3fc005c50be54a8765a667f04d5ce631b2a",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-24-2022/fig-5-9.png",
+          "sha256": "b1f0eb3900f192625ecefff0843c5c5382e4b66537f573298a21d24f2df96c4c",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-24-2022/fig-6-1.png",
+          "sha256": "ef09064c0647de7bd6c562207d548d4693982c4c682b5dbb1326909212d394a9",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-24-2022/fig-6-2.png",
+          "sha256": "a28538e37977710bc842c05a01de9bb4fbdcd35293be05d78f8aa3e4b4a6a23a",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-24-2022/fig-6-3.png",
+          "sha256": "0ad99c0b435c840781f858d53a0a1cad62bb88252cd41617e6421ad2ed922b93",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-24-2022/fig-6-4.png",
+          "sha256": "271f80156f139634276466b5c8b19a292661d18e529142a50ccbbf68652d137d",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-24-2022/fig-6-5.png",
+          "sha256": "9c100987f6ec2902f1813b61ca3f23b76eb6c2b00d2715cf5d30ca4de14889be",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-24-2022/fig-6-6.png",
+          "sha256": "511e893f7b3c11f8bc9730d473252661f30b899e74c4a262f20db0fbd10b10d6",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-24-2022/fig-6-7.png",
+          "sha256": "e6cf759e8e1c1e2b3ec887dd74f010a16cd0ee502ce493735cc75decbf53898b",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        },
+        {
+          "path": "documents/NP-24-2022/fig-6-8.png",
+          "sha256": "e110b9ede58729542fba464b8056f10a76d70085157e405fdaa829b2cc53b482",
+          "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        }
+      ]
     }
   ]
 }
