@@ -1,4 +1,65 @@
 {
   "schema_version": 1,
-  "documents": []
+  "documents": [
+    {
+      "id": "LEGE-184-2001",
+      "title": "Legea privind organizarea și exercitarea profesiei de arhitect",
+      "category": "Legi",
+      "domain": "Exercitarea profesiei de arhitect",
+      "edition": "Republicare 26.06.2014; forma consolidată afișată la 08.12.2026",
+      "legal_status": "Forma consolidată afișată; aplicabilitate neverificată exhaustiv",
+      "legal_checked_at": "2026-12-08",
+      "integrity": "complet",
+      "path": "documents/LEGE-184-2001.md",
+      "sha256": "131da7cb593e47f04efeae70041f9f4c125fbc46e05a49b2d5fc994edc3c5ed8",
+      "source_url": "https://legislatie.just.ro/Public/DetaliiDocument/232339",
+      "redistribution": "approved",
+      "rights_evidence": "Text oficial legislativ, Legea 8/1996 art. 9 lit. b); sursa oficială și textul extras au hashuri în fișa editorială; fără materiale private sau elemente de interfață."
+    },
+    {
+      "id": "LEGE-307-2006",
+      "title": "Legea privind apărarea împotriva incendiilor",
+      "category": "Legi",
+      "domain": "Securitate la incendiu",
+      "edition": "Republicare 17.04.2019; forma consolidată afișată la 08.12.2026",
+      "legal_status": "Forma consolidată afișată; aplicabilitate neverificată exhaustiv",
+      "legal_checked_at": "2026-12-08",
+      "integrity": "complet",
+      "path": "documents/LEGE-307-2006.md",
+      "sha256": "971da8b7d0fbee72814abc3eef195f271dda2e1b9ed0ba1a5e5bdd8638c9a594",
+      "source_url": "https://legislatie.just.ro/Public/DetaliiDocument/309352",
+      "redistribution": "approved",
+      "rights_evidence": "Text oficial legislativ, Legea 8/1996 art. 9 lit. b); sursa oficială și textul extras au hashuri în fișa editorială; fără materiale private sau elemente de interfață."
+    },
+    {
+      "id": "LEGE-422-2001",
+      "title": "Legea privind protejarea monumentelor istorice",
+      "category": "Legi",
+      "domain": "Patrimoniu construit",
+      "edition": "Republicare 20.11.2006; forma consolidată afișată la 08.12.2026",
+      "legal_status": "Forma consolidată afișată; aplicabilitate neverificată exhaustiv",
+      "legal_checked_at": "2026-12-08",
+      "integrity": "complet",
+      "path": "documents/LEGE-422-2001.md",
+      "sha256": "1fdc4089181d864a96d6ed0c328c4790b92d210ef1261343f092d6c399691565",
+      "source_url": "https://legislatie.just.ro/Public/DetaliiDocument/287218",
+      "redistribution": "approved",
+      "rights_evidence": "Text oficial legislativ, Legea 8/1996 art. 9 lit. b); sursa oficială și textul extras au hashuri în fișa editorială; fără materiale private sau elemente de interfață."
+    },
+    {
+      "id": "LEGE-448-2006",
+      "title": "Legea privind protecția și promovarea drepturilor persoanelor cu handicap",
+      "category": "Legi",
+      "domain": "Accesibilitate și drepturile persoanelor cu handicap",
+      "edition": "Republicare 03.01.2008; forma consolidată afișată la 08.12.2026",
+      "legal_status": "Forma consolidată afișată; aplicabilitate neverificată exhaustiv",
+      "legal_checked_at": "2026-12-08",
+      "integrity": "complet",
+      "path": "documents/LEGE-448-2006.md",
+      "sha256": "f212d452efe3a56629f602e48c6626e15e255f05ab2d698c2d1b755b6d9e9d22",
+      "source_url": "https://legislatie.just.ro/Public/DetaliiDocument/313713",
+      "redistribution": "approved",
+      "rights_evidence": "Text oficial legislativ, Legea 8/1996 art. 9 lit. b); sursa oficială și textul extras au hashuri în fișa editorială; fără materiale private sau elemente de interfață."
+    }
+  ]
 }

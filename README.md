@@ -20,7 +20,7 @@ ArhCodex este un proiect independent, gratuit, dedicat accesului documentat la l
 
 Consultă [catalogul public](library/INDEX.md) sau [registrul structurat](library/catalog.json).
 
-Biblioteca este în pregătire. Nu conține încă acte normative aprobate pentru redistribuire. Documentele sintetice de test nu reprezintă reglementări. [Referințele oficiale](REFERENCES.md) sunt listate separat; ele nu intră în corpusul validat.
+Biblioteca este în dezvoltare. Primele texte legislative provin direct din forma oficială HTML afișată de Portalul Legislativ. Nivelul de verificare și limitele fiecărei ediții sunt consemnate în fișa editorială. Documentele sintetice de test nu reprezintă reglementări. [Referințele oficiale](REFERENCES.md) sunt listate separat; ele nu intră în corpusul validat.
 
 Fiecare document publicat trebuie să aibă proveniență, ediție, integritate, statut juridic distinct și justificarea dreptului de redistribuire. Textele neautorizate nu sunt exportate.
 
