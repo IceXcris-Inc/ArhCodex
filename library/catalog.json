@@ -60,6 +60,21 @@
       "source_url": "https://legislatie.just.ro/Public/DetaliiDocument/313713",
       "redistribution": "approved",
       "rights_evidence": "Text oficial legislativ, Legea 8/1996 art. 9 lit. b); sursa oficială și textul extras au hashuri în fișa editorială; fără materiale private sau elemente de interfață."
+    },
+    {
+      "id": "NP-057-2002",
+      "title": "Normativ privind proiectarea clădirilor de locuințe (revizuire NP 016-96)",
+      "category": "Normative",
+      "domain": "Proiectarea clădirilor de locuințe",
+      "edition": "Ordinul 1383/24.09.2002; B.C. 9/2003",
+      "legal_status": "În vigoare potrivit listei MDLPA, XVII-18; aplicabilitate punctuală și istoric necertificate exhaustiv",
+      "legal_checked_at": "2026-12-08",
+      "integrity": "complet",
+      "path": "documents/NP-057-2002.md",
+      "sha256": "d0882960de133a30372118b7df14d8c71a68b9184556add06d433ce1bf6b6ceb",
+      "source_url": "https://www.mdlpa.ro/userfiles/reglementari/Domeniul_XVII/17_18%20_NP_057_2002.pdf",
+      "redistribution": "approved",
+      "rights_evidence": "Text normativ oficial: Legea 8/1996 art. 9 lit. b), Metodologia aprobată prin Ordinul 3363/2020 art. 3 alin. (2) și art. 22 alin. (1), https://legislatie.just.ro/Public/DetaliiDocument/227872; aprobare explicită pentru SHA-256 exact. Exclusiv text verificat și fișă editorială, fără PDF sau copie secundară."
     }
   ]
 }
