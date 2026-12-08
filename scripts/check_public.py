@@ -2,6 +2,7 @@
 import hashlib
 import json
 from datetime import date
+from html.parser import HTMLParser
 from pathlib import Path
 import re
 from urllib.parse import urlsplit, unquote
@@ -41,13 +42,73 @@ def checked_file(lib, rel, expected_hash):
     require(sha256(data) == expected_hash, f"Hash mismatch: {rel}")
     return data
 
+class FormattingHTML(HTMLParser):
+    """Allow only inert formatting; parse attributes rather than scanning tag text."""
+    TAGS = {"br", "sup", "sub", "table", "thead", "tbody", "tfoot", "tr", "td", "th",
+            "p", "strong", "em", "b", "i", "ul", "ol", "li", "blockquote", "code", "pre", "hr"}
+
+    def __init__(self, rel):
+        super().__init__(convert_charrefs=False)
+        self.rel = rel
+
+    def handle_starttag(self, tag, attrs):
+        require(tag in self.TAGS, f"Active or unreviewable HTML: {self.rel}: {tag}")
+        names = set()
+        for name, value in attrs:
+            require(name not in names and tag in {"td", "th"} and name in {"rowspan", "colspan"}
+                    and value is not None and re.fullmatch(r"[1-9][0-9]*", value),
+                    f"Active or unsupported HTML attribute: {self.rel}: {tag}.{name}")
+            names.add(name)
+
+    def handle_endtag(self, tag):
+        require(tag in self.TAGS, f"Active or unreviewable HTML: {self.rel}: {tag}")
+
+    def handle_decl(self, decl):
+        raise AssertionError(f"Unsupported HTML declaration: {self.rel}")
+
+    def handle_pi(self, data):
+        raise AssertionError(f"Unsupported HTML instruction: {self.rel}")
+
+
+def inline_links(text, rel):
+    """Recognize nested inline labels and balanced destinations conservatively."""
+    stack = []
+    i = 0
+    while i < len(text):
+        ch = text[i]
+        if ch == "\\":
+            i += 2
+            continue
+        if ch == "[":
+            stack.append(i)
+        elif ch == "]" and stack:
+            opening = stack.pop()
+            if i + 1 < len(text) and text[i + 1] == "(":
+                j, depth = i + 2, 1
+                while j < len(text) and depth:
+                    if text[j] == "\\":
+                        j += 2
+                        continue
+                    if text[j] == "(":
+                        depth += 1
+                    elif text[j] == ")":
+                        depth -= 1
+                    j += 1
+                require(depth == 0, f"Unclosed link: {rel}")
+                image = opening > 0 and text[opening - 1] == "!"
+                yield image, text[i + 2:j - 1]
+                i = j
+                continue
+        i += 1
+
+
 def check_markdown(text, rel, allowed):
     require("icexcris-inc/archilex-ro" not in text.lower(), f"Private repository reference: {rel}")
-    require(not re.search(r"<\s*/?\s*(script|iframe|object|embed|form|img|a|link|style)\b", text, re.I), f"Active or unreviewable HTML: {rel}")
     require(not re.search(r"^\s*\[[^\]]+\]:\s*\S", text, re.M), f"Use explicit inline links: {rel}")
-    # Reject active attributes on otherwise permitted formatting tags.
-    require(not re.search(r"<\s*[A-Za-z][^>]*\s(?:on[a-z]+|srcdoc|style)\s*=", text, re.I), f"Active HTML attribute: {rel}")
-    for image, destination in re.findall(r"(!?)\[[^\]]*\]\(([^)]+)\)", text):
+    parser = FormattingHTML(rel)
+    parser.feed(text)
+    parser.close()
+    for image, destination in inline_links(text, rel):
         parts = destination.strip().split()
         require(bool(parts), f"Empty link: {rel}")
         target = parts[0].strip("<>")
