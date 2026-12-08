@@ -39,3 +39,7 @@ If a confirmed package-size budget is exceeded, pass --max-zip-bytes
 to fail closed. Do not silently drop normative text or approved graphics.
 The review portal may impose different limits. A ZIP build or a successful
 private runtime test is not a public review approval.
+
+## Acceptance before publication
+
+Use [RELEASE-ACCEPTANCE.md](RELEASE-ACCEPTANCE.md) for runtime, editorial and portal gates. Record actual acceptance of the archive size; the build itself is not evidence that the platform accepts it. Developer verification and public directory approval are separate. CI artifacts are temporary; preserve a reviewed release archive only after approval.
