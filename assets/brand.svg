@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 320" role="img" aria-labelledby="t d">
+<title id="t">ArhCodex România</title><desc id="d">Arhitectură. Legislație. Cunoaștere.</desc>
+<rect width="1280" height="320" rx="20" fill="#222923"/>
+<g fill="none" stroke="#b69461" stroke-width="1" opacity=".35"><path d="M875 0v320M955 0v320M1035 0v320M1115 0v320M1195 0v320M820 40h460M820 120h460M820 200h460M820 280h460"/><path d="M840 280l190-230 190 230M918 185h224M985 280l45-94 45 94"/></g>
+<g fill="none" stroke="#e9e3d4" stroke-width="3"><path d="M77 192l55-104 55 104M98 154h68M113 192l19-36 19 36"/><path d="M77 204h110" stroke="#b69461"/></g>
+<text x="231" y="146" font-family="Arial,sans-serif" font-size="66" letter-spacing="3" fill="#f3f0e7">ArhCodex</text>
+<text x="236" y="185" font-family="Arial,sans-serif" font-size="18" letter-spacing="7" fill="#c6a575">ROMÂNIA</text>
+<text x="236" y="235" font-family="Arial,sans-serif" font-size="23" fill="#d2d7cd">Arhitectură. Legislație. Cunoaștere.</text>
+</svg>

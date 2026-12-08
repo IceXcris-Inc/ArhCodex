@@ -10,8 +10,13 @@ jobs:
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
       - run: |
-          test -s README.md
-          test -s library/INDEX.md
-          test -s library/ACCESS-CHECK.md
-          grep -F 'Documente normative publicate: 0' library/INDEX.md
+          python3 scripts/check_public.py
+          python3 scripts/build_pages.py --check
+          python3 scripts/build_catalog_page.py --check
+          python3 -m unittest discover -s tests -v
+          node --check assets/site.js
+          test -s index.html
+          test -s assets/brand.svg
+          test -s PRIVACY.md
+          test -s TERMS.md
           grep -F 'fără valoare normativă' library/ACCESS-CHECK.md

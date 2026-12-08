@@ -1,9 +1,37 @@
-# ArhCodex România
+<div align="center">
 
-**Arhitectură. Legislație. Cunoaștere.**
+<img src="assets/brand.svg" alt="ArhCodex România: Arhitectură. Legislație. Cunoaștere." width="100%">
 
-Bibliotecă legislativă gratuită pentru arhitectură, urbanism și construcții.
+**Cunoaștere legislativă și tehnică pentru mediul construit.**
 
-[Catalogul bibliotecii](library/INDEX.md)
+[Website](https://icexcris-inc.github.io/ArhCodex/) · [Bibliotecă](library/INDEX.md) · [Metodologie](METHODOLOGY.md) · [Confidențialitate](PRIVACY.md) · [Termeni](TERMS.md) · [Suport](SUPPORT.md)
 
-Biblioteca este în pregătire. Nu conține încă acte normative autorizate pentru distribuire. ArhCodex nu înlocuiește sursele oficiale sau verificarea profesională.
+</div>
+
+## Misiune
+
+ArhCodex este un proiect independent, gratuit, dedicat accesului documentat la legislația și reglementările tehnice din arhitectură, urbanism și construcții.
+
+| Consultare | Învățare | Analiză preliminară |
+| --- | --- | --- |
+| Referințe precise și ediții identificabile | Grile și studii de caz din pasaje verificate | Verificări punctuale, cu limite explicite |
+
+## Biblioteca publică
+
+Consultă [catalogul public](library/INDEX.md) sau [registrul structurat](library/catalog.json).
+
+Biblioteca este în pregătire. Nu conține încă acte normative aprobate pentru redistribuire. Documentele sintetice de test nu reprezintă reglementări.
+
+Fiecare document publicat trebuie să aibă proveniență, ediție, integritate, statut juridic distinct și justificarea dreptului de redistribuire. Textele neautorizate nu sunt exportate.
+
+## Acces și responsabilitate
+
+Site-ul este public și nu necesită autentificare. Integrarea ChatGPT este în pregătire și nu este încă listată public. Accesul la funcțiile ChatGPT depinde de planul utilizatorului.
+
+ArhCodex nu este o autoritate publică și nu substituie sursa oficială, verificarea autorizată sau responsabilitatea proiectantului.
+
+[Raportează o eroare](https://github.com/IceXcris-Inc/ArhCodex/issues) fără a include proiecte confidențiale ori date personale.
+
+---
+
+ArhCodex România · Proiect independent.
