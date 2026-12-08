@@ -1,0 +1,35 @@
+{
+  "interface": {
+    "displayName": "ArhCodex România",
+    "shortDescription": "Legislație pentru arhitectură",
+    "longDescription": "Consultă și învață din biblioteca publică ArhCodex, cu o ediție verificată inclusă în plugin. Nu necesită conectarea unui cont GitHub. Corpusul are dată și revizie; nu substituie sursele oficiale sau verificarea profesională.",
+    "developerName": "Vlad Cristian",
+    "category": "Productivity",
+    "capabilities": [
+      "Interactive"
+    ],
+    "websiteURL": "https://icexcris-inc.github.io/ArhCodex/",
+    "supportURL": "https://icexcris-inc.github.io/ArhCodex/support.html",
+    "privacyPolicyURL": "https://icexcris-inc.github.io/ArhCodex/privacy.html",
+    "termsOfServiceURL": "https://icexcris-inc.github.io/ArhCodex/terms.html",
+    "defaultPrompt": [
+      "Ce documente sunt disponibile în biblioteca ArhCodex?",
+      "Ajută-mă să identific prevederile aplicabile proiectului meu.",
+      "Testează-mi cunoștințele din documentele validate ale bibliotecii."
+    ],
+    "brandColor": "#222923",
+    "brandColorDark": "#D3B480",
+    "composerIcon": "./assets/icon.png",
+    "logo": "./assets/logo.png"
+  },
+  "name": "arhcodex",
+  "version": "2.2.0",
+  "description": "Bibliotecă legislativă gratuită pentru arhitectură și construcții, cu un corpus public inclus și consultare documentată.",
+  "author": {
+    "name": "Vlad Cristian"
+  },
+  "keywords": [],
+  "homepage": "https://icexcris-inc.github.io/ArhCodex/",
+  "repository": "https://github.com/IceXcris-Inc/ArhCodex",
+  "skills": "./skills"
+}

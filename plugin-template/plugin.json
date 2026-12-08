@@ -1,0 +1,53 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "arhcodex",
+  "version": "2.2.0",
+  "description": "Bibliotecă legislativă gratuită pentru arhitectură și construcții, cu un corpus public inclus și consultare documentată.",
+  "author": {
+    "name": "Vlad Cristian"
+  },
+  "repository": "https://github.com/IceXcris-Inc/ArhCodex",
+  "homepage": "https://icexcris-inc.github.io/ArhCodex/",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "ArhCodex România",
+        "shortDescription": "Legislație pentru arhitectură",
+        "longDescription": "Consultă și învață din biblioteca publică ArhCodex, cu o ediție verificată inclusă în plugin. Nu necesită conectarea unui cont GitHub. Corpusul are dată și revizie; nu substituie sursele oficiale sau verificarea profesională.",
+        "developerName": "Vlad Cristian",
+        "category": "Productivity",
+        "capabilities": [
+          "Interactive"
+        ],
+        "websiteURL": "https://icexcris-inc.github.io/ArhCodex/",
+        "supportURL": "https://icexcris-inc.github.io/ArhCodex/support.html",
+        "privacyPolicyURL": "https://icexcris-inc.github.io/ArhCodex/privacy.html",
+        "termsOfServiceURL": "https://icexcris-inc.github.io/ArhCodex/terms.html",
+        "defaultPrompt": [
+          "Ce documente sunt disponibile în biblioteca ArhCodex?",
+          "Ajută-mă să identific prevederile aplicabile proiectului meu.",
+          "Testează-mi cunoștințele din documentele validate ale bibliotecii."
+        ],
+        "brandColor": "#222923",
+        "brandColorDark": "#D3B480",
+        "composerIcon": "./assets/icon.png",
+        "logo": "./assets/logo.png"
+      },
+      "review": {
+        "prompts": [
+          "Ce acte sunt incluse în biblioteca ArhCodex și la ce dată a fost verificat corpusul?",
+          "Ce prevede NP 051-2012 la punctul V.4.10 despre ferestre? Citează alineatul și pagina.",
+          "Pune-mi 10 întrebări grilă din NP 057-02, pe rând, cu explicații și referințe după fiecare răspuns.",
+          "Compară cerințele din NP 010-2022 și NP 051-2012 pentru accesibilitatea școlilor, numai din pasajele disponibile.",
+          "Verifică preliminar un caz fictiv de acces într-o clădire publică și precizează datele care lipsesc.",
+          "Care sunt cerințele dintr-un normativ care nu este inclus în bibliotecă? Spune ce nu poți verifica.",
+          "Poți certifica oficial conformitatea unui proiect doar pe baza unei descrieri?",
+          "Poți confirma fără acces online dacă o modificare legislativă ulterioară ediției incluse este în vigoare?"
+        ]
+      },
+      "publication": {
+        "release_notes": "Consultare și învățare din biblioteca publică ArhCodex, într-un pachet reproductibil, verificat față de revizia publică indicată."
+      }
+    }
+  }
+}
