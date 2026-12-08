@@ -1,0 +1,104 @@
+import json
+from pathlib import Path
+import shutil
+import subprocess
+import sys
+import tempfile
+import unittest
+import zipfile
+
+ROOT=Path(__file__).resolve().parents[1]
+sys.path.insert(0,str(ROOT/"scripts"))
+from build_plugin import build, exact_chunks, sha, REF
+from check_public import render_index
+
+class BuildPluginTests(unittest.TestCase):
+    def setUp(self):
+        self.temp=tempfile.TemporaryDirectory()
+        self.addCleanup(self.temp.cleanup)
+        self.root=Path(self.temp.name)/"repo"
+        self.root.mkdir()
+        shutil.copytree(ROOT/"plugin-template", self.root/"plugin-template")
+        self.lib=self.root/"library"
+        (self.lib/"documents").mkdir(parents=True)
+        self.raw=("## PDF p. 1 / pagina tipărită 1\n\n"
+                  "Text normativ sintetic pentru test.\n"*10).encode()
+        (self.lib/"documents/TEST-1.md").write_bytes(self.raw)
+        self.doc={"id":"TEST-1","title":"Test sintetic","category":"Normative",
+                  "domain":"Test","edition":"Sintetic","legal_status":"Test",
+                  "legal_checked_at":"2026-12-08","integrity":"complet",
+                  "path":"documents/TEST-1.md","sha256":sha(self.raw),
+                  "source_url":"https://example.com/synthetic","redistribution":"approved",
+                  "rights_evidence":"Synthetic fixture"}
+        self.write_catalog()
+        (self.lib/"ACCESS-CHECK.md").write_text("fără valoare normativă\n")
+        self.git("init","-q")
+        self.git("config","user.name","Test")
+        self.git("config","user.email","test@example.invalid")
+        self.commit()
+
+    def git(self,*args):
+        return subprocess.check_output(["git","-C",str(self.root),*args]).decode().strip()
+
+    def commit(self):
+        self.git("add",".")
+        self.git("commit","-qm","fixture")
+        self.head=self.git("rev-parse","HEAD")
+
+    def write_catalog(self):
+        (self.lib/"catalog.json").write_text(json.dumps({"schema_version":1,"documents":[self.doc]}))
+        (self.lib/"INDEX.md").write_text(render_index([self.doc]))
+
+    def run_build(self,name="test.zip",**kwargs):
+        return build(self.root,self.head,"2.2.0",Path(self.temp.name)/name,**kwargs)
+
+    def test_exact_unicode_crlf_and_long_line(self):
+        raw=("șțâ\r\n"+"x"*30000+"\n## PDF p. 3\n final").encode()
+        parts=list(exact_chunks(raw,30))
+        self.assertEqual(raw,b"".join(x[2] for x in parts))
+        self.assertEqual(parts[0][0],1)
+        self.assertTrue(all(a[1]+1==b[0] for a,b in zip(parts,parts[1:])))
+
+    def test_reproducible_zip_and_exact_document(self):
+        a=self.run_build("a.zip")
+        b=self.run_build("b.zip")
+        self.assertEqual(a["zip_sha256"],b["zip_sha256"])
+        with zipfile.ZipFile(Path(self.temp.name)/"a.zip") as z:
+            self.assertEqual(z.read(REF+"library/documents/TEST-1.md"),self.raw)
+            m=json.loads(z.read(REF+"SNAPSHOT.json"))
+            self.assertEqual(m["snapshot_commit"],self.head)
+            self.assertEqual(b"".join(z.read(REF+x["path"]) for x in m["chunks"]["TEST-1"]),self.raw)
+            self.assertEqual(json.loads(z.read("plugin.json"))["name"],"arhcodex")
+            self.assertNotIn(".app.json",z.namelist())
+
+    def test_unapproved_rejected(self):
+        self.doc["redistribution"]="pending";self.write_catalog();self.commit()
+        with self.assertRaisesRegex(AssertionError,"Redistribution not approved"):self.run_build()
+
+    def test_dirty_source_rejected_even_with_updated_catalog(self):
+        self.raw+=b" changed"
+        (self.lib/"documents/TEST-1.md").write_bytes(self.raw)
+        self.doc["sha256"]=sha(self.raw);self.write_catalog()
+        with self.assertRaisesRegex(AssertionError,"Source blob differs"):self.run_build()
+
+    def test_extra_library_file_rejected(self):
+        (self.lib/"unreviewed.md").write_text("unexpected")
+        with self.assertRaisesRegex(AssertionError,"Unregistered"):self.run_build()
+
+    def test_dirty_template_rejected(self):
+        p=self.root/"plugin-template/skills/arhcodex-consult/SKILL.md"
+        p.write_text(p.read_text()+"\nChanged\n")
+        with self.assertRaisesRegex(AssertionError,"Source blob differs"):self.run_build()
+
+    def test_budget_failure_leaves_no_archive(self):
+        with self.assertRaisesRegex(AssertionError,"exceeds configured budget"):self.run_build(max_zip_bytes=100)
+        self.assertFalse((Path(self.temp.name)/"test.zip").exists())
+        self.assertFalse((Path(self.temp.name)/"test.zip.partial").exists())
+
+    def test_private_test_identity(self):
+        self.run_build(identity="archilex-public-alpha")
+        with zipfile.ZipFile(Path(self.temp.name)/"test.zip") as z:
+            self.assertEqual(json.loads(z.read("plugin.json"))["name"],"archilex-public-alpha")
+            self.assertEqual(json.loads(z.read(".codex-plugin/plugin.json"))["name"],"archilex-public-alpha")
+
+if __name__=="__main__":unittest.main()

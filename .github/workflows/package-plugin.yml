@@ -1,0 +1,36 @@
+name: package-plugin
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'library/**'
+      - 'plugin-template/**'
+      - 'scripts/build_plugin.py'
+      - 'scripts/check_public.py'
+      - '.github/workflows/package-plugin.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  package:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Validate approved library and build candidate
+        run: |
+          set -eu
+          python3 scripts/check_public.py
+          python3 -m unittest discover -s tests -v
+          mkdir -p "$RUNNER_TEMP/arhcodex"
+          VERSION="2.2.${GITHUB_RUN_NUMBER}"
+          python3 scripts/build_plugin.py --commit "$GITHUB_SHA" --version "$VERSION" --output "$RUNNER_TEMP/arhcodex/ArhCodex-Romania-$VERSION.zip" > "$RUNNER_TEMP/arhcodex/build-report.json"
+          cat "$RUNNER_TEMP/arhcodex/build-report.json"
+      - name: Preserve candidate and evidence
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: arhcodex-plugin-candidate
+          path: ${{ runner.temp }}/arhcodex/
+          if-no-files-found: error
+          retention-days: 7
+          compression-level: 0
