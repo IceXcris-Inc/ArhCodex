@@ -11,4 +11,6 @@ Registrul public este library/catalog.json. Indexul Markdown este generat din ac
 
 În consultare, fiecare concluzie trebuie asociată cu pasajul și ediția efectiv citite. Lipsa unui document nu înseamnă lipsa unei obligații. ArhCodex nu emite avize sau certificări.
 
+Referințele externe sunt afișate într-un registru separat, fără valoare de document consultabil în corpus. Pentru publicare, se construiește un pachet revizuit, cu hash al sursei fixe și hash pentru fiecare fișier și planșă. Niciun fișier din biblioteca privată nu este copiat implicit. Verificarea automată confirmă structura și concordanța hashurilor; nu substituie verificarea editorială, juridică sau aprobarea distribuirii.
+
 Corecțiile se analizează și se publică cu trasabilitate în istoricul Git. Raportarea erorilor se face prin Issues, fără date confidențiale.

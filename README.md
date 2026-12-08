@@ -4,7 +4,7 @@
 
 **Cunoaștere legislativă și tehnică pentru mediul construit.**
 
-[Website](https://icexcris-inc.github.io/ArhCodex/) · [Bibliotecă](library/INDEX.md) · [Metodologie](METHODOLOGY.md) · [Confidențialitate](PRIVACY.md) · [Termeni](TERMS.md) · [Suport](SUPPORT.md)
+[Website](https://icexcris-inc.github.io/ArhCodex/) · [Bibliotecă](library/INDEX.md) · [Referințe oficiale](REFERENCES.md) · [Metodologie](METHODOLOGY.md) · [Confidențialitate](PRIVACY.md) · [Termeni](TERMS.md) · [Suport](SUPPORT.md)
 
 </div>
 
@@ -20,7 +20,7 @@ ArhCodex este un proiect independent, gratuit, dedicat accesului documentat la l
 
 Consultă [catalogul public](library/INDEX.md) sau [registrul structurat](library/catalog.json).
 
-Biblioteca este în pregătire. Nu conține încă acte normative aprobate pentru redistribuire. Documentele sintetice de test nu reprezintă reglementări.
+Biblioteca este în pregătire. Nu conține încă acte normative aprobate pentru redistribuire. Documentele sintetice de test nu reprezintă reglementări. [Referințele oficiale](REFERENCES.md) sunt listate separat; ele nu intră în corpusul validat.
 
 Fiecare document publicat trebuie să aibă proveniență, ediție, integritate, statut juridic distinct și justificarea dreptului de redistribuire. Textele neautorizate nu sunt exportate.
 

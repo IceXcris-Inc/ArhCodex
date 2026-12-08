@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "checked_at": "2026-12-08",
+  "references": [
+    {"id":"LEGE-8-1996","title":"Legea privind dreptul de autor și drepturile conexe","category":"Legi","url":"https://legislatie.just.ro/Public/DetaliiDocument/252971"},
+    {"id":"LEGE-114-1996","title":"Legea locuinței","category":"Legi","url":"https://legislatie.just.ro/Public/DetaliiDocument/257270"},
+    {"id":"LEGE-169-2026","title":"Codul amenajării teritoriului, urbanismului și construcțiilor","category":"Legi","url":"https://legislatie.just.ro/Public/DetaliiDocument/313329"},
+    {"id":"LEGE-184-2001","title":"Legea privind organizarea și exercitarea profesiei de arhitect","category":"Legi","url":"https://legislatie.just.ro/Public/DetaliiDocument/232339"},
+    {"id":"LEGE-307-2006","title":"Legea privind apărarea împotriva incendiilor","category":"Legi","url":"https://legislatie.just.ro/Public/DetaliiDocument/309352"},
+    {"id":"LEGE-422-2001","title":"Legea privind protejarea monumentelor istorice","category":"Legi","url":"https://legislatie.just.ro/Public/DetaliiDocument/287218"},
+    {"id":"LEGE-448-2006","title":"Legea privind protecția și promovarea drepturilor persoanelor cu handicap","category":"Legi","url":"https://legislatie.just.ro/Public/DetaliiDocument/313713"},
+    {"id":"HG-525-1996","title":"Regulamentul general de urbanism, hotărârea de aprobare","category":"Hotărâri de Guvern","url":"https://legislatie.just.ro/Public/DetaliiDocument/269331"},
+    {"id":"HG-907-2016","title":"Etapele de elaborare și conținutul-cadru al documentațiilor tehnico-economice","category":"Hotărâri de Guvern","url":"https://legislatie.just.ro/Public/DetaliiDocument/269338"},
+    {"id":"ORDIN-MS-119-2014","title":"Normele de igienă și sănătate publică, ordinul de aprobare","category":"Ordine","url":"https://legislatie.just.ro/Public/DetaliiDocument/309309"},
+    {"id":"NP-010-2022","title":"Normativ privind proiectarea, realizarea și exploatarea construcțiilor pentru școli și licee","category":"Normative","url":"https://legislatie.just.ro/Public/DetaliiDocument/256668"},
+    {"id":"NP-24-2022","title":"Normativ pentru proiectarea parcajelor","category":"Normative","url":"https://legislatie.just.ro/Public/DetaliiDocument/264751"},
+    {"id":"P-118-2-2013","title":"Securitatea la incendiu a construcțiilor, instalații de stingere","category":"Normative","url":"https://legislatie.just.ro/Public/DetaliiDocument/206765"},
+    {"id":"P-118-3-2015","title":"Securitatea la incendiu a construcțiilor, instalații de detectare, semnalizare și alarmare","category":"Normative","url":"https://legislatie.just.ro/Public/DetaliiDocument/206832"}
+  ]
+}

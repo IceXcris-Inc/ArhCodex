@@ -13,6 +13,7 @@ jobs:
           python3 scripts/check_public.py
           python3 scripts/build_pages.py --check
           python3 scripts/build_catalog_page.py --check
+          python3 scripts/build_references.py --check
           python3 -m unittest discover -s tests -v
           node --check assets/site.js
           test -s index.html
