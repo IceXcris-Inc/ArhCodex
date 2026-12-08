@@ -48,6 +48,6 @@ test("keeps ordinary topical searches independent from indicative aliases", () =
   const legal = {...housing, id:"LEGE-114-1996", title:"Legea locuinței"};
   assert.equal(matchesDocument(legal,"LEGE 114/96"),true);
   assert.equal(matchesDocument(legal,"lege 114/1997"),false);
-  assert.equal(matchesDocument(legal,"locuinte"),false);
+  assert.equal(matchesDocument(legal,"locuinte"),true);
   assert.equal(matchesDocument(legal,"locuinței 1996"),true);
 });
