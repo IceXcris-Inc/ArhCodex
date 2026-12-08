@@ -44,3 +44,10 @@ Verifică hashul modulului încărcat, bindings goale, lipsa rutelor și subdome
 dezactivat. După verificarea Free, probează /health și /mcp de la un client
 anonim, inclusiv toate instrumentele și erorile. Dezactivează subdomeniul
 imediat dacă testele eșuează. Nu activa servicii cu costuri.
+
+## Verificarea domeniului în portal
+
+Dacă portalul solicită un challenge, configurează exclusiv valoarea exactă afișată
+de portal în binding-ul plain_text OPENAI_DOMAIN_CHALLENGE. Endpointul GET
+/.well-known/openai-apps-challenge returnează exact această valoare fără JSON.
+Fără binding endpointul returnează 404. Nu introduce credențiale în acest câmp.

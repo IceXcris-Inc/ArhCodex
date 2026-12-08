@@ -99,8 +99,14 @@ async function call(name,a){
  const end=endSafe(t,Math.min(t.length,offset+(a.max_chars??8000)));
  return {catalog_sha256,document:meta(d),offset,end_offset:end,next_offset:end<t.length?end:null,text:t.slice(offset,end),warning:"Fragment exact; pentru context consultă continuarea și planșele originale."};
 }
-export default {async fetch(request){
+export default {async fetch(request,env={}){
  const u=new URL(request.url);
+ // The domain verification token is intentionally public. No arbitrary env values are exposed.
+ if(u.pathname==="/.well-known/openai-apps-challenge"&&request.method==="GET"){
+  const token=env.OPENAI_DOMAIN_CHALLENGE;
+  if(typeof token!=="string"||!token.length||token.length>2048||/[\r\n]/.test(token))return new Response("Not found",{status:404});
+  return new Response(token,{headers:{"Content-Type":"text/plain; charset=utf-8","Cache-Control":"no-store","X-Content-Type-Options":"nosniff"}});
+ }
  if(u.pathname==="/health"&&request.method==="GET")return json({service:"ArhCodex MCP",version:"0.1.0",mode:"read-only",protocols:VERSIONS});
  if(u.pathname!=="/mcp")return new Response("Not found",{status:404});
  const origin=request.headers.get("origin");
