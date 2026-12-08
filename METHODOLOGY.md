@@ -14,3 +14,5 @@ Registrul public este library/catalog.json. Indexul Markdown este generat din ac
 Referințele externe sunt afișate într-un registru separat, fără valoare de document consultabil în corpus. Pentru publicare, se construiește un pachet revizuit, cu hash al sursei fixe și hash pentru fiecare fișier și planșă. Niciun fișier din biblioteca privată nu este copiat implicit. Verificarea automată confirmă structura și concordanța hashurilor; nu substituie verificarea editorială, juridică sau aprobarea distribuirii.
 
 Corecțiile se analizează și se publică cu trasabilitate în istoricul Git. Raportarea erorilor se face prin Issues, fără date confidențiale.
+
+Pentru textele legislative oficiale disponibile direct în HTML, se poate publica o transcriere a formei afișate, cu confruntarea integrală a fluxului de caractere, păstrarea structurii actului, identificarea tabelelor și anexelor și menționarea datei preluării. Integritatea raportată privește sursa HTML identificată, nu certificarea unei copii PDF. Formele care conțin tabele, imagini sau anexe nevalidate nu sunt declarate complete. Verificarea aplicabilității juridice rămâne distinctă.
