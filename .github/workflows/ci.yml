@@ -1,0 +1,17 @@
+name: ci
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  ci:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          test -s README.md
+          test -s library/INDEX.md
+          test -s library/ACCESS-CHECK.md
+          grep -F 'Documente normative publicate: 0' library/INDEX.md
+          grep -F 'fără valoare normativă' library/ACCESS-CHECK.md
