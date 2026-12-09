@@ -2,6 +2,227 @@
   "schema_version": 1,
   "documents": [
     {
+      "id": "HG-1425-2006",
+      "title": "Hotărâre privind normele metodologice de aplicare a Legii securității și sănătății în muncă nr. 319/2006",
+      "category": "Hotărâri de Guvern",
+      "domain": "Securitate și sănătate în muncă",
+      "edition": "07.03.2022 (forma oficială documentată)",
+      "legal_status": "Verificați cerințele actuale de aplicare a Legii nr. 319/2006 și reglementările conexe. Aplicabilitatea juridică nu a fost verificată exhaustiv. Formulele, tabelele și modelele disponibile numai ca imagini se consultă în facsimil; transcrierea lor textuală nu este certificată.",
+      "legal_checked_at": "2026-12-09",
+      "integrity": "complet",
+      "path": "documents/HG-1425-2006.md",
+      "sha256": "083016380d46a0553e2860e9582c72785cfe3680001aed05a020abebc871d5a7",
+      "source_url": "https://legislatie.just.ro/Public/DetaliiDocument/76337",
+      "redistribution": "approved",
+      "rights_evidence": "Text legislativ oficial și facsimile integrate în actul oficial: Legea 8/1996 art. 9 lit. b); QA independentă pe dovezi și decizie proprietar.",
+      "assets": [
+        {
+          "path": "documents/HG-1425-2006/252029_A6906.jpg",
+          "sha256": "cc3525fa7085b2970aee2c1fc4fc266b5de6c15f4948d8c2a7be7822116a7404",
+          "rights_evidence": "Facsimil integrat în actul oficial: Model grafic: raport de activitate semestrial. Sursa: https://legislatie.just.ro/ImaginiDinActe/252029_A6906.jpg. Identitate SHA-256 verificată; QA pe dovezi PASS și distribuire aprobată de proprietar."
+        }
+      ]
+    },
+    {
+      "id": "HG-273-1994",
+      "title": "Hotărâre privind aprobarea Regulamentului de recepție a lucrărilor de construcții și instalații aferente acestora",
+      "category": "Hotărâri de Guvern",
+      "domain": "Recepția construcțiilor",
+      "edition": "29.07.2017 (forma consolidată afișată)",
+      "legal_status": "Forma consolidată afișată. Pentru regulamentul anexat, verificați dispozițiile tranzitorii ale art. 577 alin. (6) din Legea nr. 169/2026, în forma aplicabilă, și eventualele modificări ulterioare. Aplicabilitatea juridică nu a fost verificată exhaustiv.",
+      "legal_checked_at": "2026-12-09",
+      "integrity": "complet",
+      "path": "documents/HG-273-1994.md",
+      "sha256": "6693398f14d1dde70402b41017ea0128c3360a721fba1f332855994b9e86e840",
+      "source_url": "https://legislatie.just.ro/Public/DetaliiDocument/188976",
+      "redistribution": "approved",
+      "rights_evidence": "Text legislativ oficial: Legea 8/1996 art. 9 lit. b); fără imagini; QA editorială independentă pe dovezi și aprobare proprietar."
+    },
+    {
+      "id": "HG-525-1996",
+      "title": "Hotărâre pentru aprobarea Regulamentului general de urbanism",
+      "category": "Hotărâri de Guvern",
+      "domain": "Urbanism",
+      "edition": "22.11.2023",
+      "legal_status": "Republicare din 27.11.2002; consolidare documentată. Pentru procedurile anterioare și aplicarea tranzitorie a hotărârilor Guvernului, consultați Legea 169/2026, art. 576, 582 și 583. Nu se certifică existența sau absența unei hotărâri de înlocuire, nici compatibilitatea integrală cu Codul.",
+      "legal_checked_at": "2026-12-09",
+      "integrity": "complet",
+      "path": "documents/HG-525-1996.md",
+      "sha256": "1015255e5917b7e916996cc94b725e4071790e048d8b6d80df346aa62df73368",
+      "source_url": "https://legislatie.just.ro/Public/DetaliiDocument/269331",
+      "redistribution": "approved",
+      "rights_evidence": "Text legislativ oficial, Legea 8/1996 art. 9 lit. b); fără imagini sau standarde reproduse separat; QA independentă pe dovezi PASS; distribuire autorizată de proprietar la 09.12.2026."
+    },
+    {
+      "id": "HG-571-2016",
+      "title": "Hotărâre privind categoriile de construcții și amenajări supuse avizării sau autorizării privind securitatea la incendiu",
+      "category": "Hotărâri de Guvern",
+      "domain": "Securitate la incendiu",
+      "edition": "30.09.2022 (forma consolidată afișată)",
+      "legal_status": "Forma consolidată afișată; aplicabilitate neverificată exhaustiv; verificați art. 3",
+      "legal_checked_at": "2026-12-09",
+      "integrity": "complet",
+      "path": "documents/HG-571-2016.md",
+      "sha256": "a8211052d960aac5a39b038dbcfb3b5151e6744d94194675700936672e9f8024",
+      "source_url": "https://legislatie.just.ro/Public/DetaliiDocument/180921",
+      "redistribution": "approved",
+      "rights_evidence": "Text legislativ oficial: Legea 8/1996 art. 9 lit. b); fără imagini; fidelitate față de forma Portal verificată tehnic și prin QA editorială independentă automatizată."
+    },
+    {
+      "id": "HG-668-2017",
+      "title": "Hotărâre privind stabilirea condițiilor pentru comercializarea produselor pentru construcții",
+      "category": "Hotărâri de Guvern",
+      "domain": "Produse",
+      "edition": "13.09.2017 (actul publicat la 20.09.2017)",
+      "legal_status": "Referințele la Regulamentul (UE) 305/2011 se citesc în contextul Regulamentului (UE) 2024/3110, art. 94-96: abrogare parțială din 08.01.2026, dispoziții păstrate până la 08.01.2040 și norme tranzitorii. Verificați și Legea 169/2026, art. 576 și 583. Compatibilitatea fiecărei dispoziții și legislația ulterioară nu sunt certificate exhaustiv.",
+      "legal_checked_at": "2026-12-09",
+      "integrity": "complet",
+      "path": "documents/HG-668-2017.md",
+      "sha256": "f7b2dfc2adba6bed8827440b8322d6d4dd55dd5d88015aea039bfb08d02ab98e",
+      "source_url": "https://legislatie.just.ro/Public/DetaliiDocument/193282",
+      "redistribution": "approved",
+      "rights_evidence": "Text legislativ oficial, Legea 8/1996 art. 9 lit. b); fără imagini sau standarde reproduse separat; QA independentă pe dovezi PASS; distribuire autorizată de proprietar la 09.12.2026."
+    },
+    {
+      "id": "HG-907-2016",
+      "title": "Hotărâre privind etapele de elaborare și conținutul-cadru al documentațiilor tehnico-economice aferente obiectivelor/proiectelor de investiții finanțate din fonduri publice",
+      "category": "Hotărâri de Guvern",
+      "domain": "Investiții publice",
+      "edition": "23.11.2023 (forma oficială documentată)",
+      "legal_status": "Pentru investițiile vizate, verificați dispozițiile tranzitorii ale art. 577 alin. (1) și (2) din Legea nr. 169/2026. Aplicabilitatea juridică nu a fost verificată exhaustiv. Formulele, tabelele și modelele disponibile numai ca imagini se consultă în facsimil; transcrierea lor textuală nu este certificată.",
+      "legal_checked_at": "2026-12-09",
+      "integrity": "complet",
+      "path": "documents/HG-907-2016.md",
+      "sha256": "a3dbaed6daa0a3e76ce73cad1b8da7c6ab3e721304b1388c4969aeeffb93e441",
+      "source_url": "https://legislatie.just.ro/Public/DetaliiDocument/269338",
+      "redistribution": "approved",
+      "rights_evidence": "Text legislativ oficial și facsimile integrate în actul oficial: Legea 8/1996 art. 9 lit. b); QA independentă pe dovezi și decizie proprietar.",
+      "assets": [
+        {
+          "path": "documents/HG-907-2016/269338_A84072980.jpg",
+          "sha256": "f5ec6798f021987c636c00a66b2f25b804a2dd76869634d2e5ff79dfe59422d6",
+          "rights_evidence": "Facsimil integrat în actul oficial: Formula de actualizare a valorii, facsimil 1. Sursa: https://legislatie.just.ro/ImaginiDinActe/269338_A84072980.jpg. Identitate SHA-256 verificată; QA pe dovezi PASS și distribuire aprobată de proprietar."
+        },
+        {
+          "path": "documents/HG-907-2016/269338_A84072989.jpg",
+          "sha256": "a954d1f2427910757e6404ce85ef4a74763dff6606bd55dd1cbfe3672e2ece0c",
+          "rights_evidence": "Facsimil integrat în actul oficial: Formula de actualizare a valorii, facsimil 2. Sursa: https://legislatie.just.ro/ImaginiDinActe/269338_A84072989.jpg. Identitate SHA-256 verificată; QA pe dovezi PASS și distribuire aprobată de proprietar."
+        }
+      ]
+    },
+    {
+      "id": "HG-925-1995",
+      "title": "Hotărâre pentru aprobarea regulamentului privind verificarea și expertizarea tehnică a proiectelor, expertizarea tehnică a execuției lucrărilor și a construcțiilor, precum și verificarea calității lucrărilor executate",
+      "category": "Hotărâri de Guvern",
+      "domain": "Calitatea în construcții",
+      "edition": "11.01.2024 (forma consolidată afișată)",
+      "legal_status": "Forma consolidată afișată. Pentru regulamentul anexat, verificați dispozițiile tranzitorii ale art. 577 alin. (5) din Legea nr. 169/2026, în forma aplicabilă, și eventualele modificări ulterioare. Aplicabilitatea juridică nu a fost verificată exhaustiv.",
+      "legal_checked_at": "2026-12-09",
+      "integrity": "complet",
+      "path": "documents/HG-925-1995.md",
+      "sha256": "60d01dc202829103357c301b808b324b8cbd31d989a0e3fed5592b57cefcd2fa",
+      "source_url": "https://legislatie.just.ro/Public/DetaliiDocument/269841",
+      "redistribution": "approved",
+      "rights_evidence": "Text legislativ oficial: Legea 8/1996 art. 9 lit. b); fără imagini; QA editorială independentă pe dovezi și aprobare proprietar."
+    },
+    {
+      "id": "HG-971-2006",
+      "title": "Hotărâre privind cerințele minime pentru semnalizarea de securitate și/sau de sănătate la locul de muncă",
+      "category": "Hotărâri de Guvern",
+      "domain": "Securitate și sănătate în muncă",
+      "edition": "01.06.2015 (forma oficială documentată)",
+      "legal_status": "Verificați cerințele actuale privind semnalizarea de securitate la locul de muncă și reglementările conexe. Aplicabilitatea juridică nu a fost verificată exhaustiv. Formulele, tabelele și modelele disponibile numai ca imagini se consultă în facsimil; transcrierea lor textuală nu este certificată.",
+      "legal_checked_at": "2026-12-09",
+      "integrity": "complet",
+      "path": "documents/HG-971-2006.md",
+      "sha256": "61b67229111e80510986df87590e9adf421ca33786de0c99c44637afabd6a94a",
+      "source_url": "https://legislatie.just.ro/Public/DetaliiDocument/74127",
+      "redistribution": "approved",
+      "rights_evidence": "Text legislativ oficial și facsimile integrate în actul oficial: Legea 8/1996 art. 9 lit. b); QA independentă pe dovezi și decizie proprietar.",
+      "assets": [
+        {
+          "path": "documents/HG-971-2006/168529_A40.jpg",
+          "sha256": "e8be03fa62ed26a5ae906cbfd7a4943ced946ebf9682653b8adbd590a8fab681",
+          "rights_evidence": "Facsimil integrat în actul oficial: Tabel grafic A: gesturi generale. Sursa: https://legislatie.just.ro/ImaginiDinActe/168529_A40.jpg. Identitate SHA-256 verificată; QA pe dovezi PASS și distribuire aprobată de proprietar."
+        },
+        {
+          "path": "documents/HG-971-2006/168529_A41.jpg",
+          "sha256": "ee66ad878282c66fed975e7a83e6966fc88baf1e643fe275df6e94501f57b693",
+          "rights_evidence": "Facsimil integrat în actul oficial: Tabel grafic B: mișcări verticale. Sursa: https://legislatie.just.ro/ImaginiDinActe/168529_A41.jpg. Identitate SHA-256 verificată; QA pe dovezi PASS și distribuire aprobată de proprietar."
+        },
+        {
+          "path": "documents/HG-971-2006/168529_A42.jpg",
+          "sha256": "0305baff1ab6edc6dd9d4b457b611373251cda41f50f4e0c4fc799c8487c6dcb",
+          "rights_evidence": "Facsimil integrat în actul oficial: Tabel grafic C: mișcări orizontale. Sursa: https://legislatie.just.ro/ImaginiDinActe/168529_A42.jpg. Identitate SHA-256 verificată; QA pe dovezi PASS și distribuire aprobată de proprietar."
+        },
+        {
+          "path": "documents/HG-971-2006/168529_A43.jpg",
+          "sha256": "a827fa5d1f1612b3fc71341baa69b6874adde81cea8f38d87d9cc6dad728b101",
+          "rights_evidence": "Facsimil integrat în actul oficial: Tabel grafic D: pericol. Sursa: https://legislatie.just.ro/ImaginiDinActe/168529_A43.jpg. Identitate SHA-256 verificată; QA pe dovezi PASS și distribuire aprobată de proprietar."
+        },
+        {
+          "path": "documents/HG-971-2006/168533_A32.jpg",
+          "sha256": "aae91cbf92c573c67d94b01508aa625794033195591e956d27ec11b59527fbcf",
+          "rights_evidence": "Facsimil integrat în actul oficial: Marcaje cu benzi alternative. Sursa: https://legislatie.just.ro/ImaginiDinActe/168533_A32.jpg. Identitate SHA-256 verificată; QA pe dovezi PASS și distribuire aprobată de proprietar."
+        },
+        {
+          "path": "documents/HG-971-2006/168536_A104.jpg",
+          "sha256": "8f556c7617340da8952a45ec2223e9d4b646da04fe3563b3f30f9bc5f435cfee",
+          "rights_evidence": "Facsimil integrat în actul oficial: Panouri de interdicție. Sursa: https://legislatie.just.ro/ImaginiDinActe/168536_A104.jpg. Identitate SHA-256 verificată; QA pe dovezi PASS și distribuire aprobată de proprietar."
+        },
+        {
+          "path": "documents/HG-971-2006/168536_A105.jpg",
+          "sha256": "12d69f02d6ae83cd30b628b9207a40ba20181a17450b83830901d0716e0fbd78",
+          "rights_evidence": "Facsimil integrat în actul oficial: Panouri de avertizare. Sursa: https://legislatie.just.ro/ImaginiDinActe/168536_A105.jpg. Identitate SHA-256 verificată; QA pe dovezi PASS și distribuire aprobată de proprietar."
+        },
+        {
+          "path": "documents/HG-971-2006/168536_A106.jpg",
+          "sha256": "416f860885e7af3dca50825660395e76bb8061b8fd472e21656095241c3e86f3",
+          "rights_evidence": "Facsimil integrat în actul oficial: Panouri de obligativitate. Sursa: https://legislatie.just.ro/ImaginiDinActe/168536_A106.jpg. Identitate SHA-256 verificată; QA pe dovezi PASS și distribuire aprobată de proprietar."
+        },
+        {
+          "path": "documents/HG-971-2006/168536_A107.jpg",
+          "sha256": "d93c14b21758ba433f1ad9f1841d5e9f2644fa6db5028a1e493ecf322cc5d7e1",
+          "rights_evidence": "Facsimil integrat în actul oficial: Panouri de salvare și prim ajutor. Sursa: https://legislatie.just.ro/ImaginiDinActe/168536_A107.jpg. Identitate SHA-256 verificată; QA pe dovezi PASS și distribuire aprobată de proprietar."
+        },
+        {
+          "path": "documents/HG-971-2006/168536_A108.jpg",
+          "sha256": "ea9c176f0a12feaad1d4c534584bf0360cce16bd1e553874d7f95d14b8b8fe46",
+          "rights_evidence": "Facsimil integrat în actul oficial: Panouri pentru echipamente de stingere a incendiilor. Sursa: https://legislatie.just.ro/ImaginiDinActe/168536_A108.jpg. Identitate SHA-256 verificată; QA pe dovezi PASS și distribuire aprobată de proprietar."
+        }
+      ]
+    },
+    {
+      "id": "LEGE-10-1995",
+      "title": "Legea nr. 10/1995 privind calitatea în construcții",
+      "category": "Legi",
+      "domain": "Calitate în construcții",
+      "edition": "25.08.2026 (forma electronică documentată)",
+      "legal_status": "Abrogare parțială; articole abrogate marcate explicit. Aplicabilitate juridică necertificată exhaustiv.",
+      "legal_checked_at": "2026-12-09",
+      "integrity": "complet",
+      "path": "documents/LEGE-10-1995.md",
+      "sha256": "66cedea09c763dcd0e76fef603f34618dd79f60c43dbb9d982aa20dec5853b8d",
+      "source_url": "https://legislatie.just.ro/Public/DetaliiDocument/182108",
+      "redistribution": "approved",
+      "rights_evidence": "Text legislativ oficial; Legea 8/1996 art. 9 lit. b); QA pe dovezi și decizia proprietarului."
+    },
+    {
+      "id": "LEGE-114-1996",
+      "title": "Legea locuinței",
+      "category": "Legi",
+      "domain": "Locuințe",
+      "edition": "Republicare 31.12.1997; consolidare afișată 30.07.2022",
+      "legal_status": "Forma consolidată afișată; aplicabilitate neverificată exhaustiv",
+      "legal_checked_at": "2026-12-09",
+      "integrity": "complet",
+      "path": "documents/LEGE-114-1996.md",
+      "sha256": "d563a76a6172f74f51929264b15844e686e5ccc67e23a6683d7367b36a401f89",
+      "source_url": "https://legislatie.just.ro/Public/DetaliiDocument/257270",
+      "redistribution": "approved",
+      "rights_evidence": "Text legislativ oficial: Legea 8/1996 art. 9 lit. b); fără imagini; fidelitate față de forma Portal verificată tehnic și prin QA editorială independentă automatizată."
+    },
+    {
       "id": "LEGE-184-2001",
       "title": "Legea privind organizarea și exercitarea profesiei de arhitect",
       "category": "Legi",
@@ -572,6 +793,43 @@
           "path": "documents/NP-011-2022/anexa-A-nativ.png",
           "sha256": "de3aa5d486ac20b889defcbcc0605efed51f077b52c202541c239dddc45331de",
           "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        }
+      ]
+    },
+    {
+      "id": "NP-022-2021",
+      "title": "Normativ privind proiectarea, execuția și exploatarea construcțiilor pentru creșe",
+      "category": "Normative",
+      "domain": "Creșe",
+      "edition": "23.05.2023 (forma consolidată afișată)",
+      "legal_status": "Forma consolidată afișată, cu modificarea prin Ordinul nr. 894/2023. Verificați reglementările de referință actuale. Aplicabilitatea juridică nu a fost verificată exhaustiv.",
+      "legal_checked_at": "2026-12-09",
+      "integrity": "complet",
+      "path": "documents/NP-022-2021.md",
+      "sha256": "ca6e6d0d507a5d5a6d6d4b8700b1cd7fbce04f6a00213ccb99ee1a799dbdca96",
+      "source_url": "https://legislatie.just.ro/Public/DetaliiDocument/267707",
+      "redistribution": "approved",
+      "rights_evidence": "Text legislativ oficial și facsimile integrate în actul oficial: Legea 8/1996 art. 9 lit. b); QA independentă pe dovezi și decizie proprietar.",
+      "assets": [
+        {
+          "path": "documents/NP-022-2021/267707_A149.jpg",
+          "sha256": "d7658ea8f776d97b1220a05197b79c088e92e6a128f47b2eef06dc4826883fbc",
+          "rights_evidence": "Facsimil integrat în anexa oficială, SCHEMA FUNCȚIONALĂ 1. Sursa: https://legislatie.just.ro/ImaginiDinActe/267707_A149.jpg. Identitate SHA-256 verificată; QA pe dovezi PASS și distribuire aprobată de proprietar pentru pachetul exact."
+        },
+        {
+          "path": "documents/NP-022-2021/267707_A151.jpg",
+          "sha256": "16097515bd2778309f584e04479c4eac62b3e67f1e8f3b318294ed34b92addff",
+          "rights_evidence": "Facsimil integrat în anexa oficială, SCHEMA FUNCȚIONALĂ 2. Sursa: https://legislatie.just.ro/ImaginiDinActe/267707_A151.jpg. Identitate SHA-256 verificată; QA pe dovezi PASS și distribuire aprobată de proprietar pentru pachetul exact."
+        },
+        {
+          "path": "documents/NP-022-2021/267707_A155.jpg",
+          "sha256": "112dc1d0a664efb9cb4d5cb7f6ea2ab21fe995af63746321974cac8ab62cab4b",
+          "rights_evidence": "Facsimil integrat în anexa oficială, SCHEMA FUNCȚIONALĂ 3. Sursa: https://legislatie.just.ro/ImaginiDinActe/267707_A155.jpg. Identitate SHA-256 verificată; QA pe dovezi PASS și distribuire aprobată de proprietar pentru pachetul exact."
+        },
+        {
+          "path": "documents/NP-022-2021/267707_A158.jpg",
+          "sha256": "f53ecc505a31ea6212d8a449432953cfe6114146528fb25fbd2903a6382e168f",
+          "rights_evidence": "Facsimil integrat în anexa oficială, SCHEMA FUNCȚIONALĂ 4. Sursa: https://legislatie.just.ro/ImaginiDinActe/267707_A158.jpg. Identitate SHA-256 verificată; QA pe dovezi PASS și distribuire aprobată de proprietar pentru pachetul exact."
         }
       ]
     },
@@ -1241,6 +1499,260 @@
           "path": "documents/NP-24-2022/fig-6-8.png",
           "sha256": "e110b9ede58729542fba464b8056f10a76d70085157e405fdaa829b2cc53b482",
           "rights_evidence": "Imagine sau randare exactă din anexa oficială identificată; temeiul textului oficial este documentat. Nu este material grafic creat separat; distribuirea pachetului exact rămâne supusă revizuirii și aprobării."
+        }
+      ]
+    },
+    {
+      "id": "OG-20-2010",
+      "title": "Ordonanță privind aplicarea unitară a legislației UE care armonizează comercializarea produselor",
+      "category": "Ordonanțe",
+      "domain": "Produse",
+      "edition": "03.02.2023",
+      "legal_status": "Forma documentată include modificările prin OG 20/2023. Regulamentul (UE) 2019/1020, art. 39, a eliminat capitolul III din Regulamentul (CE) 765/2008, nu întregul regulament. Trimiterile privind acreditarea trebuie diferențiate de supravegherea pieței. Compatibilitatea integrală cu legislația UE ulterioară nu este certificată.",
+      "legal_checked_at": "2026-12-09",
+      "integrity": "complet",
+      "path": "documents/OG-20-2010.md",
+      "sha256": "36791afce19f9f976540a7562e8aa338a6ab7bbb882123b0d39ac20d8172e7fd",
+      "source_url": "https://legislatie.just.ro/Public/DetaliiDocument/264141",
+      "redistribution": "approved",
+      "rights_evidence": "Text legislativ oficial, Legea 8/1996 art. 9 lit. b); fără imagini sau standarde reproduse separat; QA independentă pe dovezi PASS; distribuire autorizată de proprietar la 09.12.2026."
+    },
+    {
+      "id": "ORDIN-MAI-163-2007",
+      "title": "Ordin pentru aprobarea Normelor generale de apărare împotriva incendiilor",
+      "category": "Ordine",
+      "domain": "Securitate la incendiu",
+      "edition": "28.02.2007 (ordin și norme, forme afișate)",
+      "legal_status": "Formele afișate de Portal; aplicabilitate neverificată exhaustiv",
+      "legal_checked_at": "2026-12-09",
+      "integrity": "complet",
+      "path": "documents/ORDIN-MAI-163-2007.md",
+      "sha256": "a48efa4aa32699d13a0137e55fb5e0a30a1d117887a137c06d1c32ae3ad857bc",
+      "source_url": "https://legislatie.just.ro/Public/DetaliiDocument/80730",
+      "redistribution": "approved",
+      "rights_evidence": "Text legislativ oficial: Legea 8/1996 art. 9 lit. b); fără imagini; fidelitate față de formele Portal verificată tehnic și prin QA editorială independentă automatizată."
+    },
+    {
+      "id": "ORDIN-MAI-180-2022",
+      "title": "Ordin pentru aprobarea Normelor metodologice privind avizarea și autorizarea de securitate la incendiu și protecție civilă",
+      "category": "Ordine",
+      "domain": "Securitate la incendiu",
+      "edition": "06.01.2023 (forma consolidată afișată)",
+      "legal_status": "Formele consolidate afișate, inclusiv rectificarea. Verificați condițiile de aplicare și trimiterile legislative actuale. Aplicabilitatea juridică nu a fost verificată exhaustiv.",
+      "legal_checked_at": "2026-12-09",
+      "integrity": "complet",
+      "path": "documents/ORDIN-MAI-180-2022.md",
+      "sha256": "8bf299bfcf3bb3d9cdbac25cce6bea1e4420be762bc5c7c49472d5525fa223e1",
+      "source_url": "https://legislatie.just.ro/Public/DetaliiDocument/263451",
+      "redistribution": "approved",
+      "rights_evidence": "Text legislativ oficial și facsimile integrate în actul oficial: Legea 8/1996 art. 9 lit. b); QA independentă pe dovezi și decizie proprietar.",
+      "assets": [
+        {
+          "path": "documents/ORDIN-MAI-180-2022/263452_A1517.jpg",
+          "sha256": "adf60e62eba02e49ce3cc1564f212125b3b6a4337d84808410cd010a6db0cdf8",
+          "rights_evidence": "Facsimil integrat în anexa oficială, Anexa nr. 18. Sursa: https://legislatie.just.ro/ImaginiDinActe/263452_A1517.jpg. Identitate SHA-256 verificată; QA pe dovezi PASS și distribuire aprobată de proprietar pentru pachetul exact."
+        },
+        {
+          "path": "documents/ORDIN-MAI-180-2022/263452_A218.jpg",
+          "sha256": "7b06575f1cfed326c55415477569dc64884890e00348a03db8a7f154b760b8c1",
+          "rights_evidence": "Facsimil integrat în anexa oficială, Anexa nr. 1. Sursa: https://legislatie.just.ro/ImaginiDinActe/263452_A218.jpg. Identitate SHA-256 verificată; QA pe dovezi PASS și distribuire aprobată de proprietar pentru pachetul exact."
+        }
+      ]
+    },
+    {
+      "id": "ORDIN-MS-119-2014",
+      "title": "Ordin pentru aprobarea Normelor de igienă și sănătate publică privind mediul de viață al populației",
+      "category": "Ordine",
+      "domain": "Igienă și sănătate publică",
+      "edition": "05.05.2026 (ordin și norme, forme consolidate afișate)",
+      "legal_status": "Forme consolidate afișate; verificați condițiile tranzitorii și actele de modificare pentru proiectul concret.",
+      "legal_checked_at": "2026-12-09",
+      "integrity": "complet",
+      "path": "documents/ORDIN-MS-119-2014.md",
+      "sha256": "02e7933e59193236b23d5935047aa1085b6b52a39f69a70bcf2941647171a54a",
+      "source_url": "https://legislatie.just.ro/Public/DetaliiDocument/309309",
+      "redistribution": "approved",
+      "rights_evidence": "Text legislativ oficial: Legea 8/1996 art. 9 lit. b); fără imagini; fidelitate față de formele Portal verificată tehnic și prin QA editorială independentă automatizată."
+    },
+    {
+      "id": "P-118-3-2015",
+      "title": "Normativ privind securitatea la incendiu a construcțiilor, Partea a III-a, Instalații de detectare, semnalizare și alarmare incendiu",
+      "category": "Normative",
+      "domain": "Securitate la incendiu",
+      "edition": "19.11.2018 (forma oficială documentată)",
+      "legal_status": "Ediția electronică oficială documentată; verificați actele de aprobare/modificare, dispozițiile tranzitorii și reglementările conexe. Aplicabilitatea juridică nu a fost verificată exhaustiv. Conținutul exclusiv grafic se consultă în facsimil.",
+      "legal_checked_at": "2026-12-09",
+      "integrity": "complet",
+      "path": "documents/P-118-3-2015.md",
+      "sha256": "e6ab5628adfb34a4711a7374ad43e75e293464bf0967bea36ea2f620056c678e",
+      "source_url": "https://legislatie.just.ro/Public/DetaliiDocument/206832",
+      "redistribution": "approved",
+      "rights_evidence": "Text legislativ oficial și facsimile integrate; evaluare editorială limitată, Legea 8/1996 art. 9 lit. b), aprobare proprietar pentru pachetul exact.",
+      "assets": [
+        {
+          "path": "documents/P-118-3-2015/206832_A1605.jpg",
+          "sha256": "57662c23193c519cd0b2e593c392685aabefedc665b73281b7107edefc70ecdb",
+          "rights_evidence": "Facsimil din reglementarea oficială, sursa https://legislatie.just.ro/ImaginiDinActe/206832_A1605.jpg. Identitate verificată; evaluare editorială pe dovezi și aprobare proprietar pentru pachetul exact; fără certificare exhaustivă a drepturilor."
+        },
+        {
+          "path": "documents/P-118-3-2015/206832_A1606.jpg",
+          "sha256": "d3932a3b897d23bddfbc0c44e1936fd0f2b635019495172d28539bd8b9a08fea",
+          "rights_evidence": "Facsimil din reglementarea oficială, sursa https://legislatie.just.ro/ImaginiDinActe/206832_A1606.jpg. Identitate verificată; evaluare editorială pe dovezi și aprobare proprietar pentru pachetul exact; fără certificare exhaustivă a drepturilor."
+        },
+        {
+          "path": "documents/P-118-3-2015/206832_A1607.jpg",
+          "sha256": "34c9b98abff56498f1e1a7a3e91080fea6817b5fc0f3678f928dfc252ed4d218",
+          "rights_evidence": "Facsimil din reglementarea oficială, sursa https://legislatie.just.ro/ImaginiDinActe/206832_A1607.jpg. Identitate verificată; evaluare editorială pe dovezi și aprobare proprietar pentru pachetul exact; fără certificare exhaustivă a drepturilor."
+        },
+        {
+          "path": "documents/P-118-3-2015/206832_A1608.jpg",
+          "sha256": "91612c396f646f82c8412a8c4e1b2be148030534c8a666a0cbf761b8eb9b351c",
+          "rights_evidence": "Facsimil din reglementarea oficială, sursa https://legislatie.just.ro/ImaginiDinActe/206832_A1608.jpg. Identitate verificată; evaluare editorială pe dovezi și aprobare proprietar pentru pachetul exact; fără certificare exhaustivă a drepturilor."
+        },
+        {
+          "path": "documents/P-118-3-2015/206832_A1609.jpg",
+          "sha256": "c6f0003595d08bb896abe73289ae459da09a14a31a5626198a3a9e37bd14e866",
+          "rights_evidence": "Facsimil din reglementarea oficială, sursa https://legislatie.just.ro/ImaginiDinActe/206832_A1609.jpg. Identitate verificată; evaluare editorială pe dovezi și aprobare proprietar pentru pachetul exact; fără certificare exhaustivă a drepturilor."
+        },
+        {
+          "path": "documents/P-118-3-2015/206832_A1610.jpg",
+          "sha256": "540e760acb4d74589d72a8c354d9a8c1b139acfede0896269538e853b2d33ec8",
+          "rights_evidence": "Facsimil din reglementarea oficială, sursa https://legislatie.just.ro/ImaginiDinActe/206832_A1610.jpg. Identitate verificată; evaluare editorială pe dovezi și aprobare proprietar pentru pachetul exact; fără certificare exhaustivă a drepturilor."
+        },
+        {
+          "path": "documents/P-118-3-2015/206832_A1612.jpg",
+          "sha256": "f2c10b77f01f060226c22e6f456646f0919f09ff6fe77cbb26b57de75c55b4cc",
+          "rights_evidence": "Facsimil din reglementarea oficială, sursa https://legislatie.just.ro/ImaginiDinActe/206832_A1612.jpg. Identitate verificată; evaluare editorială pe dovezi și aprobare proprietar pentru pachetul exact; fără certificare exhaustivă a drepturilor."
+        },
+        {
+          "path": "documents/P-118-3-2015/206832_A1613.jpg",
+          "sha256": "196274a415f4c8617c3796a579f9c7476cf0031dd190344ca4a784fd4a1844d2",
+          "rights_evidence": "Facsimil din reglementarea oficială, sursa https://legislatie.just.ro/ImaginiDinActe/206832_A1613.jpg. Identitate verificată; evaluare editorială pe dovezi și aprobare proprietar pentru pachetul exact; fără certificare exhaustivă a drepturilor."
+        },
+        {
+          "path": "documents/P-118-3-2015/206832_A1614.jpg",
+          "sha256": "41e095b3b005d579332d8f5adc1c1d2d45fa06eacf0f05aec5ed9532b963c301",
+          "rights_evidence": "Facsimil din reglementarea oficială, sursa https://legislatie.just.ro/ImaginiDinActe/206832_A1614.jpg. Identitate verificată; evaluare editorială pe dovezi și aprobare proprietar pentru pachetul exact; fără certificare exhaustivă a drepturilor."
+        },
+        {
+          "path": "documents/P-118-3-2015/206832_A1615.jpg",
+          "sha256": "be26db35ca842010f88999d5b985477e67e35837425bbb55d39d0b92438bb9ec",
+          "rights_evidence": "Facsimil din reglementarea oficială, sursa https://legislatie.just.ro/ImaginiDinActe/206832_A1615.jpg. Identitate verificată; evaluare editorială pe dovezi și aprobare proprietar pentru pachetul exact; fără certificare exhaustivă a drepturilor."
+        },
+        {
+          "path": "documents/P-118-3-2015/206832_A1616.jpg",
+          "sha256": "e213b100956f6ddc7689ca5c7a58f5e5454676fa1951e101dd84dbe5ac6c31d0",
+          "rights_evidence": "Facsimil din reglementarea oficială, sursa https://legislatie.just.ro/ImaginiDinActe/206832_A1616.jpg. Identitate verificată; evaluare editorială pe dovezi și aprobare proprietar pentru pachetul exact; fără certificare exhaustivă a drepturilor."
+        },
+        {
+          "path": "documents/P-118-3-2015/206832_A1617.jpg",
+          "sha256": "0b37a87050a62d2750f788c3e0ab4bd0fdfafbf94400e0f1e4a066c8137d0e25",
+          "rights_evidence": "Facsimil din reglementarea oficială, sursa https://legislatie.just.ro/ImaginiDinActe/206832_A1617.jpg. Identitate verificată; evaluare editorială pe dovezi și aprobare proprietar pentru pachetul exact; fără certificare exhaustivă a drepturilor."
+        },
+        {
+          "path": "documents/P-118-3-2015/206832_A1618.jpg",
+          "sha256": "56e71e09779a079522832017873a5a1d0f7faa65ad6260973cc0ee7f9413677d",
+          "rights_evidence": "Facsimil din reglementarea oficială, sursa https://legislatie.just.ro/ImaginiDinActe/206832_A1618.jpg. Identitate verificată; evaluare editorială pe dovezi și aprobare proprietar pentru pachetul exact; fără certificare exhaustivă a drepturilor."
+        },
+        {
+          "path": "documents/P-118-3-2015/206832_A1619.jpg",
+          "sha256": "01d0f11749ed20e377454ed4aa225c2d2c8e732203464276e9faa8e232544a74",
+          "rights_evidence": "Facsimil din reglementarea oficială, sursa https://legislatie.just.ro/ImaginiDinActe/206832_A1619.jpg. Identitate verificată; evaluare editorială pe dovezi și aprobare proprietar pentru pachetul exact; fără certificare exhaustivă a drepturilor."
+        },
+        {
+          "path": "documents/P-118-3-2015/206832_A1620.jpg",
+          "sha256": "732e86784d352e14cc08edf6a632d4e4e67ba811106decd588a6e193eb0d1135",
+          "rights_evidence": "Facsimil din reglementarea oficială, sursa https://legislatie.just.ro/ImaginiDinActe/206832_A1620.jpg. Identitate verificată; evaluare editorială pe dovezi și aprobare proprietar pentru pachetul exact; fără certificare exhaustivă a drepturilor."
+        },
+        {
+          "path": "documents/P-118-3-2015/206832_A1622.jpg",
+          "sha256": "7409ddb7efd59efcb1676598849adc6ca4bf56bad637148402c6f67554c532da",
+          "rights_evidence": "Facsimil din reglementarea oficială, sursa https://legislatie.just.ro/ImaginiDinActe/206832_A1622.jpg. Identitate verificată; evaluare editorială pe dovezi și aprobare proprietar pentru pachetul exact; fără certificare exhaustivă a drepturilor."
+        },
+        {
+          "path": "documents/P-118-3-2015/206832_A1624.jpg",
+          "sha256": "90e17829a1b36abd8dbeccc9a94bce33fc950c16c9b0d4ce88abd3c55daefdd9",
+          "rights_evidence": "Facsimil din reglementarea oficială, sursa https://legislatie.just.ro/ImaginiDinActe/206832_A1624.jpg. Identitate verificată; evaluare editorială pe dovezi și aprobare proprietar pentru pachetul exact; fără certificare exhaustivă a drepturilor."
+        },
+        {
+          "path": "documents/P-118-3-2015/206832_A1626.jpg",
+          "sha256": "217bf7f2a6d8bb3f97211a33e398b11828be77852527928e8dff5df6fd8e7042",
+          "rights_evidence": "Facsimil din reglementarea oficială, sursa https://legislatie.just.ro/ImaginiDinActe/206832_A1626.jpg. Identitate verificată; evaluare editorială pe dovezi și aprobare proprietar pentru pachetul exact; fără certificare exhaustivă a drepturilor."
+        },
+        {
+          "path": "documents/P-118-3-2015/206832_A1627.jpg",
+          "sha256": "e3770c164ee84917fc46285c531309df560d6838fdf461e8b5ffb19e517f9cbb",
+          "rights_evidence": "Facsimil din reglementarea oficială, sursa https://legislatie.just.ro/ImaginiDinActe/206832_A1627.jpg. Identitate verificată; evaluare editorială pe dovezi și aprobare proprietar pentru pachetul exact; fără certificare exhaustivă a drepturilor."
+        },
+        {
+          "path": "documents/P-118-3-2015/206832_A1630.jpg",
+          "sha256": "4e1e464e345a26f906798657a0c418a00dad7b957fcb51a4d104c48e15e857a2",
+          "rights_evidence": "Facsimil din reglementarea oficială, sursa https://legislatie.just.ro/ImaginiDinActe/206832_A1630.jpg. Identitate verificată; evaluare editorială pe dovezi și aprobare proprietar pentru pachetul exact; fără certificare exhaustivă a drepturilor."
+        },
+        {
+          "path": "documents/P-118-3-2015/206832_A1631.jpg",
+          "sha256": "eda104dc6eb4e9d5d96d1376a49a05e8887280455edf5c6f34a70293a456bbb6",
+          "rights_evidence": "Facsimil din reglementarea oficială, sursa https://legislatie.just.ro/ImaginiDinActe/206832_A1631.jpg. Identitate verificată; evaluare editorială pe dovezi și aprobare proprietar pentru pachetul exact; fără certificare exhaustivă a drepturilor."
+        },
+        {
+          "path": "documents/P-118-3-2015/206832_A1632.jpg",
+          "sha256": "dbe2fb1459b499e25a6de76fcb3511cc42b1be3dcfad979e34a8e49346080e05",
+          "rights_evidence": "Facsimil din reglementarea oficială, sursa https://legislatie.just.ro/ImaginiDinActe/206832_A1632.jpg. Identitate verificată; evaluare editorială pe dovezi și aprobare proprietar pentru pachetul exact; fără certificare exhaustivă a drepturilor."
+        },
+        {
+          "path": "documents/P-118-3-2015/206832_A1636.jpg",
+          "sha256": "3cbbf21091ddd2c3a5e7949bbf9c5bd92131d4bad784c2f1b79c4839732ecf7a",
+          "rights_evidence": "Facsimil din reglementarea oficială, sursa https://legislatie.just.ro/ImaginiDinActe/206832_A1636.jpg. Identitate verificată; evaluare editorială pe dovezi și aprobare proprietar pentru pachetul exact; fără certificare exhaustivă a drepturilor."
+        },
+        {
+          "path": "documents/P-118-3-2015/206832_A1637.jpg",
+          "sha256": "d75e5492b349a02f481d5a8f053653374c0c9d9c12416c840fb9346bb6500f4a",
+          "rights_evidence": "Facsimil din reglementarea oficială, sursa https://legislatie.just.ro/ImaginiDinActe/206832_A1637.jpg. Identitate verificată; evaluare editorială pe dovezi și aprobare proprietar pentru pachetul exact; fără certificare exhaustivă a drepturilor."
+        },
+        {
+          "path": "documents/P-118-3-2015/206832_A1638.jpg",
+          "sha256": "1e5b371d3eed9d0da6a193ceb37429f7cbe07c4dbc829c264493eb9fc6bca4fd",
+          "rights_evidence": "Facsimil din reglementarea oficială, sursa https://legislatie.just.ro/ImaginiDinActe/206832_A1638.jpg. Identitate verificată; evaluare editorială pe dovezi și aprobare proprietar pentru pachetul exact; fără certificare exhaustivă a drepturilor."
+        },
+        {
+          "path": "documents/P-118-3-2015/206832_A1639.jpg",
+          "sha256": "4f8b7257e35103c1531709a2a50d83179ecfb6c94420fd0bdf7565b2c4d6bbd6",
+          "rights_evidence": "Facsimil din reglementarea oficială, sursa https://legislatie.just.ro/ImaginiDinActe/206832_A1639.jpg. Identitate verificată; evaluare editorială pe dovezi și aprobare proprietar pentru pachetul exact; fără certificare exhaustivă a drepturilor."
+        },
+        {
+          "path": "documents/P-118-3-2015/206832_A1640.jpg",
+          "sha256": "a99da35229bd063a1ba4bc26d658b4103c4507cd542697fc35ea7983d403ef76",
+          "rights_evidence": "Facsimil din reglementarea oficială, sursa https://legislatie.just.ro/ImaginiDinActe/206832_A1640.jpg. Identitate verificată; evaluare editorială pe dovezi și aprobare proprietar pentru pachetul exact; fără certificare exhaustivă a drepturilor."
+        },
+        {
+          "path": "documents/P-118-3-2015/206832_A1641.jpg",
+          "sha256": "8cdb750b386f9095320493d4495b86288a74b32418fe58d2e12cdfc23d26e83b",
+          "rights_evidence": "Facsimil din reglementarea oficială, sursa https://legislatie.just.ro/ImaginiDinActe/206832_A1641.jpg. Identitate verificată; evaluare editorială pe dovezi și aprobare proprietar pentru pachetul exact; fără certificare exhaustivă a drepturilor."
+        },
+        {
+          "path": "documents/P-118-3-2015/206832_A1642.jpg",
+          "sha256": "21c76448154bd0e7732b09071894b5aee2b820ed8dee8379baa2971cced4b5ac",
+          "rights_evidence": "Facsimil din reglementarea oficială, sursa https://legislatie.just.ro/ImaginiDinActe/206832_A1642.jpg. Identitate verificată; evaluare editorială pe dovezi și aprobare proprietar pentru pachetul exact; fără certificare exhaustivă a drepturilor."
+        },
+        {
+          "path": "documents/P-118-3-2015/206832_A1643.jpg",
+          "sha256": "ae360350f5270298b68cbd0fd94e810ad065eb2d9a51dd1ebaafd367533e9b96",
+          "rights_evidence": "Facsimil din reglementarea oficială, sursa https://legislatie.just.ro/ImaginiDinActe/206832_A1643.jpg. Identitate verificată; evaluare editorială pe dovezi și aprobare proprietar pentru pachetul exact; fără certificare exhaustivă a drepturilor."
+        },
+        {
+          "path": "documents/P-118-3-2015/206832_A1644.jpg",
+          "sha256": "83b0a9585af42c2dcbe3cfdff93e1954288ffcf446d0f86a755aa8847db9b88c",
+          "rights_evidence": "Facsimil din reglementarea oficială, sursa https://legislatie.just.ro/ImaginiDinActe/206832_A1644.jpg. Identitate verificată; evaluare editorială pe dovezi și aprobare proprietar pentru pachetul exact; fără certificare exhaustivă a drepturilor."
+        },
+        {
+          "path": "documents/P-118-3-2015/206832_A1645.jpg",
+          "sha256": "fa4533440085c08d394167d0abffaa9cfe4e4bf329f0369c9576e2e7d3a3c27c",
+          "rights_evidence": "Facsimil din reglementarea oficială, sursa https://legislatie.just.ro/ImaginiDinActe/206832_A1645.jpg. Identitate verificată; evaluare editorială pe dovezi și aprobare proprietar pentru pachetul exact; fără certificare exhaustivă a drepturilor."
+        },
+        {
+          "path": "documents/P-118-3-2015/206832_A1646.jpg",
+          "sha256": "e93558cb174d57897cd6e25986ad77c3c1ef7f7a5edeafb87203c40b65e235f4",
+          "rights_evidence": "Facsimil din reglementarea oficială, sursa https://legislatie.just.ro/ImaginiDinActe/206832_A1646.jpg. Identitate verificată; evaluare editorială pe dovezi și aprobare proprietar pentru pachetul exact; fără certificare exhaustivă a drepturilor."
         }
       ]
     }
