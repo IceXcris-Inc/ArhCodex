@@ -84,6 +84,36 @@
       "rights_evidence": "Text legislativ oficial, Legea 8/1996 art. 9 lit. b); fără imagini sau standarde reproduse separat; QA independentă pe dovezi PASS; distribuire autorizată de proprietar la 09.12.2026."
     },
     {
+      "id": "HG-742-2018",
+      "title": "Hotărâre privind modificarea HG nr. 925/1995",
+      "category": "Hotărâri de Guvern",
+      "domain": "Verificare și expertizare tehnică",
+      "edition": "27.09.2018 (act modificator istoric)",
+      "legal_status": "Act modificator istoric, nu forma consolidată actuală a HG 925/1995. Consultați modificările ulterioare, inclusiv HG 5/2024, și regimul tranzitoriu al Legii 169/2026, art. 576 și 583. Aplicabilitate necertificată exhaustiv.",
+      "legal_checked_at": "2026-12-09",
+      "integrity": "complet",
+      "path": "documents/HG-742-2018.md",
+      "sha256": "d4f76678cc887bcc8d3908f62f2051ad30cc62d3fb3041bf3f8fe98d3442aa3a",
+      "source_url": "https://legislatie.just.ro/Public/DetaliiDocumentAfis/205185",
+      "redistribution": "approved",
+      "rights_evidence": "Text legislativ oficial; Legea 8/1996 art. 9 lit. b); QA independentă PASS_SCOPED; distribuire autorizată explicit de proprietar la 09.12.2026. Fără active grafice."
+    },
+    {
+      "id": "HG-862-2016",
+      "title": "Hotărâre privind categoriile de construcții la care este obligatorie realizarea adăposturilor de protecție civilă și punctele de comandă",
+      "category": "Hotărâri de Guvern",
+      "domain": "Protecție civilă",
+      "edition": "25.11.2016 (forma electronică documentată)",
+      "legal_status": "Forma oficială electronică documentată, confruntată cu o copie instituțională. Facsimilul Monitorului Oficial și istoricul exhaustiv al modificărilor nu sunt certificate. Verificați aplicabilitatea juridică actuală.",
+      "legal_checked_at": "2026-12-09",
+      "integrity": "complet",
+      "path": "documents/HG-862-2016.md",
+      "sha256": "b923d6c2060ad79c4455a9b303d12807b0096a573d51fc67db195a5a191b13c8",
+      "source_url": "https://legislatie.just.ro/Public/DetaliiDocument/183997",
+      "redistribution": "approved",
+      "rights_evidence": "Text legislativ oficial; Legea 8/1996 art. 9 lit. b); QA independentă PASS_SCOPED; distribuire autorizată explicit de proprietar la 09.12.2026. Fără active grafice."
+    },
+    {
       "id": "HG-907-2016",
       "title": "Hotărâre privind etapele de elaborare și conținutul-cadru al documentațiilor tehnico-economice aferente obiectivelor/proiectelor de investiții finanțate din fonduri publice",
       "category": "Hotărâri de Guvern",
@@ -1718,6 +1748,48 @@
           "path": "documents/ORDIN-MAI-180-2022/263452_A218.jpg",
           "sha256": "7b06575f1cfed326c55415477569dc64884890e00348a03db8a7f154b760b8c1",
           "rights_evidence": "Facsimil integrat în anexa oficială, Anexa nr. 1. Sursa: https://legislatie.just.ro/ImaginiDinActe/263452_A218.jpg. Identitate SHA-256 verificată; QA pe dovezi PASS și distribuire aprobată de proprietar pentru pachetul exact."
+        }
+      ]
+    },
+    {
+      "id": "ORDIN-MDLPA-817-2021",
+      "title": "Ordin privind atestarea tehnico-profesională a verificatorilor de proiecte și a experților tehnici",
+      "category": "Ordine",
+      "domain": "Atestare tehnico-profesională",
+      "edition": "06.06.2022 (formele consolidate documentate)",
+      "legal_status": "Ediția electronică oficială documentată. Verificați regimul post-CATUC, modificările și metodologiile ulterioare. Aplicabilitatea juridică și confruntarea integrală cu facsimilul Monitorului Oficial nu sunt certificate. Imaginile anexelor se consultă în facsimil.",
+      "legal_checked_at": "2026-12-09",
+      "integrity": "complet",
+      "path": "documents/ORDIN-MDLPA-817-2021.md",
+      "sha256": "aa4426afe6526dd10d1d89bd4c1f3d58b80aae6cec7bd7450ff3b9b97c7eba22",
+      "source_url": "https://legislatie.just.ro/Public/DetaliiDocumentAfis/255336",
+      "redistribution": "approved",
+      "rights_evidence": "Text legislativ oficial; Legea 8/1996 art. 9 lit. b); QA independentă PASS_SCOPED; distribuire autorizată explicit de proprietar la 09.12.2026. Facsimilele oficiale sunt păstrate în context, cu limitele documentate.",
+      "assets": [
+        {
+          "path": "documents/ORDIN-MDLPA-817-2021/255337_A1134_.jpg",
+          "sha256": "db5ad77461653b0dca1df5025c3fc13e18e0925765658444ab2580bd1aa64c01",
+          "rights_evidence": "Facsimil din anexa oficială, păstrat în context; Model necompletat de legitimație, față/verso. SHA-256 verificat. Distribuire aprobată de proprietar la 09.12.2026; drepturile terților nu sunt certificate exhaustiv."
+        },
+        {
+          "path": "documents/ORDIN-MDLPA-817-2021/255337_A354.jpg",
+          "sha256": "5e3d654e636a744b7b379a0d431c8e800df4e504fec4e11837ef6b7975e95395",
+          "rights_evidence": "Facsimil din anexa oficială, păstrat în context; Model de certificat de atestare, matcă și certificat; câmpuri necompletate. SHA-256 verificat. Distribuire aprobată de proprietar la 09.12.2026; drepturile terților nu sunt certificate exhaustiv."
+        },
+        {
+          "path": "documents/ORDIN-MDLPA-817-2021/255337_A359.jpg",
+          "sha256": "1fe1222304e050ed366857fe3fcbb762389a8ae7d9c616642f4bd855a873f855",
+          "rights_evidence": "Facsimil din anexa oficială, păstrat în context; Model de ștampilă pentru expert tehnic. SHA-256 verificat. Distribuire aprobată de proprietar la 09.12.2026; drepturile terților nu sunt certificate exhaustiv."
+        },
+        {
+          "path": "documents/ORDIN-MDLPA-817-2021/255337_A370.jpg",
+          "sha256": "fe81994c0e9c46d65fb5b66841a12d216e4fad6bbc2802c1cbab639e60d8cf1e",
+          "rights_evidence": "Facsimil din anexa oficială, păstrat în context; Model de ștampilă pentru verificator de proiecte. SHA-256 verificat. Distribuire aprobată de proprietar la 09.12.2026; drepturile terților nu sunt certificate exhaustiv."
+        },
+        {
+          "path": "documents/ORDIN-MDLPA-817-2021/255337_A462.jpg",
+          "sha256": "3aef9b349cf5ec69831282afeb7285c04c7729a08e1cdb5b170e031c7ad5380d",
+          "rights_evidence": "Facsimil din anexa oficială, păstrat în context; Grilă necompletată de examen, domenii și profesii. SHA-256 verificat. Distribuire aprobată de proprietar la 09.12.2026; drepturile terților nu sunt certificate exhaustiv."
         }
       ]
     },
