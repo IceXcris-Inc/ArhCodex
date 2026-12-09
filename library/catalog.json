@@ -989,6 +989,33 @@
       ]
     },
     {
+      "id": "NP-021-2022",
+      "title": "Normativ pentru construcțiile ce conțin spații pentru furnizarea asistenței medicale ambulatorii de specialitate",
+      "category": "Normative",
+      "domain": "Construcții medicale ambulatorii",
+      "edition": "11.10.2022 (ediția publicată în Monitorul Oficial)",
+      "legal_status": "Forma electronică oficială documentată; Verificați dispozițiile tranzitorii ale ordinului de aprobare, inclusiv contractele semnate anterior. Aplicabilitatea juridică nu a fost verificată exhaustiv. Planșele se consultă în facsimil; transcrierea conținutului exclusiv grafic nu este certificată.",
+      "legal_checked_at": "2026-12-09",
+      "integrity": "complet",
+      "path": "documents/NP-021-2022.md",
+      "sha256": "94c9c54e55a7680ada6a1ab481f4956f116cb1c8632cf3aa9bb5100dd57d3edf",
+      "source_url": "https://legislatie.just.ro/Public/DetaliiDocument/260375",
+      "redistribution": "approved",
+      "rights_evidence": "Text legislativ oficial și facsimile din anexa oficială integrată prin Ordinul 2500/2022; Legea 8/1996 art. 9 lit. b); QA editorială independentă PASS și QA drepturi PASS_SCOPED; distribuire autorizată de proprietar la 09.12.2026.",
+      "assets": [
+        {
+          "path": "documents/NP-021-2022/260375_H1.png",
+          "sha256": "a8a261d865f113e064d70a7774f99291cb11c87b402b166821457897bd6800cf",
+          "rights_evidence": "Facsimil din anexa oficială: Plan cabinet consultații și sală tratamente. Sursa https://legislatie.just.ro/ImaginiDinActe/260375_H1.jpg; reproducere PNG cu pixeli identici, hash verificat; QA drepturi PASS_SCOPED, distribuire aprobată explicit la 09.12.2026. Drepturile terților nu sunt certificate exhaustiv."
+        },
+        {
+          "path": "documents/NP-021-2022/260375_H2.png",
+          "sha256": "59b81ee91ee9c6f69cecf4eb23972e75b1c76f15da2d1d12840598b25261f55b",
+          "rights_evidence": "Facsimil din anexa oficială: Schemă de organizare și acces pacienți/personal. Sursa https://legislatie.just.ro/ImaginiDinActe/260375_H2.jpg; reproducere PNG cu pixeli identici, hash verificat; QA drepturi PASS_SCOPED, distribuire aprobată explicit la 09.12.2026. Drepturile terților nu sunt certificate exhaustiv."
+        }
+      ]
+    },
+    {
       "id": "NP-022-2021",
       "title": "Normativ privind proiectarea, execuția și exploatarea construcțiilor pentru creșe",
       "category": "Normative",
