@@ -3,13 +3,15 @@ const BASE = "https://icexcris-inc.github.io/ArhCodex/library/";
 const VERSIONS = ["2025-11-25","2025-06-18","2025-03-26"];
 const ID = /^[A-Z][A-Z0-9-]{1,79}$/;
 const SHA = /^[a-f0-9]{64}$/;
+const DOCUMENT_MAX_BYTES = 4000000;
+const DOCUMENT_MAX_OFFSET = DOCUMENT_MAX_BYTES;
 const ANNOTATIONS = {readOnlyHint:true,destructiveHint:false,idempotentHint:true,openWorldHint:true};
 const str = (maxLength,description)=>({type:"string",maxLength,description});
 const int = (minimum,maximum,description)=>({type:"integer",minimum,maximum,description});
 const tool = (name,title,description,properties,required)=>({name,title,description,inputSchema:{type:"object",properties,required,additionalProperties:false},annotations:{...ANNOTATIONS,title}});
 export const TOOLS = [
  tool("search_documents","Caută în catalog","Caută după indicativ, titlu, domeniu și categorie în catalogul public ArhCodex. Nu caută în textul integral. Fără query, listează documentele.",{query:str(200,"Cuvinte sau indicativ; diacritice opționale"),limit:int(1,30,"Număr maxim de rezultate, implicit 20"),offset:int(0,10000,"Offset de paginare, implicit 0")},[]),
- tool("read_document","Consultă textul aprobat","Returnează un fragment exact din documentul public verificat SHA-256, cu sursa și ediția. Opțional caută o expresie exactă fără diferențe de majuscule, pornind de la offset. Offset este index UTF-16 (nu pagină). Continuă folosind next_offset. Nu certifică aplicabilitatea juridică.",{id:str(80,"Indicativul exact din catalog"),query:str(200,"Expresie de căutat, opțională"),offset:int(0,2000000,"Poziția de început, implicit 0"),max_chars:int(500,12000,"Dimensiune maximă fragment, implicit 8000")},["id"]),
+ tool("read_document","Consultă textul aprobat","Returnează un fragment exact din documentul public verificat SHA-256, cu sursa și ediția. Opțional caută o expresie exactă fără diferențe de majuscule, pornind de la offset. Offset este index UTF-16 (nu pagină). Continuă folosind next_offset. Nu certifică aplicabilitatea juridică.",{id:str(80,"Indicativul exact din catalog"),query:str(200,"Expresie de căutat, opțională"),offset:int(0,DOCUMENT_MAX_OFFSET,"Poziția de început, implicit 0"),max_chars:int(500,12000,"Dimensiune maximă fragment, implicit 8000")},["id"]),
  tool("get_figure","Consultă planșe","Listează planșele aprobate din catalog pentru un document sau returnează URL-ul public și hashul planșei alese. Nu interpretează cotele și nu livrează octeți de imagine.",{id:str(80,"Indicativul exact"),filename:str(160,"Numele exact al planșei, opțional"),offset:int(0,10000,"Offset de paginare"),limit:int(1,30,"Număr maxim de planșe, implicit 20")},["id"]),
  tool("get_document_status","Verifică ediția și statutul documentat","Returnează ediția, statutul documentat și data verificării din catalog. Nu verifică în timp real legislația și nu garantează aplicabilitatea.",{id:str(80,"Indicativul exact")},["id"])
 ];
@@ -83,7 +85,7 @@ async function call(name,a){
   if(a.filename!==undefined){const f=all.find(x=>x.filename===a.filename);if(!f)throw Error("Planșă absentă din catalog.");return {catalog_sha256,document:meta(d),figure:f};}
   return {catalog_sha256,document:meta(d),total:all.length,next_offset:offset+limit<all.length?offset+limit:null,figures:all.slice(offset,offset+limit)};
  }
- const bytes=await publicBytes(d.path,2000000);
+ const bytes=await publicBytes(d.path,DOCUMENT_MAX_BYTES);
  if(await digest(bytes)!==d.sha256)throw Error("Hash neconcordant. Reîncearcă după sincronizarea catalogului.");
  const t=decode(bytes);
  let offset=a.offset??0;
