@@ -107,7 +107,10 @@ def inline_links(text, rel):
 
 def check_markdown(text, rel, allowed):
     require("icexcris-inc/archilex-ro" not in text.lower(), f"Private repository reference: {rel}")
-    require(not re.search(r"^\s*\[[^\]]+\]:\s*\S", text, re.M), f"Use explicit inline links: {rel}")
+    # Reject reference definitions including escaped labels and block containers.
+    require(not re.search(r"(?m)^[ \t]*(?:(?:>[ \t]*|(?:[-+*]|[0-9]{1,9}[.)])[ \t]+))*\[(?:\\[^\r\n]|[^\[\]\\]){1,999}\]:", text), f"Use explicit inline links: {rel}")
+    # HTMLParser and browser HTML comment recovery differ; no declarations are needed.
+    require(not re.search(r"<!|<\?", text), f"Unsupported HTML declaration: {rel}")
     parser = FormattingHTML(rel)
     parser.feed(text)
     parser.close()

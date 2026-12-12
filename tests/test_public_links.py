@@ -56,3 +56,15 @@ class PublicLinkTests(unittest.TestCase):
             with self.subTest(text=text):
                 with self.assertRaisesRegex(AssertionError, "HTML attribute"):
                     check_markdown(text, "documents/TEST.md", set())
+
+    def test_reference_definition_escaped_label_rejected(self):
+        for definition in (r"[a\]b]: https://example.org/a.png",
+                           r"> [a\]b]: https://example.org/a.png",
+                           r"- [a\]b]: https://example.org/a.png"):
+            with self.subTest(definition=definition):
+                with self.assertRaisesRegex(AssertionError, "explicit inline links"):
+                    check_markdown("![a](#anchor)\n"+definition, "documents/TEST.md", set())
+
+    def test_malformed_comment_rejected(self):
+        with self.assertRaisesRegex(AssertionError, "HTML declaration"):
+            check_markdown("<!--><img src=https://example.org/a.png>", "documents/TEST.md", set())
