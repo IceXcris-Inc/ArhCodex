@@ -71,6 +71,21 @@ class BuildPluginTests(unittest.TestCase):
             self.assertEqual(json.loads(z.read("plugin.json"))["name"],"arhcodex")
             self.assertNotIn(".app.json",z.namelist())
 
+    def test_default_version_and_manifest_parity(self):
+        canonical=json.loads((self.root/"plugin-template/plugin.json").read_bytes())
+        report=build(self.root,self.head,None,Path(self.temp.name)/"default.zip")
+        self.assertEqual(report["version"],canonical["version"])
+        with zipfile.ZipFile(Path(self.temp.name)/"default.zip") as z:
+            a=json.loads(z.read("plugin.json"));b=json.loads(z.read(".codex-plugin/plugin.json"))
+            self.assertEqual(a["extensions"]["com.openai"]["interface"],b["interface"])
+            self.assertEqual(a["version"],b["version"])
+
+    def test_duplicate_source_manifest_rejected(self):
+        path=self.root/"plugin-template/.codex-plugin/plugin.json"
+        path.parent.mkdir(parents=True,exist_ok=True)
+        path.write_text("{}");self.commit()
+        with self.assertRaisesRegex(AssertionError,"Unexpected template inventory"):self.run_build()
+
     def test_unapproved_rejected(self):
         self.doc["redistribution"]="pending";self.write_catalog();self.commit()
         with self.assertRaisesRegex(AssertionError,"Redistribution not approved"):self.run_build()
