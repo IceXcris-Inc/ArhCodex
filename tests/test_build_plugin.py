@@ -50,7 +50,7 @@ class BuildPluginTests(unittest.TestCase):
         (self.lib/"INDEX.md").write_text(render_index([self.doc]))
 
     def run_build(self,name="test.zip",**kwargs):
-        return build(self.root,self.head,"2.2.0",Path(self.temp.name)/name,**kwargs)
+        return build(self.root,self.head,None,Path(self.temp.name)/name,**kwargs)
 
     def test_exact_unicode_crlf_and_long_line(self):
         raw=("șțâ\r\n"+"x"*30000+"\n## PDF p. 3\n final").encode()
@@ -70,6 +70,37 @@ class BuildPluginTests(unittest.TestCase):
             self.assertEqual(b"".join(z.read(REF+x["path"]) for x in m["chunks"]["TEST-1"]),self.raw)
             self.assertEqual(json.loads(z.read("plugin.json"))["name"],"arhcodex")
             self.assertNotIn(".app.json",z.namelist())
+
+    def test_default_version_and_manifest_parity(self):
+        canonical=json.loads((self.root/"plugin-template/plugin.json").read_bytes())
+        report=build(self.root,self.head,None,Path(self.temp.name)/"default.zip")
+        self.assertEqual(report["version"],canonical["version"])
+        with zipfile.ZipFile(Path(self.temp.name)/"default.zip") as z:
+            a=json.loads(z.read("plugin.json"));b=json.loads(z.read(".codex-plugin/plugin.json"))
+            self.assertEqual(a["extensions"]["com.openai"]["interface"],b["interface"])
+            self.assertEqual(a["version"],b["version"])
+
+    def test_version_below_canonical_floor_rejected(self):
+        for version in ("2.2.99", "2.3.1", "1.99.99"):
+            with self.subTest(version=version), self.assertRaisesRegex(AssertionError,"below canonical release floor"):
+                build(self.root,self.head,version,Path(self.temp.name)/"lower.zip")
+        self.assertFalse((Path(self.temp.name)/"lower.zip").exists())
+
+    def test_semver_non_ascii_digits_rejected(self):
+        for version in ("2.3.2٣", "2.3.2９", "2.3.٢", "2.3.02"):
+            with self.subTest(version=version), self.assertRaisesRegex(AssertionError,"numeric SemVer"):
+                build(self.root,self.head,version,Path(self.temp.name)/"invalid.zip")
+        self.assertFalse((Path(self.temp.name)/"invalid.zip").exists())
+
+    def test_higher_version_uses_numeric_semver(self):
+        report=build(self.root,self.head,"2.3.10",Path(self.temp.name)/"higher.zip")
+        self.assertEqual(report["version"],"2.3.10")
+
+    def test_duplicate_source_manifest_rejected(self):
+        path=self.root/"plugin-template/.codex-plugin/plugin.json"
+        path.parent.mkdir(parents=True,exist_ok=True)
+        path.write_text("{}");self.commit()
+        with self.assertRaisesRegex(AssertionError,"Unexpected template inventory"):self.run_build()
 
     def test_unapproved_rejected(self):
         self.doc["redistribution"]="pending";self.write_catalog();self.commit()

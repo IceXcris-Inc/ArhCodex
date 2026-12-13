@@ -9,6 +9,11 @@ on:
       - 'scripts/check_public.py'
       - '.github/workflows/package-plugin.yml'
   workflow_dispatch:
+    inputs:
+      version:
+        description: Explicit candidate version (verify installed version before release)
+        required: false
+        type: string
 permissions:
   contents: read
 jobs:
@@ -18,13 +23,16 @@ jobs:
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
       - name: Validate approved library and build candidate
+        env:
+          CANDIDATE_VERSION: ${{ inputs.version }}
         run: |
           set -eu
           python3 scripts/check_public.py
           python3 -m unittest discover -s tests -v
           mkdir -p "$RUNNER_TEMP/arhcodex"
-          VERSION="2.2.${GITHUB_RUN_NUMBER}"
-          python3 scripts/build_plugin.py --commit "$GITHUB_SHA" --version "$VERSION" --output "$RUNNER_TEMP/arhcodex/ArhCodex-Romania-$VERSION.zip" > "$RUNNER_TEMP/arhcodex/build-report.json"
+          set -- --commit "$GITHUB_SHA" --output "$RUNNER_TEMP/arhcodex/ArhCodex-Romania.zip"
+          if [ -n "$CANDIDATE_VERSION" ]; then set -- "$@" --version "$CANDIDATE_VERSION"; fi
+          python3 scripts/build_plugin.py "$@" > "$RUNNER_TEMP/arhcodex/build-report.json"
           cat "$RUNNER_TEMP/arhcodex/build-report.json"
       - name: Preserve candidate and evidence
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02

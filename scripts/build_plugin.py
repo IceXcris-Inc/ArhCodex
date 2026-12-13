@@ -14,7 +14,7 @@ from check_public import ROOT, BASE_FILES, validate, render_index, require
 
 REF = "skills/arhcodex-consult/references/"
 TEMPLATE = {
-    "plugin.json", ".codex-plugin/plugin.json",
+    "plugin.json",
     "assets/logo.png", "assets/icon.png",
     "skills/arhcodex-consult/SKILL.md", "skills/arhcodex-learning/SKILL.md",
 }
@@ -83,7 +83,6 @@ def exact_chunks(raw, max_bytes=26000):
 
 def build(root, commit, version, output, identity=PUBLIC_IDENTITY, max_zip_bytes=None):
     root, output = root.resolve(), output.resolve()
-    require(re.fullmatch(r"(0|[1-9]\d*)\.(0|[1-9]\d*)\.(0|[1-9]\d*)", version), "Use numeric SemVer x.y.z")
     require(identity in {PUBLIC_IDENTITY, TEST_IDENTITY}, "Unknown plugin identity")
     require(not output.exists() and not output.is_relative_to(root), "Use a new ZIP outside the source checkout")
     docs, library, checked_date = verified_library(root, commit)
@@ -97,19 +96,27 @@ def build(root, commit, version, output, identity=PUBLIC_IDENTITY, max_zip_bytes
         require(data.startswith(b"\x89PNG\r\n\x1a\n") and len(data)<=5*1024*1024, "Invalid icon")
         w,h = struct.unpack(">II", data[16:24])
         require(w==h and w>=minimum, "Invalid icon dimensions")
-    for path in ("plugin.json",".codex-plugin/plugin.json"):
-        m = json.loads(pkg[path])
-        require(m["name"]==PUBLIC_IDENTITY and "apps" not in m, "Invalid template identity or app binding")
-        ext=m.get("extensions",{}).get("com.openai",{})
-        require("apps" not in ext, "Unexpected app binding")
-        ui=ext.get("interface",m.get("interface"))
-        require(len(ui["displayName"])<=30 and len(ui["shortDescription"])<=30, "Listing text too long")
-        require(all(ui[k].startswith("https://") for k in ("websiteURL","supportURL","privacyPolicyURL","termsOfServiceURL")), "Invalid listing URL")
-        require(all(ui[k].removeprefix("./") in TEMPLATE for k in ("logo","composerIcon")), "Missing icon")
-        m["name"],m["version"]=identity,version
-        if ext:
-            ext["publication"]["release_notes"] = f"Corpus public ArhCodex: {len(docs)} acte, revizia {commit}, ediția {checked_date}. Consultare și învățare din biblioteca inclusă; fără conexiune GitHub obligatorie."
-        pkg[path]=json_bytes(m)
+    primary=json.loads(pkg["plugin.json"])
+    canonical_version = primary["version"]
+    version = canonical_version if version is None else version
+    def semver(value):
+        require(isinstance(value, str) and re.fullmatch(r"(0|[1-9][0-9]*)\.(0|[1-9][0-9]*)\.(0|[1-9][0-9]*)", value), "Use numeric SemVer x.y.z")
+        return tuple(map(int, value.split(".")))
+    require(semver(version) >= semver(canonical_version), "Candidate version below canonical release floor")
+    ext=primary["extensions"]["com.openai"]
+    ui=ext["interface"]
+    require(primary["name"]==PUBLIC_IDENTITY and "apps" not in primary and "apps" not in ext, "Invalid template identity or app binding")
+    require(len(ui["displayName"])<=30 and len(ui["shortDescription"])<=30, "Listing text too long")
+    require(all(ui[k].startswith("https://") for k in ("websiteURL","supportURL","privacyPolicyURL","termsOfServiceURL")), "Invalid listing URL")
+    require(all(ui[k].removeprefix("./") in TEMPLATE for k in ("logo","composerIcon")), "Missing icon")
+    primary["name"],primary["version"]=identity,version
+    ext["publication"]["release_notes"] = f"Corpus public ArhCodex: {len(docs)} acte, revizia {commit}, ediția {checked_date}. Consultare și învățare din biblioteca inclusă; fără conexiune GitHub obligatorie."
+    pkg["plugin.json"]=json_bytes(primary)
+    pkg[".codex-plugin/plugin.json"]=json_bytes({
+        "interface":ui, "name":identity, "version":version, "description":primary["description"],
+        "author":primary["author"], "keywords":[], "homepage":primary["homepage"],
+        "repository":primary["repository"], "skills":"./skills",
+    })
     pkg.update({REF+"library/"+p:b for p,b in library.items()})
     graphic_count=sum(len(d.get("assets",[])) for d in docs)
     chunk_map, navigation = {}, {}
@@ -159,7 +166,7 @@ def main():
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--root",type=Path,default=ROOT)
     parser.add_argument("--commit")
-    parser.add_argument("--version",required=True)
+    parser.add_argument("--version",help="Explicit candidate version; default is the canonical template version")
     parser.add_argument("--output",type=Path,required=True)
     parser.add_argument("--identity",choices=[PUBLIC_IDENTITY,TEST_IDENTITY],default=PUBLIC_IDENTITY)
     parser.add_argument("--max-zip-bytes",type=int)

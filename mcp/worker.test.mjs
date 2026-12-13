@@ -36,3 +36,49 @@ test("notification accepted, ping supported",async()=>{const r=await worker.fetc
 test("live public GitHub Pages catalog and all documents (opt-in)",{skip:process.env.LIVE!=="1"},async()=>{globalThis.fetch=originalFetch;try{const x=await call("search_documents",{});assert.equal(x.total,catalog.documents.length);for(const d of x.documents){const a=await call("read_document",{id:d.id,max_chars:500});assert.equal(a.text.length,500);}const f=await call("get_figure",{id:"NP-051-2012",limit:1});const r=await originalFetch(f.figures[0].url);assert.equal(r.status,200);assert.equal(createHash("sha256").update(Buffer.from(await r.arrayBuffer())).digest("hex"),f.figures[0].sha256);}finally{globalThis.fetch=originalFetch;}});
 
 test("domain challenge returns exact configured value only",async()=>{const r=new Request("https://example.workers.dev/.well-known/openai-apps-challenge");assert.equal((await worker.fetch(r)).status,404);const value="fixture-verification-only";const res=await worker.fetch(r,{OPENAI_DOMAIN_CHALLENGE:value});assert.equal(await res.text(),value);assert.equal((await worker.fetch(r,{OPENAI_DOMAIN_CHALLENGE:"a\nb"})).status,404);});
+
+test("large synthetic document: exact hash and pagination beyond the former offset cap",async()=>{
+ const id="TEST-LARGE-2026",path="documents/"+id+".md";
+ // Synthetic data only. No private candidate is included in this repository.
+ const text="x".repeat(2000100)+"ă😀"+"y".repeat(717000);
+ const bytes=Buffer.from(text,"utf8");
+ const d={...catalog.documents[0],id,path,sha256:createHash("sha256").update(bytes).digest("hex")};
+ const saved=globalThis.fetch;
+ globalThis.fetch=async (url,options)=>{
+  if(url===base+"catalog.json")return Response.json({schema_version:1,documents:[d]});
+  if(url===base+path)return new Response(bytes);
+  throw Error("Unexpected fetch");
+ };
+ try{
+  assert.ok(bytes.length>2000000 && bytes.length<4000000);
+  const a=await call("read_document",{id,max_chars:500});
+  assert.equal(a.text,text.slice(0,500));
+  assert.equal(a.document.sha256,d.sha256);
+  const b=await call("read_document",{id,offset:2000102,max_chars:500});
+  assert.equal(b.offset,2000101);
+  assert.equal(b.text,text.slice(2000101,2000601));
+  const tail=await call("read_document",{id,offset:text.length-500,max_chars:500});
+  assert.equal(tail.text,text.slice(-500));
+  assert.equal(tail.next_offset,null);
+  await rejects("read_document",{id,offset:4000001});
+ }finally{globalThis.fetch=saved;}
+});
+
+test("large document byte ceiling is enforced for declared and streamed sizes",async()=>{
+ const id="TEST-OVERSIZE-2026",path="documents/"+id+".md";
+ const d={...catalog.documents[0],id,path};
+ const saved=globalThis.fetch;
+ const bytes=new Uint8Array(4000001);
+ for(const declared of [true,false]){
+  globalThis.fetch=async (url,options)=>{
+   if(url===base+"catalog.json")return Response.json({schema_version:1,documents:[d]});
+   if(url===base+path)return new Response(bytes,declared?{headers:{"content-length":String(bytes.length)}}:{});
+   throw Error("Unexpected fetch");
+  };
+  try{
+   const r=await (await req("tools/call",{name:"read_document",arguments:{id}})).json();
+   assert.equal(r.result.isError,true);
+   assert.match(r.result.content[0].text,/Dimensiune peste limita serviciului/);
+  }finally{globalThis.fetch=saved;}
+ }
+});
