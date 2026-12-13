@@ -46,12 +46,27 @@ class FormattingHTML(HTMLParser):
     """Allow only inert formatting; parse attributes rather than scanning tag text."""
     TAGS = {"br", "sup", "sub", "table", "thead", "tbody", "tfoot", "tr", "td", "th",
             "p", "strong", "em", "b", "i", "ul", "ol", "li", "blockquote", "code", "pre", "hr"}
+    STRUCTURAL_STARTTAGS = {
+        "div": {"<div>"},
+        "span": {"<span>", '<span class="arhcodex-list-label">'},
+        "h2": {"<h2>"},
+        "h3": {"<h3>"},
+        "h4": {"<h4>"},
+    }
 
     def __init__(self, rel):
         super().__init__(convert_charrefs=False)
         self.rel = rel
 
     def handle_starttag(self, tag, attrs):
+        if tag in self.STRUCTURAL_STARTTAGS:
+            raw = self.get_starttag_text()
+            expected_attrs = [("class", "arhcodex-list-label")] if raw == '<span class="arhcodex-list-label">' else []
+            require(
+                raw in self.STRUCTURAL_STARTTAGS[tag] and attrs == expected_attrs,
+                f"Active or unsupported structural HTML: {self.rel}: {tag}",
+            )
+            return
         require(tag in self.TAGS, f"Active or unreviewable HTML: {self.rel}: {tag}")
         names = set()
         for name, value in attrs:
@@ -60,8 +75,13 @@ class FormattingHTML(HTMLParser):
                     f"Active or unsupported HTML attribute: {self.rel}: {tag}.{name}")
             names.add(name)
 
+    def handle_startendtag(self, tag, attrs):
+        require(tag not in self.STRUCTURAL_STARTTAGS, f"Self-closing structural HTML: {self.rel}: {tag}")
+        super().handle_startendtag(tag, attrs)
+
     def handle_endtag(self, tag):
-        require(tag in self.TAGS, f"Active or unreviewable HTML: {self.rel}: {tag}")
+        require(tag in self.TAGS or tag in self.STRUCTURAL_STARTTAGS,
+                f"Active or unreviewable HTML: {self.rel}: {tag}")
 
     def handle_decl(self, decl):
         raise AssertionError(f"Unsupported HTML declaration: {self.rel}")

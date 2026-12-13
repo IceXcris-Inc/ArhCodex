@@ -45,3 +45,25 @@ class PublicLinkTests(unittest.TestCase):
                     check_markdown(text, "documents/TEST.md", set())
     def test_balanced_destination(self):
         check_markdown("[official](https://example.org/a(b)c)", "documents/TEST.md", set())
+    def test_structural_html_literals_allowed(self):
+        check_markdown(
+            '<div><h2>Titlu</h2><h3>Secțiune</h3><h4>Subsecțiune</h4>'
+            '<p><span class="arhcodex-list-label">a)</span> <span>Text</span></p></div>',
+            "documents/TEST.md",
+            set(),
+        )
+    def test_structural_html_rejects_alternate_class_attributes_and_self_closing(self):
+        for text in (
+            '<span class="other-label">a)</span>',
+            '<div class="arhcodex-list-label">x</div>',
+            '<div id="sec1">x</div>',
+            '<h2 title="heading">Titlu</h2>',
+            '<span data-kind="note">x</span>',
+            '<div/>',
+            '<span/>',
+            '<span class="arhcodex-list-label"/>',
+            '<h2/>',
+        ):
+            with self.subTest(text=text):
+                with self.assertRaisesRegex(AssertionError, "structural HTML"):
+                    check_markdown(text, "documents/TEST.md", set())
