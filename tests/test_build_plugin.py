@@ -86,6 +86,12 @@ class BuildPluginTests(unittest.TestCase):
                 build(self.root,self.head,version,Path(self.temp.name)/"lower.zip")
         self.assertFalse((Path(self.temp.name)/"lower.zip").exists())
 
+    def test_semver_non_ascii_digits_rejected(self):
+        for version in ("2.3.2٣", "2.3.2９", "2.3.٢", "2.3.02"):
+            with self.subTest(version=version), self.assertRaisesRegex(AssertionError,"numeric SemVer"):
+                build(self.root,self.head,version,Path(self.temp.name)/"invalid.zip")
+        self.assertFalse((Path(self.temp.name)/"invalid.zip").exists())
+
     def test_higher_version_uses_numeric_semver(self):
         report=build(self.root,self.head,"2.3.10",Path(self.temp.name)/"higher.zip")
         self.assertEqual(report["version"],"2.3.10")

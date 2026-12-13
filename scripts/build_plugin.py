@@ -100,7 +100,7 @@ def build(root, commit, version, output, identity=PUBLIC_IDENTITY, max_zip_bytes
     canonical_version = primary["version"]
     version = canonical_version if version is None else version
     def semver(value):
-        require(isinstance(value, str) and re.fullmatch(r"(0|[1-9]\d*)\.(0|[1-9]\d*)\.(0|[1-9]\d*)", value), "Use numeric SemVer x.y.z")
+        require(isinstance(value, str) and re.fullmatch(r"(0|[1-9][0-9]*)\.(0|[1-9][0-9]*)\.(0|[1-9][0-9]*)", value), "Use numeric SemVer x.y.z")
         return tuple(map(int, value.split(".")))
     require(semver(version) >= semver(canonical_version), "Candidate version below canonical release floor")
     ext=primary["extensions"]["com.openai"]
