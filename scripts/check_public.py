@@ -44,7 +44,7 @@ def checked_file(lib, rel, expected_hash):
 
 class FormattingHTML(HTMLParser):
     """Allow only inert formatting; parse attributes rather than scanning tag text."""
-    TAGS = {"br", "sup", "sub", "table", "thead", "tbody", "tfoot", "tr", "td", "th",
+    TAGS = {"br", "sup", "sub", "table", "thead", "tbody", "tfoot", "tr", "td", "th", "colgroup", "col",
             "p", "strong", "em", "b", "i", "ul", "ol", "li", "blockquote", "code", "pre", "hr",
             "div", "span", "h2", "h3", "h4"}
 
@@ -59,7 +59,10 @@ class FormattingHTML(HTMLParser):
             numeric_span = (tag in {"td", "th"} and name in {"rowspan", "colspan"}
                             and value is not None and re.fullmatch(r"[1-9][0-9]*", value))
             list_label = tag == "span" and name == "class" and value == "arhcodex-list-label"
-            require(name not in names and (numeric_span or list_label),
+            # Preserve approved archived table column widths; no style or URL attributes.
+            column_width = (tag == "col" and name == "width" and value is not None
+                            and re.fullmatch(r"[1-9][0-9]{0,3}", value))
+            require(name not in names and (numeric_span or list_label or column_width),
                     f"Active or unsupported HTML attribute: {self.rel}: {tag}.{name}")
             names.add(name)
 

@@ -17,7 +17,9 @@ CI is used, not a private paid runner.
 Download the artifact named arhcodex-plugin-candidate. The build report
 contains the exact source commit, document and graphic counts, catalog
 and ZIP hashes. The candidate version defaults to the canonical plugin template; a manual
-workflow dispatch can specify an explicit candidate version. Check the actual
+workflow dispatch can specify an explicit candidate version at or above the canonical
+release floor. The canonical version is 2.3.2, above the private test release
+2.3.1 observed on 2026-12-13. Check the actual
 installed/released version before any update, then build with a strictly
 higher approved version. A build does not authorize an update or downgrade.
 The ZIP is a candidate until portal validation and approval.

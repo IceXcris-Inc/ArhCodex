@@ -97,8 +97,12 @@ def build(root, commit, version, output, identity=PUBLIC_IDENTITY, max_zip_bytes
         w,h = struct.unpack(">II", data[16:24])
         require(w==h and w>=minimum, "Invalid icon dimensions")
     primary=json.loads(pkg["plugin.json"])
-    version=primary["version"] if version is None else version
-    require(re.fullmatch(r"(0|[1-9]\d*)\.(0|[1-9]\d*)\.(0|[1-9]\d*)", version), "Use numeric SemVer x.y.z")
+    canonical_version = primary["version"]
+    version = canonical_version if version is None else version
+    def semver(value):
+        require(isinstance(value, str) and re.fullmatch(r"(0|[1-9]\d*)\.(0|[1-9]\d*)\.(0|[1-9]\d*)", value), "Use numeric SemVer x.y.z")
+        return tuple(map(int, value.split(".")))
+    require(semver(version) >= semver(canonical_version), "Candidate version below canonical release floor")
     ext=primary["extensions"]["com.openai"]
     ui=ext["interface"]
     require(primary["name"]==PUBLIC_IDENTITY and "apps" not in primary and "apps" not in ext, "Invalid template identity or app binding")

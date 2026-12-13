@@ -38,6 +38,15 @@ class PublicLinkTests(unittest.TestCase):
     def test_inert_html_and_math_preserved(self):
         check_markdown('<table><tr><td rowspan="2" colspan="3">q < 420; m<sub>1</sub></td></tr></table><br/>',
                        "documents/TEST.md", set())
+    def test_archived_table_column_widths(self):
+        check_markdown('<table><colgroup><col width="8"><col width="219"></colgroup><tr><td>Cell</td></tr></table>', "documents/TEST.md", set())
+        for text in ('<col width="0">', '<col width="10000">', '<col width="10%">',
+                     '<col width="8" width="9">', '<col width="8" onclick="bad()">',
+                     '<col width="8" style="background:url(https://example.org)">',
+                     '<colgroup width="8">', '<colgroup onmouseover="bad()">'):
+            with self.subTest(text=text), self.assertRaisesRegex(AssertionError, "HTML attribute"):
+                check_markdown(text, "documents/TEST.md", set())
+
     def test_unknown_html_rejected(self):
         for text in ('<svg onload="bad()">', '<video src="https://example.org/v">', '<meta http-equiv="refresh">'):
             with self.subTest(text=text):

@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "arhcodex",
-  "version": "2.2.0",
+  "version": "2.3.2",
   "description": "Bibliotecă legislativă gratuită pentru arhitectură și construcții, cu un corpus public inclus și consultare documentată.",
   "author": {
     "name": "Vlad Cristian"
