@@ -580,6 +580,28 @@
       "legal_checked_at": "2026-12-11"
     },
     {
+      "id": "LEGE-107-1996",
+      "title": "LEGE nr. 107 din 25 septembrie 1996 legea apelor",
+      "category": "Legi",
+      "domain": "Legea apelor",
+      "edition": "23.07.2026 (consolidare afișată)",
+      "legal_status": "Reproducere electronică arhivată, cu rol consultativ; consolidările Portalului sunt neoficiale. Statut juridic actual și facsimil necertificate.",
+      "integrity": "complet",
+      "path": "documents/LEGE-107-1996.md",
+      "sha256": "e81ae2368d3da61813f02791b7b73238b550a6735e2df7673554015ba48b2e37",
+      "source_url": "https://legislatie.just.ro/Public/DetaliiDocumentAfis/311793",
+      "redistribution": "approved",
+      "rights_evidence": "Text legislativ oficial: art. 9 lit. b) din Legea 8/1996. Anexa 1^4 este indicată în actul modificator Legea 310/2004; proveniență și imagine coroborate în copia FAO. Reutilizare în scop documentar, fără certificarea formei juridice actuale sau a facsimilului. Aprobarea proprietarului pentru distribuirea fișierelor exacte este necesară. Distribuirea exactă aprobată de proprietar la 13.12.2026.",
+      "assets": [
+        {
+          "path": "documents/LEGE-107-1996/311793_A99822204.jpg",
+          "sha256": "9da07acfa0d5e5cb9dd0c4eb5aa8cc8b036c664fb480caeb94edca94b49353ba",
+          "rights_evidence": "Anexa legislativă 1^4, schema districtelor bazinelor hidrografice, introdusă prin Legea 310/2004; Monitorul Oficial 584/30.06.2004, p.55. Imagine din Portalul Legislativ, coroborată vizual cu FAOLEX p.195. Art. 9 lit. b) din Legea 8/1996; nicio atribuire terță observată. Aprobare exactă de distribuire încă necesară. Distribuirea exactă aprobată de proprietar la 13.12.2026."
+        }
+      ],
+      "legal_checked_at": "2026-12-13"
+    },
+    {
       "id": "LEGE-114-1996",
       "title": "Legea locuinței",
       "category": "Legi",
