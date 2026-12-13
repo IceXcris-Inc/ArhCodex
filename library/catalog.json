@@ -2,6 +2,78 @@
   "schema_version": 1,
   "documents": [
     {
+      "id": "HG-1-2018",
+      "title": "HOTĂRÂRE nr. 1 din 10 ianuarie 2018 pentru aprobarea condițiilor generale și specifice pentru anumite categorii de contracte de achiziție aferente obiectivelor de investiții finanțate din fonduri publice",
+      "category": "Hotărâri de Guvern",
+      "domain": "Contracte de investiții publice",
+      "edition": "24.05.2024 (consolidare afișată; act și anexele 1–2)",
+      "legal_status": "Reproducere electronică arhivată, cu rol consultativ; consolidările Portalului sunt neoficiale. Statut juridic actual și facsimil necertificate. Revizuire juridică limitată la identitatea ediției și drepturile de reutilizare.",
+      "legal_checked_at": "2026-12-12",
+      "integrity": "complet",
+      "path": "documents/HG-1-2018.md",
+      "sha256": "512cea8e07886a892605c02c99a722a914f91b5bfea3a058a1df9a7be00e0862",
+      "source_url": "https://legislatie.just.ro/Public/DetaliiDocumentAfis/282832",
+      "redistribution": "approved",
+      "rights_evidence": "Art. 9 lit. b) din Legea 8/1996; text legislativ oficial arhivat. Revizuire limitată; termenii Portalului consultați anterior, acces live 12.12.2026 indisponibil (403). Distribuirea fișierelor exacte aprobată de proprietar la 13.12.2026.",
+      "assets": [
+        {
+          "path": "documents/HG-1-2018/282833_A1620.jpg",
+          "sha256": "d8fee2c123834473493de7185112d2045cec2db3d157839349dde03200b851db",
+          "rights_evidence": "Reproducere a formularului/tabelului din anexa legislativă, nu hartă ori desen artistic; art. 9 lit. b) și g) din Legea 8/1996. Inspecție individuală, fără atribuire terță observată. Bază favorabilă limitată; distribuirea exactă aprobată de proprietar la 13.12.2026."
+        },
+        {
+          "path": "documents/HG-1-2018/282833_A1622.jpg",
+          "sha256": "1a2491f312328f20417109b74f6fb7355a148bc80290d251756c2457fd2ac585",
+          "rights_evidence": "Reproducere a formularului/tabelului din anexa legislativă, nu hartă ori desen artistic; art. 9 lit. b) și g) din Legea 8/1996. Inspecție individuală, fără atribuire terță observată. Bază favorabilă limitată; distribuirea exactă aprobată de proprietar la 13.12.2026."
+        },
+        {
+          "path": "documents/HG-1-2018/282833_A1623.jpg",
+          "sha256": "56538e79dea801e419ecfbe03e642875fce9e91290083e030a870006966e6f96",
+          "rights_evidence": "Reproducere a formularului/tabelului din anexa legislativă, nu hartă ori desen artistic; art. 9 lit. b) și g) din Legea 8/1996. Inspecție individuală, fără atribuire terță observată. Bază favorabilă limitată; distribuirea exactă aprobată de proprietar la 13.12.2026."
+        },
+        {
+          "path": "documents/HG-1-2018/282833_A1624.jpg",
+          "sha256": "4938645304249a30a1d9a5c8f3f2aaf5255deeedcad684e8c3403096c67d06eb",
+          "rights_evidence": "Reproducere a formularului/tabelului din anexa legislativă, nu hartă ori desen artistic; art. 9 lit. b) și g) din Legea 8/1996. Inspecție individuală, fără atribuire terță observată. Bază favorabilă limitată; distribuirea exactă aprobată de proprietar la 13.12.2026."
+        },
+        {
+          "path": "documents/HG-1-2018/282833_A1625.jpg",
+          "sha256": "ec7ad36ff2c2a09e6e3f889423b25c357575125fada62c668a3d2946e7cc6f87",
+          "rights_evidence": "Reproducere a formularului/tabelului din anexa legislativă, nu hartă ori desen artistic; art. 9 lit. b) și g) din Legea 8/1996. Inspecție individuală, fără atribuire terță observată. Bază favorabilă limitată; distribuirea exactă aprobată de proprietar la 13.12.2026."
+        },
+        {
+          "path": "documents/HG-1-2018/282834_A2925.jpg",
+          "sha256": "065cc0300e73fc2c6f43c918c44efda4488ea6327d97a193b9e0233b26f554f3",
+          "rights_evidence": "Reproducere a formularului/tabelului din anexa legislativă, nu hartă ori desen artistic; art. 9 lit. b) și g) din Legea 8/1996. Inspecție individuală, fără atribuire terță observată. Bază favorabilă limitată; distribuirea exactă aprobată de proprietar la 13.12.2026."
+        },
+        {
+          "path": "documents/HG-1-2018/282834_A2927.jpg",
+          "sha256": "db385091bb7f181a0d1cb75ec08be871224ea8279178485829089ebe28eaff32",
+          "rights_evidence": "Reproducere a formularului/tabelului din anexa legislativă, nu hartă ori desen artistic; art. 9 lit. b) și g) din Legea 8/1996. Inspecție individuală, fără atribuire terță observată. Bază favorabilă limitată; distribuirea exactă aprobată de proprietar la 13.12.2026."
+        },
+        {
+          "path": "documents/HG-1-2018/282834_A2928.jpg",
+          "sha256": "6beeae66336f766c9d7bb4b6118945ddd2797564f6e97ae7ac88277af356d6a1",
+          "rights_evidence": "Reproducere a formularului/tabelului din anexa legislativă, nu hartă ori desen artistic; art. 9 lit. b) și g) din Legea 8/1996. Inspecție individuală, fără atribuire terță observată. Bază favorabilă limitată; distribuirea exactă aprobată de proprietar la 13.12.2026."
+        },
+        {
+          "path": "documents/HG-1-2018/282834_A2929.jpg",
+          "sha256": "a20db29cb931218798d223ad51d41c0e07608de93dde747a2dd31e8aa6db7289",
+          "rights_evidence": "Reproducere a formularului/tabelului din anexa legislativă, nu hartă ori desen artistic; art. 9 lit. b) și g) din Legea 8/1996. Inspecție individuală, fără atribuire terță observată. Bază favorabilă limitată; distribuirea exactă aprobată de proprietar la 13.12.2026."
+        },
+        {
+          "path": "documents/HG-1-2018/282834_A2930.jpg",
+          "sha256": "d31cac246fdef730900b8fd82803bdb1e9941cf077f8a32ab485fa1dfe8b2603",
+          "rights_evidence": "Reproducere a formularului/tabelului din anexa legislativă, nu hartă ori desen artistic; art. 9 lit. b) și g) din Legea 8/1996. Inspecție individuală, fără atribuire terță observată. Bază favorabilă limitată; distribuirea exactă aprobată de proprietar la 13.12.2026."
+        },
+        {
+          "path": "documents/HG-1-2018/282834_A2931.jpg",
+          "sha256": "f6102b458d34d89590a1156c151fd0d772f2ec1cdd8c0faf043546220a801be2",
+          "rights_evidence": "Reproducere a formularului/tabelului din anexa legislativă, nu hartă ori desen artistic; art. 9 lit. b) și g) din Legea 8/1996. Inspecție individuală, fără atribuire terță observată. Bază favorabilă limitată; distribuirea exactă aprobată de proprietar la 13.12.2026."
+        }
+      ]
+    },
+    {
       "id": "HG-1048-2006",
       "title": "HOTĂRÂRE nr. 1.048 din 9 august 2006 (republicată) privind cerințele minime de securitate și sănătate pentru utilizarea de către lucrători a echipamentelor individuale de protecție la locul de muncă",
       "category": "Hotărâri de Guvern",
@@ -15,6 +87,21 @@
       "redistribution": "approved",
       "rights_evidence": "Text legislativ oficial: Legea 8/1996 art. 9 lit. b); ediție electronică oficială arhivată, QA independentă PASS. Fără garanție exhaustivă asupra drepturilor terților. Distribuirea fișierelor exacte aprobată de proprietar la 11.12.2026.",
       "legal_checked_at": "2026-12-11"
+    },
+    {
+      "id": "HG-1076-2004",
+      "title": "HOTĂRÂRE nr. 1.076 din 8 iulie 2004 privind stabilirea procedurii de realizare a evaluării de mediu pentru planuri şi programe",
+      "category": "Hotărâri de Guvern",
+      "domain": "Evaluare de mediu, urbanism",
+      "edition": "05.08.2004 (forma inițială oficială, MO 707; reconstrucția istorică 2012 este distinctă); consultare istorică, nu formă actuală certificată",
+      "legal_status": "Reproducere electronică arhivată, cu rol consultativ; consolidările Portalului sunt neoficiale. Statut juridic actual și facsimil necertificate. Revizuire juridică limitată la identitatea ediției și drepturile de reutilizare.",
+      "legal_checked_at": "2026-12-12",
+      "integrity": "complet",
+      "path": "documents/HG-1076-2004.md",
+      "sha256": "16ec98436fa035cd4e29f41944df4bacf0242ae67eefe4205ce5fa4128cc6779",
+      "source_url": "https://legislatie.just.ro/Public/DetaliiDocumentAfis/54164",
+      "redistribution": "approved",
+      "rights_evidence": "Art. 9 lit. b) din Legea 8/1996; text legislativ oficial arhivat. Revizuire limitată; termenii Portalului consultați anterior, acces live 12.12.2026 indisponibil (403). Distribuirea fișierelor exacte aprobată de proprietar la 13.12.2026."
     },
     {
       "id": "HG-1091-2006",
@@ -45,6 +132,21 @@
       "redistribution": "approved",
       "rights_evidence": "Text legislativ oficial: Legea 8/1996 art. 9 lit. b); ediție electronică oficială arhivată, QA independentă PASS. Fără garanție exhaustivă asupra drepturilor terților. Distribuirea fișierelor exacte aprobată de proprietar la 11.12.2026.",
       "legal_checked_at": "2026-12-11"
+    },
+    {
+      "id": "HG-1267-2010",
+      "title": "HOTĂRÂRE nr. 1.267 din 8 decembrie 2010 privind eliberarea certificatelor de clasificare, a licențelor și brevetelor de turism",
+      "category": "Hotărâri de Guvern",
+      "domain": "Clasificare și licențiere în turism",
+      "edition": "18.08.2025 (consolidare afișată)",
+      "legal_status": "Reproducere electronică arhivată, cu rol consultativ; consolidările Portalului sunt neoficiale. Statut juridic actual și facsimil necertificate. Revizuire juridică limitată la identitatea ediției și drepturile de reutilizare.",
+      "legal_checked_at": "2026-12-12",
+      "integrity": "complet",
+      "path": "documents/HG-1267-2010.md",
+      "sha256": "ca57b3264026b7e5f2518f6d5c050977a08db595327cd86fc45450e2c497c12d",
+      "source_url": "https://legislatie.just.ro/Public/DetaliiDocument/124665",
+      "redistribution": "approved",
+      "rights_evidence": "Art. 9 lit. b) din Legea 8/1996; text legislativ oficial arhivat. Revizuire limitată; termenii Portalului consultați anterior, acces live 12.12.2026 indisponibil (403). Distribuirea fișierelor exacte aprobată de proprietar la 13.12.2026."
     },
     {
       "id": "HG-1425-2006",
@@ -568,6 +670,21 @@
       "legal_checked_at": "2026-12-11"
     },
     {
+      "id": "LEGE-17-2000",
+      "title": "LEGEA nr. 17 din 6 martie 2000 (republicată) privind asistența socială a persoanelor vârstnice",
+      "category": "Legi",
+      "domain": "Asistență socială",
+      "edition": "09.12.2025 (consolidare afișată)",
+      "legal_status": "Reproducere electronică arhivată, cu rol consultativ; consolidările Portalului sunt neoficiale. Statut juridic actual și facsimil necertificate. Revizuire juridică limitată la identitatea ediției și drepturile de reutilizare.",
+      "legal_checked_at": "2026-12-12",
+      "integrity": "complet",
+      "path": "documents/LEGE-17-2000.md",
+      "sha256": "99a28c0266e67c4b02f70de0d33f7ff2fed5d24fb859b2b80bf0854bd883c7f6",
+      "source_url": "https://legislatie.just.ro/Public/DetaliiDocument/278365",
+      "redistribution": "approved",
+      "rights_evidence": "Art. 9 lit. b) din Legea 8/1996; text legislativ oficial arhivat. Revizuire limitată; termenii Portalului consultați anterior, acces live 12.12.2026 indisponibil (403). Distribuirea fișierelor exacte aprobată de proprietar la 13.12.2026."
+    },
+    {
       "id": "LEGE-18-1991",
       "title": "LEGE nr. 18 din 19 februarie 1991 (republicată) fondului funciar",
       "category": "Legi",
@@ -673,6 +790,21 @@
       "legal_checked_at": "2026-12-11"
     },
     {
+      "id": "LEGE-213-1998",
+      "title": "LEGE nr. 213 din 17 noiembrie 1998 privind bunurile proprietate publică*)",
+      "category": "Legi",
+      "domain": "Proprietate publică",
+      "edition": "05.07.2019 (consolidare afișată; ediție arhivată); consultare istorică, nu formă actuală certificată",
+      "legal_status": "Reproducere electronică arhivată, cu rol consultativ; consolidările Portalului sunt neoficiale. Statut juridic actual și facsimil necertificate. Revizuire juridică limitată la identitatea ediției și drepturile de reutilizare.",
+      "legal_checked_at": "2026-12-12",
+      "integrity": "complet",
+      "path": "documents/LEGE-213-1998.md",
+      "sha256": "8562be01afa3d45fe05650f5424c4224045c2c47f337d4ef24e0ec5037ec97cb",
+      "source_url": "https://legislatie.just.ro/Public/DetaliiDocumentAfis/215707",
+      "redistribution": "approved",
+      "rights_evidence": "Art. 9 lit. b) din Legea 8/1996; text legislativ oficial arhivat. Revizuire limitată; termenii Portalului consultați anterior, acces live 12.12.2026 indisponibil (403). Distribuirea fișierelor exacte aprobată de proprietar la 13.12.2026."
+    },
+    {
       "id": "LEGE-238-2024",
       "title": "LEGE nr. 238 din 19 iulie 2024 pentru modificarea și completarea Legii nr. 372/2005 privind performanța energetică a clădirilor",
       "category": "Legi",
@@ -701,6 +833,21 @@
       "redistribution": "approved",
       "rights_evidence": "Text legislativ oficial: Legea 8/1996 art. 9 lit. b); ediție electronică oficială arhivată, QA independentă PASS. Fără garanție exhaustivă asupra drepturilor terților. Distribuirea fișierelor exacte aprobată de proprietar la 11.12.2026.",
       "legal_checked_at": "2026-12-11"
+    },
+    {
+      "id": "LEGE-241-2006",
+      "title": "LEGE nr. 241 din 22 iunie 2006 (republicată) privind serviciul de alimentare cu apă și de canalizare",
+      "category": "Legi",
+      "domain": "Alimentare cu apă și canalizare",
+      "edition": "Republicare MO 679/07.09.2015; forma electronică Portal 296132 arhivată, nota modificatoare 10.04.2025; data exactă a consolidării nu este afișată",
+      "legal_status": "Reproducere electronică arhivată, cu rol consultativ; consolidările Portalului sunt neoficiale. Statut juridic actual și facsimil necertificate. Revizuire juridică limitată la identitatea ediției și drepturile de reutilizare.",
+      "legal_checked_at": "2026-12-12",
+      "integrity": "complet",
+      "path": "documents/LEGE-241-2006.md",
+      "sha256": "bff186651322b875b7f58414de7edc8223364d8611ea638471ea9a1051b72f06",
+      "source_url": "https://legislatie.just.ro/Public/DetaliiDocumentAfis/296132",
+      "redistribution": "approved",
+      "rights_evidence": "Art. 9 lit. b) din Legea 8/1996; text legislativ oficial arhivat. Revizuire limitată; termenii Portalului consultați anterior, acces live 12.12.2026 indisponibil (403). Distribuirea fișierelor exacte aprobată de proprietar la 13.12.2026."
     },
     {
       "id": "LEGE-255-2010",
@@ -763,6 +910,21 @@
       "rights_evidence": "Text oficial legislativ, Legea 8/1996 art. 9 lit. b); sursa oficială și textul extras au hashuri în fișa editorială; fără materiale private sau elemente de interfață."
     },
     {
+      "id": "LEGE-311-2003",
+      "title": "LEGE nr. 311 din 3 iulie 2003 (republicată) muzeelor și a colecțiilor publice",
+      "category": "Legi",
+      "domain": "Muzee și colecții publice",
+      "edition": "Republicare MO 207/24.03.2014; forma electronică Portal 283557 arhivată, nota modificatoare 10.06.2024; data exactă a consolidării nu este afișată",
+      "legal_status": "Reproducere electronică arhivată, cu rol consultativ; consolidările Portalului sunt neoficiale. Statut juridic actual și facsimil necertificate. Revizuire juridică limitată la identitatea ediției și drepturile de reutilizare.",
+      "legal_checked_at": "2026-12-12",
+      "integrity": "complet",
+      "path": "documents/LEGE-311-2003.md",
+      "sha256": "e378d0ffd7c38b1600519f989826ff2c2225ac95012b633a5f846d04965d98fb",
+      "source_url": "https://legislatie.just.ro/Public/DetaliiDocumentAfis/283557",
+      "redistribution": "approved",
+      "rights_evidence": "Art. 9 lit. b) din Legea 8/1996; text legislativ oficial arhivat. Revizuire limitată; termenii Portalului consultați anterior, acces live 12.12.2026 indisponibil (403). Distribuirea fișierelor exacte aprobată de proprietar la 13.12.2026."
+    },
+    {
       "id": "LEGE-319-2006",
       "title": "LEGE nr. 319 din 14 iulie 2006 a securității și sănătății în muncă",
       "category": "Legi",
@@ -806,6 +968,21 @@
       "redistribution": "approved",
       "rights_evidence": "Text legislativ oficial: Legea 8/1996 art. 9 lit. b); ediție electronică oficială arhivată, QA independentă PASS. Fără garanție exhaustivă asupra drepturilor terților. Distribuirea fișierelor exacte aprobată de proprietar la 11.12.2026.",
       "legal_checked_at": "2026-12-11"
+    },
+    {
+      "id": "LEGE-350-2001",
+      "title": "LEGE nr. 350 din 6 iunie 2001 privind amenajarea teritoriului și urbanismul",
+      "category": "Legi",
+      "domain": "Amenajarea teritoriului și urbanism",
+      "edition": "25.02.2026 (consolidare arhivată; ediție istorică); consultare istorică, nu formă actuală certificată",
+      "legal_status": "Reproducere electronică arhivată, cu rol consultativ; consolidările Portalului sunt neoficiale. Statut juridic actual și facsimil necertificate. Revizuire juridică limitată la identitatea ediției și drepturile de reutilizare.",
+      "legal_checked_at": "2026-12-12",
+      "integrity": "complet",
+      "path": "documents/LEGE-350-2001.md",
+      "sha256": "8e40142cacc2d9643935d76dc5dbf78ad91ac3d7ede6789cdb292ac6316048fe",
+      "source_url": "https://legislatie.just.ro/Public/DetaliiDocumentAfis/307036",
+      "redistribution": "approved",
+      "rights_evidence": "Art. 9 lit. b) din Legea 8/1996; text legislativ oficial arhivat. Revizuire limitată; termenii Portalului consultați anterior, acces live 12.12.2026 indisponibil (403). Distribuirea fișierelor exacte aprobată de proprietar la 13.12.2026."
     },
     {
       "id": "LEGE-372-2005",
@@ -883,6 +1060,21 @@
       "legal_checked_at": "2026-12-11"
     },
     {
+      "id": "LEGE-50-1991",
+      "title": "LEGE nr. 50 din 29 iulie 1991 (republicată) privind autorizarea executării lucrărilor de construcții",
+      "category": "Legi",
+      "domain": "Autorizarea lucrărilor de construcții",
+      "edition": "19.08.2026 (consolidare afișată; ediție istorică); consultare istorică, nu formă actuală certificată",
+      "legal_status": "Reproducere electronică arhivată, cu rol consultativ; consolidările Portalului sunt neoficiale. Statut juridic actual și facsimil necertificate. Revizuire juridică limitată la identitatea ediției și drepturile de reutilizare.",
+      "legal_checked_at": "2026-12-12",
+      "integrity": "complet",
+      "path": "documents/LEGE-50-1991.md",
+      "sha256": "f5057684d15c156a2f309df9db7c13087cba828274f0d6b8b8a4edc8f27f009b",
+      "source_url": "https://legislatie.just.ro/Public/DetaliiDocument/1515",
+      "redistribution": "approved",
+      "rights_evidence": "Art. 9 lit. b) din Legea 8/1996; text legislativ oficial arhivat. Revizuire limitată; termenii Portalului consultați anterior, acces live 12.12.2026 indisponibil (403). Distribuirea fișierelor exacte aprobată de proprietar la 13.12.2026."
+    },
+    {
       "id": "LEGE-500-2002",
       "title": "LEGE nr. 500 din 11 iulie 2002 privind finanțele publice",
       "category": "Legi",
@@ -941,6 +1133,21 @@
       "redistribution": "approved",
       "rights_evidence": "Text legislativ oficial: Legea 8/1996 art. 9 lit. b); ediție electronică oficială arhivată, QA independentă PASS. Fără garanție exhaustivă asupra drepturilor terților. Distribuirea fișierelor exacte aprobată de proprietar la 11.12.2026.",
       "legal_checked_at": "2026-12-11"
+    },
+    {
+      "id": "LEGE-8-1996",
+      "title": "LEGEA nr. 8 din 14 martie 1996 (republicată) privind dreptul de autor și drepturile conexe*)",
+      "category": "Legi",
+      "domain": "Drepturi de autor",
+      "edition": "01.05.2022 (consolidare afișată)",
+      "legal_status": "Reproducere electronică arhivată, cu rol consultativ; consolidările Portalului sunt neoficiale. Statut juridic actual și facsimil necertificate. Revizuire juridică limitată la identitatea ediției și drepturile de reutilizare.",
+      "legal_checked_at": "2026-12-12",
+      "integrity": "complet",
+      "path": "documents/LEGE-8-1996.md",
+      "sha256": "d9d0d518201a776ae0633a6db7421b3cf377e2d9ca94f294f906fb70fc4bf479",
+      "source_url": "https://legislatie.just.ro/Public/DetaliiDocumentAfis/259087",
+      "redistribution": "approved",
+      "rights_evidence": "Art. 9 lit. b) din Legea 8/1996; text legislativ oficial arhivat. Revizuire limitată; termenii Portalului consultați anterior, acces live 12.12.2026 indisponibil (403). Distribuirea fișierelor exacte aprobată de proprietar la 13.12.2026."
     },
     {
       "id": "LEGE-98-2016",
@@ -2481,6 +2688,43 @@
       "legal_checked_at": "2026-12-11"
     },
     {
+      "id": "ORDIN-233-2016",
+      "title": "ORDIN nr. 233 din 26 februarie 2016 pentru aprobarea Normelor metodologice de aplicare a Legii nr. 350/2001 privind amenajarea teritoriului și urbanismul și de elaborare și actualizare a documentațiilor de urbanism",
+      "category": "Ordine",
+      "domain": "Documentații de urbanism",
+      "edition": "25.08.2026 (consolidare afișată; ordin și anexă)",
+      "legal_status": "Reproducere electronică arhivată, cu rol consultativ; consolidările Portalului sunt neoficiale. Statut juridic actual și facsimil necertificate. Revizuire juridică limitată la identitatea ediției și drepturile de reutilizare.",
+      "legal_checked_at": "2026-12-12",
+      "integrity": "complet",
+      "path": "documents/ORDIN-233-2016.md",
+      "sha256": "a2b3812ec9f2712bf6d35050fcfbc708d6efb9ccd6a228f9a8c80e714fef6a1b",
+      "source_url": "https://legislatie.just.ro/Public/DetaliiDocumentAfis/312654",
+      "redistribution": "approved",
+      "rights_evidence": "Art. 9 lit. b) din Legea 8/1996; text legislativ oficial arhivat. Revizuire limitată; termenii Portalului consultați anterior, acces live 12.12.2026 indisponibil (403). Distribuirea fișierelor exacte aprobată de proprietar la 13.12.2026.",
+      "assets": [
+        {
+          "path": "documents/ORDIN-233-2016/312655_A443.jpg",
+          "sha256": "fb8108005c858267d633b968dc89a1f110c6c0bf88368d1da186283e429fbcb0",
+          "rights_evidence": "Reproducere a formularului/tabelului din anexa legislativă, nu hartă ori desen artistic; art. 9 lit. b) și g) din Legea 8/1996. Inspecție individuală, fără atribuire terță observată. Bază favorabilă limitată; distribuirea exactă aprobată de proprietar la 13.12.2026."
+        },
+        {
+          "path": "documents/ORDIN-233-2016/312655_A445.jpg",
+          "sha256": "55613762ef078c36a1b2c5aac5cc97f6a8d97a83d86215a4bb33a184b6610a51",
+          "rights_evidence": "Reproducere a formularului/tabelului din anexa legislativă, nu hartă ori desen artistic; art. 9 lit. b) și g) din Legea 8/1996. Inspecție individuală, fără atribuire terță observată. Bază favorabilă limitată; distribuirea exactă aprobată de proprietar la 13.12.2026."
+        },
+        {
+          "path": "documents/ORDIN-233-2016/312655_A448.jpg",
+          "sha256": "a02a53b82c59f2744b85c92227f2f27f8a5c3ce30db09840e30d49124a8068a2",
+          "rights_evidence": "Reproducere a formularului/tabelului din anexa legislativă, nu hartă ori desen artistic; art. 9 lit. b) și g) din Legea 8/1996. Inspecție individuală, fără atribuire terță observată. Bază favorabilă limitată; distribuirea exactă aprobată de proprietar la 13.12.2026."
+        },
+        {
+          "path": "documents/ORDIN-233-2016/312655_A450.jpg",
+          "sha256": "a934f85c80d8987431b6d9283be602296f5987ff391a2262a95a30d7aff41746",
+          "rights_evidence": "Reproducere a formularului/tabelului din anexa legislativă, nu hartă ori desen artistic; art. 9 lit. b) și g) din Legea 8/1996. Inspecție individuală, fără atribuire terță observată. Bază favorabilă limitată; distribuirea exactă aprobată de proprietar la 13.12.2026."
+        }
+      ]
+    },
+    {
       "id": "ORDIN-MAI-118-2010",
       "title": "ORDIN nr. 118 din 20 mai 2010 pentru aprobarea Dispoziţiilor generale de apărare împotriva incendiilor la structuri de primire turistice, unităţi de alimentaţie publică şi unităţi de agrement",
       "category": "Ordine",
@@ -2743,6 +2987,68 @@
       "redistribution": "approved",
       "rights_evidence": "Text legislativ oficial: Legea 8/1996 art. 9 lit. b); ediție electronică oficială arhivată, QA independentă PASS. Fără garanție exhaustivă asupra drepturilor terților. Distribuirea fișierelor exacte aprobată de proprietar la 11.12.2026.",
       "legal_checked_at": "2026-12-11"
+    },
+    {
+      "id": "OUG-92-2021",
+      "title": "ORDONANȚĂ DE URGENȚĂ nr. 92 din 19 august 2021 privind regimul deșeurilor",
+      "category": "Ordonanțe",
+      "domain": "Regimul deșeurilor",
+      "edition": "11.07.2026 (consolidare afișată)",
+      "legal_status": "Reproducere electronică arhivată, cu rol consultativ; consolidările Portalului sunt neoficiale. Statut juridic actual și facsimil necertificate. Revizuire juridică limitată la identitatea ediției și drepturile de reutilizare.",
+      "legal_checked_at": "2026-12-12",
+      "integrity": "complet",
+      "path": "documents/OUG-92-2021.md",
+      "sha256": "ebd6b752f5c3384fe50a067a3f42fb01c5fa7544b03b3594c212d57e8eb8f94a",
+      "source_url": "https://legislatie.just.ro/Public/DetaliiDocumentAfis/311747",
+      "redistribution": "approved",
+      "rights_evidence": "Art. 9 lit. b) din Legea 8/1996; text legislativ oficial arhivat. Revizuire limitată; termenii Portalului consultați anterior, acces live 12.12.2026 indisponibil (403). Distribuirea fișierelor exacte aprobată de proprietar la 13.12.2026.",
+      "assets": [
+        {
+          "path": "documents/OUG-92-2021/311747_A945.jpg",
+          "sha256": "a6a8c642e09b7ca0c34f70a97263274638389afdfe4ca5225610f28650dfac4b",
+          "rights_evidence": "Reproducere a formularului/tabelului din anexa legislativă, nu hartă ori desen artistic; art. 9 lit. b) și g) din Legea 8/1996. Inspecție individuală, fără atribuire terță observată. Bază favorabilă limitată; distribuirea exactă aprobată de proprietar la 13.12.2026."
+        },
+        {
+          "path": "documents/OUG-92-2021/311747_A947.jpg",
+          "sha256": "def797076df4b6a457751cd64bfa30c5d1e93df8554556fcd15a6eab35067f13",
+          "rights_evidence": "Reproducere a formularului/tabelului din anexa legislativă, nu hartă ori desen artistic; art. 9 lit. b) și g) din Legea 8/1996. Inspecție individuală, fără atribuire terță observată. Bază favorabilă limitată; distribuirea exactă aprobată de proprietar la 13.12.2026."
+        },
+        {
+          "path": "documents/OUG-92-2021/311747_A948.jpg",
+          "sha256": "7bd548673d96e9ab5979589e56c5ad02630433a0d339522cd0cf1e8032c13ebf",
+          "rights_evidence": "Reproducere a formularului/tabelului din anexa legislativă, nu hartă ori desen artistic; art. 9 lit. b) și g) din Legea 8/1996. Inspecție individuală, fără atribuire terță observată. Bază favorabilă limitată; distribuirea exactă aprobată de proprietar la 13.12.2026."
+        },
+        {
+          "path": "documents/OUG-92-2021/311747_A949.jpg",
+          "sha256": "07cdcc8ea1cd588cb25ce6784518d7d290f3a7a92e0afe9b945eff706511c7c7",
+          "rights_evidence": "Reproducere a formularului/tabelului din anexa legislativă, nu hartă ori desen artistic; art. 9 lit. b) și g) din Legea 8/1996. Inspecție individuală, fără atribuire terță observată. Bază favorabilă limitată; distribuirea exactă aprobată de proprietar la 13.12.2026."
+        },
+        {
+          "path": "documents/OUG-92-2021/311747_A950.jpg",
+          "sha256": "dc7b285a4ea502766e4b88c4f354e706bb1d352dbc04738dc637636e7e25aba8",
+          "rights_evidence": "Reproducere a formularului/tabelului din anexa legislativă, nu hartă ori desen artistic; art. 9 lit. b) și g) din Legea 8/1996. Inspecție individuală, fără atribuire terță observată. Bază favorabilă limitată; distribuirea exactă aprobată de proprietar la 13.12.2026."
+        },
+        {
+          "path": "documents/OUG-92-2021/311747_A951.jpg",
+          "sha256": "871ebc63419d792079ed4db013953b47c82bdc48841dd2d3e448568a0ce5e772",
+          "rights_evidence": "Reproducere a formularului/tabelului din anexa legislativă, nu hartă ori desen artistic; art. 9 lit. b) și g) din Legea 8/1996. Inspecție individuală, fără atribuire terță observată. Bază favorabilă limitată; distribuirea exactă aprobată de proprietar la 13.12.2026."
+        },
+        {
+          "path": "documents/OUG-92-2021/311747_A952.jpg",
+          "sha256": "82d80470c5cc077f3403587c8f10414bb4c5e1fa8c9d48597f939ba6e2cdbdd8",
+          "rights_evidence": "Reproducere a formularului/tabelului din anexa legislativă, nu hartă ori desen artistic; art. 9 lit. b) și g) din Legea 8/1996. Inspecție individuală, fără atribuire terță observată. Bază favorabilă limitată; distribuirea exactă aprobată de proprietar la 13.12.2026."
+        },
+        {
+          "path": "documents/OUG-92-2021/311747_A953.jpg",
+          "sha256": "99c009686bf545b2b77f4079f67fc1877ad96b6540a07b5d943b6b0b311c9077",
+          "rights_evidence": "Reproducere a formularului/tabelului din anexa legislativă, nu hartă ori desen artistic; art. 9 lit. b) și g) din Legea 8/1996. Inspecție individuală, fără atribuire terță observată. Bază favorabilă limitată; distribuirea exactă aprobată de proprietar la 13.12.2026."
+        },
+        {
+          "path": "documents/OUG-92-2021/311747_A957.jpg",
+          "sha256": "746f6831ebc05644362b7d52c0b13a13984e058e55f84c566fbbc53cda0dcf22",
+          "rights_evidence": "Reproducere a formularului/tabelului din anexa legislativă, nu hartă ori desen artistic; art. 9 lit. b) și g) din Legea 8/1996. Inspecție individuală, fără atribuire terță observată. Bază favorabilă limitată; distribuirea exactă aprobată de proprietar la 13.12.2026."
+        }
+      ]
     },
     {
       "id": "P-118-3-2015",
