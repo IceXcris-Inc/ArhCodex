@@ -8,6 +8,6 @@ Indică, dacă sunt cunoscute:
 - sursa oficială;
 - problema observată.
 
-Nu încărca planuri de proiect, acte private, credențiale sau date personale în acest canal public. Pentru o sesizare care necesită informații confidențiale, solicită mai întâi o modalitate privată de contact, fără a expune informația sensibilă.
+Nu încărca planuri de proiect, acte private, credențiale sau date personale în acest canal public. Pentru sesizări de confidențialitate sau solicitări privind datele personale, folosește adresa office@icexcris.com. Transmite numai informațiile strict necesare soluționării solicitării.
 
 Nu este garantat un termen de răspuns. Corecțiile validate sunt înregistrate în istoricul proiectului.
