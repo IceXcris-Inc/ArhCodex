@@ -1,0 +1,27 @@
+{
+  "name": "arhcodex",
+  "displayName": "ArhCodex România",
+  "version": "3.0.3",
+  "description": "Bibliotecă legislativă pentru arhitectură și construcții, consultată prin MCP public, cu dovezi și învățare profesională.",
+  "author": {
+    "name": "Vlad Cristian",
+    "url": "https://icexcris-inc.github.io/ArhCodex/"
+  },
+  "homepage": "https://icexcris-inc.github.io/ArhCodex/",
+  "repository": "https://github.com/IceXcris-Inc/ArhCodex",
+  "license": "MIT",
+  "keywords": [
+    "arhitectura",
+    "constructii",
+    "legislatie",
+    "normative",
+    "romania",
+    "accesibilitate",
+    "mcp"
+  ],
+  "icon": "./assets/icon-1024.png",
+  "documentationUrl": "https://icexcris-inc.github.io/ArhCodex/",
+  "supportUrl": "https://icexcris-inc.github.io/ArhCodex/support.html",
+  "privacyPolicyUrl": "https://icexcris-inc.github.io/ArhCodex/privacy.html",
+  "termsOfServiceUrl": "https://icexcris-inc.github.io/ArhCodex/terms.html"
+}
