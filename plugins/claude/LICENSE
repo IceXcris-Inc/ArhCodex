@@ -3,17 +3,15 @@ DOMENIUL DE APLICARE AL LICENȚEI / LICENSE SCOPE
 Licența MIT de mai jos se aplică EXCLUSIV următoarelor fișiere tehnice ale
 pluginului Claude „ArhCodex România”, așa cum sunt distribuite în acest folder:
 
-  - .claude-plugin/plugin.json
-  - .mcp.json (doar fișierul de configurare, nu serverul la care trimite)
-  - skills/arhcodex-consult/SKILL.md
-  - skills/arhcodex-learning/SKILL.md
-  - README.md
-  - LICENSE
+  - manifestul de identificare și declarația conectorului public, exclusiv
+    documentele de configurare livrate, nu serviciul la care se referă;
+  - cele două instrucțiuni de consultare și învățare;
+  - documentația și textul licenței acestei versiuni a pluginului.
 
 Sunt EXCLUSE explicit din licența MIT și rămân sub regimul juridic propriu:
 
   1. Numele „ArhCodex” și „ArhCodex România”, logo-ul, iconițele și
-     identitatea vizuală (inclusiv toate fișierele din assets/). Toate
+     identitatea vizuală (inclusiv iconița de listare, indiferent de locație). Toate
      drepturile rezervate. Pot fi folosite numai pentru a identifica acest
      plugin, nu pentru a sugera aprobare sau afiliere.
   2. Corpusul legislativ, textele normative, fișele editoriale și planșele
@@ -26,7 +24,7 @@ Sunt EXCLUSE explicit din licența MIT și rămân sub regimul juridic propriu:
      https://github.com/IceXcris-Inc/ArhCodex, care nu sunt licențiate prin
      acest fișier.
 
-The MIT License below applies ONLY to the technical plugin files listed above.
+The MIT License below applies ONLY to the technical components listed above, as distributed in this release.
 The ArhCodex name, logo and visual identity, the legislative corpus and
 drawings, ArhCodex Admin, the MCP server and its infrastructure, and all other
 components of the ArhCodex repository are excluded and are not licensed by
