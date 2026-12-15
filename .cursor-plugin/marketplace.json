@@ -1,0 +1,17 @@
+{
+  "name": "arhcodex-marketplace",
+  "owner": {
+    "name": "IceXcris-Inc",
+    "email": "office@icexcris.com"
+  },
+  "metadata": {
+    "description": "ArhCodex Romania: legislative reference and professional learning."
+  },
+  "plugins": [
+    {
+      "name": "arhcodex",
+      "source": "plugins/grok",
+      "description": "ArhCodex România: evidence-based consultation and learning for Romanian architecture, urban planning and construction regulations."
+    }
+  ]
+}
