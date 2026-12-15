@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "arhcodex": {
+      "type": "http",
+      "url": "https://arhcodex-mcp.xcris22.workers.dev/mcp"
+    }
+  }
+}
