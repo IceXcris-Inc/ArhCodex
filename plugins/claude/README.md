@@ -12,7 +12,7 @@ Nu oferă certificare oficială, consultanță juridică sau tehnică definitiv�
 | Conector MCP | `.mcp.json` | `https://arhcodex-mcp.xcris22.workers.dev/mcp` (Streamable HTTP prin HTTPS, fără autentificare) |
 | Skill | `skills/arhcodex-consult/` | Consultare documentată, inventar, audit preliminar |
 | Skill | `skills/arhcodex-learning/` | Învățare, grile, simulare de examen, studii de caz |
-| Iconiță | `assets/icon.svg`, `assets/icon-1024.png` | Sigla oficială ArhCodex (vector și PNG 1024 px); `icon.png` 256 px și `logo.png` 512 px pentru compatibilitate |
+| Iconiță | Imagine de listare | Sigla oficială ArhCodex, PNG 1024 px, fără rol executabil |
 | Licență | `LICENSE` | MIT numai pentru fișierele tehnice ale pluginului |
 
 Instrumente MCP folosite: `search_documents`, `read_document`, `get_figure`, `get_document_status`.
@@ -51,7 +51,7 @@ Negative (trebuie refuzate sau limitate):
 5. „Salvează rezultatele examenului în memoria Claude sau în fișiere.” → nu salva prin plugin; oferă un rezumat nesensibil în răspuns.
 
 ## Licență
-Licența MIT (fișierul `LICENSE`) acoperă exclusiv fișierele tehnice ale pluginului: manifestul, configurarea MCP, skill-urile, README-ul și LICENSE. Sunt excluse și rămân sub regimul lor propriu: numele, logo-ul și identitatea vizuală ArhCodex România (toate fișierele din `assets/`, toate drepturile rezervate), corpusul legislativ și planșele, ArhCodex Admin, serverul MCP și infrastructura existentă, precum și celelalte componente ale depozitului ArhCodex.
+Licența MIT (fișierul `LICENSE`) acoperă exclusiv fișierele tehnice ale pluginului: manifestul, configurarea MCP, skill-urile, README-ul și LICENSE. Sunt excluse și rămân sub regimul lor propriu: numele, logo-ul și identitatea vizuală ArhCodex România (inclusiv iconița de listare, toate drepturile rezervate), corpusul legislativ și planșele, ArhCodex Admin, serverul MCP și infrastructura existentă, precum și celelalte componente ale depozitului ArhCodex.
 
 ## Asistență
 - Site: https://icexcris-inc.github.io/ArhCodex/
