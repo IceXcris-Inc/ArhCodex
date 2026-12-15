@@ -6,6 +6,8 @@ GitHub poate prelucra date tehnice asociate accesării site-ului, conform propri
 
 Funcțiile ChatGPT și Claude se desfășoară în serviciile OpenAI și Anthropic, conform politicilor lor de confidențialitate: [OpenAI](https://openai.com/policies/privacy-policy/) și [Anthropic](https://www.anthropic.com/legal). Aceste platforme pot prelucra și păstra conversații, fișiere și rezultate ale instrumentelor potrivit planului, setărilor și politicilor aplicabile. ArhCodex nu controlează aceste prelucrări și nu operează un server propriu de stocare sau analiză integrală a conversațiilor ori planurilor utilizatorilor. Pluginurile sunt concepute pentru citirea bibliotecii publice, nu pentru încărcarea fișierelor utilizatorilor pe GitHub.
 
+În cazul utilizării ArhCodex prin Grok, Grok Bot sau Cursor (Grok Build), dacă integrarea este disponibilă în contul utilizatorului, platforma gazdă poate prelucra conversații și rezultate ale instrumentelor potrivit politicii aplicabile: [xAI](https://x.ai/privacy) și [Cursor](https://cursor.com/privacy). Pluginul propus folosește același serviciu MCP public de citire; nu adaugă un serviciu propriu de stocare, conturi sau colectare de date. Disponibilitatea în marketplace și testarea în aplicație rămân distincte.
+
 Nu posta proiecte, date personale sau documente confidențiale în GitHub Issues, care sunt publice.
 
 Pentru întrebări privind proiectul, confidențialitatea și exercitarea drepturilor privind datele personale, scrie la office@icexcris.com sau consultă secțiunea [Suport](SUPPORT.md). Nu publica date sensibile. Corespondența trimisă voluntar prin e-mail, inclusiv adresa expeditorului și conținutul mesajului, este prelucrată pentru soluționarea solicitării.

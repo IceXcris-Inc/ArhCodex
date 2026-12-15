@@ -1,0 +1,31 @@
+{
+  "name": "arhcodex-marketplace",
+  "owner": {
+    "name": "IceXcris-Inc",
+    "email": "office@icexcris.com"
+  },
+  "metadata": {
+    "description": "ArhCodex Romania: legislative reference and professional learning."
+  },
+  "plugins": [
+    {
+      "name": "arhcodex",
+      "source": "plugins/grok",
+      "description": "ArhCodex România: evidence-based consultation and learning for Romanian architecture, urban planning and construction regulations.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Vlad Cristian"
+      },
+      "homepage": "https://icexcris-inc.github.io/ArhCodex/",
+      "repository": "https://github.com/IceXcris-Inc/ArhCodex",
+      "license": "MIT",
+      "keywords": [
+        "arhcodex",
+        "arhcodex romania",
+        "arhcodex consult",
+        "arhcodex learning"
+      ],
+      "logo": "https://raw.githubusercontent.com/IceXcris-Inc/ArhCodex/e482500f35c305e99e67100f9d7f0f64156c40c3/assets/logo.svg"
+    }
+  ]
+}
