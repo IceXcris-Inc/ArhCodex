@@ -4,6 +4,7 @@ import hashlib
 import json
 from pathlib import Path
 import subprocess
+import re
 import zipfile
 
 from check_public import ROOT, BASE_FILES, validate, render_index, require
@@ -16,15 +17,26 @@ SITE = {
     "assets/brand.svg", "assets/mark.svg", "assets/site.css", "assets/site.js",
 }
 
+# High-confidence credential signatures only; scan bytes without logging matches.
+# ponytail: not an exhaustive secret detector (encoded or compressed content,
+# arbitrary passwords and new token formats require separate review).
+CREDENTIAL = re.compile(
+    rb"-----BEGIN (?:[A-Z0-9 ]+ )?PRIVATE KEY-----"
+    rb"|(?<![A-Za-z0-9_])(?:gh[pousr]_[A-Za-z0-9]{36}|github_pat_[A-Za-z0-9_]{40,}"
+    rb"|(?:AKIA|ASIA)[A-Z0-9]{16}|sk-(?:proj-|svcacct-)?[A-Za-z0-9_-]{32,})(?![A-Za-z0-9_-])"
+)
+
 def sha(data):
     return hashlib.sha256(data).hexdigest()
 
 def build(output):
+    require(not output.is_symlink(), "Output symlink is forbidden")
     output = output.resolve()
     manifest = output.with_suffix(".manifest.json")
     require(output.suffix == ".zip" and not output.is_relative_to(ROOT),
             "Use a ZIP outside the source checkout")
-    require(not output.exists() and not manifest.exists(), "Output already exists")
+    require(not output.exists() and not manifest.exists() and not manifest.is_symlink(),
+            "Output already exists")
     docs = validate(ROOT)
     require((ROOT/"library/INDEX.md").read_text(encoding="utf-8") == render_index(docs),
             "Public index out of sync")
@@ -51,6 +63,7 @@ def build(output):
         data = path.read_bytes()
         blob = hashlib.sha1(f"blob {len(data)}\0".encode() + data).hexdigest()
         require(tracked.get(name) == blob, f"Source differs from committed revision: {name}")
+        require(CREDENTIAL.search(data) is None, f"Credential signature in public file: {name}")
         files[name] = data
     with zipfile.ZipFile(output, "x", compression=zipfile.ZIP_DEFLATED) as z:
         for name, data in files.items():
@@ -61,7 +74,8 @@ def build(output):
         json.dump({"source_commit": commit, "zip_sha256": sha(output.read_bytes()), "documents": len(docs),
                    "files": {name: sha(data) for name, data in files.items()}}, f, indent=2)
         f.write("\n")
-    print(f"PASS: {len(docs)} approved documents, {len(files)} site files")
+    print(f"PASS: {len(docs)} approved documents, {len(files)} site files; "
+          "credential signature scan clear (limited, not exhaustive)")
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
