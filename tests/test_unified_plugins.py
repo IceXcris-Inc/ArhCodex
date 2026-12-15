@@ -103,6 +103,12 @@ class UnifiedPluginTests(unittest.TestCase):
     def test_grok_candidate_does_not_change_installed_marketplace_payload(self):
         stable = files(self.root / GROK_STABLE)
         market = (self.root / '.cursor-plugin/marketplace.json').read_bytes()
+        profile_path = self.root / SHARED / 'profiles.json'
+        profile = json.loads(profile_path.read_bytes())
+        stable_version = json.loads(stable['plugin.json'])['version']
+        major, minor, patch = map(int, stable_version.split('.'))
+        profile['grok']['candidate_version'] = f'{major}.{minor}.{patch+1}'
+        profile_path.write_text(json.dumps(profile))
         core = self.root / SHARED / 'learning.md'
         core.write_bytes(core.read_bytes() + b'\nSynthetic candidate change.\n')
         sync(self.root, write=True)
@@ -114,6 +120,25 @@ class UnifiedPluginTests(unittest.TestCase):
         self.assertEqual(json.loads(stable['plugin.json'])['version'], stable_version)
         self.assertGreater(tuple(map(int,version.split('.'))), tuple(map(int,stable_version.split('.'))))
         validate_marketplace(self.root, stable_version)
+
+    def test_grok_overlay_version_and_promotion_guards(self):
+        stable = files(self.root / GROK_STABLE)
+        overlay = files(self.root / PROFILES['grok'][0])
+        profile = json.loads((self.root / SHARED / 'profiles.json').read_bytes())['grok']
+        version = json.loads(stable['plugin.json'])['version']
+        with self.assertRaisesRegex(AssertionError, 'below stable floor'):
+            grok_candidate(self.root, stable=stable, candidate=overlay, profile={**profile, 'candidate_version': '0.0.0'})
+        with self.assertRaisesRegex(AssertionError, 'overlay inventory'):
+            grok_candidate(self.root, stable=stable, candidate={**overlay, 'extra.txt': b'bad'}, profile=profile)
+        identical = {path: stable[path] for path in overlay}
+        equal_profile = {**profile, 'candidate_version': version}
+        pkg, candidate_version, stable_version = grok_candidate(self.root, stable=stable, candidate=identical, profile=equal_profile)
+        self.assertEqual(pkg, stable)
+        self.assertEqual(candidate_version, stable_version)
+        changed = dict(identical)
+        changed['README.md'] += b'\nSynthetic change after promotion.\n'
+        with self.assertRaisesRegex(AssertionError, 'Same Grok version'):
+            grok_candidate(self.root, stable=stable, candidate=changed, profile=equal_profile)
 
     def test_remote_manifest_and_mcp_reject_unexpected_fields(self):
         for platform in ['claude', 'grok']:

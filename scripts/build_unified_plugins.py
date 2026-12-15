@@ -88,19 +88,26 @@ def validate_remote(platform, pkg):
     return manifest['version']
 
 
-def grok_candidate(root):
-    stable = files(root / GROK_STABLE)
+def grok_candidate(root, *, stable=None, candidate=None, profile=None):
+    # The build passes exactly the byte maps that were verified against Git.
+    if stable is None:
+        stable = files(root / GROK_STABLE)
     stable_version = validate_remote('grok', stable)
-    candidate = files(root / PROFILES['grok'][0])
+    if candidate is None:
+        candidate = files(root / PROFILES['grok'][0])
     require(set(candidate) == GROK_CANDIDATE_FILES, 'Unexpected Grok candidate overlay inventory')
-    profile = json.loads((root / SHARED / 'profiles.json').read_bytes())['grok']
+    if profile is None:
+        profile = json.loads((root / SHARED / 'profiles.json').read_bytes())['grok']
     version = profile['candidate_version']
     require(isinstance(version, str) and re.fullmatch(r'(0|[1-9][0-9]*)\.(0|[1-9][0-9]*)\.(0|[1-9][0-9]*)', version), 'Invalid Grok candidate version')
     require(tuple(map(int, version.split('.'))) >= tuple(map(int, stable_version.split('.'))), 'Grok candidate below stable floor')
     pkg = {**stable, **candidate}
     manifest = json.loads(pkg['plugin.json'])
     manifest['version'] = version
-    pkg['plugin.json'] = (json.dumps(manifest, ensure_ascii=False, indent=2) + '\n').encode()
+    if version != stable_version:
+        pkg['plugin.json'] = (json.dumps(manifest, ensure_ascii=False, indent=2) + '\n').encode()
+    else:
+        require(pkg == stable, 'Same Grok version must have identical package bytes; bump candidate version')
     return pkg, validate_remote('grok', pkg), stable_version
 
 
@@ -140,14 +147,18 @@ def build_all(root, commit, output):
     require(git(root, 'rev-parse', '--verify', commit + '^{commit}').decode().strip() == commit, 'Source revision missing')
     require(not output.exists() and not output.is_relative_to(root), 'Use a new output directory outside source checkout')
     sync(root)
-    verify_git_files(root, commit, SHARED, files(root / SHARED))
+    shared = files(root / SHARED)
+    verify_git_files(root, commit, SHARED, shared)
     target = PROFILES['claude'][0]
     pkg = files(root / target)
     verify_git_files(root, commit, target, pkg)
     remote = {'claude': (pkg, validate_remote('claude', pkg))}
-    for target in (GROK_STABLE, PROFILES['grok'][0]):
-        verify_git_files(root, commit, target, files(root / target))
-    pkg, version, stable_version = grok_candidate(root)
+    stable = files(root / GROK_STABLE)
+    overlay = files(root / PROFILES['grok'][0])
+    verify_git_files(root, commit, GROK_STABLE, stable)
+    verify_git_files(root, commit, PROFILES['grok'][0], overlay)
+    profile = json.loads(shared['profiles.json'])['grok']
+    pkg, version, stable_version = grok_candidate(root, stable=stable, candidate=overlay, profile=profile)
     remote['grok'] = (pkg, version)
     validate_marketplace(root, stable_version)
     verify_git_files(root, commit, '.cursor-plugin', files(root / '.cursor-plugin'))
