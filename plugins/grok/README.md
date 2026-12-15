@@ -21,7 +21,7 @@ In Grok Build, add the plugin through the supported local plugin or marketplace 
 
 ## Learning 1.1: native Canvas
 
-For multiple-choice and true/false quizzes, the skill requests a single native Canvas with a bounded, evidence-backed question set. Selection, confirmation, navigation and scoring should run in volatile local state, without a model request or MCP call for each interaction. Generation and new AI explanations still use the host plan's allowance. Open-ended evaluation and unavailable Canvas use the text workflow. The plugin does not deliberately persist answers or scores; host conversation and artifact retention remains governed by the host. Native behavior, privacy boundary and actual token savings must be verified in Grok Build; no fixed reduction is promised.
+For multiple-choice and true/false quizzes, the skill requests a single native Canvas with a bounded, evidence-backed question set. Selection, confirmation, navigation and scoring should run in volatile local state, without a model request or MCP call for each interaction. Generation and new AI explanations still use the host plan's allowance. Open-ended evaluation and unavailable Canvas use the text workflow, after noting that submitted answers become part of the host conversation and may be retained. Do not start that workflow if the user declines. The plugin does not deliberately persist answers or scores; host conversation and artifact retention remains governed by the host. Version 1.1.0 has not yet been tested natively in Grok Build. Native behavior, privacy boundary and actual token savings must be verified there; no fixed reduction is promised.
 
 ## Network and privacy
 
@@ -35,9 +35,9 @@ Expected tools: search_documents, read_document, get_document_status, get_figure
 
 - Generate 3 questions from one verified edition, show one at a time; historical status remains visible and full hashes are available in evidence details.
 - Confirm one correct and one incorrect response, skip one: final score 1/3, counts 1 correct, 1 incorrect, 1 skipped. Repeated confirmation cannot add points; reset clears volatile state.
-- In exam mode, no solution or correctness feedback appears until completion; changing an answer counts once. Text fallback preserves the same scoring and evidence rules.
+- In exam mode, no score, correctness counts, verdicts, answer colours, solutions, hints or exact answer-revealing references appear until completion; changing an answer counts once. In learning mode, confirmed and skipped answers are locked. Text fallback preserves the same scoring and evidence rules, using two options for true/false questions.
 - Compare model usage before generation, after generation, and after answering all prepared questions. Local interactions must not initiate new model/MCP requests or persist answers in artifact source or storage. If this cannot be met, use text.
-- Open-ended questions and contested evidence return to AI evaluation explicitly. No unsupported claims of zero host retention or guaranteed savings.
+- Open-ended questions and contested evidence return to AI evaluation explicitly. An agent must not assume access to local Canvas state: require only voluntarily supplied minimal non-personal information for recalculation, warn that it enters the host conversation, and do not invent missing scores. The UI discloses that this is not a secure exam and that prepared keys may exist in visualization source. No unsupported claims of zero host retention or guaranteed savings.
 
 ## License
 
