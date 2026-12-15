@@ -35,3 +35,7 @@ ArhCodex nu este o autoritate publică și nu substituie sursa oficială, verifi
 ---
 
 ArhCodex România · Proiect independent.
+
+## Verificare QA
+
+Paginile statice și referințele sunt verificate automat prin IRIS Core (read-only QA, PAYG OFF).
