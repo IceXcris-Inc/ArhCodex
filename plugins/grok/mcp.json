@@ -1,0 +1,9 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "arhcodex": {
+      "type": "streamable-http",
+      "url": "https://arhcodex-mcp.xcris22.workers.dev/mcp"
+    }
+  }
+}
