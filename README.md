@@ -26,7 +26,15 @@ Fiecare document publicat trebuie să aibă proveniență, ediție, integritate,
 
 ## Acces și responsabilitate
 
-Site-ul este public și nu necesită autentificare. Integrarea ChatGPT este în pregătire și nu este încă listată public. Accesul la funcțiile ChatGPT depinde de planul utilizatorului.
+Site-ul este public și nu necesită autentificare. ArhCodex România folosește aceeași bibliotecă publică și același serviciu MCP, exclusiv de citire, pentru ChatGPT și Claude.
+
+| Platformă | Acces | Integrare |
+| --- | --- | --- |
+| ChatGPT | [ArhCodex România](https://chatgpt.com/plugins/plugin_asdk_app_6b1893b900e081919414515f4dc548bb) | Consultare și învățare; alternativ, caută numele în [directorul ChatGPT](https://chatgpt.com/plugins). |
+| Claude | [Claude Customize](https://claude.ai/customize) | Plugins, Discover, ArhCodex România, Add, dacă listarea este disponibilă în cont. Versiunea 3.0.7 testată în Claude Code cu MCP explicit. |
+| Web | [Catalog public](https://icexcris-inc.github.io/ArhCodex/catalog.html) | Consultare directă, fără cont AI. |
+
+Sursa pachetului distribuit pentru Claude: [ramura de distribuție](https://github.com/IceXcris-Inc/ArhCodex/tree/claude-directory). Accesul la funcțiile AI depinde de serviciul, contul și planul utilizatorului. Instalarea poate solicita confirmarea încrederii în conectorul ArhCodex. Nu este necesar un cont separat ArhCodex. Contact de confidențialitate: office@icexcris.com.
 
 ArhCodex nu este o autoritate publică și nu substituie sursa oficială, verificarea autorizată sau responsabilitatea proiectantului.
 

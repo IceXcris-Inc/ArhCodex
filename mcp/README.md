@@ -1,10 +1,9 @@
 # ArhCodex MCP
 
-Candidat v0.1.0, Cloudflare Worker stateless, fără dependențe npm, fără servicii AI,
+Serviciu MCP public activ, Cloudflare Worker stateless, fără dependențe npm, fără servicii AI,
 baze de date, secrete, acces privat ori operațiuni de scriere.
 Transport Streamable HTTP JSON-RPC la /mcp, cu handshake pentru reviziile
-2025-03-26, 2025-06-18 și 2025-11-25. Compatibilitatea cu revizia modernă
-2026-07-28 și cu clientul ChatGPT real rămâne de verificat.
+2025-03-26, 2025-06-18 și 2025-11-25. Compatibilitatea cu revizia 2026-07-28 rămâne de verificat. Cele patru instrumente au fost testate prin ChatGPT și, pentru ArhCodex 3.0.7, prin Claude Code cu MCP configurat explicit. Aceste teste nu certifică toate versiunile clienților sau conectarea automată din director.
 Implementarea minimală evită o infrastructură suplimentară; nu pretinde
 conformitate cu extensii MCP neimplementate.
 

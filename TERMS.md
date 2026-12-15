@@ -1,6 +1,6 @@
 # Termeni de utilizare
 
-ArhCodex oferă acces gratuit la o bibliotecă în dezvoltare, în scop informativ și educațional. Disponibilitatea funcțiilor ChatGPT depinde de serviciul și planul utilizatorului.
+ArhCodex oferă acces gratuit la o bibliotecă în dezvoltare, în scop informativ și educațional. Disponibilitatea funcțiilor AI în ChatGPT și Claude depinde de serviciul, contul și planul utilizatorului.
 
 Informațiile nu constituie aviz oficial, consultanță juridică individuală, verificare tehnică autorizată sau certificare a conformității. Verifică sursele oficiale, ediția aplicabilă și condițiile specifice proiectului înaintea deciziilor profesionale.
 
