@@ -8,7 +8,7 @@ Funcțiile ChatGPT și Claude se desfășoară în serviciile OpenAI și Anthrop
 
 Nu posta proiecte, date personale sau documente confidențiale în GitHub Issues, care sunt publice.
 
-Pentru întrebări privind proiectul și confidențialitatea, folosește secțiunea [Suport](SUPPORT.md), fără a publica date sensibile.
+Pentru întrebări privind proiectul, confidențialitatea și exercitarea drepturilor privind datele personale, scrie la office@icexcris.com sau consultă secțiunea [Suport](SUPPORT.md). Nu publica date sensibile. Corespondența trimisă voluntar prin e-mail, inclusiv adresa expeditorului și conținutul mesajului, este prelucrată pentru soluționarea solicitării.
 
 Datele tehnice de acces sunt gestionate de platformele de găzduire și utilizare, conform politicilor lor. ArhCodex nu păstrează o bază proprie de date despre vizitatori. Mesajele publicate voluntar în Issues pot conține identificatorul GitHub, textul raportării și datele furnizate; sunt utilizate pentru trierea erorilor și pot rămâne în istoricul public al GitHub. Nu există un termen fix de retenție propriu pentru acele raportări. Poți solicita corectarea sau eliminarea datelor publicate din spațiul administrat de proiect, în limitele instrumentelor GitHub; copiile externe pot rămâne în afara controlului nostru. Nu este necesară trimiterea de date personale pentru consultarea site-ului.
 
