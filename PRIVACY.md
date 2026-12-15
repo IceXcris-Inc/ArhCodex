@@ -4,7 +4,7 @@ ArhCodex este un proiect independent. Site-ul public este static, găzduit de Gi
 
 GitHub poate prelucra date tehnice asociate accesării site-ului, conform propriei [declarații de confidențialitate](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
 
-Funcțiile ChatGPT, atunci când sunt disponibile, se desfășoară în serviciul OpenAI, conform [politicii sale de confidențialitate](https://openai.com/policies/privacy-policy/). ArhCodex nu operează un server propriu de stocare sau analiză integrală a conversațiilor ori planurilor utilizatorilor. Pluginul este conceput pentru citirea bibliotecii publice, nu pentru încărcarea fișierelor utilizatorilor pe GitHub.
+Funcțiile ChatGPT și Claude se desfășoară în serviciile OpenAI și Anthropic, conform politicilor lor de confidențialitate: [OpenAI](https://openai.com/policies/privacy-policy/) și [Anthropic](https://www.anthropic.com/legal). Aceste platforme pot prelucra și păstra conversații, fișiere și rezultate ale instrumentelor potrivit planului, setărilor și politicilor aplicabile. ArhCodex nu controlează aceste prelucrări și nu operează un server propriu de stocare sau analiză integrală a conversațiilor ori planurilor utilizatorilor. Pluginurile sunt concepute pentru citirea bibliotecii publice, nu pentru încărcarea fișierelor utilizatorilor pe GitHub.
 
 Nu posta proiecte, date personale sau documente confidențiale în GitHub Issues, care sunt publice.
 
@@ -14,6 +14,10 @@ Datele tehnice de acces sunt gestionate de platformele de găzduire și utilizar
 
 Aceste informații descriu implementarea curentă și trebuie revizuite dacă apar funcții de colectare sau procesare suplimentare.
 
-## Serviciul MCP (la activare)
+## Serviciul MCP
 
-Serviciul de consultare ArhCodex găzduit pe Cloudflare Workers primește argumentele strict necesare funcției selectate, inclusiv cuvintele de căutare, indicativul documentului și poziția fragmentului. Aceste informații sunt procesate pentru a returna materialul din corpusul public, nu pentru antrenarea modelelor sau pentru publicitate. Nu include încărcare de planuri, conturi, plăți ori o bază de date proprie de utilizatori. Nu trimite date personale sau conținut confidențial în câmpurile de căutare. Codul nu înregistrează argumentele și nu transmite căutarea către GitHub, ci solicită exclusiv fișiere publice din catalog. Cloudflare și GitHub pot prelucra date tehnice de acces; Cloudflare gestionează și telemetria tehnică configurată pentru funcționarea serviciului, conform [politicii sale de confidențialitate](https://www.cloudflare.com/privacypolicy/). Nu pretindem că furnizorii de infrastructură nu păstrează date tehnice.
+Serviciul de consultare ArhCodex, găzduit pe Cloudflare Workers, procesează temporar parametrii necesari consultării bibliotecii publice: indicativul documentului, termeni scurți de căutare, poziția și dimensiunea fragmentului, respectiv identificatorul unei planșe. Scopul este returnarea materialului solicitat, nu publicitatea sau antrenarea modelelor de către ArhCodex. Serviciul nu solicită conturi, parole, plăți sau încărcări de planuri și nu menține o bază proprie de date cu utilizatori.
+
+Nu introduce date personale, adrese de proiecte, informații confidențiale sau conversații integrale în argumentele MCP. Câmpurile de căutare acceptă text liber limitat; instrucțiunile pluginului reduc riscul de transmitere accidentală, dar nu garantează filtrarea tuturor datelor personale. Codul Workerului nu înregistrează explicit argumentele și nu transmite termenii căutării către GitHub; solicită doar fișiere publice din catalog.
+
+La 15.12.2026 a fost eliminată configurația explicită de observabilitate persistentă a Workerului; verificarea ulterioară prin API a returnat observability null, cu Logpush dezactivat și fără consumatori de loguri configurați. Aceasta nu înseamnă ștergerea datelor istorice și nu garantează lipsa oricărei telemetrii la nivelul infrastructurii Cloudflare sau GitHub. Furnizorii pot prelucra date tehnice de acces conform propriilor politici, inclusiv [politica Cloudflare](https://www.cloudflare.com/privacypolicy/).
