@@ -10,7 +10,7 @@ import zipfile
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'scripts'))
 from build_unified_plugins import (SHARED, PROFILES, SKILLS, render, sync, files,
-                                   validate_remote, validate_marketplace, write_zip, build_all)
+                                   validate_remote, validate_marketplace, write_zip, build_all, GROK_STABLE, grok_candidate)
 from build_plugin import sha
 from check_public import render_index
 
@@ -21,7 +21,7 @@ class UnifiedPluginTests(unittest.TestCase):
         self.addCleanup(temp.cleanup)
         self.root = Path(temp.name) / 'source'
         self.root.mkdir()
-        for path in [SHARED, *(p[0] for p in PROFILES.values()), '.cursor-plugin']:
+        for path in [SHARED, *(p[0] for p in PROFILES.values()), GROK_STABLE, '.cursor-plugin']:
             shutil.copytree(ROOT / path, self.root / path)
 
     def test_six_generated_skills_are_current(self):
@@ -53,7 +53,7 @@ class UnifiedPluginTests(unittest.TestCase):
                          {f'{p[0]}/skills/arhcodex-consult/SKILL.md' for p in PROFILES.values()})
 
     def test_manual_generated_edit_fails_closed(self):
-        path = self.root / 'plugins/grok/skills/arhcodex-learning/SKILL.md'
+        path = self.root / 'plugins/grok-candidate/skills/arhcodex-learning/SKILL.md'
         path.write_bytes(path.read_bytes() + b'\nManual edit\n')
         with self.assertRaisesRegex(AssertionError, 'Generated skill drift'):
             sync(self.root)
@@ -80,7 +80,7 @@ class UnifiedPluginTests(unittest.TestCase):
 
     def test_remote_inventory_and_endpoint(self):
         for platform in ['claude', 'grok']:
-            pkg = files(self.root / PROFILES[platform][0])
+            pkg = files(self.root / PROFILES[platform][0]) if platform == 'claude' else grok_candidate(self.root)[0]
             self.assertEqual(len(pkg), 7)
             self.assertRegex(validate_remote(platform, pkg), r'^\d+\.\d+\.\d+$')
             modified = dict(pkg, **{'extra.txt': b'unreviewed'})
@@ -100,9 +100,35 @@ class UnifiedPluginTests(unittest.TestCase):
         with self.assertRaisesRegex(AssertionError, 'Marketplace identity/source/version drift'):
             validate_marketplace(self.root, '0.0.0')
 
+    def test_grok_candidate_does_not_change_installed_marketplace_payload(self):
+        stable = files(self.root / GROK_STABLE)
+        market = (self.root / '.cursor-plugin/marketplace.json').read_bytes()
+        core = self.root / SHARED / 'learning.md'
+        core.write_bytes(core.read_bytes() + b'\nSynthetic candidate change.\n')
+        sync(self.root, write=True)
+        self.assertEqual(stable, files(self.root / GROK_STABLE))
+        self.assertEqual(market, (self.root / '.cursor-plugin/marketplace.json').read_bytes())
+        pkg, version, stable_version = grok_candidate(self.root)
+        self.assertNotEqual(pkg['skills/arhcodex-learning/SKILL.md'], stable['skills/arhcodex-learning/SKILL.md'])
+        self.assertEqual(json.loads(pkg['plugin.json'])['version'], version)
+        self.assertEqual(json.loads(stable['plugin.json'])['version'], stable_version)
+        self.assertGreater(tuple(map(int,version.split('.'))), tuple(map(int,stable_version.split('.'))))
+        validate_marketplace(self.root, stable_version)
+
+    def test_remote_manifest_and_mcp_reject_unexpected_fields(self):
+        for platform in ['claude', 'grok']:
+            pkg = files(self.root / PROFILES[platform][0]) if platform == 'claude' else grok_candidate(self.root)[0]
+            for path, key in [(('.claude-plugin/plugin.json' if platform == 'claude' else 'plugin.json'), 'hooks'), (('.mcp.json' if platform == 'claude' else 'mcp.json'), 'credentials')]:
+                modified = dict(pkg)
+                value = json.loads(modified[path])
+                value[key] = {}
+                modified[path] = json.dumps(value).encode()
+                with self.assertRaisesRegex(AssertionError, 'Unexpected .* fields'):
+                    validate_remote(platform, modified)
+
     def test_remote_zip_deterministic_exact_bytes(self):
         for platform in ['claude', 'grok']:
-            pkg = files(self.root / PROFILES[platform][0])
+            pkg = files(self.root / PROFILES[platform][0]) if platform == 'claude' else grok_candidate(self.root)[0]
             a = self.root.parent / f'{platform}-a.zip'
             b = self.root.parent / f'{platform}-b.zip'
             x, y = write_zip(a, pkg), write_zip(b, pkg)
@@ -161,11 +187,11 @@ class UnifiedPluginTests(unittest.TestCase):
         chat = rendered['plugin-template/skills/arhcodex-consult/SKILL.md'].decode()
         self.assertIn('references/SNAPSHOT.json', chat)
         self.assertIn('fără GitHub conectat, credențiale, MCP sau API plătite', chat)
-        for target in ['plugins/claude', 'plugins/grok']:
+        for target in ['plugins/claude', 'plugins/grok-candidate']:
             skill = rendered[f'{target}/skills/arhcodex-consult/SKILL.md'].decode()
             self.assertIn('read_document', skill)
             self.assertIn('Nu deschide și nu analiza astfel de fișiere', skill)
-        self.assertIn('În Grok Build folosește Canvas nativ', rendered['plugins/grok/skills/arhcodex-learning/SKILL.md'].decode())
+        self.assertIn('În Grok Build folosește Canvas nativ', rendered['plugins/grok-candidate/skills/arhcodex-learning/SKILL.md'].decode())
         self.assertIn('Nu pretinde disponibilitatea', rendered['plugins/claude/skills/arhcodex-learning/SKILL.md'].decode())
 
 

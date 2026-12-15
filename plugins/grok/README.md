@@ -8,7 +8,7 @@ Romanian legislative and technical reference library for architecture, urban pla
 - ArhCodex Learning: source-based quizzes, exam simulations and case studies. Questions must be grounded in passages actually read.
 - One remote, read-only MCP server: https://arhcodex-mcp.xcris22.workers.dev/mcp
 
-The package uses Agent Plugins 1.0.0. It contains no executable scripts, hooks, local commands, dependencies or credentials. Both skills are generated from the ArhCodex Unified policy core, preserving the existing remote read-only MCP and Grok Build native Canvas presentation. No separate library, account or paid API key is required by ArhCodex. Host-platform access and charges depend on the user's own account and plan.
+The package uses Agent Plugins 1.0.0. It contains no executable scripts, hooks, local commands, dependencies or credentials. Both skills derive from the ArhCodex Claude 3.0.7 package; Learning 1.1 adds a Grok Build native Canvas presentation. No separate library, account or paid API key is required by ArhCodex. Host-platform access and charges depend on the user's own account and plan.
 
 ## Usage
 
@@ -19,9 +19,9 @@ In Grok Build, add the plugin through the supported local plugin or marketplace 
 - Creează o sesiune de trei întrebări grilă din NP 051-2012, pe rând, fără să dezvălui soluția înainte de răspuns.
 - Identifică planșele disponibile pentru NP 051-2012 și dă-mi linkul unei planșe.
 
-## Learning: native Canvas
+## Learning 1.1: native Canvas
 
-For multiple-choice and true/false quizzes, the skill requests a single native Canvas with a bounded, evidence-backed question set. Selection, confirmation, navigation and scoring should run in volatile local state, without a model request or MCP call for each interaction. Generation and new AI explanations still use the host plan's allowance. Open-ended evaluation and unavailable Canvas use the text workflow, after noting that submitted answers become part of the host conversation and may be retained. Do not start that workflow if the user declines. The plugin does not deliberately persist answers or scores; host conversation and artifact retention remains governed by the host. Candidate version 1.2.0 has not yet been tested natively in Grok Build. Native behavior, privacy boundary and actual token savings must be verified there; no fixed reduction is promised.
+For multiple-choice and true/false quizzes, the skill requests a single native Canvas with a bounded, evidence-backed question set. Selection, confirmation, navigation and scoring should run in volatile local state, without a model request or MCP call for each interaction. Generation and new AI explanations still use the host plan's allowance. Open-ended evaluation and unavailable Canvas use the text workflow, after noting that submitted answers become part of the host conversation and may be retained. Do not start that workflow if the user declines. The plugin does not deliberately persist answers or scores; host conversation and artifact retention remains governed by the host. Version 1.1.0 has not yet been tested natively in Grok Build. Native behavior, privacy boundary and actual token savings must be verified there; no fixed reduction is promised.
 
 ## Network and privacy
 

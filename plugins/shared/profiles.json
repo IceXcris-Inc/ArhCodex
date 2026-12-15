@@ -18,12 +18,13 @@
     "native": "În Claude folosește o vizualizare interactivă nativă numai dacă gazda o pune efectiv la dispoziție și respectă starea volatilă; în caz contrar oferă formatul textual. Nu pretinde disponibilitatea unei funcții neconfirmate."
   },
   "grok": {
-    "root": "plugins/grok",
+    "root": "plugins/grok-candidate",
     "access": "mcp",
     "headers": {
       "consult": "---\nname: arhcodex-consult\ndescription: \"Folosește când utilizatorul întreabă despre legislație, normative sau acte de arhitectură și construcții din România (ex. NP 051, Legea 50/1991, accesibilitate, securitate la incendiu), cere citate, ediții, statut documentat, planșe, inventarul bibliotecii ArhCodex sau o verificare preliminară pe baza unor parametri nesensibili furnizați direct în mesajul curent. Consultare documentată exclusiv din corpusul public ArhCodex prin MCP de citire.\"\n---\n# ArhCodex Consult",
       "learning": "---\nname: arhcodex-learning\ndescription: \"Folosește când utilizatorul vrea să învețe, să exerseze sau să fie testat pe legislația de arhitectură și construcții din România: grile A, B, C și D, simulare de examen, întrebări deschise, adevărat sau fals, studii de caz sau recapitulare din normative. Întrebări generate numai din documentele validate ale corpusului public ArhCodex, consultate prin MCP.\"\n---\n# ArhCodex Learning"
     },
-    "native": "În Grok Build folosește Canvas nativ pentru întrebări obiective dacă este disponibil în sesiune; în celelalte suprafețe Grok folosește numai interfața efectiv disponibilă sau formatul textual."
+    "native": "În Grok Build folosește Canvas nativ pentru întrebări obiective dacă este disponibil în sesiune; în celelalte suprafețe Grok folosește numai interfața efectiv disponibilă sau formatul textual.",
+    "candidate_version": "1.2.0"
   }
 }

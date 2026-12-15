@@ -10,9 +10,11 @@ import zipfile
 from build_plugin import build, git, sha, verify_git_files, require, ROOT
 
 SHARED = 'plugins/shared'
-PROFILES = {'chatgpt': ('plugin-template', 'offline'), 'claude': ('plugins/claude', 'mcp'), 'grok': ('plugins/grok', 'mcp')}
+PROFILES = {'chatgpt': ('plugin-template', 'offline'), 'claude': ('plugins/claude', 'mcp'), 'grok': ('plugins/grok-candidate', 'mcp')}
 CORE_FILES = {'profiles.json', 'consult.md', 'learning.md', 'learning-ui.md', 'offline-consult.md', 'offline-learning.md', 'mcp-consult.md', 'mcp-learning.md'}
 SKILLS = ('consult', 'learning')
+GROK_STABLE = 'plugins/grok'
+GROK_CANDIDATE_FILES = {'README.md'} | {f'skills/arhcodex-{s}/SKILL.md' for s in SKILLS}
 REMOTE = 'https://arhcodex-mcp.xcris22.workers.dev/mcp'
 REMOTE_INVENTORY = {
     'claude': {'.claude-plugin/plugin.json', '.claude-plugin/icon.png', '.mcp.json', 'LICENSE', 'README.md'},
@@ -34,7 +36,8 @@ def render(root):
     result = {}
     for platform, (target, access) in PROFILES.items():
         profile = profiles[platform]
-        require(set(profile) == {'root', 'access', 'headers', 'native'}, 'Unexpected adapter fields')
+        expected = {'root', 'access', 'headers', 'native'} | ({'candidate_version'} if platform == 'grok' else set())
+        require(set(profile) == expected, 'Unexpected adapter fields')
         require(profile['root'] == target and profile['access'] == access, 'Adapter root/access drift')
         require(set(profile['headers']) == set(SKILLS), 'Missing skill header')
         for skill in SKILLS:
@@ -53,7 +56,7 @@ def sync(root, write=False):
     mismatches = []
     for path, data in rendered.items():
         target = root / path
-        require(not target.is_symlink() and all(not p.is_symlink() for p in target.parents if p != root.parent), f'Symlink in output: {path}')
+        require(all(not (root / Path(*Path(path).parts[:i])).is_symlink() for i in range(1, len(Path(path).parts) + 1)), f'Symlink in output: {path}')
         if not target.is_file() or target.read_bytes() != data:
             mismatches.append(path)
             if write:
@@ -70,7 +73,11 @@ def validate_remote(platform, pkg):
     config_path = '.mcp.json' if platform == 'claude' else 'mcp.json'
     manifest = json.loads(pkg[manifest_path])
     require(manifest['name'] == 'arhcodex' and re.fullmatch(r'(0|[1-9][0-9]*)\.(0|[1-9][0-9]*)\.(0|[1-9][0-9]*)', manifest['version']), 'Invalid identity/version')
+    allowed_manifest = ({'$schema', 'name', 'version', 'description', 'author', 'homepage', 'repository', 'license', 'keywords'} if platform == 'grok' else {'name', 'displayName', 'version', 'description', 'author', 'homepage', 'repository', 'license', 'keywords', 'documentationUrl', 'supportUrl', 'privacyPolicyUrl', 'termsOfServiceUrl', 'classification'})
+    require(set(manifest) == allowed_manifest, f'Unexpected {platform} manifest fields')
     config = json.loads(pkg[config_path])
+    expected_config = {'mcpServers'} | ({'$schema'} if platform == 'grok' else set())
+    require(set(config) == expected_config, f'Unexpected {platform} MCP fields')
     server = config['mcpServers']
     require(set(server) == {'arhcodex'}, 'Unexpected MCP server')
     transport = 'http' if platform == 'claude' else 'streamable-http'
@@ -79,6 +86,22 @@ def validate_remote(platform, pkg):
         require(config['$schema'] == 'https://agent-plugins.org/schemas/1.0.0/mcp.schema.json', 'Grok MCP schema drift')
         require(manifest['$schema'] == 'https://agent-plugins.org/schemas/1.0.0/plugin.schema.json', 'Grok manifest schema drift')
     return manifest['version']
+
+
+def grok_candidate(root):
+    stable = files(root / GROK_STABLE)
+    stable_version = validate_remote('grok', stable)
+    candidate = files(root / PROFILES['grok'][0])
+    require(set(candidate) == GROK_CANDIDATE_FILES, 'Unexpected Grok candidate overlay inventory')
+    profile = json.loads((root / SHARED / 'profiles.json').read_bytes())['grok']
+    version = profile['candidate_version']
+    require(isinstance(version, str) and re.fullmatch(r'(0|[1-9][0-9]*)\.(0|[1-9][0-9]*)\.(0|[1-9][0-9]*)', version), 'Invalid Grok candidate version')
+    require(tuple(map(int, version.split('.'))) >= tuple(map(int, stable_version.split('.'))), 'Grok candidate below stable floor')
+    pkg = {**stable, **candidate}
+    manifest = json.loads(pkg['plugin.json'])
+    manifest['version'] = version
+    pkg['plugin.json'] = (json.dumps(manifest, ensure_ascii=False, indent=2) + '\n').encode()
+    return pkg, validate_remote('grok', pkg), stable_version
 
 
 def validate_marketplace(root, grok_version):
@@ -118,20 +141,22 @@ def build_all(root, commit, output):
     require(not output.exists() and not output.is_relative_to(root), 'Use a new output directory outside source checkout')
     sync(root)
     verify_git_files(root, commit, SHARED, files(root / SHARED))
-    remote = {}
-    for platform in ('claude', 'grok'):
-        target = PROFILES[platform][0]
-        pkg = files(root / target)
-        verify_git_files(root, commit, target, pkg)
-        remote[platform] = (pkg, validate_remote(platform, pkg))
-    validate_marketplace(root, remote['grok'][1])
+    target = PROFILES['claude'][0]
+    pkg = files(root / target)
+    verify_git_files(root, commit, target, pkg)
+    remote = {'claude': (pkg, validate_remote('claude', pkg))}
+    for target in (GROK_STABLE, PROFILES['grok'][0]):
+        verify_git_files(root, commit, target, files(root / target))
+    pkg, version, stable_version = grok_candidate(root)
+    remote['grok'] = (pkg, version)
+    validate_marketplace(root, stable_version)
     verify_git_files(root, commit, '.cursor-plugin', files(root / '.cursor-plugin'))
     output.parent.mkdir(parents=True, exist_ok=True)
     # All-or-nothing publication of the local candidate directory; no partial ZIP set.
     with tempfile.TemporaryDirectory(prefix='.arhcodex-build-', dir=output.parent) as temp:
         staging = Path(temp) / 'candidate'
         staging.mkdir()
-        report = {'source_commit': commit, 'publication': 'candidate_only', 'packages': {}}
+        report = {'source_commit': commit, 'publication': 'candidate_only', 'grok_marketplace_stable_version': stable_version, 'packages': {}}
         report['packages']['chatgpt'] = build(root, commit, None, staging / 'arhcodex-chatgpt.zip')
         for platform, (pkg, version) in remote.items():
             report['packages'][platform] = {'version': version, **write_zip(staging / f'arhcodex-{platform}.zip', pkg)}
