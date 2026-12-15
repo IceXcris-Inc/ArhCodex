@@ -26,7 +26,7 @@ Fiecare document publicat trebuie să aibă proveniență, ediție, integritate,
 
 ## Acces și responsabilitate
 
-Site-ul este public și nu necesită autentificare. ArhCodex România folosește aceeași bibliotecă publică și același serviciu MCP, exclusiv de citire, pentru ChatGPT și Claude.
+Site-ul este public și nu necesită autentificare. ArhCodex România folosește o singură bibliotecă legislativă publică. Pachetele sursă păstrează accesul nativ: template-ul ChatGPT include o copie verificată a corpusului, iar Claude și Grok Build folosesc serviciul MCP public, exclusiv de citire. Versiunile candidate și cele deja distribuite pot avea revizii diferite.
 
 | Platformă | Acces | Integrare |
 | --- | --- | --- |
@@ -47,3 +47,7 @@ ArhCodex România · Proiect independent.
 ## Verificare QA
 
 Paginile statice și referințele sunt verificate automat prin IRIS Core (read-only QA, PAYG OFF).
+
+## Dezvoltare multiplatformă
+
+[ArhCodex Unified 2.0](docs/unified-plugins.md) descrie regulile comune, adaptările native, generarea celor trei pachete, benchmarkul și distribuția independentă. Pachetele candidate nu reprezintă publicare în directoarele AI.

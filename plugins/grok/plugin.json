@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "arhcodex",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "description": "ArhCodex România: evidence-based consultation and learning for Romanian architecture, urban planning and construction regulations.",
   "author": {
     "name": "Vlad Cristian",
