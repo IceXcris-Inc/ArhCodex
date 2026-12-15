@@ -31,7 +31,7 @@ Site-ul este public și nu necesită autentificare. ArhCodex România folosește
 | Platformă | Acces | Integrare |
 | --- | --- | --- |
 | ChatGPT | [ArhCodex România](https://chatgpt.com/plugins/plugin_asdk_app_6b1893b900e081919414515f4dc548bb) | Consultare și învățare; alternativ, caută numele în [directorul ChatGPT](https://chatgpt.com/plugins). |
-| Claude | [Claude Customize](https://claude.ai/customize) | Plugins, Discover, ArhCodex România, Add, dacă listarea este disponibilă în cont. Versiunea 3.0.7 testată în Claude Code cu MCP explicit. |
+| Claude | [ArhCodex România](https://claude.ai/customize/plugins/id/5f965d7a-2004-46cb-a506-1532db926569%40anthropic-plugin-directory?via=directory) | Alege Add în listarea pluginului; alternativ, caută ArhCodex România în [Claude Customize](https://claude.ai/customize), la Plugins și Discover. Versiunea 3.0.7 testată în Claude Code cu MCP explicit. |
 | Web | [Catalog public](https://icexcris-inc.github.io/ArhCodex/catalog.html) | Consultare directă, fără cont AI. |
 
 Sursa pachetului distribuit pentru Claude: [ramura de distribuție](https://github.com/IceXcris-Inc/ArhCodex/tree/claude-directory). Accesul la funcțiile AI depinde de serviciul, contul și planul utilizatorului. Instalarea poate solicita confirmarea încrederii în conectorul ArhCodex. Nu este necesar un cont separat ArhCodex. Contact de confidențialitate: office@icexcris.com.
