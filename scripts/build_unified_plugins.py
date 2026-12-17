@@ -18,7 +18,7 @@ GROK_CANDIDATE_FILES = {'README.md'} | {f'skills/arhcodex-{s}/SKILL.md' for s in
 REMOTE = 'https://arhcodex-mcp.xcris22.workers.dev/mcp'
 REMOTE_INVENTORY = {
     'claude': {'.claude-plugin/plugin.json', '.claude-plugin/icon.png', '.mcp.json', 'LICENSE', 'README.md'},
-    'grok': {'plugin.json', 'mcp.json', 'LICENSE', 'README.md', 'assets/logo.svg'},
+    'grok': {'.grok-plugin/plugin.json', 'plugin.json', 'mcp.json', 'LICENSE', 'README.md', 'assets/logo.svg'},
 }
 
 
@@ -66,6 +66,10 @@ def sync(root, write=False):
     return len(rendered)
 
 
+def grok_native_manifest(manifest):
+    return {**{k: v for k, v in manifest.items() if k != '$schema'}, 'mcpServers': './mcp.json'}
+
+
 def validate_remote(platform, pkg):
     expected = REMOTE_INVENTORY[platform] | {f'skills/arhcodex-{s}/SKILL.md' for s in SKILLS}
     require(set(pkg) == expected, f'Unexpected {platform} package inventory')
@@ -83,6 +87,7 @@ def validate_remote(platform, pkg):
     transport = 'http' if platform == 'claude' else 'streamable-http'
     require(server['arhcodex'] == {'type': transport, 'url': REMOTE}, 'Unexpected MCP transport or endpoint')
     if platform == 'grok':
+        require(json.loads(pkg['.grok-plugin/plugin.json']) == grok_native_manifest(manifest), 'Grok native manifest drift')
         require(config['$schema'] == 'https://agent-plugins.org/schemas/1.0.0/mcp.schema.json', 'Grok MCP schema drift')
         require(manifest['$schema'] == 'https://agent-plugins.org/schemas/1.0.0/plugin.schema.json', 'Grok manifest schema drift')
     return manifest['version']
@@ -106,6 +111,7 @@ def grok_candidate(root, *, stable=None, candidate=None, profile=None):
     manifest['version'] = version
     if version != stable_version:
         pkg['plugin.json'] = (json.dumps(manifest, ensure_ascii=False, indent=2) + '\n').encode()
+        pkg['.grok-plugin/plugin.json'] = (json.dumps(grok_native_manifest(manifest), ensure_ascii=False, indent=2) + '\n').encode()
     else:
         require(pkg == stable, 'Same Grok version must have identical package bytes; bump candidate version')
     return pkg, validate_remote('grok', pkg), stable_version

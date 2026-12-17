@@ -81,7 +81,7 @@ class UnifiedPluginTests(unittest.TestCase):
     def test_remote_inventory_and_endpoint(self):
         for platform in ['claude', 'grok']:
             pkg = files(self.root / PROFILES[platform][0]) if platform == 'claude' else grok_candidate(self.root)[0]
-            self.assertEqual(len(pkg), 7)
+            self.assertEqual(len(pkg), 8 if platform == 'grok' else 7)
             self.assertRegex(validate_remote(platform, pkg), r'^\d+\.\d+\.\d+$')
             modified = dict(pkg, **{'extra.txt': b'unreviewed'})
             with self.assertRaisesRegex(AssertionError, 'Unexpected .* package inventory'):
@@ -150,6 +150,14 @@ class UnifiedPluginTests(unittest.TestCase):
                 modified[path] = json.dumps(value).encode()
                 with self.assertRaisesRegex(AssertionError, 'Unexpected .* fields'):
                     validate_remote(platform, modified)
+
+    def test_grok_native_manifest_drift(self):
+        pkg = files(self.root / GROK_STABLE)
+        native = json.loads(pkg['.grok-plugin/plugin.json'])
+        native['mcpServers'] = './other.json'
+        pkg['.grok-plugin/plugin.json'] = json.dumps(native).encode()
+        with self.assertRaisesRegex(AssertionError, 'Grok native manifest drift'):
+            validate_remote('grok', pkg)
 
     def test_remote_zip_deterministic_exact_bytes(self):
         for platform in ['claude', 'grok']:
