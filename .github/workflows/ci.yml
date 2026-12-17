@@ -1,4 +1,4 @@
-name: ArhCodex container build proof
+name: ArhCodex VPS-01 and VPS-02 build proof
 on:
   push:
     branches: [verify/hostinger-vps-runner]
@@ -8,7 +8,15 @@ permissions: {}
 jobs:
   verify:
     if: github.repository == 'IceXcris-Inc/ArhCodex' && github.actor == 'icexcris' && github.ref == 'refs/heads/verify/hostinger-vps-runner'
-    runs-on: [self-hosted, icexcris-ci, icexcris-vps, icexcris-node-03]
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - node_label: icexcris-node-01
+            runner_name: icexcris-vps-01
+          - node_label: icexcris-node-02
+            runner_name: icexcris-vps-02
+    runs-on: [self-hosted, icexcris-ci, icexcris-vps, "${{ matrix.node_label }}"]
     timeout-minutes: 12
     permissions:
       contents: read
@@ -20,11 +28,12 @@ jobs:
         shell: bash
     env:
       REVISION: 4734dac8131ee7c6ac8d3786a0a4afedd9d567b3
+      EXPECTED_RUNNER: ${{ matrix.runner_name }}
     steps:
       - name: Check placement and bootstrap tools inside the container
         run: |
           set -euo pipefail
-          test "$RUNNER_NAME" = icexcris-vps-03
+          test "$RUNNER_NAME" = "$EXPECTED_RUNNER"
           printf 'runner=%s\n' "$RUNNER_NAME"
           apt-get update -qq
           apt-get install -y --no-install-recommends gh=2.23.0+dfsg1-1 jq git ca-certificates
