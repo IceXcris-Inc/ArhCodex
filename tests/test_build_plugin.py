@@ -81,7 +81,9 @@ class BuildPluginTests(unittest.TestCase):
             self.assertEqual(a["version"],b["version"])
 
     def test_version_below_canonical_floor_rejected(self):
-        for version in ("2.2.99", "2.3.1", "1.99.99"):
+        current=tuple(map(int,json.loads((self.root/"plugin-template/plugin.json").read_text())["version"].split(".")))
+        lower=(f"{current[0]-1}.99.99", "0.99.99") + ((f"{current[0]}.{current[1]-1}.99",) if current[1] else ())
+        for version in lower:
             with self.subTest(version=version), self.assertRaisesRegex(AssertionError,"below canonical release floor"):
                 build(self.root,self.head,version,Path(self.temp.name)/"lower.zip")
         self.assertFalse((Path(self.temp.name)/"lower.zip").exists())
@@ -93,8 +95,10 @@ class BuildPluginTests(unittest.TestCase):
         self.assertFalse((Path(self.temp.name)/"invalid.zip").exists())
 
     def test_higher_version_uses_numeric_semver(self):
-        report=build(self.root,self.head,"2.3.10",Path(self.temp.name)/"higher.zip")
-        self.assertEqual(report["version"],"2.3.10")
+        major,minor,patch=map(int,json.loads((self.root/"plugin-template/plugin.json").read_text())["version"].split("."))
+        higher=f"{major}.{minor}.{patch+10}"
+        report=build(self.root,self.head,higher,Path(self.temp.name)/"higher.zip")
+        self.assertEqual(report["version"],higher)
 
     def test_duplicate_source_manifest_rejected(self):
         path=self.root/"plugin-template/.codex-plugin/plugin.json"

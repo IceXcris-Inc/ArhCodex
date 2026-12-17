@@ -16,7 +16,7 @@ jobs:
           python3 scripts/build_catalog_page.py --check
           python3 scripts/build_references.py --check
           python3 -m unittest discover -s tests -v
-          python3 scripts/build_plugin.py --output "$RUNNER_TEMP/arhcodex-ci.zip"
+          python3 scripts/build_unified_plugins.py --check --output-dir "$RUNNER_TEMP/arhcodex-unified"
           node --check assets/site.js
           node --test mcp/worker.test.mjs tests/test_site_search.cjs
           test -s index.html
