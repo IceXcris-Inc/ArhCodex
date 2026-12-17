@@ -1,3 +1,4 @@
+import re
 import json
 from pathlib import Path
 import subprocess
@@ -29,6 +30,8 @@ class WebBundleTests(unittest.TestCase):
                 result = self.build(p)
                 self.assertEqual(result.returncode, 0, result.stderr)
             self.assertEqual(a.read_bytes(), b.read_bytes())
+            self.assertEqual(a.with_suffix(".manifest.json").read_bytes(),
+                             b.with_suffix(".manifest.json").read_bytes())
             with zipfile.ZipFile(a) as z:
                 names = set(z.namelist())
                 self.assertEqual(len(z.namelist()), len(names))
@@ -38,8 +41,41 @@ class WebBundleTests(unittest.TestCase):
                 self.assertFalse(any(n.startswith((".git", "mcp/", "scripts/", "tests/", "plugin-template/", "docs/")) for n in names))
                 catalog = json.loads(z.read("library/catalog.json"))
                 expected = {"library/catalog.json", "library/INDEX.md", "library/ACCESS-CHECK.md"}
+                readers = set()
+                listing = z.read("catalog.html")
                 for d in catalog["documents"]:
                     self.assertEqual(d["redistribution"], "approved")
+                    source = "library/" + d["path"]
+                    page = source[:-3] + ".html"
+                    readers.add(page)
+                    expected.add(page)
+                    self.assertIn(f'href="{page}"'.encode(), listing)
+                    self.assertIn(f'href="{source}"'.encode(), listing)
+                    raw = z.read(source).decode()
+                    html = z.read(page).decode()
+                    self.assertIn('lang="ro"', html)
+                    self.assertIn(f'href="{d["id"]}.md"', html)
+                    body = html.split("<main>", 1)[1].split("</main>")[0]
+                    pipes = re.findall(r"^ *\| *:?-{3,}.*\|", raw, re.M)
+                    self.assertEqual(body.count("<table"), raw.count("<table") + len(pipes), page)
+                    rows = re.findall(r"^ *(\|.*\|) *$", raw, re.M)
+                    self.assertEqual(body.count("<tr>"), raw.count("<tr>") + len(rows) - len(pipes), page)
+                    cells = sum(len(re.findall(r"(?<!\\)\|", row)) - 1
+                                for row in rows if not re.match(r"\| *:?-{3,}", row))
+                    self.assertEqual(body.count("<td") + len(re.findall(r"<th\b", body)),
+                                     raw.count("<td") + cells, page)
+                    for tag in ("sup", "sub", "pre"):
+                        self.assertEqual(raw.count(f"<{tag}>"), body.count(f"<{tag}>"), page)
+                    for tag in ("td", "col", "span"):
+                        pattern = rf"<{tag} (?!style=)[^>]+>"
+                        self.assertEqual(re.findall(pattern, raw), re.findall(pattern, body), page)
+                    for marker, attr in (("!", "src"), ("", "href")):
+                        urls = [url for prefix, url in re.findall(r"(!?)\[[^\]\n]*\]\(([^)]+)\)", raw)
+                                if prefix == marker]
+                        self.assertEqual(urls, re.findall(rf' {attr}="([^"]+)"', body), page)
+                        for url in urls:
+                            if not url.startswith("https://"):
+                                self.assertIn("library/documents/" + url, names)
                     for item in [d, *d.get("assets", [])]:
                         path = "library/" + item["path"]
                         expected.add(path)
@@ -51,7 +87,8 @@ class WebBundleTests(unittest.TestCase):
                     ["git", "-C", str(ROOT), "rev-parse", "HEAD"], text=True).strip())
                 for n in names:
                     self.assertEqual(manifest["files"][n], hashlib.sha256(z.read(n)).hexdigest())
-                    self.assertEqual(z.read(n), (ROOT / n).read_bytes())
+                    if n not in readers and n != "catalog.html":
+                        self.assertEqual(z.read(n), (ROOT / n).read_bytes())
                 self.assertEqual(manifest["zip_sha256"], hashlib.sha256(a.read_bytes()).hexdigest())
 
     def test_existing_output_not_overwritten(self):
@@ -136,6 +173,25 @@ class WebBundleSafetyTests(unittest.TestCase):
         self.assertFalse(output.exists())
         return result
 
+    def test_reader_escapes_metadata_and_rejects_active_markup(self):
+        self.doc["title"] = 'Știință </title><script>alert(1)</script>'
+        self.catalog()
+        for script, args in (("check_public.py", ["--write-index"]), ("build_catalog_page.py", [])):
+            subprocess.run([sys.executable, str(self.root / "scripts" / script), *args],
+                           check=True, capture_output=True)
+        self.commit()
+        output = self.temp / "escaped.zip"
+        result = self.build(output)
+        self.assertEqual(result.returncode, 0, result.stderr)
+        with zipfile.ZipFile(output) as archive:
+            page = archive.read("library/documents/TEST-1.html").decode()
+            self.assertIn("Știință &lt;/title&gt;&lt;script&gt;", page)
+            self.assertNotIn("<script>", page)
+        self.doc_path.write_text('<div onclick="alert(1)">text</div>')
+        self.doc["sha256"] = self.digest(self.doc_path)
+        self.catalog()
+        self.rejected("Active or unsupported HTML attribute")
+
     def test_existing_manifest_not_overwritten(self):
         manifest = self.temp / "site.manifest.json"
         manifest.write_bytes(b"keep")
@@ -197,7 +253,7 @@ class WebBundleSafetyTests(unittest.TestCase):
         with zipfile.ZipFile(self.temp / "site.zip") as archive:
             self.assertEqual(set(archive.namelist()), PUBLIC_SITE | {
                 "library/catalog.json", "library/INDEX.md", "library/ACCESS-CHECK.md",
-                "library/documents/TEST-1.md"})
+                "library/documents/TEST-1.md", "library/documents/TEST-1.html"})
             self.assertNotIn("unregistered.txt", archive.namelist())
 
     def test_credential_signature_in_committed_allowed_file_rejected(self):

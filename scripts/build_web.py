@@ -7,7 +7,9 @@ import subprocess
 import re
 import zipfile
 
-from check_public import ROOT, BASE_FILES, validate, render_index, require
+from html import escape
+from markdown_it import MarkdownIt
+from check_public import FormattingHTML, https_url, ROOT, BASE_FILES, validate, render_index, require
 
 SITE = {
     "index.html", "catalog.html", "access.html", "methodology.html",
@@ -28,6 +30,62 @@ CREDENTIAL = re.compile(
 
 def sha(data):
     return hashlib.sha256(data).hexdigest()
+
+# Only emit canonical inert tags, even if the validator and browser disagree
+# about where an HTML token ends. Keep entities and escape every other '<'.
+TAG = re.compile(
+    r'</?(?:' + '|'.join(sorted(FormattingHTML.TAGS)) + r') */?>'
+    r'|<t[dh](?: (?:rowspan|colspan)="[1-9][0-9]*")+>'
+    r'|<span class="arhcodex-list-label">|<col width="[1-9][0-9]{0,3}" */?>|<'
+)
+
+def formatting(tokens, index, options, env):
+    return TAG.sub(lambda m: "&lt;" if m[0] == "<" else m[0], tokens[index].content)
+
+def reading_page(doc, data):
+    md = MarkdownIt("commonmark", {"html": True}).enable("table")
+    md.renderer.rules["html_block"] = md.renderer.rules["html_inline"] = formatting
+    assets = {a["path"].removeprefix("documents/") for a in doc.get("assets", [])}
+    tokens = md.parse(data.decode("utf-8"))
+    for block in tokens:
+        for token in block.children or []:
+            if token.type == "image":
+                require(token.attrGet("src") in assets, f"Unexpected image in {doc['id']}")
+            elif token.type == "link_open":
+                href = token.attrGet("href")
+                require(https_url(href) or href.startswith("#") or href in assets,
+                        f"Unexpected link in {doc['id']}")
+    body = md.renderer.render(tokens, md.options, {})
+    d = {k: escape(v) for k, v in doc.items() if isinstance(v, str)}
+    return f"""<!doctype html>
+<html lang="ro"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'unsafe-inline'; base-uri 'none'">
+<title>{d['id']} – {d['title']}</title>
+<style>
+body{{max-width:76ch;margin:auto;padding:1rem;font:1.1rem/1.6 system-ui;overflow-wrap:anywhere}}
+img{{max-width:100%;height:auto}} table,pre{{display:block;overflow:auto;border-collapse:collapse}}
+td,th{{border:1px solid #888;padding:.35rem;vertical-align:top}}
+</style></head><body>
+<nav><a href="../../catalog.html">Catalog</a> · <a href="{d['id']}.md">Markdown original</a> · <a href="{d['source_url']}">Sursa oficială</a></nav>
+<p>{d['id']} · Ediție: {d['edition']} · Statut juridic: {d['legal_status']} ({d['legal_checked_at']}) · Integritate: {d['integrity']}</p>
+<main>{body}</main></body></html>
+""".encode()
+
+def add_readers(files, docs):
+    catalog = files["catalog.html"]
+    for doc in docs:
+        source = "library/" + doc["path"]
+        page = source[:-3] + ".html"
+        files[page] = reading_page(doc, files[source])
+        original = f'<a href="{source}">Text</a>'.encode()
+        require(catalog.count(original) == 1, f"Missing catalog entry: {source}")
+        catalog = catalog.replace(original, f'<a href="{page}">Citește</a> · '.encode() + original)
+    files["catalog.html"] = catalog
+    for name, data in files.items():
+        if name == "catalog.html" or name.startswith("library/") and name.endswith(".html"):
+            require(CREDENTIAL.search(data) is None, f"Credential signature in public file: {name}")
+
 
 def build(output):
     require(not output.is_symlink(), "Output symlink is forbidden")
@@ -65,6 +123,8 @@ def build(output):
         require(tracked.get(name) == blob, f"Source differs from committed revision: {name}")
         require(CREDENTIAL.search(data) is None, f"Credential signature in public file: {name}")
         files[name] = data
+    add_readers(files, docs)
+    files = dict(sorted(files.items()))
     with zipfile.ZipFile(output, "x", compression=zipfile.ZIP_DEFLATED) as z:
         for name, data in files.items():
             info = zipfile.ZipInfo(name, (1980, 1, 1, 0, 0, 0))

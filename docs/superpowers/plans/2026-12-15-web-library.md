@@ -6,7 +6,7 @@ Goal: move the existing static website to archcodex.icexcris.com without interru
 
 Architecture: keep the current HTML/CSS/JS and catalog. Generate a deterministic public-only ZIP and an external integrity manifest. Deploy only the reviewed artifact, never the repository checkout.
 
-Constraints: FREE-FIRST, PAYG OFF, one writer, separate merge/deploy/distribution approvals. No private originals, secrets, additional dependencies or services. Hostinger policy and capacity must be verified before larger migration.
+Constraints: FREE-FIRST, PAYG OFF, one writer, separate merge/deploy/distribution approvals. No private originals, secrets, additional services or runtime dependencies. Hostinger policy and capacity must be verified before larger migration.
 
 ## F2.1 / F2.2
 - [x] Test exact whole-ZIP allowlist, deterministic bytes, committed source and manifest parity; reject existing ZIP/manifest, output inside checkout, dangling output/manifest symlinks, source symlinks, traversal, unregistered or modified library files, modified site blobs and unapproved documents. Exclude tracked non-site files.
@@ -16,6 +16,9 @@ Constraints: FREE-FIRST, PAYG OFF, one writer, separate merge/deploy/distributio
 - [ ] Keep GitHub Pages and the existing MCP endpoint live until Hostinger exact manifest/corpus parity, functional and rendering checks, rollback verification, and separate owner approval for each change or retirement. A green build is not production parity.
 
 ## F2.3 / F2.4
+- [x] Install the pinned build dependencies with `python3 -m pip install -r requirements-web.txt`. Run `python3 -m unittest discover -s tests` before building with `python3 scripts/build_web.py --output /tmp/site.zip` using a fresh output path.
+- [x] Generate sibling HTML readers in the ZIP after committed source verification. Add Citește links in the bundled catalog only. Keep original Markdown links, search results and approved asset paths unchanged. Restrict archived HTML to inert formatting and verify rendered destinations.
+- [x] Compare the local corpus with generated pages (102 documents, 439 archived and 38 Markdown tables, 307 images and 124 explicit body links). Check table rows, cell counts, formatting attributes, destinations, source bytes and repeatable ZIP and manifest hashes. These local checks leave visual and hosted acceptance open.
 - [ ] Reuse existing CSS and accessible search; add document detail pages derived from catalog, with edition, legal status, source, integrity and approved assets.
 - [ ] Keep Markdown source unchanged. GitHub Pages may render Markdown as HTML; static Hostinger may serve raw Markdown or download it. Before migration acceptance compare representative pages containing headings, tables, formulas, inline HTML, images, relative links and diacritics on both hosts, verify raw SHA-256 parity and MIME/encoding, and check accessible desktop/mobile rendering. If presentation parity is missing, keep Pages live and record HOLD; resolve it in the separately scoped document-detail phase. Test escaping, invalid paths, missing assets and keyboard/mobile use.
 
