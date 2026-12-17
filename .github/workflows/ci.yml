@@ -1,4 +1,4 @@
-name: VPS-02 Docker access proof
+name: ArhCodex container build proof
 on:
   push:
     branches: [verify/hostinger-vps-runner]
@@ -8,21 +8,68 @@ permissions: {}
 jobs:
   verify:
     if: github.repository == 'IceXcris-Inc/ArhCodex' && github.actor == 'icexcris' && github.ref == 'refs/heads/verify/hostinger-vps-runner'
-    runs-on: [self-hosted, icexcris-ci, icexcris-vps, icexcris-node-02]
-    timeout-minutes: 2
-    steps:
-      - name: Check existing Docker access as the runner
+    runs-on: [self-hosted, icexcris-ci, icexcris-vps, icexcris-node-03]
+    timeout-minutes: 12
+    permissions:
+      contents: read
+      actions: read
+    container:
+      image: python:3.12-slim-bookworm@sha256:44cf1793efa7c7a476bb0f2cff81443f4a072c90c1cb127e2924933daa3e8c64
+    defaults:
+      run:
         shell: bash
+    env:
+      REVISION: 4734dac8131ee7c6ac8d3786a0a4afedd9d567b3
+    steps:
+      - name: Check placement and bootstrap tools inside the container
         run: |
           set -euo pipefail
-          test "$RUNNER_NAME" = icexcris-vps-02
+          test "$RUNNER_NAME" = icexcris-vps-03
           printf 'runner=%s\n' "$RUNNER_NAME"
-          for tool in gh jq python3 ssh scp; do
-            if command -v "$tool" >/dev/null 2>&1; then
-              printf '%s=present\n' "$tool"
-            else
-              printf '%s=missing_in_path\n' "$tool"
-            fi
-          done
-          docker version --format 'client={{.Client.Version}} server={{.Server.Version}}'
-          echo docker_access=PASS
+          apt-get update -qq
+          apt-get install -y --no-install-recommends gh=2.23.0+dfsg1-1 jq git ca-certificates
+          gh --version
+          jq --version
+          python3 --version
+      - name: Verify the exact trusted source and reject a non-main commit
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_PROMPT_DISABLED: '1'
+        run: |
+          set -euo pipefail
+          [[ $REVISION =~ ^[0-9a-f]{40}$ && $GITHUB_SHA =~ ^[0-9a-f]{40}$ ]]
+          api="repos/$GITHUB_REPOSITORY"
+          gh api "$api/compare/$REVISION...main" |
+            jq -e --arg sha "$REVISION" '.merge_base_commit.sha == $sha'
+          workflow_id=$(gh api "$api/actions/workflows/ci.yml" |
+            jq -er 'select(.path == ".github/workflows/ci.yml") | .id | numbers')
+          gh api "$api/actions/workflows/$workflow_id/runs?head_sha=$REVISION&event=push&branch=main&status=success" |
+            jq -e --arg sha "$REVISION" --argjson id "$workflow_id" 'any(.workflow_runs[];
+              .workflow_id == $id and .path == ".github/workflows/ci.yml" and
+              .event == "push" and .head_branch == "main" and .head_sha == $sha and
+              .status == "completed" and .conclusion == "success")'
+          gh api "$api/compare/$GITHUB_SHA...main" |
+            jq -e --arg sha "$GITHUB_SHA" '(.merge_base_commit.sha | type == "string") and .merge_base_commit.sha != $sha'
+          echo source_gate=PASS
+          echo non_main_commit=REJECTED
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: 4734dac8131ee7c6ac8d3786a0a4afedd9d567b3
+          persist-credentials: false
+      - name: Test, build and verify locally without upload or SSH
+        run: |
+          set -euo pipefail
+          test "$(git rev-parse HEAD)" = "$REVISION"
+          python3 -m pip install --disable-pip-version-check --no-cache-dir -r requirements-web.txt
+          python3 -m unittest discover -s tests
+          work=$(mktemp -d "$RUNNER_TEMP/arhcodex-vps-proof.XXXXXX")
+          trap 'rm -rf -- "$work"' EXIT
+          python3 scripts/build_web.py --output "$work/site.zip"
+          verifier="$GITHUB_WORKSPACE/scripts/verify_web.py"
+          (
+            cd "$work"
+            hash=$(sha256sum site.manifest.json | cut -d' ' -f1)
+            python3 -I "$verifier" "$REVISION" "$hash"
+            printf 'manifest_sha256=%s\n' "$hash"
+          )
+          echo local_bundle=PASS
