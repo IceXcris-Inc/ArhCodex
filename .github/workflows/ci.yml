@@ -1,4 +1,4 @@
-name: VPS runner routing proof
+name: VPS-02 Docker access proof
 on:
   push:
     branches: [verify/hostinger-vps-runner]
@@ -8,20 +8,21 @@ permissions: {}
 jobs:
   verify:
     if: github.repository == 'IceXcris-Inc/ArhCodex' && github.actor == 'icexcris' && github.ref == 'refs/heads/verify/hostinger-vps-runner'
-    runs-on: [self-hosted, icexcris-ci, icexcris-vps]
+    runs-on: [self-hosted, icexcris-ci, icexcris-vps, icexcris-node-02]
     timeout-minutes: 2
     steps:
-      - name: Verify VPS runner and required executables without checkout or network
+      - name: Check existing Docker access as the runner
         shell: bash
         run: |
           set -euo pipefail
-          case "$RUNNER_NAME" in
-            icexcris-vps-01|icexcris-vps-02|icexcris-vps-03) ;;
-            *) echo "Unexpected runner"; exit 1 ;;
-          esac
+          test "$RUNNER_NAME" = icexcris-vps-02
           printf 'runner=%s\n' "$RUNNER_NAME"
-          for tool in gh jq python3 ssh scp sha256sum; do
-            command -v "$tool" >/dev/null || { echo "missing=$tool"; exit 1; }
+          for tool in gh jq python3 ssh scp; do
+            if command -v "$tool" >/dev/null 2>&1; then
+              printf '%s=present\n' "$tool"
+            else
+              printf '%s=missing_in_path\n' "$tool"
+            fi
           done
-          python3 -m pip --version
-          echo vps_routing_proof=PASS
+          docker version --format 'client={{.Client.Version}} server={{.Server.Version}}'
+          echo docker_access=PASS
