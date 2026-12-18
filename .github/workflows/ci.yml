@@ -1,15 +1,40 @@
 name: ci
+# This public project never evaluates an external pull request on the VPS pool.
+# Organization branches are tested on push; maintainers can promote an external patch onto a trusted branch.
 on:
   push:
-  pull_request:
 permissions:
   contents: read
 jobs:
   ci:
-    runs-on: ubuntu-latest
+    if: github.repository == 'IceXcris-Inc/ArhCodex'
+    runs-on: [self-hosted, icexcris-ci, icexcris-vps]
+    container:
+      image: python:3.12-slim-bookworm@sha256:44cf1793efa7c7a476bb0f2cff81443f4a072c90c1cb127e2924933daa3e8c64
+    timeout-minutes: 15
+    defaults:
+      run:
+        shell: bash
     steps:
-      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Verify VPS and install tools in the ephemeral container
+        run: |
+          set -euo pipefail
+          case "$RUNNER_NAME" in icexcris-vps-01|icexcris-vps-02|icexcris-vps-03) ;; *) exit 1 ;; esac
+          printf 'Running ordinary CI on %s\n' "$RUNNER_NAME"
+          apt-get update -qq
+          apt-get install -y --no-install-recommends git ca-certificates curl xz-utils
+          curl -fsSLo /tmp/node.tar.xz https://nodejs.org/dist/v24.18.0/node-v24.18.0-linux-x64.tar.xz
+          echo '55aa7153f9d88f28d765fcdad5ae6945b5c0f98a36881703817e4c450fa76742  /tmp/node.tar.xz' | sha256sum -c -
+          tar -xJf /tmp/node.tar.xz -C /opt
+          echo /opt/node-v24.18.0-linux-x64/bin >> "$GITHUB_PATH"
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
       - run: |
+          set -euo pipefail
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          node --version | grep -Fxq v24.18.0
           python3 -m pip install -r requirements-web.txt
           python3 scripts/check_public.py
           python3 scripts/build_pages.py --check
