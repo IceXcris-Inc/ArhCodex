@@ -22,7 +22,7 @@ jobs:
           case "$RUNNER_NAME" in icexcris-vps-01|icexcris-vps-02|icexcris-vps-03) ;; *) exit 1 ;; esac
           printf 'Running ordinary CI on %s\n' "$RUNNER_NAME"
           apt-get update -qq
-          apt-get install -y --no-install-recommends git ca-certificates curl xz-utils
+          apt-get install -y --no-install-recommends git ca-certificates curl xz-utils jq
           curl -fsSLo /tmp/node.tar.xz https://nodejs.org/dist/v24.18.0/node-v24.18.0-linux-x64.tar.xz
           echo '55aa7153f9d88f28d765fcdad5ae6945b5c0f98a36881703817e4c450fa76742  /tmp/node.tar.xz' | sha256sum -c -
           tar -xJf /tmp/node.tar.xz -C /opt
