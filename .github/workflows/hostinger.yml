@@ -63,14 +63,17 @@ jobs:
           python3 scripts/build_web.py --output "$RUNNER_TEMP/site.zip"
       - id: manifest
         run: |
-          cd "$RUNNER_TEMP"
-          echo "sha256=$(sha256sum site.manifest.json | cut -d' ' -f1)" >> "$GITHUB_OUTPUT"
+          set -euo pipefail
+          bundle="$GITHUB_WORKSPACE/hostinger-bundle"
+          mkdir -- "$bundle"
+          install -m 0644 -- "$RUNNER_TEMP/site.zip" "$RUNNER_TEMP/site.manifest.json" "$bundle/"
+          test -s "$bundle/site.zip"
+          test -s "$bundle/site.manifest.json"
+          echo "sha256=$(sha256sum "$bundle/site.manifest.json" | cut -d' ' -f1)" >> "$GITHUB_OUTPUT"
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
           name: web-${{ github.run_id }}-${{ github.run_attempt }}
-          path: |
-            ${{ runner.temp }}/site.zip
-            ${{ runner.temp }}/site.manifest.json
+          path: hostinger-bundle/
           if-no-files-found: error
 
   stage:
