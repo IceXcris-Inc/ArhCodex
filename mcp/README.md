@@ -20,7 +20,7 @@ Nu se acceptă URL-uri furnizate de client, documente neaprobate, redirecturi,
 identificatori necunoscuți sau hashuri neconcordante. Dacă publicarea GitHub Pages
 se află în tranziție între două versiuni, textul cu hash diferit este refuzat.
 Statutul documentat nu constituie confirmare legislativă în timp real.
-Fișierele și catalogul sunt limitate la 2 MB; cererea JSON la 16 KiB.
+Documentele sunt limitate la 4.000.000 de octeți, catalogul la 2.000.000 de octeți, offsetul la 4.000.000 de unități cod UTF-16; cererea JSON la 16 KiB.
 Nu se trimit argumentele instrumentelor către GitHub Pages, doar căile validate.
 Niciun jurnal de conversații sau argumente nu este scris de cod.
 
