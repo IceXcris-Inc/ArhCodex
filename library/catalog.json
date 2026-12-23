@@ -201,6 +201,22 @@
       "legal_checked_at": "2026-12-11"
     },
     {
+      "id": "HG-382-2003-ANEXA",
+      "title": "HOTĂRÂRE nr. 382 din 2 aprilie 2003 — Norme metodologice privind exigențele minime de conținut ale documentațiilor de amenajare a teritoriului și de urbanism pentru zonele de riscuri naturale",
+      "category": "Hotărâri de Guvern",
+      "domain": "Urbanism și zone de riscuri naturale",
+      "edition": "Original PDF arhivat (9 pagini, conversie PDF v3 PASS_TECHNICAL_CANDIDATE)",
+      "legal_status": "În vigoare. Reproducere din sursă PDF oficială arhivată cu rol consultativ.",
+      "legal_checked_at": "2026-12-23",
+      "integrity": "complet",
+      "path": "documents/HG-382-2003-ANEXA.md",
+      "sha256": "29cc1d6be793b6175dbead59963615a1f82ceab38480346dc14d4168555ca268",
+      "source_url": "https://legislatie.just.ro",
+      "redistribution": "approved",
+      "rights_evidence": "Art. 9 lit. b) din Legea 8/1996; act normativ oficial. Publicare aprobată de proprietar la 23.12.2026 (Admin #49).",
+      "assets": []
+    },
+    {
       "id": "HG-394-2016",
       "title": "HOTĂRÂRE nr. 394 din 2 iunie 2016 pentru aprobarea Normelor metodologice de aplicare a prevederilor referitoare la atribuirea contractului sectorial/acordului-cadru din Legea nr. 99/2016 privind achizițiile sectoriale",
       "category": "Hotărâri de Guvern",
@@ -351,6 +367,22 @@
       "rights_evidence": "Text legislativ oficial; Legea 8/1996 art. 9 lit. b); QA independentă PASS_SCOPED; distribuire autorizată explicit de proprietar la 09.12.2026. Fără active grafice."
     },
     {
+      "id": "HG-766-1997",
+      "title": "HOTĂRÂRE nr. 766 din 21 noiembrie 1997 pentru aprobarea unor regulamente privind calitatea în construcții",
+      "category": "Hotărâri de Guvern",
+      "domain": "Calitatea în construcții",
+      "edition": "Original PDF arhivat 24.09.2019 (39 pagini, conversie PDF v3 PASS_TECHNICAL_CANDIDATE)",
+      "legal_status": "În vigoare (cu modificări). Reproducere din sursă PDF oficială arhivată cu rol consultativ.",
+      "legal_checked_at": "2026-12-23",
+      "integrity": "complet",
+      "path": "documents/HG-766-1997.md",
+      "sha256": "3174983ddb79cb168c50803eded29a07f918b0dc1b9cec63982cf66869ee546c",
+      "source_url": "https://legislatie.just.ro",
+      "redistribution": "approved",
+      "rights_evidence": "Art. 9 lit. b) din Legea 8/1996; act normativ oficial. Publicare aprobată de proprietar la 23.12.2026 (Admin #49).",
+      "assets": []
+    },
+    {
       "id": "HG-856-2002",
       "title": "HOTĂRÂRE nr. 856 din 16 august 2002 privind evidenta gestiunii deșeurilor și pentru aprobarea listei cuprinzând deșeurile, inclusiv deșeurile periculoase",
       "category": "Hotărâri de Guvern",
@@ -451,6 +483,22 @@
       "redistribution": "approved",
       "rights_evidence": "Text legislativ oficial: Legea 8/1996 art. 9 lit. b); ediție electronică oficială arhivată, QA independentă PASS. Fără garanție exhaustivă asupra drepturilor terților. Distribuirea fișierelor exacte aprobată de proprietar la 11.12.2026.",
       "legal_checked_at": "2026-12-11"
+    },
+    {
+      "id": "HG-932-2010",
+      "title": "HOTĂRÂRE nr. 932 din 1 septembrie 2010 pentru aprobarea Normelor metodologice de aplicare a Legii nr. 184/2001 privind organizarea și exercitarea profesiei de arhitect",
+      "category": "Hotărâri de Guvern",
+      "domain": "Exercitarea profesiei de arhitect",
+      "edition": "Consolidarea din 24.09.2019 (Portal 218047, act principal)",
+      "legal_status": "În vigoare (MO 645/16.09.2010; consolidare 24.09.2019). Reproducere electronică arhivată cu rol consultativ.",
+      "legal_checked_at": "2026-12-23",
+      "integrity": "complet",
+      "path": "documents/HG-932-2010.md",
+      "sha256": "061a99ee44abb8b195bfa7b47a04380fe7e1e294bba5e23d003bfa9ed20cf86c",
+      "source_url": "https://legislatie.just.ro/Public/DetaliiDocumentAfis/218047",
+      "redistribution": "approved",
+      "rights_evidence": "Art. 9 lit. b) din Legea 8/1996; act normativ oficial. Publicare aprobată de proprietar la 23.12.2026 (Admin #49).",
+      "assets": []
     },
     {
       "id": "HG-971-2006",
@@ -1064,6 +1112,33 @@
       "source_url": "https://legislatie.just.ro/Public/DetaliiDocumentAfis/307036",
       "redistribution": "approved",
       "rights_evidence": "Art. 9 lit. b) din Legea 8/1996; text legislativ oficial arhivat. Revizuire limitată; termenii Portalului consultați anterior, acces live 12.12.2026 indisponibil (403). Distribuirea fișierelor exacte aprobată de proprietar la 13.12.2026."
+    },
+    {
+      "id": "LEGE-351-2001",
+      "title": "LEGE nr. 351 din 6 iulie 2001 privind aprobarea Planului de amenajare a teritoriului național - Secțiunea a IV-a - Rețeaua de localități",
+      "category": "Legi",
+      "domain": "Amenajarea teritoriului și rețeaua de localități (PATN)",
+      "edition": "Consolidare afișată (Portal 257237)",
+      "legal_status": "În vigoare (MO 408/24.07.2001, modificată prin Legea 100/2007). Reproducere electronică arhivată cu rol consultativ.",
+      "legal_checked_at": "2026-12-23",
+      "integrity": "complet",
+      "path": "documents/LEGE-351-2001.md",
+      "sha256": "67eae68b100d7c3360684515a53a3929b42129b4875f28a26a36b92a09d7ea87",
+      "source_url": "https://legislatie.just.ro/Public/DetaliiDocumentAfis/257237",
+      "redistribution": "approved",
+      "rights_evidence": "Art. 9 lit. b) din Legea 8/1996; act normativ oficial. Publicare aprobată de proprietar la 23.12.2026 (Admin #49).",
+      "assets": [
+        {
+          "path": "documents/LEGE-351-2001/257237_A4484.jpg",
+          "sha256": "dbae74b37e1bbf5f29db248652b688ecdeea7dcfec01b671bd882658ea4c251a",
+          "rights_evidence": "Hartă oficială anexă la LEGE-351-2001; art. 9 lit. b) din Legea 8/1996. Inspecție vizuală PASS (23.12.2026)."
+        },
+        {
+          "path": "documents/LEGE-351-2001/257237_A4485.jpg",
+          "sha256": "b639505661dfc66fea10a712b7f76885c966ff085de31200f7e9dfd7618afc35",
+          "rights_evidence": "Hartă oficială anexă la LEGE-351-2001; art. 9 lit. b) din Legea 8/1996. Inspecție vizuală PASS (23.12.2026)."
+        }
+      ]
     },
     {
       "id": "LEGE-363-2006",
