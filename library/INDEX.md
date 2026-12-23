@@ -1,6 +1,6 @@
 # Catalogul ArhCodex
 
-Documente normative publicate: 505
+Documente normative publicate: 506
 
 | ID | Titlu | Categorie | Ediție | Statut juridic | Integritate | Document |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -505,6 +505,7 @@ Documente normative publicate: 505
 | ST-046-2001 | Specificaţie tehnică privind montarea şi utilizarea repartitoarelor pentru consumurile de căldură ale corpurilor de încălzire. | Normative | Original PDF scanat arhivat (19 pagini, OCR Tesseract ron conf=89.5%) | Reproducere OCR din sursă PDF oficială arhivată cu rol consultativ. Statut juridic actual necertificat. | complet | [Deschide](documents/ST-046-2001.md) |
 | ST-049-2014 | Specificație tehnică privind protecția elementelor de construcții din lemn împotriva agenților agresivi | Normative | Original PDF scanat arhivat (90 pagini, OCR Tesseract ron conf=90.4%) | Reproducere OCR din sursă PDF oficială arhivată cu rol consultativ. Statut juridic actual necertificat. | complet | [Deschide](documents/ST-049-2014.md) |
 | ST-050-2006 | Specificaţie tehnică privind utilizarea adezivilor polimerici în construcţii. | Normative | Original PDF arhivat (28 pagini, 0 pag. copertă/fără text, conversie PDF v3 PASS_TECHNICAL_CANDIDATE) | Reproducere din sursă PDF oficială arhivată cu rol consultativ. Statut juridic actual necertificat. | complet | [Deschide](documents/ST-050-2006.md) |
+| ST-051-2013 | Specificație tehnică privind produse pentru construcții. Caracteristici esențiale, niveluri și clase de performanță | Normative | Original PDF arhivat (1227 pagini, text integral, fără pierdere de conținut) | Reproducere din sursă PDF oficială arhivată cu rol consultativ. Statut juridic actual necertificat. | complet | [Deschide](documents/ST-051-2013.md) |
 | ST-052-2014 | Specificație tehnică privind cerințele tehnice pentru echiparea căilor de trafic rutier cu dispozitive de reducere a zgomotului. | Normative | Original PDF scanat arhivat (56 pagini, OCR Tesseract ron conf=90.6%) | Reproducere OCR din sursă PDF oficială arhivată cu rol consultativ. Statut juridic actual necertificat. | complet | [Deschide](documents/ST-052-2014.md) |
 | U-6-1978 | Normativ privind lucrul utilajelor de construcţii pe timp friguros. | Normative | Original PDF scanat arhivat (11 pagini, OCR Tesseract ron conf=90.3%) | Reproducere OCR din sursă PDF oficială arhivată cu rol consultativ. Statut juridic actual necertificat. | complet | [Deschide](documents/U-6-1978.md) |
 | U-8-1982 | Normativ privind consumurile medii de combustibil, lubrifianţi şi materiale de întreţinere pentru utilaje de construcţii. | Normative | Original PDF scanat arhivat (42 pagini, OCR Tesseract ron conf=70.3%) | Reproducere OCR din sursă PDF oficială arhivată cu rol consultativ. Statut juridic actual necertificat. | complet | [Deschide](documents/U-8-1982.md) |
