@@ -2050,6 +2050,22 @@
       "assets": []
     },
     {
+      "id": "GP-107-2004",
+      "title": "Ghid privind proiectarea depozitelor de deșeuri cu materiale geosintetice",
+      "category": "Ghiduri",
+      "domain": "Construcții",
+      "edition": "Original PDF arhivat (OCR Tesseract 5.4 ron, PASS_TECHNICAL_CANDIDATE)",
+      "legal_status": "Reproducere din sursă PDF oficială arhivată cu rol consultativ. Statut juridic actual necertificat.",
+      "legal_checked_at": "2026-12-23",
+      "integrity": "complet",
+      "path": "documents/GP-107-2004.md",
+      "sha256": "3039ea1cbaab698ce0483c54483d68574c5798288ff1021c3a01d5b06c1e06e1",
+      "source_url": "https://legislatie.just.ro",
+      "redistribution": "approved",
+      "rights_evidence": "Art. 9 lit. b) din Legea 8/1996; act normativ/reglementare tehnică oficială. Publicare aprobată de proprietar la 23.12.2026 (Admin #49).",
+      "assets": []
+    },
+    {
       "id": "GP-108-2004",
       "title": "Ghid pentru proiectarea planurilor generale de aerodromuri.",
       "category": "Ghiduri",
@@ -2082,6 +2098,22 @@
       "assets": []
     },
     {
+      "id": "GP-113-2004",
+      "title": "Ghid privind proiectarea şi execuţia minipiloţilor foraţi (revizuirea şi completarea Îndrumătorului tehnic C 245-1993).",
+      "category": "Ghiduri",
+      "domain": "Construcții",
+      "edition": "Original PDF arhivat (OCR Tesseract 5.4 ron, PASS_TECHNICAL_CANDIDATE)",
+      "legal_status": "Reproducere din sursă PDF oficială arhivată cu rol consultativ. Statut juridic actual necertificat.",
+      "legal_checked_at": "2026-12-23",
+      "integrity": "complet",
+      "path": "documents/GP-113-2004.md",
+      "sha256": "d3d78d896522779712aeab21683bd5defffbf70cc151b7584e7e3b4afbe7762d",
+      "source_url": "https://legislatie.just.ro",
+      "redistribution": "approved",
+      "rights_evidence": "Art. 9 lit. b) din Legea 8/1996; act normativ/reglementare tehnică oficială. Publicare aprobată de proprietar la 23.12.2026 (Admin #49).",
+      "assets": []
+    },
+    {
       "id": "GP-114-2006",
       "title": "Ghid privind hidroizolațiile cu membrane bituminoase aditivate cu APP și SBS",
       "category": "Ghiduri",
@@ -2092,6 +2124,22 @@
       "integrity": "complet",
       "path": "documents/GP-114-2006.md",
       "sha256": "9951d3954872dbeab537194bcca7dc3eac59c77a95421888e4d414e794f64fdb",
+      "source_url": "https://legislatie.just.ro",
+      "redistribution": "approved",
+      "rights_evidence": "Art. 9 lit. b) din Legea 8/1996; act normativ/reglementare tehnică oficială. Publicare aprobată de proprietar la 23.12.2026 (Admin #49).",
+      "assets": []
+    },
+    {
+      "id": "GP-115-2011",
+      "title": "Ghid de proiectare pentru controlul fisurii elementelor masive și pereților structurali de beton armat datorită contracției împiedicate.",
+      "category": "Ghiduri",
+      "domain": "Construcții",
+      "edition": "Original PDF arhivat (OCR Tesseract 5.4 ron, PASS_TECHNICAL_CANDIDATE)",
+      "legal_status": "Reproducere din sursă PDF oficială arhivată cu rol consultativ. Statut juridic actual necertificat.",
+      "legal_checked_at": "2026-12-23",
+      "integrity": "complet",
+      "path": "documents/GP-115-2011.md",
+      "sha256": "0451beb127146d5b6021d38002dadf7e396de19b374eacaf96be2090dadf43d2",
       "source_url": "https://legislatie.just.ro",
       "redistribution": "approved",
       "rights_evidence": "Art. 9 lit. b) din Legea 8/1996; act normativ/reglementare tehnică oficială. Publicare aprobată de proprietar la 23.12.2026 (Admin #49).",
@@ -2188,6 +2236,22 @@
       "integrity": "complet",
       "path": "documents/GP-126-2014.md",
       "sha256": "c87c7c5a171879ce985e30c712884ba17882d2d2b9dba3248567acfa4b13e821",
+      "source_url": "https://legislatie.just.ro",
+      "redistribution": "approved",
+      "rights_evidence": "Art. 9 lit. b) din Legea 8/1996; act normativ/reglementare tehnică oficială. Publicare aprobată de proprietar la 23.12.2026 (Admin #49).",
+      "assets": []
+    },
+    {
+      "id": "GP-128-2014",
+      "title": "Ghid pentru calculul şi proiectarea la acţiunea seismică a structurilor metalice de tip rafturi pentru prezentare şi depozitare în spaţii comerciale.",
+      "category": "Ghiduri",
+      "domain": "Construcții",
+      "edition": "Original PDF arhivat (OCR Tesseract 5.4 ron, PASS_TECHNICAL_CANDIDATE)",
+      "legal_status": "Reproducere din sursă PDF oficială arhivată cu rol consultativ. Statut juridic actual necertificat.",
+      "legal_checked_at": "2026-12-23",
+      "integrity": "complet",
+      "path": "documents/GP-128-2014.md",
+      "sha256": "f1f263ee38f6b0c0a0bf918506b297d4e33929d9d832dc39ba1fa3537413bb20",
       "source_url": "https://legislatie.just.ro",
       "redistribution": "approved",
       "rights_evidence": "Art. 9 lit. b) din Legea 8/1996; act normativ/reglementare tehnică oficială. Publicare aprobată de proprietar la 23.12.2026 (Admin #49).",
@@ -5712,6 +5776,22 @@
       "assets": []
     },
     {
+      "id": "MP-019-2002",
+      "title": "Metodologie privind reabilitarea și modernizarea anvelopei și instalațiilor de încălzire și apă caldă la blocuri cu panouri mari",
+      "category": "Normative",
+      "domain": "Construcții",
+      "edition": "Original PDF arhivat (OCR Tesseract 5.4 ron, PASS_TECHNICAL_CANDIDATE)",
+      "legal_status": "Reproducere din sursă PDF oficială arhivată cu rol consultativ. Statut juridic actual necertificat.",
+      "legal_checked_at": "2026-12-23",
+      "integrity": "complet",
+      "path": "documents/MP-019-2002.md",
+      "sha256": "b0212d229c13f51c7691e6486861f2604e53a8ca5c2d7521eecb0799aa9493ed",
+      "source_url": "https://legislatie.just.ro",
+      "redistribution": "approved",
+      "rights_evidence": "Art. 9 lit. b) din Legea 8/1996; act normativ/reglementare tehnică oficială. Publicare aprobată de proprietar la 23.12.2026 (Admin #49).",
+      "assets": []
+    },
+    {
       "id": "MP-022-2002",
       "title": "Metodologie pentru evaluarea performanțelor termotehnice ale materialelor și produselor pentru construcții",
       "category": "Normative",
@@ -6109,6 +6189,22 @@
       "source_url": "https://legislatie.just.ro",
       "redistribution": "approved",
       "rights_evidence": "Art. 9 lit. b) din Legea 8/1996; reglementare tehnică oficială. Publicare aprobată de proprietar la 23.12.2026 (Admin #49).",
+      "assets": []
+    },
+    {
+      "id": "NE-032-2004",
+      "title": "Normativ pentru întreţinerea şi reparaţia liniilor de cale ferată pentru circulaţia trenurilor cu viteze până la 200 km/h.",
+      "category": "Normative",
+      "domain": "Construcții",
+      "edition": "Original PDF arhivat (OCR Tesseract 5.4 ron, PASS_TECHNICAL_CANDIDATE)",
+      "legal_status": "Reproducere din sursă PDF oficială arhivată cu rol consultativ. Statut juridic actual necertificat.",
+      "legal_checked_at": "2026-12-23",
+      "integrity": "complet",
+      "path": "documents/NE-032-2004.md",
+      "sha256": "c67e236b040f0be05ef66bda874207ac5e25fff00da077a95a3bf7c3936765c2",
+      "source_url": "https://legislatie.just.ro",
+      "redistribution": "approved",
+      "rights_evidence": "Art. 9 lit. b) din Legea 8/1996; act normativ/reglementare tehnică oficială. Publicare aprobată de proprietar la 23.12.2026 (Admin #49).",
       "assets": []
     },
     {
@@ -7137,6 +7233,22 @@
       "source_url": "https://legislatie.just.ro",
       "redistribution": "approved",
       "rights_evidence": "Art. 9 lit. b) din Legea 8/1996; reglementare tehnică oficială. Publicare aprobată de proprietar la 23.12.2026 (Admin #49).",
+      "assets": []
+    },
+    {
+      "id": "NP-029-2002",
+      "title": "Normativ de proiectare,execuţie şi exploatare pentru reţele termice cu conducte preizolate.",
+      "category": "Normative",
+      "domain": "Construcții",
+      "edition": "Original PDF arhivat (OCR Tesseract 5.4 ron, PASS_TECHNICAL_CANDIDATE)",
+      "legal_status": "Reproducere din sursă PDF oficială arhivată cu rol consultativ. Statut juridic actual necertificat.",
+      "legal_checked_at": "2026-12-23",
+      "integrity": "complet",
+      "path": "documents/NP-029-2002.md",
+      "sha256": "678d7fa5fa9c2e282659c4f4fde07ca6729c180d37fba5f4095c17ff1771e51c",
+      "source_url": "https://legislatie.just.ro",
+      "redistribution": "approved",
+      "rights_evidence": "Art. 9 lit. b) din Legea 8/1996; act normativ/reglementare tehnică oficială. Publicare aprobată de proprietar la 23.12.2026 (Admin #49).",
       "assets": []
     },
     {
@@ -8435,6 +8547,22 @@
       "source_url": "https://legislatie.just.ro",
       "redistribution": "approved",
       "rights_evidence": "Art. 9 lit. b) din Legea 8/1996; reglementare tehnică oficială. Publicare aprobată de proprietar la 23.12.2026 (Admin #49).",
+      "assets": []
+    },
+    {
+      "id": "NP-112-2014",
+      "title": "Normativ pentru proiectarea structurilor de fundare directă.",
+      "category": "Normative",
+      "domain": "Construcții",
+      "edition": "Original PDF arhivat (OCR Tesseract 5.4 ron, PASS_TECHNICAL_CANDIDATE)",
+      "legal_status": "Reproducere din sursă PDF oficială arhivată cu rol consultativ. Statut juridic actual necertificat.",
+      "legal_checked_at": "2026-12-23",
+      "integrity": "complet",
+      "path": "documents/NP-112-2014.md",
+      "sha256": "19e3c9ba3db7b9e1a0ed3b72bffb6a8a06be652c96ed8141d9c36738493a09ed",
+      "source_url": "https://legislatie.just.ro",
+      "redistribution": "approved",
+      "rights_evidence": "Art. 9 lit. b) din Legea 8/1996; act normativ/reglementare tehnică oficială. Publicare aprobată de proprietar la 23.12.2026 (Admin #49).",
       "assets": []
     },
     {
@@ -10266,6 +10394,22 @@
       "source_url": "https://legislatie.just.ro",
       "redistribution": "approved",
       "rights_evidence": "Art. 9 lit. b) din Legea 8/1996; reglementare tehnică oficială. Publicare aprobată de proprietar la 23.12.2026 (Admin #49).",
+      "assets": []
+    },
+    {
+      "id": "P-134-1995",
+      "title": "Ghid pentru proiectarea lucrărilor ce înglobează materiale geosintetice.",
+      "category": "Ghiduri",
+      "domain": "Construcții",
+      "edition": "Original PDF arhivat (OCR Tesseract 5.4 ron, PASS_TECHNICAL_CANDIDATE)",
+      "legal_status": "Reproducere din sursă PDF oficială arhivată cu rol consultativ. Statut juridic actual necertificat.",
+      "legal_checked_at": "2026-12-23",
+      "integrity": "complet",
+      "path": "documents/P-134-1995.md",
+      "sha256": "40054b90a5e121f26be31d873327358c04d6f0a80d8c1090dfec7ea8c666502c",
+      "source_url": "https://legislatie.just.ro",
+      "redistribution": "approved",
+      "rights_evidence": "Art. 9 lit. b) din Legea 8/1996; act normativ/reglementare tehnică oficială. Publicare aprobată de proprietar la 23.12.2026 (Admin #49).",
       "assets": []
     },
     {
