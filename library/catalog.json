@@ -201,6 +201,22 @@
       "legal_checked_at": "2026-12-11"
     },
     {
+      "id": "HG-382-2003-ANEXA",
+      "title": "HOTĂRÂRE nr. 382 din 2 aprilie 2003 — Norme metodologice privind exigențele minime de conținut ale documentațiilor de amenajare a teritoriului și de urbanism pentru zonele de riscuri naturale",
+      "category": "Hotărâri de Guvern",
+      "domain": "Urbanism și zone de riscuri naturale",
+      "edition": "Original PDF arhivat (9 pagini, conversie PDF v3 PASS_TECHNICAL_CANDIDATE)",
+      "legal_status": "În vigoare. Reproducere din sursă PDF oficială arhivată cu rol consultativ.",
+      "legal_checked_at": "2026-12-23",
+      "integrity": "complet",
+      "path": "documents/HG-382-2003-ANEXA.md",
+      "sha256": "29cc1d6be793b6175dbead59963615a1f82ceab38480346dc14d4168555ca268",
+      "source_url": "https://legislatie.just.ro",
+      "redistribution": "approved",
+      "rights_evidence": "Art. 9 lit. b) din Legea 8/1996; act normativ oficial. Publicare aprobată de proprietar la 23.12.2026 (Admin #49).",
+      "assets": []
+    },
+    {
       "id": "HG-394-2016",
       "title": "HOTĂRÂRE nr. 394 din 2 iunie 2016 pentru aprobarea Normelor metodologice de aplicare a prevederilor referitoare la atribuirea contractului sectorial/acordului-cadru din Legea nr. 99/2016 privind achizițiile sectoriale",
       "category": "Hotărâri de Guvern",
@@ -351,6 +367,53 @@
       "rights_evidence": "Text legislativ oficial; Legea 8/1996 art. 9 lit. b); QA independentă PASS_SCOPED; distribuire autorizată explicit de proprietar la 09.12.2026. Fără active grafice."
     },
     {
+      "id": "HG-766-1997",
+      "title": "HOTĂRÂRE nr. 766 din 21 noiembrie 1997 pentru aprobarea unor regulamente privind calitatea în construcții",
+      "category": "Hotărâri de Guvern",
+      "domain": "Calitatea în construcții",
+      "edition": "Forma electronică consolidată (09.12.2026, Portal 194013; hotărâre + anexele 1–5 + fișe istorice anexele 6–7 abrogate, 6 imagini)",
+      "legal_status": "În vigoare (cu modificări: HG 675/2002, HG 102/2003, HG 1231/2008, HG 750/2017; anexele 6–7 abrogate). Reproducere electronică arhivată cu rol consultativ.",
+      "legal_checked_at": "2026-12-23",
+      "integrity": "complet",
+      "path": "documents/HG-766-1997.md",
+      "sha256": "c067168d1b7a2c040973c31b3349b54884467b91e346ab14eea40c9e9eb649a0",
+      "source_url": "https://legislatie.just.ro/Public/DetaliiDocumentAfis/194013",
+      "redistribution": "approved",
+      "rights_evidence": "Art. 9 lit. b) din Legea 8/1996; act normativ oficial. Publicare aprobată de proprietar la 23.12.2026 (Admin #49).",
+      "assets": [
+        {
+          "path": "documents/HG-766-1997/194018_A228.jpg",
+          "sha256": "4ce1c8a95578fa7413eb791020624c20329f98d95764ae1a79162f3d3a1aeb03",
+          "rights_evidence": "Facsimil oficial din Anexa 5 la HG nr. 766/1997 (Portal 194018); art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/HG-766-1997/194018_A230.jpg",
+          "sha256": "af3bbd798c24f4fb96aad5b324fead7e5af370e536f06257db49176a7f59ce7d",
+          "rights_evidence": "Facsimil oficial din Anexa 5 la HG nr. 766/1997 (Portal 194018); art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/HG-766-1997/194018_A231.jpg",
+          "sha256": "4bdd77636500645a8d28435866f67a76a41eaec276fda60ce87601c56d7acc18",
+          "rights_evidence": "Facsimil oficial din Anexa 5 la HG nr. 766/1997 (Portal 194018); art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/HG-766-1997/194018_A232.jpg",
+          "sha256": "61c7bc9e5981155e69d9a6baea6a5a609bd2580800b1b82792156c8970063c0b",
+          "rights_evidence": "Facsimil oficial din Anexa 5 la HG nr. 766/1997 (Portal 194018); art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/HG-766-1997/194018_A235.jpg",
+          "sha256": "b3ec1536a0f97a5199d2b36b1757f13e602dbf7300925293c299e4c92fd1f08e",
+          "rights_evidence": "Facsimil oficial din Anexa 5 la HG nr. 766/1997 (Portal 194018); art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/HG-766-1997/194018_A239.jpg",
+          "sha256": "b2af35fff37051accea2ec9ef6a0204d82123deaaeaf9df41a57769221a2661b",
+          "rights_evidence": "Facsimil oficial din Anexa 5 la HG nr. 766/1997 (Portal 194018); art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        }
+      ]
+    },
+    {
       "id": "HG-856-2002",
       "title": "HOTĂRÂRE nr. 856 din 16 august 2002 privind evidenta gestiunii deșeurilor și pentru aprobarea listei cuprinzând deșeurile, inclusiv deșeurile periculoase",
       "category": "Hotărâri de Guvern",
@@ -451,6 +514,173 @@
       "redistribution": "approved",
       "rights_evidence": "Text legislativ oficial: Legea 8/1996 art. 9 lit. b); ediție electronică oficială arhivată, QA independentă PASS. Fără garanție exhaustivă asupra drepturilor terților. Distribuirea fișierelor exacte aprobată de proprietar la 11.12.2026.",
       "legal_checked_at": "2026-12-11"
+    },
+    {
+      "id": "HG-932-2010",
+      "title": "HOTĂRÂRE nr. 932 din 1 septembrie 2010 pentru aprobarea Normelor metodologice de aplicare a Legii nr. 184/2001 privind organizarea și exercitarea profesiei de arhitect",
+      "category": "Hotărâri de Guvern",
+      "domain": "Exercitarea profesiei de arhitect",
+      "edition": "Consolidarea din 24.09.2019 (Portal 218047 act + Portal 218048 anexă integrală, 30 imagini)",
+      "legal_status": "În vigoare (MO 645/16.09.2010; consolidare 24.09.2019). Reproducere electronică arhivată cu rol consultativ.",
+      "legal_checked_at": "2026-12-23",
+      "integrity": "complet",
+      "path": "documents/HG-932-2010.md",
+      "sha256": "96b26b579f2360f76e0a69a9403be2810bf5ba8c4d7a233416baebbc44d08093",
+      "source_url": "https://legislatie.just.ro/Public/DetaliiDocumentAfis/218047",
+      "redistribution": "approved",
+      "rights_evidence": "Art. 9 lit. b) din Legea 8/1996; act normativ oficial. Publicare aprobată de proprietar la 23.12.2026 (Admin #49).",
+      "assets": [
+        {
+          "path": "documents/HG-932-2010/218048_A40.jpg",
+          "sha256": "f5d57f144bb6c5eff5980b40d9b097d294c7f54040859033db000a6df047a441",
+          "rights_evidence": "Formular/model oficial din Anexa la HG nr. 932/2010 (Portal 218048); art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/HG-932-2010/218048_A42.jpg",
+          "sha256": "17af3f911eaf336cbd66b4209a632a5a72b7a0e352ee81c282ae9e1152a87e53",
+          "rights_evidence": "Formular/model oficial din Anexa la HG nr. 932/2010 (Portal 218048); art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/HG-932-2010/218048_A43.jpg",
+          "sha256": "7e87bea98587cc5b89bb6f6de8270aa567caaa68f66f946d630e1fb58b16f6bf",
+          "rights_evidence": "Formular/model oficial din Anexa la HG nr. 932/2010 (Portal 218048); art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/HG-932-2010/218048_A44.jpg",
+          "sha256": "954208603a7c1143a84210684bc0076e7c03e10065bf07e16935749634df4b4a",
+          "rights_evidence": "Formular/model oficial din Anexa la HG nr. 932/2010 (Portal 218048); art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/HG-932-2010/218048_A45.jpg",
+          "sha256": "f98b55366371bb13d94d85bf25b5c073e84f826e4676dc212a7b060fb9d0b67f",
+          "rights_evidence": "Formular/model oficial din Anexa la HG nr. 932/2010 (Portal 218048); art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/HG-932-2010/218048_A46.jpg",
+          "sha256": "e548fa36cf6d5a5d87789ced4c85b264c537fe4688f86f1ac692e2cf3641edf4",
+          "rights_evidence": "Formular/model oficial din Anexa la HG nr. 932/2010 (Portal 218048); art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/HG-932-2010/218048_A47.jpg",
+          "sha256": "91decff5f27bfc3b64807653162c72016be5d221e567f6126b84ebb8633e2555",
+          "rights_evidence": "Formular/model oficial din Anexa la HG nr. 932/2010 (Portal 218048); art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/HG-932-2010/218048_A48.jpg",
+          "sha256": "d7778c75a7d286a896a17f1e8a7d22701671ba21dfc769092ae256227b6a3e78",
+          "rights_evidence": "Formular/model oficial din Anexa la HG nr. 932/2010 (Portal 218048); art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/HG-932-2010/218048_A49.jpg",
+          "sha256": "508714fb305e09f332da094776536d0e8dbdcdcfdc720509785ce5c0426bddd2",
+          "rights_evidence": "Formular/model oficial din Anexa la HG nr. 932/2010 (Portal 218048); art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/HG-932-2010/218048_A50.jpg",
+          "sha256": "6a3d046dabeb227288599e103d896c6fcc51f79ca630c8b284147d3b20e0f3b7",
+          "rights_evidence": "Formular/model oficial din Anexa la HG nr. 932/2010 (Portal 218048); art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/HG-932-2010/218048_A51.jpg",
+          "sha256": "a264c238a4e49e00339d0d28a5c144bf9ea6f4325d2a5fbaf09fdd396759c63c",
+          "rights_evidence": "Formular/model oficial din Anexa la HG nr. 932/2010 (Portal 218048); art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/HG-932-2010/218048_A52.jpg",
+          "sha256": "e69f88b3e4adc749b7d2689187b6165305c58b95896375b802d76293a027ab65",
+          "rights_evidence": "Formular/model oficial din Anexa la HG nr. 932/2010 (Portal 218048); art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/HG-932-2010/218048_A53.jpg",
+          "sha256": "85212d6d249cdefa2f5091179edfeda02fb1dcdcecc56a984005824a9a0a2b73",
+          "rights_evidence": "Formular/model oficial din Anexa la HG nr. 932/2010 (Portal 218048); art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/HG-932-2010/218048_A54.jpg",
+          "sha256": "cf7fe08b2ce605efac4c83f77241dc959f3b3b8aa36b7fee15e8c15d81ca87d1",
+          "rights_evidence": "Formular/model oficial din Anexa la HG nr. 932/2010 (Portal 218048); art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/HG-932-2010/218048_A55.jpg",
+          "sha256": "e7a9e96115beed62169afcc41788d68641d2353854911b584a00ab5884b2e23d",
+          "rights_evidence": "Formular/model oficial din Anexa la HG nr. 932/2010 (Portal 218048); art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/HG-932-2010/218048_A56.jpg",
+          "sha256": "8e98e382278104e1fb500af60ee3ef1f91264a5d3070f8f187dad56f0e3b9476",
+          "rights_evidence": "Formular/model oficial din Anexa la HG nr. 932/2010 (Portal 218048); art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/HG-932-2010/218048_A57.jpg",
+          "sha256": "d402d174e76c5eecf874763fe269feded5afb36751496cf508afa8aff09fafef",
+          "rights_evidence": "Formular/model oficial din Anexa la HG nr. 932/2010 (Portal 218048); art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/HG-932-2010/218048_A58.jpg",
+          "sha256": "bf81bcfe793fd8483f70b517820bc5c6fa831c447642f71bdae6165775e0dea1",
+          "rights_evidence": "Formular/model oficial din Anexa la HG nr. 932/2010 (Portal 218048); art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/HG-932-2010/218048_A59.jpg",
+          "sha256": "fb42a6dfca14690eea5a737b88b63dbf8dcf0af0df3037a3ccaad855b016f635",
+          "rights_evidence": "Formular/model oficial din Anexa la HG nr. 932/2010 (Portal 218048); art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/HG-932-2010/218048_A60.jpg",
+          "sha256": "8b65475f8c57d865a4c481c0273f7d5883cc398266e9a2dc58b971ae6e875d26",
+          "rights_evidence": "Formular/model oficial din Anexa la HG nr. 932/2010 (Portal 218048); art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/HG-932-2010/218048_A61.jpg",
+          "sha256": "6dfdb3e09ebbb2dd42bc3c56206234f38ae26263c9cd2e83bfbeddf2a11dc2f5",
+          "rights_evidence": "Formular/model oficial din Anexa la HG nr. 932/2010 (Portal 218048); art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/HG-932-2010/218048_A62.jpg",
+          "sha256": "d1d6b405c9b1d79d089e798323153a234690d0623eb4d8716b14ad27ff26c246",
+          "rights_evidence": "Formular/model oficial din Anexa la HG nr. 932/2010 (Portal 218048); art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/HG-932-2010/218048_A63.jpg",
+          "sha256": "7d892fd205fef835e2b84c7ec69b07ee789471d7988341aafdcfd4930b28349f",
+          "rights_evidence": "Formular/model oficial din Anexa la HG nr. 932/2010 (Portal 218048); art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/HG-932-2010/218048_A64.jpg",
+          "sha256": "95008b0dd5709f2245c8067996410d966e621163ce0e8b6a4c652ffc652c7108",
+          "rights_evidence": "Formular/model oficial din Anexa la HG nr. 932/2010 (Portal 218048); art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/HG-932-2010/218048_A65.jpg",
+          "sha256": "8ba95b881a2d5a7ddd699b9ec8ae5e7079a6daba23b120d5191a92229b7bca19",
+          "rights_evidence": "Formular/model oficial din Anexa la HG nr. 932/2010 (Portal 218048); art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/HG-932-2010/218048_A66.jpg",
+          "sha256": "f4efd9bd79dbd01950034789d5e05901c239ce25fab997ddbf0f0ce29956bc14",
+          "rights_evidence": "Formular/model oficial din Anexa la HG nr. 932/2010 (Portal 218048); art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/HG-932-2010/218048_A67.jpg",
+          "sha256": "bdcd430557aba3ecf08da24064244621eb361b1bca3ebfd8d9bb0a35d1ede40a",
+          "rights_evidence": "Formular/model oficial din Anexa la HG nr. 932/2010 (Portal 218048); art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/HG-932-2010/218048_A68.jpg",
+          "sha256": "20a54670fd23f0aff969987079097886f029acc9c3cf9692ca48ea1dcad324ec",
+          "rights_evidence": "Formular/model oficial din Anexa la HG nr. 932/2010 (Portal 218048); art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/HG-932-2010/218048_A69.jpg",
+          "sha256": "2243945b216dde4d3c3b8d14ff5479684e2d5d71b42567b0c39253a1e384be3c",
+          "rights_evidence": "Formular/model oficial din Anexa la HG nr. 932/2010 (Portal 218048); art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/HG-932-2010/218048_A70.jpg",
+          "sha256": "f4bfce9fcd62272b79c329b5fb5967e4e2651d755909ab8aa3f1b94a0eb0e105",
+          "rights_evidence": "Formular/model oficial din Anexa la HG nr. 932/2010 (Portal 218048); art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        }
+      ]
     },
     {
       "id": "HG-971-2006",
@@ -1064,6 +1294,33 @@
       "source_url": "https://legislatie.just.ro/Public/DetaliiDocumentAfis/307036",
       "redistribution": "approved",
       "rights_evidence": "Art. 9 lit. b) din Legea 8/1996; text legislativ oficial arhivat. Revizuire limitată; termenii Portalului consultați anterior, acces live 12.12.2026 indisponibil (403). Distribuirea fișierelor exacte aprobată de proprietar la 13.12.2026."
+    },
+    {
+      "id": "LEGE-351-2001",
+      "title": "LEGE nr. 351 din 6 iulie 2001 privind aprobarea Planului de amenajare a teritoriului național - Secțiunea a IV-a - Rețeaua de localități",
+      "category": "Legi",
+      "domain": "Amenajarea teritoriului și rețeaua de localități (PATN)",
+      "edition": "Consolidare afișată (Portal 257237)",
+      "legal_status": "În vigoare (MO 408/24.07.2001, modificată prin Legea 100/2007). Reproducere electronică arhivată cu rol consultativ.",
+      "legal_checked_at": "2026-12-23",
+      "integrity": "complet",
+      "path": "documents/LEGE-351-2001.md",
+      "sha256": "67eae68b100d7c3360684515a53a3929b42129b4875f28a26a36b92a09d7ea87",
+      "source_url": "https://legislatie.just.ro/Public/DetaliiDocumentAfis/257237",
+      "redistribution": "approved",
+      "rights_evidence": "Art. 9 lit. b) din Legea 8/1996; act normativ oficial. Publicare aprobată de proprietar la 23.12.2026 (Admin #49).",
+      "assets": [
+        {
+          "path": "documents/LEGE-351-2001/257237_A4484.jpg",
+          "sha256": "dbae74b37e1bbf5f29db248652b688ecdeea7dcfec01b671bd882658ea4c251a",
+          "rights_evidence": "Hartă oficială anexă la LEGE-351-2001; art. 9 lit. b) din Legea 8/1996. Inspecție vizuală PASS (23.12.2026)."
+        },
+        {
+          "path": "documents/LEGE-351-2001/257237_A4485.jpg",
+          "sha256": "b639505661dfc66fea10a712b7f76885c966ff085de31200f7e9dfd7618afc35",
+          "rights_evidence": "Hartă oficială anexă la LEGE-351-2001; art. 9 lit. b) din Legea 8/1996. Inspecție vizuală PASS (23.12.2026)."
+        }
+      ]
     },
     {
       "id": "LEGE-363-2006",
