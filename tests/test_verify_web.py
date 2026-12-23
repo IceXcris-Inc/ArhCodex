@@ -96,6 +96,9 @@ class WorkflowTests(unittest.TestCase):
         body = self.workflow.split("- name: " + name, 1)[1].split("        run: |", 1)[1]
         return textwrap.dedent(body.split("\n      - ", 1)[0])
 
+    def test_no_sparse_checkout_on_shared_workspace(self):
+        self.assertNotIn("sparse-checkout", self.workflow)
+
     def test_authorization(self):
         guard = ("if: github.repository == 'IceXcris-Inc/ArhCodex' && "
                  "github.actor == 'icexcris' && github.triggering_actor == 'icexcris' "

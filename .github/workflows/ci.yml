@@ -27,6 +27,8 @@ jobs:
           echo '55aa7153f9d88f28d765fcdad5ae6945b5c0f98a36881703817e4c450fa76742  /tmp/node.tar.xz' | sha256sum -c -
           tar -xJf /tmp/node.tar.xz -C /opt
           echo /opt/node-v24.18.0-linux-x64/bin >> "$GITHUB_PATH"
+          # Runners keep the workspace between jobs. A leftover sparse setting survives actions/checkout and hides files.
+          if [ -f .git/config ]; then git config --file .git/config --unset-all core.sparseCheckout || true; fi
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:
           ref: ${{ github.sha }}
