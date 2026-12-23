@@ -1,6 +1,6 @@
 # Catalogul ArhCodex
 
-Documente normative publicate: 198
+Documente normative publicate: 197
 
 | ID | Titlu | Categorie | Ediție | Statut juridic | Integritate | Document |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -201,7 +201,6 @@ Documente normative publicate: 198
 | RTC-7-2022 | Ghid privind metodele de prevenire și control al pătrunderii radonului în clădirile noi | Ghiduri | Original PDF arhivat (40 pagini, conversie PDF v3 PASS_TECHNICAL_CANDIDATE) | Reproducere din sursă PDF oficială arhivată cu rol consultativ. Statut juridic actual necertificat. | complet | [Deschide](documents/RTC-7-2022.md) |
 | SC-007-2013 | Soluții cadru privind reabilitarea termo-higro-energetică a anvelopei clădirilor de locuit existente | Normative | Original PDF arhivat (147 pagini, 0 pag. copertă/fără text, conversie PDF v3 PASS_TECHNICAL_CANDIDATE) | Reproducere din sursă PDF oficială arhivată cu rol consultativ. Statut juridic actual necertificat. | complet | [Deschide](documents/SC-007-2013.md) |
 | ST-050-2006 | Specificaţie tehnică privind utilizarea adezivilor polimerici în construcţii. | Normative | Original PDF arhivat (28 pagini, 0 pag. copertă/fără text, conversie PDF v3 PASS_TECHNICAL_CANDIDATE) | Reproducere din sursă PDF oficială arhivată cu rol consultativ. Statut juridic actual necertificat. | complet | [Deschide](documents/ST-050-2006.md) |
-| ST-051-2013 | Specificație tehnică privind produse pentru construcții. Caracteristici esențiale, niveluri și clase de performanță | Normative | Original PDF arhivat (1227 pagini, 0 pag. copertă/fără text, conversie PDF v3 PASS_TECHNICAL_CANDIDATE) | Reproducere din sursă PDF oficială arhivată cu rol consultativ. Statut juridic actual necertificat. | complet | [Deschide](documents/ST-051-2013.md) |
 
 ## Referințe oficiale
 
