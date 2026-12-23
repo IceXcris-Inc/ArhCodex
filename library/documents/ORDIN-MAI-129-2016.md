@@ -519,76 +519,43 @@ amenajării respective.
           pe baza cărora se solicită avizele de securitate la incendiu 
  
  
-┌────┬─────────────────────────────────────────────────────────────────────────────
-┬──────────────────────────────────────────────────────┐ 
-│Nr. │ Categorii de construcţii, sisteme şi instalaţii prevăzute în anexa nr. 1 la 
-│                  Documente necesare                  │ 
-│crt.│     Hotărârea Guvernului nr. 571/2016 pentru aprobarea categoriilor de       
-├──┬──┬──┬──┬────┬──┬──┬──┬──┬──┬──┬────┬──┬──┬──┬──┬──┤ 
-│    │ construcţii şi amenajări care se supun avizării şi/sau autorizării privind  
-│a)│b)│c)│d)│ e) │f)│g)│h)│i)│j)│k)│ l) │m)│n)│o)│p)│q)│ 
-│    │         securitatea la incendiu, în funcţie de stadiul de execuţie          
-│  │  │  │  │    │  │  │  │  │  │  │    │  │  │  │  │  │ 
-├────┼─────────────────────────────────────────────────────────────────────────────
-┼──┼──┼──┼──┼────┼──┼──┼──┼──┼──┼──┼────┼──┼──┼──┼──┼──┤ 
-│1.  │Construcţii noi                                                              
-│X │X │X │X │X*1)│  │X │  │  │  │  │    │  │  │  │  │X │ 
-├────┼─────────────────────────────────────────────────────────────────────────────
-┼──┼──┼──┼──┼────┼──┼──┼──┼──┼──┼──┼────┼──┼──┼──┼──┼──┤ 
-│2.  │Construcţii existente, la care se execută lucrări de modificare şi/sau       
-│X │X │X │X │X*1)│  │X │  │  │  │  │    │X │  │  │  │X │ 
-│    │schimbare a destinaţiei pentru care se emit autorizaţii de construire        
-│  │  │  │  │    │  │  │  │  │  │  │    │  │  │  │  │  │ 
-├────┼─────────────────────────────────────────────────────────────────────────────
-┼──┼──┼──┼──┼────┼──┼──┼──┼──┼──┼──┼────┼──┼──┼──┼──┼──┤ 
-│3.  │Construcţii existente, la care se execută lucrări de modificare şi/sau       
-│X │  │X │X │X*1)│  │  │X │  │  │  │    │X │  │  │  │X │ 
+┌────┬─────────────────────────────────────────────────────────────────────────────┬──────────────────────────────────────────────────────┐
+│Nr. │ Categorii de construcţii, sisteme şi instalaţii prevăzute în anexa nr. 1 la │                  Documente necesare                  │
+│crt.│     Hotărârea Guvernului nr. 571/2016 pentru aprobarea categoriilor de      ├──┬──┬──┬──┬────┬──┬──┬──┬──┬──┬──┬────┬──┬──┬──┬──┬──┤
+│    │ construcţii şi amenajări care se supun avizării şi/sau autorizării privind  │a)│b)│c)│d)│ e) │f)│g)│h)│i)│j)│k)│ l) │m)│n)│o)│p)│q)│
+│    │         securitatea la incendiu, în funcţie de stadiul de execuţie          │  │  │  │  │    │  │  │  │  │  │  │    │  │  │  │  │  │
+├────┼─────────────────────────────────────────────────────────────────────────────┼──┼──┼──┼──┼────┼──┼──┼──┼──┼──┼──┼────┼──┼──┼──┼──┼──┤
+│1.  │Construcţii noi                                                              │X │X │X │X │X*1)│  │X │  │  │  │  │    │  │  │  │  │X │
+├────┼─────────────────────────────────────────────────────────────────────────────┼──┼──┼──┼──┼────┼──┼──┼──┼──┼──┼──┼────┼──┼──┼──┼──┼──┤
+│2.  │Construcţii existente, la care se execută lucrări de modificare şi/sau       │X │X │X │X │X*1)│  │X │  │  │  │  │    │X │  │  │  │X │
+│    │schimbare a destinaţiei pentru care se emit autorizaţii de construire        │  │  │  │  │    │  │  │  │  │  │  │    │  │  │  │  │  │
+├────┼─────────────────────────────────────────────────────────────────────────────┼──┼──┼──┼──┼────┼──┼──┼──┼──┼──┼──┼────┼──┼──┼──┼──┼──┤
+│3.  │Construcţii existente, la care se execută lucrări de modificare şi/sau       │X │  │X │X │X*1)│  │  │X │  │  │  │    │X │  │  │  │X │
 </pre>
 
 ## Pagina PDF 11
 
-<pre>│    │schimbare a destinaţiei pentru care nu se emit autorizaţii de construire     
-│  │  │  │  │    │  │  │  │  │  │  │    │  │  │  │  │  │ 
-├────┼─────────────────────────────────────────────────────────────────────────────
-┼──┼──┼──┼──┼────┼──┼──┼──┼──┼──┼──┼────┼──┼──┼──┼──┼──┤ 
-│4.  │Staţii publice de distribuţie a carburanţilor pentru autovehicule, cu        
-│X │X │X │X │X*1)│  │  │  │  │  │X │    │  │X │  │X │X │ 
-│    │capacitatea de stocare de maximum 300 mc pentru lichide petroliere ori 
-staţii│  │  │  │  │    │  │  │  │  │  │  │    │  │  │  │  │  │ 
-│    │mixte, precum şi staţii de depozitare şi distribuţie a gazelor naturale      
-│  │  │  │  │    │  │  │  │  │  │  │    │  │  │  │  │  │ 
-│    │comprimate utilizate drept combustibil pentru vehicule (GNCV)*2)             
-│  │  │  │  │    │  │  │  │  │  │  │    │  │  │  │  │  │ 
-├────┼─────────────────────────────────────────────────────────────────────────────
-┼──┼──┼──┼──┼────┼──┼──┼──┼──┼──┼──┼────┼──┼──┼──┼──┼──┤ 
-│5.  │Amplasare construcţii în interiorul parcelelor şi asigurarea posibilităţilor 
-│X │  │  │  │X*3)│X │  │  │  │  │  │    │  │  │  │  │X │ 
-│    │de acces la drumurile publice                                                
-│  │  │  │  │    │  │  │  │  │  │  │    │  │  │  │  │  │ 
-├────┼─────────────────────────────────────────────────────────────────────────────
-┼──┼──┼──┼──┼────┼──┼──┼──┼──┼──┼──┼────┼──┼──┼──┼──┼──┤ 
-│6.  │Sisteme şi reţele de alimentare cu apă pentru stingerea incendiilor la       
-│X │  │  │X │X*4)│  │  │  │  │  │  │ X  │  │  │  │  │X │ 
-│    │platforme şi parcuri industriale noi sau existente, la care se execută       
-│  │  │  │  │    │  │  │  │  │  │  │    │  │  │  │  │  │ 
-│    │lucrări de modificare                                                        
-│  │  │  │  │    │  │  │  │  │  │  │    │  │  │  │  │  │ 
-├────┼─────────────────────────────────────────────────────────────────────────────
-┼──┼──┼──┼──┼────┼──┼──┼──┼──┼──┼──┼────┼──┼──┼──┼──┼──┤ 
-│7.  │Instalaţii de stingere, noi sau existente, la care se execută lucrări de     
-│X │  │  │X │X*5)│  │  │  │  │X │  │X*6)│  │  │X │  │X │ 
-│    │modificare, din clădiri existente care se supun avizării/autorizării         
-│  │  │  │  │    │  │  │  │  │  │  │    │  │  │  │  │  │ 
-├────┼─────────────────────────────────────────────────────────────────────────────
-┼──┼──┼──┼──┼────┼──┼──┼──┼──┼──┼──┼────┼──┼──┼──┼──┼──┤ 
-│8.  │Instalaţii de detectare, semnalizare şi alarmare la incendiu, noi sau        
-│X │  │  │X │    │  │  │  │X │  │  │    │  │  │  │  │X │ 
-│    │existente, la care se execută lucrări de modificare, din clădiri existente,  
-│  │  │  │  │    │  │  │  │  │  │  │    │  │  │  │  │  │ 
-│    │care se supun avizării/autorizării                                           
-│  │  │  │  │    │  │  │  │  │  │  │    │  │  │  │  │  │ 
-└────┴─────────────────────────────────────────────────────────────────────────────
-┴──┴──┴──┴──┴────┴──┴──┴──┴──┴──┴──┴────┴──┴──┴──┴──┴──┘ 
+<pre>│    │schimbare a destinaţiei pentru care nu se emit autorizaţii de construire     │  │  │  │  │    │  │  │  │  │  │  │    │  │  │  │  │  │
+├────┼─────────────────────────────────────────────────────────────────────────────┼──┼──┼──┼──┼────┼──┼──┼──┼──┼──┼──┼────┼──┼──┼──┼──┼──┤
+│4.  │Staţii publice de distribuţie a carburanţilor pentru autovehicule, cu        │X │X │X │X │X*1)│  │  │  │  │  │X │    │  │X │  │X │X │
+│    │capacitatea de stocare de maximum 300 mc pentru lichide petroliere ori staţii│  │  │  │  │    │  │  │  │  │  │  │    │  │  │  │  │  │
+│    │mixte, precum şi staţii de depozitare şi distribuţie a gazelor naturale      │  │  │  │  │    │  │  │  │  │  │  │    │  │  │  │  │  │
+│    │comprimate utilizate drept combustibil pentru vehicule (GNCV)*2)             │  │  │  │  │    │  │  │  │  │  │  │    │  │  │  │  │  │
+├────┼─────────────────────────────────────────────────────────────────────────────┼──┼──┼──┼──┼────┼──┼──┼──┼──┼──┼──┼────┼──┼──┼──┼──┼──┤
+│5.  │Amplasare construcţii în interiorul parcelelor şi asigurarea posibilităţilor │X │  │  │  │X*3)│X │  │  │  │  │  │    │  │  │  │  │X │
+│    │de acces la drumurile publice                                                │  │  │  │  │    │  │  │  │  │  │  │    │  │  │  │  │  │
+├────┼─────────────────────────────────────────────────────────────────────────────┼──┼──┼──┼──┼────┼──┼──┼──┼──┼──┼──┼────┼──┼──┼──┼──┼──┤
+│6.  │Sisteme şi reţele de alimentare cu apă pentru stingerea incendiilor la       │X │  │  │X │X*4)│  │  │  │  │  │  │ X  │  │  │  │  │X │
+│    │platforme şi parcuri industriale noi sau existente, la care se execută       │  │  │  │  │    │  │  │  │  │  │  │    │  │  │  │  │  │
+│    │lucrări de modificare                                                        │  │  │  │  │    │  │  │  │  │  │  │    │  │  │  │  │  │
+├────┼─────────────────────────────────────────────────────────────────────────────┼──┼──┼──┼──┼────┼──┼──┼──┼──┼──┼──┼────┼──┼──┼──┼──┼──┤
+│7.  │Instalaţii de stingere, noi sau existente, la care se execută lucrări de     │X │  │  │X │X*5)│  │  │  │  │X │  │X*6)│  │  │X │  │X │
+│    │modificare, din clădiri existente care se supun avizării/autorizării         │  │  │  │  │    │  │  │  │  │  │  │    │  │  │  │  │  │
+├────┼─────────────────────────────────────────────────────────────────────────────┼──┼──┼──┼──┼────┼──┼──┼──┼──┼──┼──┼────┼──┼──┼──┼──┼──┤
+│8.  │Instalaţii de detectare, semnalizare şi alarmare la incendiu, noi sau        │X │  │  │X │    │  │  │  │X │  │  │    │  │  │  │  │X │
+│    │existente, la care se execută lucrări de modificare, din clădiri existente,  │  │  │  │  │    │  │  │  │  │  │  │    │  │  │  │  │  │
+│    │care se supun avizării/autorizării                                           │  │  │  │  │    │  │  │  │  │  │  │    │  │  │  │  │  │
+└────┴─────────────────────────────────────────────────────────────────────────────┴──┴──┴──┴──┴────┴──┴──┴──┴──┴──┴──┴────┴──┴──┴──┴──┴──┘
  
  
     1. NOTE: 
@@ -676,264 +643,141 @@ grosimea pereţilor şi planşeelor; instalaţiile electrice, sanitare, de înc�
                              securitate la incendiu 
  
  
-┌────┬─────────────────────────────────────────────────┬──┬──┬──┬──┬────┬──┬──┬──┬─
-─┬──┬──┬────┬──┬──┬──┬──┬────┬──┬──┬──┬────┬──┬──┬──┬──┐ 
-│Nr. │ Categorii de construcţii, sisteme şi instalaţii │a)│b)│c)│d)│ e) 
-│f)│g)│h)│i)│j)│k)│ l) │m)│n)│o)│p)│ q) │r)│s)│t)│ u) │v)│w)│x)│y)│ 
-│crt.│      prevăzute în anexele nr. 1 şi 2 la         │  │  │  │  │    │  │  │  │  
-│  │  │    │  │  │  │  │    │  │  │  │    │  │  │  │  │ 
-│    │    Hotărârea Guvernului nr. 571/2016 pentru      │  │  │  │  │    │  │  │  │  
-│  │  │    │  │  │  │  │    │  │  │  │    │  │  │  │  │ 
-│    │   aprobarea categoriilor de construcţii şi      │  │  │  │  │    │  │  │  │  
-│  │  │    │  │  │  │  │    │  │  │  │    │  │  │  │  │ 
-│    │    amenajări care se supun avizării şi/sau      │  │  │  │  │    │  │  │  │  
-│  │  │    │  │  │  │  │    │  │  │  │    │  │  │  │  │ 
-│    │ autorizării privind securitatea la incendiu, în │  │  │  │  │    │  │  │  │  
-│  │  │    │  │  │  │  │    │  │  │  │    │  │  │  │  │ 
-│    │         funcţie de stadiul de execuţie          │  │  │  │  │    │  │  │  │  
-│  │  │    │  │  │  │  │    │  │  │  │    │  │  │  │  │ 
-├────┼─────────────────────────────────────────────────┼──┼──┼──┼──┼────┼──┼──┼──┼─
-─┼──┼──┼────┼──┼──┼──┼──┼────┼──┼──┼──┼────┼──┼──┼──┼──┤ 
-│1.  │Construcţii pentru care a fost emis aviz de      │X │X │X │X │    │X │  │  │  
-│  │  │    │  │X │X │X │ X  │  │  │  │    │  │  │  │X │ 
-│    │securitate la incendiu conform nr. crt. 1 şi 2   │  │  │  │  │    │  │  │  │  
-│  │  │    │  │  │  │  │    │  │  │  │    │  │  │  │  │ 
-│    │din anexa nr. 2 la normele metodologice şi:      │  │  │  │  │    │  │  │  │  
-│  │  │    │  │  │  │  │    │  │  │  │    │  │  │  │  │ 
-│    │a) nu au fost puse în funcţiune;                 │  │  │  │  │    │  │  │  │  
-│  │  │    │  │  │  │  │    │  │  │  │    │  │  │  │  │ 
-│    │b) au fost puse în funcţiune fără autorizaţie de │  │  │  │  │    │  │  │  │  
-│  │  │    │  │  │  │  │    │  │  │  │    │  │  │  │  │ 
-│    │securitate la incendiu şi nu au survenit         │  │  │  │  │    │  │  │  │  
-│  │  │    │  │  │  │  │    │  │  │  │    │  │  │  │  │ 
-│    │modificări ale reglementărilor tehnice, după     │  │  │  │  │    │  │  │  │  
-│  │  │    │  │  │  │  │    │  │  │  │    │  │  │  │  │ 
-│    │momentul punerii în funcţiune.                   │  │  │  │  │    │  │  │  │  
-│  │  │    │  │  │  │  │    │  │  │  │    │  │  │  │  │ 
-├────┼─────────────────────────────────────────────────┼──┼──┼──┼──┼────┼──┼──┼──┼─
-─┼──┼──┼────┼──┼──┼──┼──┼────┼──┼──┼──┼────┼──┼──┼──┼──┤ 
-│2.  │Construcţii pentru care a fost emis aviz de      │X │  │X │X │    │  │X │  │  
-│  │  │    │  │X │X │  │ X  │  │  │  │    │  │  │  │X │ 
-│    │securitate la incendiu conform nr. crt. 3 din    │  │  │  │  │    │  │  │  │  
-│  │  │    │  │  │  │  │    │  │  │  │    │  │  │  │  │ 
-│    │anexa nr. 2 la normele metodologice şi:          │  │  │  │  │    │  │  │  │  
-│  │  │    │  │  │  │  │    │  │  │  │    │  │  │  │  │ 
-│    │a) nu au fost puse în funcţiune;                 │  │  │  │  │    │  │  │  │  
-│  │  │    │  │  │  │  │    │  │  │  │    │  │  │  │  │ 
-│    │b) au fost puse în funcţiune fără autorizaţie de │  │  │  │  │    │  │  │  │  
-│  │  │    │  │  │  │  │    │  │  │  │    │  │  │  │  │ 
-│    │securitate la incendiu şi nu au survenit         │  │  │  │  │    │  │  │  │  
-│  │  │    │  │  │  │  │    │  │  │  │    │  │  │  │  │ 
-│    │modificări ale reglementărilor tehnice, după     │  │  │  │  │    │  │  │  │  
-│  │  │    │  │  │  │  │    │  │  │  │    │  │  │  │  │ 
-│    │momentul punerii în funcţiune.                   │  │  │  │  │    │  │  │  │  
-│  │  │    │  │  │  │  │    │  │  │  │    │  │  │  │  │ 
-├────┼─────────────────────────────────────────────────┼──┼──┼──┼──┼────┼──┼──┼──┼─
-─┼──┼──┼────┼──┼──┼──┼──┼────┼──┼──┼──┼────┼──┼──┼──┼──┤ 
-│3.  │Construcţii şi amenajări, în scopul intrării în  │X │X │  │X │X*1)│X │  │  │  
+┌────┬─────────────────────────────────────────────────┬──┬──┬──┬──┬────┬──┬──┬──┬──┬──┬──┬────┬──┬──┬──┬──┬────┬──┬──┬──┬────┬──┬──┬──┬──┐
+│Nr. │ Categorii de construcţii, sisteme şi instalaţii │a)│b)│c)│d)│ e) │f)│g)│h)│i)│j)│k)│ l) │m)│n)│o)│p)│ q) │r)│s)│t)│ u) │v)│w)│x)│y)│
+│crt.│      prevăzute în anexele nr. 1 şi 2 la         │  │  │  │  │    │  │  │  │  │  │  │    │  │  │  │  │    │  │  │  │    │  │  │  │  │
+│    │    Hotărârea Guvernului nr. 571/2016 pentru     │  │  │  │  │    │  │  │  │  │  │  │    │  │  │  │  │    │  │  │  │    │  │  │  │  │
+│    │   aprobarea categoriilor de construcţii şi      │  │  │  │  │    │  │  │  │  │  │  │    │  │  │  │  │    │  │  │  │    │  │  │  │  │
+│    │    amenajări care se supun avizării şi/sau      │  │  │  │  │    │  │  │  │  │  │  │    │  │  │  │  │    │  │  │  │    │  │  │  │  │
+│    │ autorizării privind securitatea la incendiu, în │  │  │  │  │    │  │  │  │  │  │  │    │  │  │  │  │    │  │  │  │    │  │  │  │  │
+│    │         funcţie de stadiul de execuţie          │  │  │  │  │    │  │  │  │  │  │  │    │  │  │  │  │    │  │  │  │    │  │  │  │  │
+├────┼─────────────────────────────────────────────────┼──┼──┼──┼──┼────┼──┼──┼──┼──┼──┼──┼────┼──┼──┼──┼──┼────┼──┼──┼──┼────┼──┼──┼──┼──┤
+│1.  │Construcţii pentru care a fost emis aviz de      │X │X │X │X │    │X │  │  │  │  │  │    │  │X │X │X │ X  │  │  │  │    │  │  │  │X │
+│    │securitate la incendiu conform nr. crt. 1 şi 2   │  │  │  │  │    │  │  │  │  │  │  │    │  │  │  │  │    │  │  │  │    │  │  │  │  │
+│    │din anexa nr. 2 la normele metodologice şi:      │  │  │  │  │    │  │  │  │  │  │  │    │  │  │  │  │    │  │  │  │    │  │  │  │  │
+│    │a) nu au fost puse în funcţiune;                 │  │  │  │  │    │  │  │  │  │  │  │    │  │  │  │  │    │  │  │  │    │  │  │  │  │
+│    │b) au fost puse în funcţiune fără autorizaţie de │  │  │  │  │    │  │  │  │  │  │  │    │  │  │  │  │    │  │  │  │    │  │  │  │  │
+│    │securitate la incendiu şi nu au survenit         │  │  │  │  │    │  │  │  │  │  │  │    │  │  │  │  │    │  │  │  │    │  │  │  │  │
+│    │modificări ale reglementărilor tehnice, după     │  │  │  │  │    │  │  │  │  │  │  │    │  │  │  │  │    │  │  │  │    │  │  │  │  │
+│    │momentul punerii în funcţiune.                   │  │  │  │  │    │  │  │  │  │  │  │    │  │  │  │  │    │  │  │  │    │  │  │  │  │
+├────┼─────────────────────────────────────────────────┼──┼──┼──┼──┼────┼──┼──┼──┼──┼──┼──┼────┼──┼──┼──┼──┼────┼──┼──┼──┼────┼──┼──┼──┼──┤
+│2.  │Construcţii pentru care a fost emis aviz de      │X │  │X │X │    │  │X │  │  │  │  │    │  │X │X │  │ X  │  │  │  │    │  │  │  │X │
+│    │securitate la incendiu conform nr. crt. 3 din    │  │  │  │  │    │  │  │  │  │  │  │    │  │  │  │  │    │  │  │  │    │  │  │  │  │
+│    │anexa nr. 2 la normele metodologice şi:          │  │  │  │  │    │  │  │  │  │  │  │    │  │  │  │  │    │  │  │  │    │  │  │  │  │
+│    │a) nu au fost puse în funcţiune;                 │  │  │  │  │    │  │  │  │  │  │  │    │  │  │  │  │    │  │  │  │    │  │  │  │  │
+│    │b) au fost puse în funcţiune fără autorizaţie de │  │  │  │  │    │  │  │  │  │  │  │    │  │  │  │  │    │  │  │  │    │  │  │  │  │
+│    │securitate la incendiu şi nu au survenit         │  │  │  │  │    │  │  │  │  │  │  │    │  │  │  │  │    │  │  │  │    │  │  │  │  │
+│    │modificări ale reglementărilor tehnice, după     │  │  │  │  │    │  │  │  │  │  │  │    │  │  │  │  │    │  │  │  │    │  │  │  │  │
+│    │momentul punerii în funcţiune.                   │  │  │  │  │    │  │  │  │  │  │  │    │  │  │  │  │    │  │  │  │    │  │  │  │  │
+├────┼─────────────────────────────────────────────────┼──┼──┼──┼──┼────┼──┼──┼──┼──┼──┼──┼────┼──┼──┼──┼──┼────┼──┼──┼──┼────┼──┼──┼──┼──┤
+│3.  │Construcţii şi amenajări, în scopul intrării în  │X │X │  │X │X*1)│X │  │  │  │  │  │    │X │X │X │X │ X  │  │  │  │    │  │  │  │X │
 </pre>
 
 ## Pagina PDF 14
 
-<pre>│  │  │    │X │X │X │X │ X  │  │  │  │    │  │  │  │X │ 
-│    │legalitate, cu autorizaţie de construire emisă   │  │  │  │  │    │  │  │  │  
-│  │  │    │  │  │  │  │    │  │  │  │    │  │  │  │  │ 
-│    │potrivit legii, care au fost puse în funcţiune   │  │  │  │  │    │  │  │  │  
-│  │  │    │  │  │  │  │    │  │  │  │    │  │  │  │  │ 
-│    │fără autorizaţie de securitate la incendiu:      │  │  │  │  │    │  │  │  │  
-│  │  │    │  │  │  │  │    │  │  │  │    │  │  │  │  │ 
-│    │a) pentru care nu s-a emis aviz de securitate la │  │  │  │  │    │  │  │  │  
-│  │  │    │  │  │  │  │    │  │  │  │    │  │  │  │  │ 
-│    │incendiu;                                        │  │  │  │  │    │  │  │  │  
-│  │  │    │  │  │  │  │    │  │  │  │    │  │  │  │  │ 
-│    │b) a fost emis aviz de securitate la incendiu,   │  │  │  │  │    │  │  │  │  
-│  │  │    │  │  │  │  │    │  │  │  │    │  │  │  │  │ 
-│    │dar au survenit modificări ale reglementărilor   │  │  │  │  │    │  │  │  │  
-│  │  │    │  │  │  │  │    │  │  │  │    │  │  │  │  │ 
-│    │tehnice de la momentul punerii în funcţiune şi   │  │  │  │  │    │  │  │  │  
-│  │  │    │  │  │  │  │    │  │  │  │    │  │  │  │  │ 
-│    │până la momentul solicitării autorizaţiei de     │  │  │  │  │    │  │  │  │  
-│  │  │    │  │  │  │  │    │  │  │  │    │  │  │  │  │ 
-│    │securitate la incendiu                           │  │  │  │  │    │  │  │  │  
-│  │  │    │  │  │  │  │    │  │  │  │    │  │  │  │  │ 
-├────┼─────────────────────────────────────────────────┼──┼──┼──┼──┼────┼──┼──┼──┼─
-─┼──┼──┼────┼──┼──┼──┼──┼────┼──┼──┼──┼────┼──┼──┼──┼──┤ 
-│4.  │Construcţii şi amenajări, în scopul intrării în  │X │  │  │X │X*1)│  │X │  │  
-│  │  │    │X │X │X │  │ X  │  │  │  │    │  │  │  │X │ 
-│    │legalitate, pentru care nu au fost emise,        │  │  │  │  │    │  │  │  │  
-│  │  │    │  │  │  │  │    │  │  │  │    │  │  │  │  │ 
-│    │potrivit legii, autorizaţii de construire, care  │  │  │  │  │    │  │  │  │  
-│  │  │    │  │  │  │  │    │  │  │  │    │  │  │  │  │ 
-│    │au fost puse în funcţiune fără autorizaţie de    │  │  │  │  │    │  │  │  │  
-│  │  │    │  │  │  │  │    │  │  │  │    │  │  │  │  │ 
-│    │securitate la incendiu:                          │  │  │  │  │    │  │  │  │  
-│  │  │    │  │  │  │  │    │  │  │  │    │  │  │  │  │ 
-│    │a) pentru care nu s-a emis aviz de securitate la │  │  │  │  │    │  │  │  │  
-│  │  │    │  │  │  │  │    │  │  │  │    │  │  │  │  │ 
-│    │incendiu;                                        │  │  │  │  │    │  │  │  │  
-│  │  │    │  │  │  │  │    │  │  │  │    │  │  │  │  │ 
-│    │b) a fost emis aviz de securitate la incendiu,   │  │  │  │  │    │  │  │  │  
-│  │  │    │  │  │  │  │    │  │  │  │    │  │  │  │  │ 
-│    │dar au survenit modificări ale reglementărilor   │  │  │  │  │    │  │  │  │  
-│  │  │    │  │  │  │  │    │  │  │  │    │  │  │  │  │ 
-│    │tehnice de la momentul punerii în funcţiune şi   │  │  │  │  │    │  │  │  │  
-│  │  │    │  │  │  │  │    │  │  │  │    │  │  │  │  │ 
-│    │până la momentul solicitării autorizaţiei de     │  │  │  │  │    │  │  │  │  
-│  │  │    │  │  │  │  │    │  │  │  │    │  │  │  │  │ 
-│    │securitate la incendiu.                          │  │  │  │  │    │  │  │  │  
-│  │  │    │  │  │  │  │    │  │  │  │    │  │  │  │  │ 
-├────┼─────────────────────────────────────────────────┼──┼──┼──┼──┼────┼──┼──┼──┼─
-─┼──┼──┼────┼──┼──┼──┼──┼────┼──┼──┼──┼────┼──┼──┼──┼──┤ 
-│5.  │Construcţii şi amenajări existente la care       │X │X │  │X │X*1)│X │  │  │  
-│  │  │    │X │X │X │X │ X  │  │  │  │    │  │  │  │X │ 
-│    │solicitanţii nu pot prezenta, din motive         │  │  │  │  │    │  │  │  │  
-│  │  │    │  │  │  │  │    │  │  │  │    │  │  │  │  │ 
-│    │obiective, cum sunt pierderea, distrugerea,      │  │  │  │  │    │  │  │  │  
-│  │  │    │  │  │  │  │    │  │  │  │    │  │  │  │  │ 
-│    │furtul, documentaţiile care au stat la baza      │  │  │  │  │    │  │  │  │  
-│  │  │    │  │  │  │  │    │  │  │  │    │  │  │  │  │ 
-│    │emiterii avizelor sau autorizaţiilor (dacă       │  │  │  │  │    │  │  │  │  
-│  │  │    │  │  │  │  │    │  │  │  │    │  │  │  │  │ 
-│    │lucrările de conformare necesită autorizaţie de  │  │  │  │  │    │  │  │  │  
-│  │  │    │  │  │  │  │    │  │  │  │    │  │  │  │  │ 
-│    │construire)                                      │  │  │  │  │    │  │  │  │  
-│  │  │    │  │  │  │  │    │  │  │  │    │  │  │  │  │ 
-├────┼─────────────────────────────────────────────────┼──┼──┼──┼──┼────┼──┼──┼──┼─
-─┼──┼──┼────┼──┼──┼──┼──┼────┼──┼──┼──┼────┼──┼──┼──┼──┤ 
-│6.  │Construcţii şi amenajări existente la care       │X │  │  │X │X*1)│  │X │  │  
-│  │  │    │X │X │X │  │ X  │  │  │  │    │  │  │  │X │ 
-│    │solicitanţii nu pot prezenta, din motive         │  │  │  │  │    │  │  │  │  
+<pre>│    │legalitate, cu autorizaţie de construire emisă   │  │  │  │  │    │  │  │  │  │  │  │    │  │  │  │  │    │  │  │  │    │  │  │  │  │
+│    │potrivit legii, care au fost puse în funcţiune   │  │  │  │  │    │  │  │  │  │  │  │    │  │  │  │  │    │  │  │  │    │  │  │  │  │
+│    │fără autorizaţie de securitate la incendiu:      │  │  │  │  │    │  │  │  │  │  │  │    │  │  │  │  │    │  │  │  │    │  │  │  │  │
+│    │a) pentru care nu s-a emis aviz de securitate la │  │  │  │  │    │  │  │  │  │  │  │    │  │  │  │  │    │  │  │  │    │  │  │  │  │
+│    │incendiu;                                        │  │  │  │  │    │  │  │  │  │  │  │    │  │  │  │  │    │  │  │  │    │  │  │  │  │
+│    │b) a fost emis aviz de securitate la incendiu,   │  │  │  │  │    │  │  │  │  │  │  │    │  │  │  │  │    │  │  │  │    │  │  │  │  │
+│    │dar au survenit modificări ale reglementărilor   │  │  │  │  │    │  │  │  │  │  │  │    │  │  │  │  │    │  │  │  │    │  │  │  │  │
+│    │tehnice de la momentul punerii în funcţiune şi   │  │  │  │  │    │  │  │  │  │  │  │    │  │  │  │  │    │  │  │  │    │  │  │  │  │
+│    │până la momentul solicitării autorizaţiei de     │  │  │  │  │    │  │  │  │  │  │  │    │  │  │  │  │    │  │  │  │    │  │  │  │  │
+│    │securitate la incendiu                           │  │  │  │  │    │  │  │  │  │  │  │    │  │  │  │  │    │  │  │  │    │  │  │  │  │
+├────┼─────────────────────────────────────────────────┼──┼──┼──┼──┼────┼──┼──┼──┼──┼──┼──┼────┼──┼──┼──┼──┼────┼──┼──┼──┼────┼──┼──┼──┼──┤
+│4.  │Construcţii şi amenajări, în scopul intrării în  │X │  │  │X │X*1)│  │X │  │  │  │  │    │X │X │X │  │ X  │  │  │  │    │  │  │  │X │
+│    │legalitate, pentru care nu au fost emise,        │  │  │  │  │    │  │  │  │  │  │  │    │  │  │  │  │    │  │  │  │    │  │  │  │  │
+│    │potrivit legii, autorizaţii de construire, care  │  │  │  │  │    │  │  │  │  │  │  │    │  │  │  │  │    │  │  │  │    │  │  │  │  │
+│    │au fost puse în funcţiune fără autorizaţie de    │  │  │  │  │    │  │  │  │  │  │  │    │  │  │  │  │    │  │  │  │    │  │  │  │  │
+│    │securitate la incendiu:                          │  │  │  │  │    │  │  │  │  │  │  │    │  │  │  │  │    │  │  │  │    │  │  │  │  │
+│    │a) pentru care nu s-a emis aviz de securitate la │  │  │  │  │    │  │  │  │  │  │  │    │  │  │  │  │    │  │  │  │    │  │  │  │  │
+│    │incendiu;                                        │  │  │  │  │    │  │  │  │  │  │  │    │  │  │  │  │    │  │  │  │    │  │  │  │  │
+│    │b) a fost emis aviz de securitate la incendiu,   │  │  │  │  │    │  │  │  │  │  │  │    │  │  │  │  │    │  │  │  │    │  │  │  │  │
+│    │dar au survenit modificări ale reglementărilor   │  │  │  │  │    │  │  │  │  │  │  │    │  │  │  │  │    │  │  │  │    │  │  │  │  │
+│    │tehnice de la momentul punerii în funcţiune şi   │  │  │  │  │    │  │  │  │  │  │  │    │  │  │  │  │    │  │  │  │    │  │  │  │  │
+│    │până la momentul solicitării autorizaţiei de     │  │  │  │  │    │  │  │  │  │  │  │    │  │  │  │  │    │  │  │  │    │  │  │  │  │
+│    │securitate la incendiu.                          │  │  │  │  │    │  │  │  │  │  │  │    │  │  │  │  │    │  │  │  │    │  │  │  │  │
+├────┼─────────────────────────────────────────────────┼──┼──┼──┼──┼────┼──┼──┼──┼──┼──┼──┼────┼──┼──┼──┼──┼────┼──┼──┼──┼────┼──┼──┼──┼──┤
+│5.  │Construcţii şi amenajări existente la care       │X │X │  │X │X*1)│X │  │  │  │  │  │    │X │X │X │X │ X  │  │  │  │    │  │  │  │X │
+│    │solicitanţii nu pot prezenta, din motive         │  │  │  │  │    │  │  │  │  │  │  │    │  │  │  │  │    │  │  │  │    │  │  │  │  │
+│    │obiective, cum sunt pierderea, distrugerea,      │  │  │  │  │    │  │  │  │  │  │  │    │  │  │  │  │    │  │  │  │    │  │  │  │  │
+│    │furtul, documentaţiile care au stat la baza      │  │  │  │  │    │  │  │  │  │  │  │    │  │  │  │  │    │  │  │  │    │  │  │  │  │
+│    │emiterii avizelor sau autorizaţiilor (dacă       │  │  │  │  │    │  │  │  │  │  │  │    │  │  │  │  │    │  │  │  │    │  │  │  │  │
+│    │lucrările de conformare necesită autorizaţie de  │  │  │  │  │    │  │  │  │  │  │  │    │  │  │  │  │    │  │  │  │    │  │  │  │  │
+│    │construire)                                      │  │  │  │  │    │  │  │  │  │  │  │    │  │  │  │  │    │  │  │  │    │  │  │  │  │
+├────┼─────────────────────────────────────────────────┼──┼──┼──┼──┼────┼──┼──┼──┼──┼──┼──┼────┼──┼──┼──┼──┼────┼──┼──┼──┼────┼──┼──┼──┼──┤
+│6.  │Construcţii şi amenajări existente la care       │X │  │  │X │X*1)│  │X │  │  │  │  │    │X │X │X │  │ X  │  │  │  │    │  │  │  │X │
+│    │solicitanţii nu pot prezenta, din motive         │  │  │  │  │    │  │  │  │  │  │  │    │  │  │  │  │    │  │  │  │    │  │  │  │  │
 </pre>
 
 ## Pagina PDF 15
 
-<pre>│  │  │    │  │  │  │  │    │  │  │  │    │  │  │  │  │ 
-│    │obiective, cum sunt pierderea, distrugerea,      │  │  │  │  │    │  │  │  │  
-│  │  │    │  │  │  │  │    │  │  │  │    │  │  │  │  │ 
-│    │furtul, documentaţiile care au stat la baza      │  │  │  │  │    │  │  │  │  
-│  │  │    │  │  │  │  │    │  │  │  │    │  │  │  │  │ 
-│    │emiterii avizelor sau autorizaţiilor (dacă       │  │  │  │  │    │  │  │  │  
-│  │  │    │  │  │  │  │    │  │  │  │    │  │  │  │  │ 
-│    │lucrările de conformare nu necesită autorizaţie  │  │  │  │  │    │  │  │  │  
-│  │  │    │  │  │  │  │    │  │  │  │    │  │  │  │  │ 
-│    │de construire)                                   │  │  │  │  │    │  │  │  │  
-│  │  │    │  │  │  │  │    │  │  │  │    │  │  │  │  │ 
-├────┼─────────────────────────────────────────────────┼──┼──┼──┼──┼────┼──┼──┼──┼─
-─┼──┼──┼────┼──┼──┼──┼──┼────┼──┼──┼──┼────┼──┼──┼──┼──┤ 
-│7.  │Amenajări temporare pentru spectacole sau        │X │  │  │X │X*1)│  │  │  │  
-│  │  │    │  │  │X │  │    │X │X │  │    │  │  │  │X │ 
-│    │întruniri în aer liber, cu capacitatea mai mare  │  │  │  │  │    │  │  │  │  
-│  │  │    │  │  │  │  │    │  │  │  │    │  │  │  │  │ 
-│    │de sau egală cu 200 de locuri pe scaune, ori     │  │  │  │  │    │  │  │  │  
-│  │  │    │  │  │  │  │    │  │  │  │    │  │  │  │  │ 
-│    │având destinaţia comercială, cu aria desfăşurată/│  │  │  │  │    │  │  │  │  
-│  │  │    │  │  │  │  │    │  │  │  │    │  │  │  │  │ 
-│    │suprafaţa mai mare de sau egală cu 2.500 mp      │  │  │  │  │    │  │  │  │  
-│  │  │    │  │  │  │  │    │  │  │  │    │  │  │  │  │ 
-├────┼─────────────────────────────────────────────────┼──┼──┼──┼──┼────┼──┼──┼──┼─
-─┼──┼──┼────┼──┼──┼──┼──┼────┼──┼──┼──┼────┼──┼──┼──┼──┤ 
-│8.  │Sisteme de alimentare cu apă pentru stingerea    │X │  │  │  │X*2)│  │  │  │X 
-│  │  │    │  │X │X │X │X   │  │  │  │    │  │  │  │X │ 
-│    │incendiilor în localităţi*3)                     │  │  │  │  │    │  │  │  │  
-│  │  │    │  │  │  │  │    │  │  │  │    │  │  │  │  │ 
-├────┼─────────────────────────────────────────────────┼──┼──┼──┼──┼────┼──┼──┼──┼─
-─┼──┼──┼────┼──┼──┼──┼──┼────┼──┼──┼──┼────┼──┼──┼──┼──┤ 
-│9.  │Sisteme, lucrări şi reţele de alimentare cu apă  │X │  │X │  │X*2)│  │  │  │X 
-│  │  │    │  │X │X │X │X   │  │  │  │    │  │  │  │X │ 
-│    │pentru stingerea incendiilor pe platforme şi     │  │  │  │  │    │  │  │  │  
-│  │  │    │  │  │  │  │    │  │  │  │    │  │  │  │  │ 
-│    │parcuri industriale*4)                           │  │  │  │  │    │  │  │  │  
-│  │  │    │  │  │  │  │    │  │  │  │    │  │  │  │  │ 
-├────┼─────────────────────────────────────────────────┼──┼──┼──┼──┼────┼──┼──┼──┼─
-─┼──┼──┼────┼──┼──┼──┼──┼────┼──┼──┼──┼────┼──┼──┼──┼──┤ 
-│10. │Instalaţii de stingere, noi sau existente, la    │X │  │X │  │    │  │  │  │X 
-│X │X │    │  │X │X │X │X   │  │  │  │    │  │X │  │X │ 
-│    │care se execută lucrări de modificare, din       │  │  │  │  │    │  │  │  │  
-│  │  │    │  │  │  │  │    │  │  │  │    │  │  │  │  │ 
-│    │clădiri existente care se supun avizării/        │  │  │  │  │    │  │  │  │  
-│  │  │    │  │  │  │  │    │  │  │  │    │  │  │  │  │ 
-│    │autorizării, pentru care a fost emis aviz de     │  │  │  │  │    │  │  │  │  
-│  │  │    │  │  │  │  │    │  │  │  │    │  │  │  │  │ 
-│    │securitate la incendiu*4)                        │  │  │  │  │    │  │  │  │  
-│  │  │    │  │  │  │  │    │  │  │  │    │  │  │  │  │ 
-├────┼─────────────────────────────────────────────────┼──┼──┼──┼──┼────┼──┼──┼──┼─
-─┼──┼──┼────┼──┼──┼──┼──┼────┼──┼──┼──┼────┼──┼──┼──┼──┤ 
-│11. │Instalaţii de detectare, semnalizare şi alarmare │X │  │X │  │    │  │  │  │  
-│  │  │ X  │  │X │X │X │X   │  │  │  │    │  │  │  │X │ 
-│    │la incendiu, noi sau existente, la care se       │  │  │  │  │    │  │  │  │  
-│  │  │    │  │  │  │  │    │  │  │  │    │  │  │  │  │ 
-│    │execută lucrări de modificare, din clădiri       │  │  │  │  │    │  │  │  │  
-│  │  │    │  │  │  │  │    │  │  │  │    │  │  │  │  │ 
-│    │existente, care se supun avizării/autorizării,   │  │  │  │  │    │  │  │  │  
-│  │  │    │  │  │  │  │    │  │  │  │    │  │  │  │  │ 
-│    │pentru care a fost emis aviz de securitate la    │  │  │  │  │    │  │  │  │  
-│  │  │    │  │  │  │  │    │  │  │  │    │  │  │  │  │ 
-│    │incendiu*4)                                      │  │  │  │  │    │  │  │  │  
-│  │  │    │  │  │  │  │    │  │  │  │    │  │  │  │  │ 
-├────┼─────────────────────────────────────────────────┼──┼──┼──┼──┼────┼──┼──┼──┼─
-─┼──┼──┼────┼──┼──┼──┼──┼────┼──┼──┼──┼────┼──┼──┼──┼──┤ 
-│12. │Staţii publice de distribuţie a carburanţilor    │X │X │X │X │X*6)│  │  │X │  
-│  │  │    │  │X │X │X │ X  │  │  │X │ X  │  │  │  │X │ 
-│    │pentru autovehicule, cu capacitatea de stocare de│  │  │  │  │    │  │  │  │  
+<pre>│    │obiective, cum sunt pierderea, distrugerea,      │  │  │  │  │    │  │  │  │  │  │  │    │  │  │  │  │    │  │  │  │    │  │  │  │  │
+│    │furtul, documentaţiile care au stat la baza      │  │  │  │  │    │  │  │  │  │  │  │    │  │  │  │  │    │  │  │  │    │  │  │  │  │
+│    │emiterii avizelor sau autorizaţiilor (dacă       │  │  │  │  │    │  │  │  │  │  │  │    │  │  │  │  │    │  │  │  │    │  │  │  │  │
+│    │lucrările de conformare nu necesită autorizaţie  │  │  │  │  │    │  │  │  │  │  │  │    │  │  │  │  │    │  │  │  │    │  │  │  │  │
+│    │de construire)                                   │  │  │  │  │    │  │  │  │  │  │  │    │  │  │  │  │    │  │  │  │    │  │  │  │  │
+├────┼─────────────────────────────────────────────────┼──┼──┼──┼──┼────┼──┼──┼──┼──┼──┼──┼────┼──┼──┼──┼──┼────┼──┼──┼──┼────┼──┼──┼──┼──┤
+│7.  │Amenajări temporare pentru spectacole sau        │X │  │  │X │X*1)│  │  │  │  │  │  │    │  │  │X │  │    │X │X │  │    │  │  │  │X │
+│    │întruniri în aer liber, cu capacitatea mai mare  │  │  │  │  │    │  │  │  │  │  │  │    │  │  │  │  │    │  │  │  │    │  │  │  │  │
+│    │de sau egală cu 200 de locuri pe scaune, ori     │  │  │  │  │    │  │  │  │  │  │  │    │  │  │  │  │    │  │  │  │    │  │  │  │  │
+│    │având destinaţia comercială, cu aria desfăşurată/│  │  │  │  │    │  │  │  │  │  │  │    │  │  │  │  │    │  │  │  │    │  │  │  │  │
+│    │suprafaţa mai mare de sau egală cu 2.500 mp      │  │  │  │  │    │  │  │  │  │  │  │    │  │  │  │  │    │  │  │  │    │  │  │  │  │
+├────┼─────────────────────────────────────────────────┼──┼──┼──┼──┼────┼──┼──┼──┼──┼──┼──┼────┼──┼──┼──┼──┼────┼──┼──┼──┼────┼──┼──┼──┼──┤
+│8.  │Sisteme de alimentare cu apă pentru stingerea    │X │  │  │  │X*2)│  │  │  │X │  │  │    │  │X │X │X │X   │  │  │  │    │  │  │  │X │
+│    │incendiilor în localităţi*3)                     │  │  │  │  │    │  │  │  │  │  │  │    │  │  │  │  │    │  │  │  │    │  │  │  │  │
+├────┼─────────────────────────────────────────────────┼──┼──┼──┼──┼────┼──┼──┼──┼──┼──┼──┼────┼──┼──┼──┼──┼────┼──┼──┼──┼────┼──┼──┼──┼──┤
+│9.  │Sisteme, lucrări şi reţele de alimentare cu apă  │X │  │X │  │X*2)│  │  │  │X │  │  │    │  │X │X │X │X   │  │  │  │    │  │  │  │X │
+│    │pentru stingerea incendiilor pe platforme şi     │  │  │  │  │    │  │  │  │  │  │  │    │  │  │  │  │    │  │  │  │    │  │  │  │  │
+│    │parcuri industriale*4)                           │  │  │  │  │    │  │  │  │  │  │  │    │  │  │  │  │    │  │  │  │    │  │  │  │  │
+├────┼─────────────────────────────────────────────────┼──┼──┼──┼──┼────┼──┼──┼──┼──┼──┼──┼────┼──┼──┼──┼──┼────┼──┼──┼──┼────┼──┼──┼──┼──┤
+│10. │Instalaţii de stingere, noi sau existente, la    │X │  │X │  │    │  │  │  │X │X │X │    │  │X │X │X │X   │  │  │  │    │  │X │  │X │
+│    │care se execută lucrări de modificare, din       │  │  │  │  │    │  │  │  │  │  │  │    │  │  │  │  │    │  │  │  │    │  │  │  │  │
+│    │clădiri existente care se supun avizării/        │  │  │  │  │    │  │  │  │  │  │  │    │  │  │  │  │    │  │  │  │    │  │  │  │  │
+│    │autorizării, pentru care a fost emis aviz de     │  │  │  │  │    │  │  │  │  │  │  │    │  │  │  │  │    │  │  │  │    │  │  │  │  │
+│    │securitate la incendiu*4)                        │  │  │  │  │    │  │  │  │  │  │  │    │  │  │  │  │    │  │  │  │    │  │  │  │  │
+├────┼─────────────────────────────────────────────────┼──┼──┼──┼──┼────┼──┼──┼──┼──┼──┼──┼────┼──┼──┼──┼──┼────┼──┼──┼──┼────┼──┼──┼──┼──┤
+│11. │Instalaţii de detectare, semnalizare şi alarmare │X │  │X │  │    │  │  │  │  │  │  │ X  │  │X │X │X │X   │  │  │  │    │  │  │  │X │
+│    │la incendiu, noi sau existente, la care se       │  │  │  │  │    │  │  │  │  │  │  │    │  │  │  │  │    │  │  │  │    │  │  │  │  │
+│    │execută lucrări de modificare, din clădiri       │  │  │  │  │    │  │  │  │  │  │  │    │  │  │  │  │    │  │  │  │    │  │  │  │  │
+│    │existente, care se supun avizării/autorizării,   │  │  │  │  │    │  │  │  │  │  │  │    │  │  │  │  │    │  │  │  │    │  │  │  │  │
+│    │pentru care a fost emis aviz de securitate la    │  │  │  │  │    │  │  │  │  │  │  │    │  │  │  │  │    │  │  │  │    │  │  │  │  │
+│    │incendiu*4)                                      │  │  │  │  │    │  │  │  │  │  │  │    │  │  │  │  │    │  │  │  │    │  │  │  │  │
+├────┼─────────────────────────────────────────────────┼──┼──┼──┼──┼────┼──┼──┼──┼──┼──┼──┼────┼──┼──┼──┼──┼────┼──┼──┼──┼────┼──┼──┼──┼──┤
+│12. │Staţii publice de distribuţie a carburanţilor    │X │X │X │X │X*6)│  │  │X │  │  │  │    │  │X │X │X │ X  │  │  │X │ X  │  │  │  │X │
+│    │pentru autovehicule, cu capacitatea de stocare de│  │  │  │  │    │  │  │  │  │  │  │    │  │  │  │  │după│  │  │  │    │  │  │  │  │
 </pre>
 
 ## Pagina PDF 16
 
-<pre>│  │  │    │  │  │  │  │după│  │  │  │    │  │  │  │  │ 
-│    │maximum 300 mc pentru lichide petroliere, sisteme│  │d │d │  │    │  │  │  │  
-│  │  │    │  │  │  │  │caz │  │  │  │    │  │  │  │  │ 
-│    │de distribuţie gaze petroliere lichefiate la     │  │u │u │  │    │  │  │  │  
-│  │  │    │  │  │  │  │    │  │  │  │    │  │  │  │  │ 
-│    │autovehicule cu capacitatea de stocare de maximum│  │p │p │  │    │  │  │  │  
-│  │  │    │  │  │  │  │    │  │  │  │    │  │  │  │  │ 
-│    │30 mc echivalent apă, staţii mixte, precum şi    │  │ă │ă │  │    │  │  │  │  
-│  │  │    │  │  │  │  │    │  │  │  │    │  │  │  │  │ 
-│    │staţii transportabile de distribuţie a           │  │  │  │  │    │  │  │  │  
-│  │  │    │  │  │  │  │    │  │  │  │    │  │  │  │  │ 
-│    │carburanţilor la autovehicule, cu capacitatea de │  │c │c │  │    │  │  │  │  
-│  │  │    │  │  │  │  │    │  │  │  │    │  │  │  │  │ 
-│    │stocare/depozitare de maximum 30 mc şi staţii de │  │a │a │  │    │  │  │  │  
-│  │  │    │  │  │  │  │    │  │  │  │    │  │  │  │  │ 
-│    │depozitare şi distribuţie a gazelor naturale     │  │z │z │  │    │  │  │  │  
-│  │  │    │  │  │  │  │    │  │  │  │    │  │  │  │  │ 
-│    │comprimate utilizate drept combustibil pentru    │  │  │  │  │    │  │  │  │  
-│  │  │    │  │  │  │  │    │  │  │  │    │  │  │  │  │ 
-│    │vehicule (GNCV)*4) şi *5)                        │  │  │  │  │    │  │  │  │  
-│  │  │    │  │  │  │  │    │  │  │  │    │  │  │  │  │ 
-├────┼─────────────────────────────────────────────────┼──┼──┼──┼──┼────┼──┼──┼──┼─
-─┼──┼──┼────┼──┼──┼──┼──┼────┼──┼──┼──┼────┼──┼──┼──┼──┤ 
-│13. │Sisteme de alimentare a consumatorilor cu gaze   │X │X │  │X │X*7)│  │  │X │  
-│  │  │    │  │  │X │X │ X  │  │  │  │    │X │  │X │X │ 
-│    │petroliere lichefiate stocate în rezervoare/     │  │  │  │  │    │  │  │  │  
-│  │  │    │  │  │  │  │    │  │  │  │    │  │  │  │  │ 
-│    │recipiente fixe cu capacitate individuală de     │  │d │  │  │    │  │  │  │  
-│  │  │    │  │  │  │  │    │  │  │  │    │  │  │  │  │ 
-│    │maximum 5.000 l sau grupuri de rezervoare/       │  │u │  │  │    │  │  │  │  
-│  │  │    │  │  │  │  │    │  │  │  │    │  │  │  │  │ 
-│    │recipiente fixe cu capacitatea totală de maximum │  │p │  │  │    │  │  │  │  
-│  │  │    │  │  │  │  │    │  │  │  │    │  │  │  │  │ 
-│    │30.000 l volum de apă aferente laboratoarelor -  │  │ă │  │  │    │  │  │  │  
-│  │  │    │  │  │  │  │    │  │  │  │    │  │  │  │  │ 
-│    │sanitare, şcolare şi altele asemenea - clădirilor│  │  │  │  │    │  │  │  │  
-│  │  │    │  │  │  │  │    │  │  │  │    │  │  │  │  │ 
-│    │cu activităţi de producţie şi fluxuri tehnologice│  │c │  │  │    │  │  │  │  
-│  │  │    │  │  │  │  │    │  │  │  │    │  │  │  │  │ 
-│    │instalaţiilor de încălzire centrală şi locală,   │  │a │  │  │    │  │  │  │  
-│  │  │    │  │  │  │  │    │  │  │  │    │  │  │  │  │ 
-│    │pentru care s-a emis autorizaţie de construire*3)│  │z │  │  │    │  │  │  │  
-│  │  │    │  │  │  │  │    │  │  │  │    │  │  │  │  │ 
-├────┼─────────────────────────────────────────────────┼──┼──┼──┼──┼────┼──┼──┼──┼─
-─┼──┼──┼────┼──┼──┼──┼──┼────┼──┼──┼──┼────┼──┼──┼──┼──┤ 
-│14. │Puncte de desfacere a buteliilor cu gaze         │X │  │  │X │X*1)│  │  │  │  
-│  │  │    │  │  │  │  │    │  │  │  │X*8)│  │  │  │X │ 
-│    │petroliere lichefiate la consumatori cu          │  │  │  │  │    │  │  │  │  
-│  │  │    │  │  │  │  │    │  │  │  │    │  │  │  │  │ 
-│    │capacitatea de stocare/depozitare de maximum     │  │  │  │  │    │  │  │  │  
-│  │  │    │  │  │  │  │    │  │  │  │    │  │  │  │  │ 
-│    │1.250 kg GPL                                     │  │  │  │  │    │  │  │  │  
-│  │  │    │  │  │  │  │    │  │  │  │    │  │  │  │  │ 
-└────┴─────────────────────────────────────────────────┴──┴──┴──┴──┴────┴──┴──┴──┴─
-─┴──┴──┴────┴──┴──┴──┴──┴────┴──┴──┴──┴────┴──┴──┴──┴──┘ 
+<pre>│    │maximum 300 mc pentru lichide petroliere, sisteme│  │d │d │  │    │  │  │  │  │  │  │    │  │  │  │  │caz │  │  │  │    │  │  │  │  │
+│    │de distribuţie gaze petroliere lichefiate la     │  │u │u │  │    │  │  │  │  │  │  │    │  │  │  │  │    │  │  │  │    │  │  │  │  │
+│    │autovehicule cu capacitatea de stocare de maximum│  │p │p │  │    │  │  │  │  │  │  │    │  │  │  │  │    │  │  │  │    │  │  │  │  │
+│    │30 mc echivalent apă, staţii mixte, precum şi    │  │ă │ă │  │    │  │  │  │  │  │  │    │  │  │  │  │    │  │  │  │    │  │  │  │  │
+│    │staţii transportabile de distribuţie a           │  │  │  │  │    │  │  │  │  │  │  │    │  │  │  │  │    │  │  │  │    │  │  │  │  │
+│    │carburanţilor la autovehicule, cu capacitatea de │  │c │c │  │    │  │  │  │  │  │  │    │  │  │  │  │    │  │  │  │    │  │  │  │  │
+│    │stocare/depozitare de maximum 30 mc şi staţii de │  │a │a │  │    │  │  │  │  │  │  │    │  │  │  │  │    │  │  │  │    │  │  │  │  │
+│    │depozitare şi distribuţie a gazelor naturale     │  │z │z │  │    │  │  │  │  │  │  │    │  │  │  │  │    │  │  │  │    │  │  │  │  │
+│    │comprimate utilizate drept combustibil pentru    │  │  │  │  │    │  │  │  │  │  │  │    │  │  │  │  │    │  │  │  │    │  │  │  │  │
+│    │vehicule (GNCV)*4) şi *5)                        │  │  │  │  │    │  │  │  │  │  │  │    │  │  │  │  │    │  │  │  │    │  │  │  │  │
+├────┼─────────────────────────────────────────────────┼──┼──┼──┼──┼────┼──┼──┼──┼──┼──┼──┼────┼──┼──┼──┼──┼────┼──┼──┼──┼────┼──┼──┼──┼──┤
+│13. │Sisteme de alimentare a consumatorilor cu gaze   │X │X │  │X │X*7)│  │  │X │  │  │  │    │  │  │X │X │ X  │  │  │  │    │X │  │X │X │
+│    │petroliere lichefiate stocate în rezervoare/     │  │  │  │  │    │  │  │  │  │  │  │    │  │  │  │  │    │  │  │  │    │  │  │  │  │
+│    │recipiente fixe cu capacitate individuală de     │  │d │  │  │    │  │  │  │  │  │  │    │  │  │  │  │    │  │  │  │    │  │  │  │  │
+│    │maximum 5.000 l sau grupuri de rezervoare/       │  │u │  │  │    │  │  │  │  │  │  │    │  │  │  │  │    │  │  │  │    │  │  │  │  │
+│    │recipiente fixe cu capacitatea totală de maximum │  │p │  │  │    │  │  │  │  │  │  │    │  │  │  │  │    │  │  │  │    │  │  │  │  │
+│    │30.000 l volum de apă aferente laboratoarelor -  │  │ă │  │  │    │  │  │  │  │  │  │    │  │  │  │  │    │  │  │  │    │  │  │  │  │
+│    │sanitare, şcolare şi altele asemenea - clădirilor│  │  │  │  │    │  │  │  │  │  │  │    │  │  │  │  │    │  │  │  │    │  │  │  │  │
+│    │cu activităţi de producţie şi fluxuri tehnologice│  │c │  │  │    │  │  │  │  │  │  │    │  │  │  │  │    │  │  │  │    │  │  │  │  │
+│    │instalaţiilor de încălzire centrală şi locală,   │  │a │  │  │    │  │  │  │  │  │  │    │  │  │  │  │    │  │  │  │    │  │  │  │  │
+│    │pentru care s-a emis autorizaţie de construire*3)│  │z │  │  │    │  │  │  │  │  │  │    │  │  │  │  │    │  │  │  │    │  │  │  │  │
+├────┼─────────────────────────────────────────────────┼──┼──┼──┼──┼────┼──┼──┼──┼──┼──┼──┼────┼──┼──┼──┼──┼────┼──┼──┼──┼────┼──┼──┼──┼──┤
+│14. │Puncte de desfacere a buteliilor cu gaze         │X │  │  │X │X*1)│  │  │  │  │  │  │    │  │  │  │  │    │  │  │  │X*8)│  │  │  │X │
+│    │petroliere lichefiate la consumatori cu          │  │  │  │  │    │  │  │  │  │  │  │    │  │  │  │  │    │  │  │  │    │  │  │  │  │
+│    │capacitatea de stocare/depozitare de maximum     │  │  │  │  │    │  │  │  │  │  │  │    │  │  │  │  │    │  │  │  │    │  │  │  │  │
+│    │1.250 kg GPL                                     │  │  │  │  │    │  │  │  │  │  │  │    │  │  │  │  │    │  │  │  │    │  │  │  │  │
+└────┴─────────────────────────────────────────────────┴──┴──┴──┴──┴────┴──┴──┴──┴──┴──┴──┴────┴──┴──┴──┴──┴────┴──┴──┴──┴────┴──┴──┴──┴──┘
  
  
     1. NOTE: 
