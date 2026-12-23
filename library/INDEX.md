@@ -1,6 +1,6 @@
 # Catalogul ArhCodex
 
-Documente normative publicate: 201
+Documente normative publicate: 200
 
 | ID | Titlu | Categorie | Ediție | Statut juridic | Integritate | Document |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -15,7 +15,6 @@ Documente normative publicate: 201
 | C-133-2014 | Instrucţiuni tehnice privind îmbinarea elementelor de construcţii metalice cu şuruburi de înaltă rezistenţă pretensionate. | Normative | Original PDF arhivat (58 pagini, 0 pag. copertă/fără text, conversie PDF v3 PASS_TECHNICAL_CANDIDATE) | Reproducere din sursă PDF oficială arhivată cu rol consultativ. Statut juridic actual necertificat. | complet | [Deschide](documents/C-133-2014.md) |
 | C-237-1992 | Instrucţiuni de utilizare a aditivului complex ADCOM la prepararea betoanelor de ciment. | Normative | Original PDF arhivat (5 pagini, conversie PDF v3 PASS_TECHNICAL_CANDIDATE) | Reproducere din sursă PDF oficială arhivată cu rol consultativ. Statut juridic actual necertificat. | complet | [Deschide](documents/C-237-1992.md) |
 | C-47-2022 | Instrucţiuni tehnice pentru configurarea, folosirea şi montarea vitrajelor şi a altor produse din sticlă în construcţii. | Normative | Original PDF arhivat (65 pagini, conversie PDF v3 PASS_TECHNICAL_CANDIDATE) | Reproducere din sursă PDF oficială arhivată cu rol consultativ. Statut juridic actual necertificat. | complet | [Deschide](documents/C-47-2022.md) |
-| CR-0-2012 | Cod de proiectare.Bazele proiectării construcțiilor. | Normative | Original PDF arhivat (33 pagini, 0 pag. copertă/fără text, conversie PDF v3 PASS_TECHNICAL_CANDIDATE) | Reproducere din sursă PDF oficială arhivată cu rol consultativ. Statut juridic actual necertificat. | complet | [Deschide](documents/CR-0-2012.md) |
 | CR-0-2012-COMPLETARE | Completare la Cod de proiectare.Bazele proiectării construcțiilor | Normative | Original PDF arhivat (41 pagini, 0 pag. copertă/fără text, conversie PDF v3 PASS_TECHNICAL_CANDIDATE) | Reproducere din sursă PDF oficială arhivată cu rol consultativ. Statut juridic actual necertificat. | complet | [Deschide](documents/CR-0-2012-COMPLETARE.md) |
 | CR-1-1-3-2012 | Cod de proiectare.Evaluarea acțiunii zăpezii asupra construcțiilor. | Normative | Original PDF arhivat (35 pagini, conversie PDF v3 PASS_TECHNICAL_CANDIDATE) | Reproducere din sursă PDF oficială arhivată cu rol consultativ. Statut juridic actual necertificat. | complet | [Deschide](documents/CR-1-1-3-2012.md) |
 | CR-1-1-3-2012-COMPLETARE | Completare la Cod de proiectare.Evaluarea acțiunii zăpezii asupra construcțiilor | Normative | Original PDF arhivat (46 pagini, conversie PDF v3 PASS_TECHNICAL_CANDIDATE) | Reproducere din sursă PDF oficială arhivată cu rol consultativ. Statut juridic actual necertificat. | complet | [Deschide](documents/CR-1-1-3-2012-COMPLETARE.md) |
