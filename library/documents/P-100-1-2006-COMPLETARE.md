@@ -704,7 +704,7 @@ C4.2d,
 eforturi
 cu 
 de Tntindere 
- 
+
 nate 
 cat 
 pentru 
@@ -1364,9 +1364,9 @@ cu forte seismice echivalente sau in calculul static neliniar incremental
 Codul accepta ca regula de compunere alternativa, combinatia liniara 
 procentuala: 
 EEdx &quot;+&quot; 0,30E
- &quot;+&quot; 0,30EEdz 
+&quot;+&quot; 0,30EEdz 
 0,30EEdr &quot;+&quot; 0,30E
- &quot;+&quot; EEdz 
+&quot;+&quot; EEdz 
 0,30EEdr &quot;+&quot; EEdy &quot;+&quot; 0,30EEdz
 Cand cei trei termeni au acelasi semn, valoarea 0.275 corespunde celei mai 
 bune aproximatii liniare in medie a combinatiei SRSS. Rotunjirea acestei valori 
@@ -2483,7 +2483,7 @@ a fortel tiietoare
 (&#x27;&#91;MB) 
 &#x27;YRdMRb,2 
 L MR: 
-	 &#x27;YRdMRd,2
+&#x27;YRdMRd,2
 Fig. CS.20 
 Cerintele de ductilitate in articulatiile plastice din grinzi sunt in general 
 substantiale, astfel incat otelul armaturilor longitudinale poate fi deformat in 
@@ -3198,7 +3198,7 @@ Eurocode 3, partea 1.3 (EN1993-1.3).
 C.6.1.3 La proiectare se tine cont de posibilitatea ca limita de curgere efectiva a otelului
 (fy,scJ, sa fie mai mare decat limita de curgere nominala (fy), prin introducerea unui coeficient
 /,,act 
- 
+
 In proiectare se accepts folosirea unei
 valori r 0• = 1,25.
 6.2 Condilii privind materialele 
@@ -5239,7 +5239,7 @@ I
 .. &#x27;• .. • .I .. • .. \. • • •&#x27;• • ... ol - • .....
 ..... • ....... .i ....... L • • .. ,. • ...... • • L • .. •&#x27;• • • .I • .... • ..
 .... , .... .. j • • .. I.. .. ...
- 
+
 : 
 : ·· .Zldarlt CII C&amp;ZS lllO  i ql 6-	{l(&#x27;(i 
 : 
@@ -5398,7 +5398,7 @@ I
 : 
 (J&#x27; 
 · .. J .. ---
- .... : ...... ..I .. .. .. -------&#x27;-
+.... : ...... ..I .. .. .. -------&#x27;-
 -- ................. L ..... ,. 
 = 0·3·:: 11 
 I 
@@ -6684,7 +6684,7 @@ i
 : 
 r 
 
- 
+
 : 
 : 
 &#x27;\ 
@@ -6786,7 +6786,7 @@ caracteristicilor dinamice ale structurilor §i este ti folosita §i in P100-1/2
 ## Pagina PDF 132
 
 &lt;pre>138 
- 
+
 plus, in CR6-2006, conform practicii curente din Romania, s-a prevazut si 
 valoarea Ez = 500fk pentru calculul deformatiilor la SLU (valoarea se foloseste 
 si pentru calculul fortei taietoare capabile in cazul panourilor de zidarie de 
@@ -6973,7 +6973,7 @@ D
  
 s 
 &quot;
- .... ( 
+.... ( 
 pa let 
 stalp) 
 .. ··-z 
@@ -8955,7 +8955,7 @@ sporul de cost pentru protectia CNS este numai de 1 % indiferent de zona
 seismica a amplasamentului 
 , Structuri in cadre de beton armat 
 t•t---+---t	-+	-,,,.
- 
+
 Ert---1--+----+-
 --
 ----1 
@@ -10012,7 +10012,7 @@ J•,
 :
 :
 :
- :
+:
 JiK 
 :|:t .... ;-•· ··t---L•,:•-•••: ... L.}------:---··-·r· -···,••·•·••:---. \&gt;NI) ,z &quot;·
 Is 
@@ -11201,7 +11201,7 @@ deplasarii relative de nivel au aratat atat amplificarea procesului de
 fisurare cat §i situatii in care s-a produs desprinderea stratului de finisaj . 
 CPV 
 . R
- -CPC 
+-CPC 
 Figura C10.12a. Evolutia avariilor la peretii U§ori cu fete tencuite 
 Panouri cu fete din placi de ipsos (figura C10.12b) 
 Domeniul 1. S-au produs numai foarte putine fisuri, in majoritate de tip 
@@ -11378,7 +11378,7 @@ r-,
 ll
 f 
 t-·-: --
- -·-+
+-·-+
 \-/  \ I
 \ I =: . I
 . 
@@ -12893,7 +12893,7 @@ EXEMPLE DE PROIECT ARE $1 CALCUL
 ## Pagina PDF 242
 
 &lt;pre>248 
- 
+
 INTRODUCERE 
 Codul de proiectare seismica a cladirilor P100-1: 2006 este armonizat, 
 conceptual, din punctul de vedere al structurarii problematicii &#91;i a notatiilor, cu 
@@ -13459,7 +13459,7 @@ l, lq
 CV2 &quot;s&quot; 
 I.I
 &quot; &#x27; 
-	 .------&quot;-&#x27; 
+.------&quot;-&#x27; 
 Q)- H 
 H 
 (i)-
@@ -13494,7 +13494,7 @@ q
 &lt;tc· 3,0 kN/m 
 CV2 
 
- 
+
 l,lq 
 &quot;&quot;/ 
 &quot;&quot; 
@@ -14454,7 +14454,7 @@ k
 I.) ·--:.... 
 Ill 
 ;:.. 
-	 
+
 Ill 
 s::: :::s 
 e-
@@ -16976,7 +16976,7 @@ PROPRJE
 I 
 3,750 
 
- 
+
 PLACA 
 &amp;1 
  
@@ -17911,7 +17911,7 @@ A
 w
 Pc = I 00 
 111 A&quot; 
- 
+
 - proccntul armaturii transversale
 n1 = numarnl de ramuri ale etrierilor 
 A51 = aria sectiunii unei ramuri de etrier 
@@ -21531,7 +21531,7 @@ I -PROIECT PI00/92
 1000 
 --------
 --.
- ·-· - - -
+·-· - - -
 -
 -
 Ctt 
@@ -21582,7 +21582,7 @@ DIAGRAMA FORTA-OEPL.ASARE
 -
 tf-	
 
- 
+
 • 
 • 
 d(m) 
@@ -21665,7 +21665,7 @@ IO (£I
 T 
 T 
 1 &#x27;r 
-	· &#x27;&#x27;&#x27;•&#x27;hi 
+· &#x27;&#x27;&#x27;•&#x27;hi 
 I 
 tft 
 -;....--+-.-...
@@ -22083,7 +22083,7 @@ l:!....ll
 113 
 .. s, 
 
- 
+
 s:; 
 e 
 £ 
@@ -22099,7 +22099,7 @@ es
 I 
  
 s 
- 
+
  
 g 
 (I;! 
@@ -22342,7 +22342,7 @@ Ir Ir Ir Ir
  
  
 
- 
+
 -ti 
 @ 
 ; 
@@ -22438,7 +22438,7 @@ e
 -&#x27; 
  
 all 
-	 
+
 I I 
 I I I I i 
 -ti 
@@ -22505,7 +22505,7 @@ I
 -
 ! 
 !+ --· · .--·
- E-1-H --------ft}f-------- -1&quot;
+E-1-H --------ft}f-------- -1&quot;
 II 
 t 
  
@@ -22635,7 +22635,7 @@ o-··---
 0 
 0 
 
- · 
+· 
 . 
 ( 
  . ,. 
@@ -32246,15 +32246,15 @@ d
 e
 g
 .) 
-  
-  
+
+
 -
  
 I 
 (&#x27;f 
 t 
-  
-  
+
+
 &quot;··rc&quot;&quot;iMI &#x27;&quot;&#x27;1.W: 
 (&#x27;:;(&quot;&gt;-
 : 
@@ -32699,7 +32699,7 @@ _ _J__r_
 T1 
 I
 -{-&#93;
- t-1:: 
+t-1:: 
 0 
 0.5 
 I 
@@ -33787,10 +33787,10 @@ Q)
 &lt;pre>&gt;­
 C&#x27;O 
 U&#x27; 
-	 
+
 &#x27;o 
 
- 
+
 C&#x27;O 
 &#x27;iii 
 &#x27;6 
@@ -33798,7 +33798,7 @@ Q)
 a. 
 (/) 
 C&#x27;O 
-	 
+
 (I) 
 a. 
 2 
@@ -33831,7 +33831,7 @@ C&#x27;O
 -a. 
 (/) 
 (I) 
-	 
+
 C&#x27;O 
 a. 
 2 
@@ -33856,7 +33856,7 @@ cu vant pe directia X &#91;t&#93;
 Fig.23 - Diagrama de forta t0ietoare Ax 3 
 din gruparea fundamentala de calcul 
 cu vant pe directia X &#91;t) 
-	 
+
 N 
 0 
 &lt;/pre>
@@ -33972,7 +33972,7 @@ I;
 a 
 cl 
 ·;
-  
+
 !
 _·\, :, . 
 JY.i 
@@ -34320,9 +34320,9 @@ om
 _ff_ 
 ll 
 ie 
-	 
 
- 
+
+
 i
 i 
 ; 
@@ -34378,7 +34378,7 @@ u,.
 Clltif 
 Ol:IO 
 
- 
+
 !
 5
 !
@@ -34891,7 +34891,7 @@ MM
 &quot;&#x27;-
 WO 
 :r
- 
+
 r-
 o 
 o .... 
@@ -34962,7 +34962,7 @@ IP&#91; 400
 &lt;:JL 37&gt; 
 (,(M) 
 o
- 
+
 o .... 
 MM 
 .,,_, 
@@ -34989,7 +34989,7 @@ o .....
 MM 
 wi5 
 :r
- 
+
 I&gt; 
 !PC 330 
 &lt;OL 37&gt; 
@@ -35981,7 +35981,7 @@ Ml/)
 &quot;&#x27;-&#x27; 
 &#x27;,!9 
 o
- 
+
 :x 
 ..,.., 
 WO 
@@ -37139,7 +37139,7 @@ T b I IE 1 3b
 a e u 
 X .
 .
- 
+
 Perete 
 A 
 h 
@@ -38520,7 +38520,7 @@ onn 1tu ma
 a e u 
 X .
 .
- 
+
 Aiot:11 
 lw 
 Oo 

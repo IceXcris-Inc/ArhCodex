@@ -437,7 +437,7 @@ de
 Ü 
 3
 O
- 
+
 (B.A2.6). 
 Din relaiile (B.A2.5) i (B.A2.6) se obine valoarea de proiectare a efectului secional al 
 încrcrii: 
@@ -507,7 +507,7 @@ O
 û
 í
 1
- 
+
 (B.A2.8). 
 Dac variabila aleatoare E are o repartiie de tip normal, pentru care valoarea caracteristic 
 poate fi exprimat sub forma 
@@ -587,7 +587,7 @@ O
 Ü
 û
 í
- . 
+. 
 (B.A2.9). 
 Fie R, rezistena secional aleatoare, Figura B.A2.2; variabila aleatoare redus, r rezult: 
 R
@@ -636,7 +636,7 @@ dr
 Ü 
 3
 O
- 
+
 (B.A2.12). 
 Din relaiile (B.A2.11) i (B.A2.12) se obine valoarea de proiectare a rezistenei secionale: 
 .
@@ -844,7 +844,7 @@ Secundar
 Conform Anexei C din SR EN 1990 valorile int ale indicatorului de siguran t pentru 
 structurile curente (construcii, în general) sunt cele din Tabelul B.A2.2. 
 Tabelul B.A2.2. Valorile int ale indicatorului de siguran t 
-            Interval 
+Interval 
 de timp 
 Starea limit 
 1 an 
@@ -1019,7 +1019,7 @@ f
 g
 P
 P
- 
+
 (B.A2.19). 
 Probabilitile de depire (de nedepire) asociate valorilor de proiectare ale variabilelor 
 aleatoare de baz pentru un indicator de siguran int t sunt: 
@@ -1159,7 +1159,7 @@ O
 O
 č
 8,0
-           (B.A2.23). 
+(B.A2.23). 
 De exemplu, pentru efectul secional al încrcrii E, considerând indicatorii de siguran int 
 din SR EN 1990 i E = - 0,7, aplicând relaia (B.A2.22) se obin valorile probabilitii P &#91;E &gt; 
 Ed&#93; din Tabelul B.A2.3. 
@@ -1276,7 +1276,7 @@ P
 ,0
 4,0
 7,0
- (valoare ce corespunde, pentru t = 3,8, fractilului 
+(valoare ce corespunde, pentru t = 3,8, fractilului 
 superior E0,90).  
 De exemplu, pentru efectul secional al încrcrii, E considerând E = - 0,28 i indicatorii de 
 siguran int din SR EN 1990, aplicând relaia (B.A2.22) se obin valorile din Tabelul 
@@ -1578,7 +1578,7 @@ ln
 exp
 exp
 exp
- 
+
 (B.A2.29). 
 Pentru VE  0,20, 
 E
@@ -1625,7 +1625,7 @@ ln
 3
 O
 Ü
- 
+
 (B.A2.31). 
 unde: p este probabilitatea de nedepire a valorii caracteristice, Ek iar u si  sunt parametrii 
 de localizare (u) i de dispersie () ai repartiiei Gumbel pentru maxime. 
@@ -1654,7 +1654,7 @@ O
 ln
 ln
 1
- 
+
 (B.A2.32). 
 16
 &lt;/pre>
@@ -2056,7 +2056,7 @@ pentru
 -
 - 
 Modelul Gumbel 
- Indicator de 
+Indicator de 
 siguran int t 
 Probabilitate de 
 cedare Pf 
@@ -2326,7 +2326,7 @@ hten  - grosimea tencuielii, m
 hpar   - grosimea pardoselii, m  
 ípar  - greutatea specific a pardoselii (mozaic pe ap de mortar), kN/m3 
 ha 
- - înlimea aticului, m  
+- înlimea aticului, m  
 ba  - limea aticului, m 
 bper  - limea peretelui exterior: 25cm 
 hper   - înlimea peretelui de bca exterior, m 
@@ -2336,7 +2336,7 @@ C.1.3 Evaluarea aciunilor variabile (Qk,i)
 C.1.3.1 Încrcarea din zpad neaglomerat
 Valoarea caracteristic a încrcrii din zpad pe acoperiul cldirii, s se determin cu 
 relatia (4.1) din codul CR 1-1-3/2012: 
- 
+
 s = íIs ûi Ce Ct sk 
 (C.1.1)  
 unde: 
@@ -2366,7 +2366,7 @@ s = 0,8  2 = 1,6 kN/m2.
 ## Pagina PDF 26
 
 &lt;pre>C.1.3.2 Încrcarea din exploatare (util) pe planeul nivelului curent: 3,0 kN/m2
- Încrcarea util pe terasa necirculabil: 0,4 kN/m2
+Încrcarea util pe terasa necirculabil: 0,4 kN/m2
 (Zone de încrcri utile încadrate în categoriile B i H conform SR EN 1991-1-1:2004) 
 C.1.4 Evaluarea aciunii seismice
 Valoarea de proiectare a aciunii seismice AEd va fi determinat din valoarea caracteristic AEk. 
@@ -2424,7 +2424,7 @@ O
 O
 (C.1.2) 
 P=0 
- 
+
 Rezultatele sunt indicate în tabelele de la C.1.5.1.1 i  C.1.5.1.2. 
 C.1.5.1.1 Încrcri la nivelul curent
 a) Încrcare uniform distribuit pe plac
@@ -2506,7 +2506,7 @@ de siguran,  
 Valoare de 
 proiectare, (kN/m2) 
 Greutate proprie plac 
- Permanente, Gk,j 
+Permanente, Gk,j 
 3,75
 1,35
 Gd,j =  G x Gk,j 
@@ -2689,15 +2689,15 @@ O
 . /
 1T
 á
- 
+
 spectrul normalizat de rspuns elastic i pentru T1 &lt; TC: 
 . /
 1T
 á
- =
+=
 0
 á = 2,5
- (C.1.7) 
+(C.1.7) 
 g
 a
 acceleraia maxim de proiectare a terenului în amplasament;  
@@ -2712,9 +2712,9 @@ factor de comportare inelastic al structurii; pentru o structur în cadre
 cu mai multe niveluri i mai multe deschideri i pentru clasa H (înalt) 
 de ductilitate,  
 q = q0 · u/1 = 5 · 1,35 = 6,75  
- 
- 
- 
+
+
+
 (C.1.9) 
 m 
 masa total a cldirii 
@@ -2962,11 +2962,11 @@ hsl · írc = 0,15  25 = 3,75kN/m2
 - greutate proprie grind beton armat
 0,4· 0,6·írc = 0,24  25 = 6kN/m 
 - greutate proprie elemente nestructurale ale acoperiului:
-    0,30 kN/m2 
+0,30 kN/m2 
 - greutate elemente metalice ale structurii acoperiului (grinzi, pane, contravântuiri): 0,40 kN/m2 
 - tavan fals i instalaii
 0,5 kN/m2 
- 
+
 C.2. 
 EVALUAREA 
 ACIUNILOR 
@@ -3023,13 +3023,13 @@ determin dup cum urmeaz (folosind relaiile 2.7 i 2.9 i Tabelul 2.2 din cod
 4/2012), qm(ze): 
 .
 /
- teren)
+teren)
 de
- 
+
 II
- 
+
 (Categoria
-  
+
 036
 ,0
 0
@@ -3100,7 +3100,7 @@ e
 
 O
 kPa
- 
+
 754
 0
 7
@@ -3116,17 +3116,17 @@ O
 Valoarea de vârf (de rafal) a presiunii dinamice a vântului la înlimea ze, qp(ze), se 
 determin folosind relaiile 2.11, 2.15 i 2.16 i Tabelul 2.3 din codul CR 1-1-4/2012, 
 respectiv: 
- teren)
+teren)
 de
- 
+
 II
-  
+
 (Categoria
-  
+
 2,66
 O
 
- 
+
 Intensitatea turbulenei vântului la înlimea echivalent ze: 
 . /
 194
@@ -3160,7 +3160,7 @@ e
 e
 v
 á
- 
+
 Factorul de vârf cpq(ze): 
 .
 /
@@ -3214,7 +3214,7 @@ c
 .
 /
 kPa
- 
+
 781
 ,1
 754
@@ -3388,7 +3388,7 @@ Panta acoperiului, Ü0
 1
 0,8 
 Încrcarea din zpada neaglomerat pe acoperi rezult: 
-  s = 0,8  2,5 = 2 kN/m2  
+s = 0,8  2,5 = 2 kN/m2  
 C. 2.5.2 Încrcarea din zpada aglomerat
 Pentru încrcarea din zpada aglomerat pe acoperi, distribuia recomandat în codul CR 1-
 1-3/2012 este indicat în Figura C.2.3, cazul (ii) i cazul (iii), respectiv.
@@ -3438,7 +3438,7 @@ G
 O
 O
 P=0 
- 
+
 Valorile de proiectare rezultate sunt indicate în tabelele de la C.2.6.1.1 i  C.2.6.1.2. 
 C.2.6.1.1 Încrcri la etaj
 a) Încrcare uniform distribuit pe plac
@@ -3570,7 +3570,7 @@ fc (MPa)
 Valoarea medie: 
 cf
 m
- = 29,46 MPa
+= 29,46 MPa
 Abaterea standard: 
 cf
 §
@@ -3594,7 +3594,7 @@ f
 
 3
  1
- 
+
 Valorile kn pentru repartiia normal a valorilor caracteristice sunt indicate în Tabelul D.1 din 
 SR EN 1990:2004. Pentru un numr de încercri n=10 i un coeficient de variaie apriori 
 necunoscut se obine kn =1,92. 
@@ -3654,7 +3654,7 @@ Tabelul C.3.1.
 &lt;pre>Valoarea medie: 
 cf
 m
- = 29,73 MPa
+= 29,73 MPa
 Abaterea standard: 
 cf
 §
@@ -3721,7 +3721,7 @@ f
 
 3
  1
- 
+
 Conform valorilor kn pentru repartiia normal a valorilor caracteristice din Tabelul D.1 din 
 SR EN 1990:2004, pentru n=20 i un coeficient de variaie apriori necunoscut, se obine kn 
 =1,76 i rezult: 
@@ -3813,8 +3813,8 @@ R
 
 O
 1
- ; 
- kR = -1,645;  
+; 
+kR = -1,645;  
 VR=0,10 
 .
 /
@@ -3831,8 +3831,8 @@ G
 
 O
 1
- ;  
- kG = 0;  
+;  
+kG = 0;  
 VG=0,25 
 .
 /
@@ -3849,8 +3849,8 @@ Q
 
 O
 1
- ; 
- kQ = 2,054;  
+; 
+kQ = 2,054;  
 VQ=0,50 
 Se consider urmtorul raport intre media aciunilor variabile Q i permanente G, 
 00
@@ -3876,7 +3876,7 @@ O
 10
 0
 §
- 
+
 G
 G
 G
@@ -3892,7 +3892,7 @@ O
 25
 0
 §
- 
+
 G
 G
 Q
@@ -3952,7 +3952,7 @@ O
 1
 O
 O
- 
+
 C.4. CALIBRAREA COEFICIENILOR PARIALI DE SIGURAN 
 PENTRU O SITUAIE DE PROIECTARE DAT
 Calibrarea general a coeficienilor pariali de siguran (CPS) este prezentat în Capitolul 
@@ -3996,7 +3996,7 @@ O
 1
 O
 O
- 
+
 027
 2
 50
@@ -4026,7 +4026,7 @@ O
 1
 O
 O
- 
+
 Funcia de performan (relaia B.A2.18) corespunztoare relaiei de verificare la SLU este: 
 g (x) = R – G – Q 
 unde R, G i Q sunt variabile aleatoare. 
@@ -4107,7 +4107,7 @@ m
 G
 R O
 . 
- 
+
 Abaterea standard a lui R devine: 
 G
 G
@@ -4199,7 +4199,7 @@ O
 1
 
 
- 
+
 177
 0
 411
@@ -4258,7 +4258,7 @@ O
 §
 §
 Ü
- 
+
 Se verific cosinuii directori: 
 1
 2

@@ -2,7 +2,7 @@
 
 &lt;pre>ANEXA nr. 1 
 ANEXA E (informativ) – COMENTARII I RECOMANDRI DE PROIECTARE 
- completare Cod de proiectare. Evaluarea acțiunii vântului
+completare Cod de proiectare. Evaluarea acțiunii vântului
 asupra construcțiilor”, indicativ CR 1-1-4/2012,
 45
 &lt;/pre>
@@ -134,7 +134,7 @@ sulle costruzioni, CONSIGLIO NAZIONALE DELLE RICERCHE
 
 &lt;pre>E.2 
 VITEZA VÂNTULUI. PRESIUNEA DINAMIC
- A VÂNTULUI
+A VÂNTULUI
 E.2.1 Elemente generale
 Valorile instantanee ale vitezei vântului, Figura E.2.1 (precum i valorile instantanee ale 
 presiunii dinamice ale vântului) conin o component medie i o component fluctuant fa 
@@ -220,7 +220,7 @@ O
 O
 O
 
- (E.2.2) 
+(E.2.2) 
 Valoarea de referin a vitezei vântului având o probabilitate anual de depire de 2% se 
 determin din analiza statistic a valorilor maxime anuale ale vitezei mediate a vântului.  
 În analiza statistic, numrul de ani pentru care exist înregistrri meteorologice se recomand 
@@ -420,8 +420,8 @@ unde:
 • 0
 * O
 u
- are dimensiuni de vitez i este denumit vitez de frecare, i 
- 
+are dimensiuni de vitez i este denumit vitez de frecare, i 
+
 k – constanta lui von Karman, determinat experimental este egal cu 0,4. 
 Considerând dou amplasamente cu lungimi de rugozitate diferite, z01 i z02, raportul vitezelor 
 medii ale vântului pe cele dou amplasamente la cote diferite, z1 i z2 este 
@@ -623,7 +623,7 @@ ref
 ref
 b
 m
- 
+
 (E.2.8) 
 unde factorul kr(z0) este dat de relaia: 
 . /
@@ -681,7 +681,7 @@ O
 0
 0
 ln
-          (E.2.10) 
+(E.2.10) 
 unde cr(z) este factorul de rugozitate pentru viteza vântului. 
 Factorul de rugozitate pentru viteza vântului, cr(z) descrie variaia vitezei medii a vântului cu 
 înlimea z deasupra terenului pentru diferite categorii de teren (caracterizate prin lungimea de 
@@ -778,7 +778,7 @@ unde
 2
 z
 cr
- este factorul de rugozitate pentru presiunea dinamic a vântului. 
+este factorul de rugozitate pentru presiunea dinamic a vântului. 
 Factorul de rugozitate pentru presiunea dinamic a vântului, cr
 2(z) descrie variaia presiunii 
 medii a vântului cu înlimea z deasupra terenului pentru diferite categorii de teren 
@@ -845,7 +845,7 @@ m
 ,
 1
 O
- 
+
 (E.2.12) 
 Turbulena atmosferic se modeleaz simplificat ca un proces aleator staionar normal de 
 medie zero.  
@@ -890,7 +890,7 @@ ln
 3
 O
 č á
- 
+
 (E.2.14) 
 unde z0 este lungimea de rugozitate, exprimat în metri.  
 În cod se consider, simplificat, c turbulena caracterizeaz doar fluctuaiile vitezei 
@@ -977,18 +977,18 @@ max
 min
 0
 v
- 
- 
+
+
 pentru
 m
- 
+
 200
- 
- 
- 
- z 
- 
- 
+
+
+
+z 
+
+
 pentru
 ln
 1
@@ -1101,17 +1101,17 @@ O
 5,3
 1
 1
- 
+
 (E.2.18) 
 Variaia factorului de rafal cpv(z), considerând g = 3,5, este reprezentat în Figura E.2.9.  
 Valorile factorului de rafal aplicat vitezei medii a vântului depind de durata de mediere a 
 vitezei de referin a vântului i se determin, de exemplu (vezi relaia (E.2.1)) &#91;4&#93;:  
 min
- 
+
 10
 pv
 min
- 1
+1
 pv
 84
 ,0
@@ -1121,7 +1121,7 @@ c
 R
 (E.2.19) 
 min
- 
+
 10
 pv
 h 1
@@ -1256,7 +1256,7 @@ O
 1
 2
 1
- 
+
 (E.2.22) 
 Variaia factorului de rafal pentru presiunea dinamic a vântului, considerând g = 3,5, este 
 reprezentat în Figura E.2.10.  
@@ -1288,11 +1288,11 @@ Fig. E.2.10 Factorul de rafal pentru presiunea dinamic a vântului, cpq(z)
 Valorile numerice ale factorului de rafal pentru presiunea dinamic a vântului depind de 
 durata de mediere a vitezei de referin a vântului (vezi relaia (E.2.2) &#91;4&#93;:  
 min
- 
+
 10
 pq
 min
- 1
+1
 pq
 70
 ,0
@@ -1302,7 +1302,7 @@ c
 R
 (E.2.23) 
 min
- 
+
 10
 pq
 h 1
@@ -1436,7 +1436,7 @@ O
 1
 O
 £
- 
+
 (E.3.2) 
 unde cp0 este coeficientul cvasi-staionar de presiune. Componenta medie a presiunii este: 
 .
@@ -1460,7 +1460,7 @@ w
 
 
 O
-           (E.3.3). 
+(E.3.3). 
 pe antenele ancorate i pe podurile suspendate sunt necesare studii speciale de ingineria 
 vântului. Pentru structurile foarte flexibile, precum cabluri, antene, turnuri, couri de fum i 
 poduri, interaciunea vânt-structur produce un rspuns aeroelastic al acestora pentru 
@@ -1515,7 +1515,7 @@ O
 O
 £
 £
-           (E.3.4). 
+(E.3.4). 
 Folosind ipoteza cvasi-staionar, valoarea de vârf a presiunii vântului pe suprafee, 
 p
 w este 
@@ -1759,7 +1759,7 @@ O
 °
 Æ
 2
- (unde n este frecvena armonicei) i lungimi de und 
+(unde n este frecvena armonicei) i lungimi de und 
 n
 v m /
 O
@@ -1795,7 +1795,7 @@ R v
 v
 2
 1
- este funcia de inter-corelaie a componentelor longitudinale ale vitezelor 
+este funcia de inter-corelaie a componentelor longitudinale ale vitezelor 
 fluctuante v1 i v2 msurate în dou puncte oarecare 1 i 2 i 
 2
 v este valoarea medie ptratic a 
@@ -1973,7 +1973,7 @@ O
 
 O
 §
-          (E.5.6) 
+(E.5.6) 
 unde fL este o frecven adimensional (coordonat Monin) asociat rafalelor longitudinale i 
 reprezint raportul între lungimea scrii integrale a turbulenei i lungimea de und a rafalei 
 armonice de frecven n: 
@@ -2021,14 +2021,14 @@ min
 max
 min
 pentru 
-         
-          
+
+
 ,
 m
- 
+
 200
 pentru 
-  ,
+,
 z
 z
 z
@@ -2080,7 +2080,7 @@ t
 V
 m 1
 O
- 
+
 (E.5.8) 
 . /
 . /t
@@ -2090,7 +2090,7 @@ t
 F
 m 1
 O
- 
+
 (E.5.9) 
 . /
 . /t
@@ -2100,8 +2100,8 @@ t
 X
 m 1
 O
- 
-          (E.5.10) 
+
+(E.5.10) 
 . /
 0
 O
@@ -2114,7 +2114,7 @@ O
 t
 f
 . 
-          (E.5.11) 
+(E.5.11) 
 . /
 0
 O
@@ -2150,8 +2150,8 @@ O
 2
 2
 4
- 
-          (E.5.12) 
+
+(E.5.12) 
 Pentru determinarea rspunsului structurii se introduce noiunea de funcie de transfer a 
 structurii (sistemului). Ptratul modulului funciei de transfer a sistemului cu un grad de 
 libertate dinamic (GLD): 
@@ -2211,13 +2211,13 @@ O
 
 O
 Ø
-          (E.5.13) 
+(E.5.13) 
 În relaia (E.5.13) k este rigiditatea sistemului,  este fraciunea din amortizarea critic, n1 este 
 frecvena proprie de vibraie a sistemului cu un GLD i 
 . /
 n
 H 0
- este factorul de amplificare 
+este factorul de amplificare 
 dinamic a rspunsului sistemului cu un GLD expus unei fore excitatoare armonice. 
 Relaia între valoarea medie a forei din vânt i valoarea medie a deplasrii sistemului este: 
 .
@@ -2254,13 +2254,13 @@ O
 
 O
 °
-          (E.5.14) 
+(E.5.14) 
 Relaia între densitatea spectral de putere a componentei fluctuante a deplasrii sistemului i 
 densitatea spectral de putere a componentei fluctuante a forei din vânt este: 
 Vitez 
 For 
 Rspuns 
-  Densitatea   
+Densitatea   
 spectral a rafalelor 
 Funcia de 
 admitan 
@@ -2300,8 +2300,8 @@ O
 0
 2
 1
- 
-          (E.5.15) 
+
+(E.5.15) 
 Combinând relaia (E.5.15) cu relaia (E.5.12) se obine: 
 . /
 . /
@@ -2331,8 +2331,8 @@ O
 2
 4
 1
- 
-          (E.5.16) 
+
+(E.5.16) 
 Relaia (E.5.16) este aplicabil construciilor cu arii frontale reduse în raport cu lungimile 
 scrilor turbulenei atmosferice. Intrucât fluctuaiile vitezei nu se produc simultan pe toat 
 suprafaa feei expuse vântului, trebuie considerat corelaia acestor fluctuaii pe suprafaa 
@@ -2371,8 +2371,8 @@ O
 4
 1
 é
- 
-          (E.5.17) 
+
+(E.5.17) 
 Funciile de admitan aerodinamic 2(n) evalueaz gradul de corelaie al rafalelor 
 longitudinale pe aria frontal (b x h) a construciei expus vântului. Funciile de admitan 
 aerodinamic – notate cu Rh i Rb în cod - sunt reprezentate în Figura E.5.4. 
@@ -2431,8 +2431,8 @@ O
 2
 4
 é
- 
-          (E.5.18) 
+
+(E.5.18) 
 Valoarea medie ptratic a deplasrii fluctuante se determin prin integrarea densitii 
 spectrale de putere a deplasrii pentru toate frecvenele &#91;2, 3, 5&#93;: 
 . /
@@ -2596,7 +2596,7 @@ O
 2
 §
 é
-          (E.5.20) 
+(E.5.20) 
 i
 . /
 . /
@@ -2618,8 +2618,8 @@ L
 
 
 O
- 
-         (E.5.21) 
+
+(E.5.21) 
 i unde:
 SL(n1) este valoarea densitii spectrale de putere unilaterale i normalizate determinat
 pentru frecvena n1 
@@ -2646,7 +2646,7 @@ X
 §
 1
 O
-         (E.5.22). 
+(E.5.22). 
 Factorul de rspuns nerezonant (cvasi-static), B2 ia în considerare corelaia efectiv a valorilor 
 de vârf ale presiunilor pe suprafaa expus la vânt a construciei i este reprezentat în Figura 
 E.5.5. Când suprafaa construciei expus la vânt este mic, atunci B21 (corelaie perfect).
@@ -2711,7 +2711,7 @@ O
 O
 O
 §
-          (E.5.23) 
+(E.5.23) 
 unde: 
 kp – este factorul de vârf al rspunsului ce depinde esenial de intervalul de timp pentru care 
 este calculat valoarea maxim (10 min în cod) i de frecvena proprie a structurii în modul 
@@ -2747,8 +2747,8 @@ T
 k p
 ü
 ü
- 
-          (E.5.24) 
+
+(E.5.24) 
 73
 &lt;/pre>
 
@@ -2809,7 +2809,7 @@ O
 1
 2
 2
-         (E.5.25). 
+(E.5.25). 
 Coeficientul de rspuns dinamic se aplic forelor rezultante (globale) i presiunilor exterioare 
 în direcia vântului. Este important de observat c, spre deosebire de factorul de rafal al 
 rspunsului G, coeficientul de rspuns dinamic longitudinal cd poate fi mai mare, mai mic sau 
@@ -2985,7 +2985,7 @@ Corpurile ne-aerodinamice produc fenomenul de desprindere alternant a vârtejur
 general, un corp imersat într-un curent de aer produce în urma sa un siaj format din trenuri de 
 E.6  
 FENOMENE DE INSTABILITATE AEROELASTIC
- GENERATE DE VÂRTEJURI
+GENERATE DE VÂRTEJURI
 Curgerea aerului produce efecte de antrenare a corpului imersat. Antrenarea este de natur 
 vâscoas, generat de frecarea aerului de corp i de natur inerial, generat de presiunea 
 dinamic a aerului asupra corpului. 
@@ -3377,7 +3377,7 @@ F.5.4 Fora global pe direcia vântului
 F.5.5 Acceleraia longitudinal la vârful cldirii
 F.6. EVALUAREA RSPUNSULUI DINAMIC LA ACIUNEA VÂNTULUI PENTRU UN
 CO
- DE FUM INDUSTRIAL
+DE FUM INDUSTRIAL
 F.6.1 Informaii generale
 F.6.2 Viteza i presiunea dinamic a vântului pe amplasament
 F.6.3 Parametrii dinamici i aerodinamici
@@ -3412,7 +3412,7 @@ la 10 metri cu o probabilitate de depire într-un an de 0,02 (interval mediu d
 ani) este qb = 0,6 kPa, iar viteza de referin a vântului se determin cu relaia (A.3) (qb exprimat 
 în Pa): 
 m/s
- 1
+1
 3
 1,25
 0
@@ -3476,16 +3476,16 @@ max
 min
 0
 0
- 
+
 pentru 
 m
- 
+
 200
- 
- 
- 
- z 
- 
+
+
+
+z 
+
 pentru 
 ln
 z
@@ -3655,16 +3655,16 @@ min
 0
 2
 2
- 
+
 pentru 
 m
- 
+
 200
- 
- 
- 
- z 
- 
+
+
+
+z 
+
 pentru 
 ln
 z
@@ -3746,7 +3746,7 @@ O
 
 +
 (
- 
+
 .
 /
 .
@@ -3846,16 +3846,16 @@ max
 min
 0
 v
- 
+
 pentru 
 m
- 
+
 200
- 
- 
- 
- z 
- 
+
+
+
+z 
+
 pentru 
 ln
 5,2
@@ -3924,7 +3924,7 @@ O
 
 
 
- 
+
 .
 /
 .
@@ -4073,7 +4073,7 @@ O
 ## Pagina PDF 46
 
 &lt;pre>F.2 EVALUAREA ACIUNII VÂNTULUI PE O HAL
- INDUSTRIAL
+INDUSTRIAL
 F.2.1 Informaii generale
 
 Caracteristici geometrice: hala are o form dreptunghiular în plan având dimensiunile
@@ -4102,7 +4102,7 @@ Conform hrii de zonare a valorilor de referin ale presiunii dinamice a vânt
 este  qb = 0,7 kPa.  
 Viteza de referin a vântului în amplasament se determin cu relaia (A.3) (qb exprimat în Pa): 
 m/s
- 
+
 33,47
 1,25
 700
@@ -4150,7 +4150,7 @@ este coeficientul aerodinamic de presiune / suciune pentru suprafee exterioare
 Iw
 este factorul de importan – expunere la aciunea vântului. 
 Conform pct. 4.2.2 înlimea de referin ze în cazul acoperiului halei considerate este: 
- 
+
 ze = h + hp = 11 m + 0,9 m = 11,9 m 
 unde  
 hp = 0,9m – înlimea aticului i 
@@ -4164,10 +4164,10 @@ Valoarea medie a presiunii dinamice a vântului la înlimea ze se determin du
 .
 /
 II)
- 
+
 categoria
 (teren 
- 
+
 036
 ,0
 0
@@ -4243,7 +4243,7 @@ e
 O
 . /
 kPa
- 
+
 754
 ,0
 7,0
@@ -4258,14 +4258,14 @@ q
 Valoarea de vârf a presiunii dinamice a vântului la înlimea ze se determin dup cum urmeaz 
 (folosind relaiile 2.11, 2.15 i 2.16 i Tabelul 2.3): 
 II)
- 
+
 categoria
 (teren  
- 
+
 2,66
 O
 
- 
+
 . /
 194
 ,0
@@ -4298,7 +4298,7 @@ e
 e
 v
 á
- 
+
 .
 /
 .
@@ -4350,7 +4350,7 @@ c
 .
 /
 kPa
- 
+
 781
 ,1
 754
@@ -4427,7 +4427,7 @@ O
 O
 d
 h
- 
+
 92
 &lt;/pre>
 
@@ -4449,7 +4449,7 @@ cpe
 +0,7 
 -0,3
 Figura F.2.3 Distribuia coeficienilor aerodinamici de presiune / suciune pe suprafeele rigide 
- ( = 0°) 
+( = 0°) 
 Întrucât 
 &#91;kPa&#93;
 049
@@ -4460,7 +4460,7 @@ c
 w
 
 O
- 
+
 rezult valorile presiunilor / suciunilor pe pereii exteriori ai halei din Tabelul F.2.2. 
 Tabel F.2.2. Valorile presiunilor/suciunilor pe pereii exteriori ai halei  
 Zona 
@@ -4521,7 +4521,7 @@ urmtoarea expresie:
 .
 /
 &#91;kPa&#93;
- 
+
 049
 ,2
 781
@@ -4749,10 +4749,10 @@ c
 w
 
 O
- 
+
 rezult valorile presiunilor/suciunilor pe pereii exteriori ai halei din Tabelul F.2.8. 
 Figura F.2.8 Distribuia coeficienilor aerodinamici de presiune / suciune pe suprafeele rigide 
- (  = 90°) 
+(  = 90°) 
 Tabel F.2.8. Valorile presiunilor / suciunilor pe pereii exteriori ai halei 
 Zona 
 A 
@@ -4917,7 +4917,7 @@ I
 +0,2
 -0,2
 Figura F.2.11. Distribuia coeficienilor aerodinamici de presiune / suciune pe acoperi 
- ( = 90°) 
+( = 90°) 
 99
 &lt;/pre>
 
@@ -5003,7 +5003,7 @@ Iw
 
 
 O í
- 
+
 100
 &lt;/pre>
 
@@ -5038,7 +5038,7 @@ z
 q
 e
 i
- 
+
 781
 ,1
 p
@@ -5137,7 +5137,7 @@ O
 p
 pi
 Iw
- 
+
 unde cpi = 0,75·cpF. 
 101
 &lt;/pre>
@@ -5619,7 +5619,7 @@ O
 pereti
 fr
 c
- 
+
 02
 ,0
 _
@@ -5627,7 +5627,7 @@ O
 acoperis
 fr
 c
- 
+
 .
 /
 1,781kPa
@@ -5641,7 +5641,7 @@ O
 O
 Iw
 í
- 
+
 106
 &lt;/pre>
 
@@ -5795,7 +5795,7 @@ O
 pereti
 fr
 c
- 
+
 02
 ,0
 _
@@ -5803,7 +5803,7 @@ O
 acoperis
 fr
 c
- 
+
 .
 /
 1,781kPa
@@ -5817,7 +5817,7 @@ O
 O
 Iw
 í
- 
+
 .
 /
 .
@@ -5847,7 +5847,7 @@ O
 
 3
 O
- 
+
 .
 /
 .
@@ -6074,10 +6074,10 @@ s
 s
 v
 II)
- 
+
 categoria
 (teren  
- 
+
 66
 ,2
 O
@@ -6134,14 +6134,14 @@ min
 max
 min
 pentru 
-   
-          
+
+
 ,
 m
- 
+
 200
 pentru 
-  ,
+,
 z
 z
 z
@@ -6199,7 +6199,7 @@ z
 L
 z
 L
- 
+
 474
 ,0
 9,
@@ -6347,7 +6347,7 @@ n
 n
 z
 fL
-  
+
 n1,x – este frecvena proprie fundamental de vibraie a structurii pe direcia vântului 
 turbulent  
 072
@@ -6390,15 +6390,15 @@ O
 è
 unde 
  s 
- este decrementul logaritmic al amortizrii structurale; 
+este decrementul logaritmic al amortizrii structurale; 
  a 
- este decrementul logaritmic al amortizrii aerodinamice pentru modul 
+este decrementul logaritmic al amortizrii aerodinamice pentru modul 
 fundamental; pentru cldiri rigide (n1&gt;1 Hz) cu regim mic de înlime i mas mare, 
 valoarea decrementului logaritimic al amortizrii aerodinamice pentru modul 
 fundamental se poate lua aproximativ egal cu zero; 
 d este decrementul logaritmic al amortizrii produse de dispozitive speciale (mase 
 acordate, amortizori cu lichid etc.), dac este cazul. 
- 
+
 Astfel: 
 s = 0,05 (conform Tabel C.2 pentru cldire cu structura de oel) 
 a = 0 
@@ -6416,7 +6416,7 @@ O
 d
 a
 s
- 
+
 Funciile de admitan aerodinamic se determin cu relaiile (5.7) i (5.8). Astfel:  
 .
 /
@@ -6520,7 +6520,7 @@ s
 r
 s
 r
- 
+
 .
 /
 .
@@ -6571,7 +6571,7 @@ z
 v
 n
 h
- 
+
 110
 &lt;/pre>
 
@@ -6699,7 +6699,7 @@ z
 v
 n
 b
- 
+
 .
 /
 .
@@ -6832,7 +6832,7 @@ O
 T
 T
 k
- 
+
 unde 
  
 este frecvena medie a vibraiilor pe direcia i sub aciunea vântului turbulent; 
@@ -6858,9 +6858,9 @@ R
 B
 R
 n x
- 
+
 Hz
- 
+
 77
 ,0
 158
@@ -6961,7 +6961,7 @@ z
 I
 k
 c
- 
+
 111
 &lt;/pre>
 
@@ -7094,19 +7094,19 @@ Fw
 -680,68
 +3074,04
 -3074,04
- 
+
 Fatic = 1,90 + 9,12 + 8,36 + 105,05 = 124,42 kN 
- 
+
 Ffr_pereti = 49,92 kN 
- 
+
 Ffr_acoperi = 251,68 kN 
- 
+
 Fx = FwD + FwE + Ffr_acoperi + Ffr_pereti + Fw_atic = 850,85+394,76+49,92+251,68+124,42= 
- 
+
 = 1671,63 kN 
- 
+
 Fy = FA + FB + FC - FA - FB - FC = 0 kN 
- 
+
 Fz = FF + FG + FH +/- FI = 58,70 + 166,01 + 680,68 +/- 3074,04 = +3979,43/-2168,65 kN 
 Pentru direcia vertical, în mod convenional, se consider pozitive forele orientate în sus (în 
 sensul axei z) i negative cele orientate în jos. 
@@ -7633,15 +7633,15 @@ s
 v
 á
 II)
- 
+
 categoria
 (teren  
- 
+
 66
 ,2
 O
 á
- 
+
 117
 &lt;/pre>
 
@@ -7699,14 +7699,14 @@ min
 max
 min
 pentru 
-         
-          
+
+
 ,
 m
- 
+
 200
 pentru 
-  ,
+,
 z
 z
 z
@@ -7831,7 +7831,7 @@ s
 r
 s
 r
- 
+
 .
 /
 .
@@ -7890,7 +7890,7 @@ n
 n
 z
 fL
-  
+
 unde n1,x este frecvena proprie fundamental de vibraie a structurii pe direcia vântului 
 turbulent (=1,85Hz). 
 3
@@ -7988,7 +7988,7 @@ fundamental se poate lua aproximativ egal cu zero;
  d 
 este decrementul logaritmic al amortizrii produse de dispozitive speciale (mase 
 acordate, amortizori cu lichid etc.), dac este cazul. 
- 
+
 Astfel: 
 s = 0,05 (conform Tabelului C.2 pentru cldire cu structura de oel) 
 a = 0 
@@ -8079,7 +8079,7 @@ z
 v
 n
 h
- 
+
 .
 /
 .
@@ -8204,7 +8204,7 @@ z
 v
 n
 b
- 
+
 .
 /
 .
@@ -8337,7 +8337,7 @@ O
 T
 T
 k
- 
+
 unde 
  
 este frecvena medie a vibraiilor pe direcia i sub aciunea vântului turbulent; 
@@ -8368,9 +8368,9 @@ R
 B
 R
 n x
- 
+
 Hz
- 
+
 61
 ,0
 042
@@ -8471,7 +8471,7 @@ z
 I
 k
 c
- 
+
 Coeficientul de rspuns dinamic nu se aplic la valorile de presiune / suciune exterioar ce apar 
 pe feele laterale paralele cu direcia vântului, la valorile forelor de frecare i la valorile de 
 presiune / suciune interioar. 
@@ -8595,7 +8595,7 @@ Fatic = 1,64 + 7,97 + 7,30 + 248,08 = 265,00 kN
 Ffr_pereti = 6,04 kN 
 Ffr_acoperi = 76,19 kN 
 Fx = FweD + FweE + Ffr_acoperi + Ffr_pereti + Fwatic = 1857,39 + 861,75 + 76,19 + 6,04 + 265,00= 
- 
+
 = 3066,37 kN 
 Fy = FweA + FweB + FweC - FweA - FweB - FweC = 0 
 Fz = FwF + FwG + FwH +/- FwI = 495,06+411,21+1485,91+/- 2365,60 = +4757,78 / -26,58 kN  
@@ -8903,7 +8903,7 @@ O
 
 +
 (
- 
+
 . /
 . /
 2
@@ -9320,8 +9320,8 @@ este coeficientul de frecare; cfr = 0.01 pentru o suprafa neted;
 Afr 
 este aria suprafeei exterioare orientat paralel cu direcia vântului; 
 íIw 
- este factorul de importan – expunere la aciunea vântului din Tabelul 3.1. 
- 
+este factorul de importan – expunere la aciunea vântului din Tabelul 3.1. 
+
 íIw =1 pentru o construcie din clasa III. 
 Forele de frecare se vor aplica pe suprafeele exterioare paralele cu direcia vântului, localizate 
 fa de streain sau col la o distan egal cu cea mai mic valoare dintre 2b sau 4h. 
@@ -9753,7 +9753,7 @@ O
 &lt;pre>Figura F.3.7 Distribuia coeficienilor aerodinamici de presiune/suciune pe acoperi 
 ( = 0°) 
 Figura F.3.8 Distribuia coeficienilor aerodinamici de presiune/suciune pe suprafeele rigide 
- ( = 0°) 
+( = 0°) 
 Cazul Ib (direcia vântului  = 0° - vânt perpendicular pe coam – aciune pe acoperi) 
 Tabel F.3.4 Fore din vânt pe acoperi 
 Zona 
@@ -10194,7 +10194,7 @@ cpe,1
 -1,2
 -0,5
 cpe = c pe,1 + (c pe,10 - c pe,1) log10A 
- 
+
 1m2 &lt; A &lt; 10m2 
 cpe = cpe,10
 A  10m2
@@ -10294,7 +10294,7 @@ O
 &lt;pre>Figura F.3.10 Distribuia coeficienilor aerodinamici de presiune/suciune pe acoperi 
 ( = 90°) 
 Figura F.3.11 Distribuia coeficienilor aerodinamici de presiune/suciune pe suprafeele rigide 
- ( = 90°) 
+( = 90°) 
 133
 &lt;/pre>
 
@@ -10302,7 +10302,7 @@ Figura F.3.11 Distribuia coeficienilor aerodinamici de presiune/suciune pe su
 
 &lt;pre>F.4 EVALUAREA ACIUNII VÂNTULUI PE O CL
 DIRE MULTIETAJAT
- DE BIROURI
+DE BIROURI
 F.4.1 Informatii generale
 În acest exemplu de calcul se evalueaz aciunea vântului pe o cldire multietajat de birouri cu 
 structura de beton armat. Se consider o cldire cu dimensiunile în plan b x d = 25 m x 15 m i 
@@ -10577,7 +10577,7 @@ O
 
 +
 (
- 
+
 .
 /
 .
@@ -11064,7 +11064,7 @@ cfr
 Afr 
 - aria suprafeei exterioare orientat paralel cu direcia vântului;
 íIw 
- - factorul de importan – expunere pentru aciunea vântului din Tabelul
+- factorul de importan – expunere pentru aciunea vântului din Tabelul
 3.1; íIw=1 pentru o construcie din clasa III. 
 Presiunea / suciunea vântului ce acioneaz pe suprafeele rigide exterioare ale cldirii se 
 determin cu relaia (3.1): 
@@ -11410,7 +11410,7 @@ O
 
 +
 (
- 
+
 .
 /
 .
@@ -11466,7 +11466,7 @@ O
 
 
 
- 
+
 . /
 . /
 . /
@@ -11607,7 +11607,7 @@ O 
 O
 
 
- Zona E 
+Zona E 
 .
 /
 .
@@ -11712,7 +11712,7 @@ O
 O
 1
 O
-  
+
 Zona A 
 .
 /
@@ -11853,7 +11853,7 @@ O  3
 
 
 Figura F.4.6 Distribuia coeficienilor aerodinamici de presiune / suciune pe suprafeele rigide 
- ( = 90°) 
+( = 90°) 
 Tabel F.4.2. Fore globale din vânt calculate prin cele dou metode de calcul 
  &#91;o&#93; 
 0o
@@ -12160,7 +12160,7 @@ O
 
 +
 (
- 
+
 .
 /
 .
@@ -12517,7 +12517,7 @@ O
 
 
 
- 
+
 unde înlimea de referin zt = 200 m, Lt = 300 m i  = 0,67 + 0,05 ln(z0).  
 Factorul de rspuns nerezonant (cvasi-static), B2, ce ia în considerare corelaia efectiv a 
 valorilor de vârf ale presiunilor pe suprafaa expus a cldirii/structurii, se determin cu relaia 
@@ -12598,10 +12598,10 @@ O
 
 
 
- 
+
 Frecvena proprie fundamental n1x pentru aceast cldire multietajat metalic este evaluat cu 
 relaia (E.2b): 
- 
+
 Hz
 35
 ,0
@@ -12794,7 +12794,7 @@ z
 v
 n
 b
- 
+
 147
 &lt;/pre>
 
@@ -12844,7 +12844,7 @@ O
 O
 
 
- 
+
 .
 /
 .
@@ -12888,7 +12888,7 @@ O
 O
 
 
- 
+
 Frecvena adimensional fL(zs,n1x), calculat în funcie de frecvena proprie fundamental de 
 vibraie a structurii pe direcia vântului turbulent n1x, de viteza medie a vântului la cota zs, vm(zs) 
 i de lungimea scrii integrale a turbulenei, L(zs) are valoarea:
@@ -13026,7 +13026,7 @@ m
 è
 unde: 
 cf 
- este coeficientul aerodinamic de for pentru aciunea vântului pe direcie 
+este coeficientul aerodinamic de for pentru aciunea vântului pe direcie 
 longitudinal; 
  
 este densitatea aerului, egal cu 1,25 kg/m3; 
@@ -13162,7 +13162,7 @@ z
 v
 b
 c
- 
+
 Conform relaiei (C.8) rezult: 
 063
 ,0
@@ -13176,7 +13176,7 @@ O
 1
 O
 è
- 
+
 R2 
 este factorul de rspuns rezonant ce evalueaz efectele de amplificare dinamic a 
 rspunsului structural produse de coninutul de frecvene al turbulenei în cvasi-rezonan cu 
@@ -13228,7 +13228,7 @@ R O
 
 O
 
- 
+
 Frecvena medie  a vibraiilor pe direcia i sub aciunea vântului turbulent se calculeaz cu 
 relaia (5.5) 
 Hz
@@ -13257,7 +13257,7 @@ n x
 
 O
 1
- 
+
 Factorul de vârf pentru determinarea rspunsului extrem maxim al structurii, kp, definit ca 
 raportul dintre valoarea extrem maxim a componentei fluctuante a rspunsului structural i 
 abaterea sa standard, se obine cu relaia (5.4): 
@@ -13284,7 +13284,7 @@ O
 T
 T
 k
- 
+
 unde: 
  
 este frecvena medie a vibraiilor pe direcia i sub aciunea vântului turbulent; 
@@ -13294,7 +13294,7 @@ este frecvena medie a vibraiilor pe direcia i sub aciunea vântului turbule
 ## Pagina PDF 107
 
 &lt;pre>T 
- este durata de mediere a vitezei de referin a vântului, T = 600 s (aceeai ca 
+este durata de mediere a vitezei de referin a vântului, T = 600 s (aceeai ca 
 pentru viteza medie a vântului); 
 
 = 0,5772, este constanta lui Euler.
@@ -13399,7 +13399,7 @@ structural, ce include i efectele frecrii;
 Aref 
 este aria de referin, orientat perpendicular pe direcia vântului; 
 íIw 
- este factorul de importan – expunere pentru aciunea vântului; conform 
+este factorul de importan – expunere pentru aciunea vântului; conform 
 Tabelului 3.1 aceast cldire se consider a fi în clasa II de importan-expunere cu íIw = 
 1,15. 
 Astfel fora global pe direcia vântului este: 
@@ -13498,7 +13498,7 @@ v
 O
 £
 §
- 
+
 unde: 
 cf 
 este coeficientul aerodinamic de for; 
@@ -13799,7 +13799,7 @@ R
 O
 
 O
- 
+
 Abaterea standard, a,x a acceleraiei caracteristice a structurii pe direcia vântului la cota z = h: 
 2
 2
@@ -13899,7 +13899,7 @@ O
 
 
 
- 
+
 Acceleraia limit superioar de confort pentru n1x &lt; 1 Hz este calculat cu relaia (5.16) 
 56
 ,0
@@ -13990,7 +13990,7 @@ Din harta de zonare a valorilor de referin ale presiunii dinamice a vântului 
 considerat (municipiul Craiova) qb = 0,5 kPa.  
 Viteza de referin a vântului în amplasament se determin cu relaia (A.3) (qb exprimat în Pa): 
 m/s
- 
+
 ,28
 8
 2
@@ -14028,7 +14028,7 @@ O
 vb = 28,28 m/s 
 kr(z0) = 0,189 (teren categoria II) 
 m
- 
+
 66
 6,0
 O
@@ -14078,13 +14078,13 @@ e
 r
 e
 r
- 
+
 .
 /
 .
 /
 m/s
- 
+
 41
 ,
 38
@@ -14108,7 +14108,7 @@ z
 c
 z
 v
- 
+
 Valoarea de vârf a vitezei vântului, vp(z) la înlimea z=ze deasupra terenului, produs de rafalele 
 vântului, se determin cu relaia (2.13) 
 .
@@ -14131,7 +14131,7 @@ pv
 p
 
 O
- 
+
 unde cpv(ze) este factorul de rafal pentru viteza medie a vântului la cota ze  
 .
 /
@@ -14194,15 +14194,15 @@ e
 v
 á
 II)
- 
+
 categoria
 (teren  
- 
+
 66
 ,2
 O
 á
- 
+
 .
 /
 .
@@ -14237,7 +14237,7 @@ c
 .
 /
 m/s
- 
+
 31
 ,
 58
@@ -14263,7 +14263,7 @@ z
 c
 z
 v
- Valoarea de vârf a presiunii dinamice a vântului la cota ze se determin cu relaia 2.17: 
+Valoarea de vârf a presiunii dinamice a vântului la cota ze se determin cu relaia 2.17: 
 . /
 . /
 . /
@@ -14298,12 +14298,12 @@ cpq(ze)  este factorul de rafal pentru presiunea dinamic medie a vântului la 
 subcapitolului 2.3 astfel: 
 . /
 II)
- 
+
 categoria
- 
+
 de
 (teren 
- 
+
 036
 ,0
 0
@@ -14370,14 +14370,14 @@ e
 r
 e
 r
- 
+
 Factorul de rafal pentru presiunea dinamic medie a vântului la înlimea ze se determin 
 conform subcapitolului 2.4 astfel: 
 II)
-  
+
 categoria
 (teren  
- 
+
 66
 ,2
 O
@@ -14454,7 +14454,7 @@ Valoarea de vârf a presiunii dinamice a vântului la cota ze este:
 . /
 . /
 kPa
- 
+
 892
 ,1
 5,0
@@ -14517,7 +14517,7 @@ h
 O
 ef
 Ws 
- 
+
 este greutatea elementelor structurale ce contribuie la rigiditatea coului; 
 Wt 
 este greutatea total a coului; 
@@ -14531,7 +14531,7 @@ este egal cu 700 pentru couri de beton armat i de zidrie.
 &lt;pre>Figura F.6.2 Parametri geometrici pentru couri de fum 
 Coul analizat are diametrul constant pe ultimi 80 m i deci h1=80 m i h2=30 
 m
- 
+
 90
 3
 30
@@ -14547,7 +14547,7 @@ O
 h
 h
 hef
- Hz
+Hz
 594
 ,0
 13250
@@ -14647,7 +14647,7 @@ echivalent a structurii pe unitatea de lungime se calculeaz dup cum urmeaz:
 .
 /
 daN/m
- 
+
 11709
 2500
 1
@@ -14665,7 +14665,7 @@ O °
 e
 G
 kg/m
- 8,
+8,
 11935
 81
 ,9
@@ -14679,7 +14679,7 @@ G
 m
 e
 e
- 
+
 Decrementul logaritmic al amortizrii pentru modul fundamental de vibraie se determin cu 
 relaia (C.8): 
 d
@@ -14734,13 +14734,13 @@ longitudinal
  
 densitatea aerului, egal cu 1,25 kg/m3; 
 b 
- diametrul (limea) structurii; 
+diametrul (limea) structurii; 
 vm(zs) 
 viteza medie a vântului pentru z = zs; 
 zs 
 înlimea de referin; 
 n1 
- frecvena proprie fundamental de vibraie a structurii în direcia vântului; 
+frecvena proprie fundamental de vibraie a structurii în direcia vântului; 
 me  
 masa echivalent pe unitatea de lungime a structurii. 
 Valoarea medie a vitezei vântului la 
@@ -14789,7 +14789,7 @@ Coeficientul aerodinamic de for pentru un cilindru circular de înlime finit
 cf = cf,0 . ∞ó 
 unde: 
 cf,0 
- este coeficientul aerodinamic de for pentru cilindri fr curgere liber a aerului 
+este coeficientul aerodinamic de for pentru cilindri fr curgere liber a aerului 
 la capete, i 
 160
 &lt;/pre>
@@ -14807,7 +14807,7 @@ determina cu relaiile:
 1000
 100
 pentru   
-   
+
 log
 17
 ,0
@@ -14816,7 +14816,7 @@ log
 100
 10
 pentru   
-   
+
 log
 25
 ,0
@@ -14825,7 +14825,7 @@ log
 10
 1
 pentru   
-   
+
 log
 10
 ,0
@@ -14923,7 +14923,7 @@ Re
 b
 k
 c
- 
+
 unde k este rugozitatea echivalent i are valoarea 0,02 pentru beton neted (Tabelul 4.13). 
 Valoarea coeficientul aerodinamic de for pentru coul de fum este: 
 cf = cf,0 . ∞ó = 1,02 . 0,71 = 0,727 
@@ -15028,8 +15028,8 @@ rspunsului structural produse de coninutul de frecvene al turbulenei în cva
 rezonan cu frecvena proprie fundmental de vibraie a structurii (evalueaz 
 componenta rezonant a rspunsului). 
 Evaluarea coeficientului de rspuns dinamic se face dup cum urmeaz: 
- 
- 
+
+
 m
 66
 110
@@ -15042,18 +15042,18 @@ O
 O
 h
 zs
- 
+
 m
- 
+
 05
 ,0
 0 O
 z
 II)
- 
+
 categoria
 (teren  
- 
+
 66
 ,2
 O
@@ -15117,14 +15117,14 @@ min
 max
 min
 pentru 
-         
-          
+
+
 ,
 m
- 
+
 200
 pentru 
-  ,
+,
 z
 z
 z
@@ -15238,7 +15238,7 @@ O
 1
 O
 B
- 
+
 Factorul de rspuns rezonant se determin cu relaia (5.6): 
 )
 (
@@ -15281,7 +15281,7 @@ este densitatea spectral de putere unilateral i normalizat, evaluat la în
 zs pentru frecvena n1; 
 Rh, Rb sunt funciile de admitan aerodinamic date de relaiile (5.7) i (5.8). 
 Frecvena adimensional are valoarea:
- 
+
 607
 ,2
 41
@@ -15407,7 +15407,7 @@ s
 è
 è
 è
- 
+
 Funciile de admitan aerodinamic Rh i Rb, pentru vectorul propriu fundamental, ce se 
 determin cu relaiile (5.7) i (5.8) au valorile:
 . /
@@ -15646,7 +15646,7 @@ n
 ü
 i are valoarea:
 Hz
- 
+
 431
 ,0
 651
@@ -15687,7 +15687,7 @@ k
 ü
 í
 ü
- 
+
 unde 
  
 este frecvena medie a vibraiilor pe direcia i sub aciunea vântului turbulent; 
@@ -15826,7 +15826,7 @@ cf = cf,0 . ∞ó = 1,02 . 0,71 = 0,727
 /
 2
 m
- 
+
 782
 2
 30
@@ -15843,11 +15843,11 @@ O
 O
 ref
 A
- 
+
 Fora global pe direcia vântului Fw, ce acioneaz pe coul de fum având aria de referin Aref 
 orientat perpendicular pe direcia vântului este: 
 . /
- KN
+KN
 93
 ,
 1307
@@ -15885,7 +15885,7 @@ c
 F
 e
 í
- 
+
 F.6.6 Viteza critic de desprindere a vârtejurilor
 Conform prevederilor de la subcapitolul 6.6, efectul desprinderii vârtejurilor va fi considerat 
 dac este îndeplinit condiia: 
@@ -15933,7 +15933,7 @@ este numrul lui Strouhal definit în subcapitolul 6.3.2; pentru cilindri circul
 valoarea St=0,18.  
 Astfel, viteza critic a vântului pentru modul 1 de vibraie este: 
 m/s
- 1,
+1,
 23
 18
 ,0
@@ -15953,7 +15953,7 @@ b
 v
 y
 crit
- 
+
 Valoarea vitezei medii a vântului la vârful coului de fum este: 
 .
 /
@@ -16019,7 +16019,7 @@ r
 /
 . /
 m/s
- 
+
 14
 ,
 41
@@ -16121,7 +16121,7 @@ m
 Sc
 £
 è
- 
+
 Numrul lui Reynolds corespunztor vitezei critice a vântului este dat de relaia (6.5) 
 .
 /
@@ -16176,16 +16176,16 @@ b
 v
 Lungimea de corelaie, Lj se determin în funcie de amplitudinea vibraiei yF(s=H), prin iteraii, 
 folosind Tabelul 6.4. Astfel, dac se presupune c 
- 
- 
+
+
 m
- 
+
 42
 7
 6
- 
- 6
- 
+
+6
+
 0,1
 j
 j
@@ -16204,7 +16204,7 @@ b
 y
 Rezult c viteza medie a vântului în centrul lungimii efective de corelaie este:
 m/s
- 
+
 40
 89m)
 (z
@@ -16270,7 +16270,7 @@ v
 v
 i
 crit,
- 
+
 rezult clat,0 = 0,30. Alternativ, valorile clat,0 pentru cilindrii circulari se pot determina cu relaiile: 
 167
 &lt;/pre>
@@ -16499,7 +16499,7 @@ St
 b
 y
 m
- 
+
 0,434
 7
 0,062
@@ -16554,7 +16554,7 @@ unde
 m(s) 
 este masa structurii pe unitatea de lungime &#91;kg/m&#93;; 
 ni,y
- este frecvena proprie de vibraie a structurii într-un plan perpendicular pe direcia 
+este frecvena proprie de vibraie a structurii într-un plan perpendicular pe direcia 
 vântului; 
 i,y (s) 
 este forma proprie de vibraie a structurii într-un plan perpendicular pe direcia 
@@ -16568,12 +16568,12 @@ cota s=H a structurii (msurat de la baza acesteia)
 .
 /
 kN/m
- 
+
 11
 ,
 72
 N/m
- 
+
 72107
 0,434
 1
@@ -16685,9 +16685,9 @@ Valoarea medie a presiunii dinamice a vântului la înlimea ze se determin du
 .
 /
 2.2)
- 
+
 (Tabelul
- 
+
 046
 ,0
 0
@@ -16764,7 +16764,7 @@ O
 
 &lt;pre>. /
 kPa
- 
+
 354
 ,0
 6,0
@@ -16779,9 +16779,9 @@ q
 Valoarea de vârf a presiunii dinamice a vântului la înlimea ze se determin dup cum urmeaz 
 (folosind relaiile 2.11, 2.15 i 2.16 i Tabelul 2.3): 
 2.3)
-  
+
 (Tabel
-  
+
 2,35
 O
 
@@ -16817,7 +16817,7 @@ e
 e
 v
 á
- 
+
 . /
 . /
 . /
@@ -16859,7 +16859,7 @@ c
 . /
 . /
 kPa
- 
+
 005
 ,1
 354
@@ -16919,17 +16919,17 @@ O
 O
 1
 pentru 
-         
+
 3,1
 0
 pentru 
-         
+
 0,5
 -
- 
+
 orice
 pentru 
-        
+
 2,0
 ï
 ï
@@ -16979,8 +16979,8 @@ Fora ascendent
 /
 0
 pentru 
- 
-          
+
+
 1,
 984
 2304
@@ -17006,7 +17006,7 @@ Fw
 /
 1
 pentru 
-       
+
 65
 ,
 2558
@@ -17034,7 +17034,7 @@ Fw
 Figura F.7.3. Fora ascendent global din vânt ce acioneaz asupra copertinei 
 F.7.4 Presiunea total ce acioneaz pe suprafaa copertinei
 Presiunea total ce acioneaz pe suprafaa copertinei se determin cu urmtoarea relaie:    
- 
+
 . /
 e
 net
@@ -17056,24 +17056,24 @@ Coeficienii de presiune total (rezultant) pe suprafaa copertinei sunt (Tabel
 3
 O
 C
- 
+
 ona
-        
+
 1,1
- 
+
 orice
 pentru 
- 
-          
+
+
 B
- 
+
 ona
-        
+
 1,8
 A
- 
+
 ona
-        
+
 5,0
 ,
 z
@@ -17092,23 +17092,23 @@ O
 3
 O
 C
- 
+
 ona
-        
+
 1,4
 0
 pentru 
- 
-          
+
+
 B
- 
+
 ona
-        
+
 1,3
 A
- 
+
 ona
-        
+
 6,0
 ,
 z
@@ -17127,23 +17127,23 @@ O
 3
 O
 C
- 
+
 ona
-        
+
 2,2
 1
 pentru 
- 
-          
+
+
 B
- 
+
 ona
-        
+
 1,8
 A
- 
+
 ona
-        
+
 5,1
 ,
 z
@@ -17180,26 +17180,26 @@ O
 
 O
 C
- 
+
 ona
-         
+
 1,106kN/m
 1,005
 1,1
 1
-          
+
 B
- 
+
 ona
-         
+
 1,809kN/m
 1,005
 1,8
 1
 A
- 
+
 ona
-         
+
 kN/m
 503
 ,0
@@ -17240,28 +17240,28 @@ O
 
 O
 C
- 
+
 ona
-         
+
 1,407kN/m
 1,005
 1,4)
 (
 1
-          
+
 B
- 
+
 ona
-         
+
 1,307kN/m
 1,005
 1,3)
 (
 1
 A
- 
+
 ona
-         
+
 kN/m
 603
 ,0
@@ -17302,28 +17302,28 @@ O
 
 O
 C
- 
+
 ona
-         
+
 2,211kN/m
 1,005
 2,2)
 (
 1
-          
+
 B
- 
+
 ona
-         
+
 1,809kN/m
 1,005
 1,8)
 (
 1
 A
- 
+
 ona
-          
+
 kN/m
 508
 ,1
@@ -17465,9 +17465,9 @@ Bucureti este:
 2
 b
 kN/m
- 5,0
+5,0
 kPa
- 
+
 0,5
 O
 O
@@ -17475,7 +17475,7 @@ q
 Considerând c densitatea aerului are valoarea de £=1,25 kg/m3, rezult valoarea de referin a 
 vitezei vântului pentru amplasamentul considerat: 
 m/s
- 3,
+3,
 28
 25
 ,1
@@ -17550,16 +17550,16 @@ O
 Pentru determinarea valorii ariei de referin Aref,x se utilizeaz mrimile geometrice prezentate în 
 Figura F.8.5. Conform acestei figuri, pentru cazul considerat rezult urmtoarele valori: 
 m
- 
+
 4,90
 tot O
 d
 m
- 
+
 11,30
 O
 b
- 
+
 178
 &lt;/pre>
 
@@ -17585,7 +17585,7 @@ x1
 ,
 ref,
 m
- 
+
 83,7
 45
 1,86
@@ -17609,7 +17609,7 @@ x2
 ,
 ref,
 m
- 
+
 24,75
 45
 0,55
@@ -17626,7 +17626,7 @@ x3
 ,
 ref,
 m
- 
+
 106,65
 45
 2,37
@@ -17642,7 +17642,7 @@ Rezult imediat valorile celor trei rezulante F1, F2 i F3 care se manifest pe 
 teoretice determinate de înlimea vehiculelor de pe pod, de înlimea cii i de înlimea 
 grinzilor principale. Componentele forelor F1, F2 i F3 rezult cu valorile: 
 kN
- 
+
 213,44
 83,7
 5,1
@@ -17668,7 +17668,7 @@ v
 
 F
 kN
- 
+
 63,11
 24,75
 5,1
@@ -17693,9 +17693,9 @@ C
 v
 
 F
- 
+
 kN
- 
+
 271,96
 106,65
 5,1
@@ -17719,7 +17719,7 @@ C
 v
 
 F
- 
+
 Valoarea presiunii dinamice din efectul direct al vântului are valoarea: 
 2
 b
@@ -17728,7 +17728,7 @@ b
 d
 w,
 kN/m
- 
+
 2,55
 5,1
 0,5
@@ -17756,7 +17756,7 @@ q
 &lt;pre>Pentru determinarea valorii presiunii dinamice din efectul indirect al vântului se reduc forele în 
 raport cu punctul O (Figura F.8.4). Rezult: 
 kN/m
- 
+
 292,8
 6
 1333,15
@@ -17813,7 +17813,7 @@ F
 h
 F
 q
- 
+
 180
 &lt;/pre>
 

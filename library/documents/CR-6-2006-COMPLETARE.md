@@ -83,17 +83,17 @@ Anexa nr. 1
 la Ordinul M.D.R.T. nr.  1.372/2010 
 (A1EXA  I  - informativă la Reglementarea tehnică „Cod de proiectare pentru structuri din zidărie”, 
 indicativ CR 6-2006) 
- 
- 
- 
- 
- 
- 
+
+
+
+
+
+
 COMENTARII 
 referitoare la prevederile reglementării tehnice 
 „Cod de proiectare pentru structuri din zidărie”, indicativ CR 6-2006 
- 
- 
+
+
 CAPITOLUL 1.  PREVEDERI GENERALE 
 1.1. Domeniul de utilizare úi scopul Codului 
 C.1.1.(3).  
@@ -116,7 +116,7 @@ SR EN 1996-1-2: Reguli generale - Calculul structurilor la foc
 SR EN 1996-2:    Proiectare, alegere materiale úi execuĠie zidărie 
 - 
 SR EN 1996-3:    Metode de calcul simplificate pentru construcĠii din zidărie  
-                             nearmată. 
+nearmată. 
 Textele de referinĠă ale Eurocodului EC6 au fost preluate prin traducere úi sunt completate 
 prin Anexele naĠionale, aprobate, la nivel naĠional, în anul 2008. 
 II. Reglementările europene armonizate, adoptate ca norme naĠionale (SR EN) referitoare 
@@ -165,7 +165,7 @@ Sistemul are în vedere două categorii de proceduri de atestare a conformităĠ
 tehnice, diferenĠiate în funcĠie de importanĠa materialelor verificate úi de nivelul de încredere 
 al rezultatelor controlului. 
 A. Controlul în unitatea de fabricaĠie, exercitat numai de către producător.  
- 
+
 Acest nivel de control este aplicabil următoarelor categorii de materiale care intră în alcătuirea 
 construcĠiilor din zidărie: 
 x 
@@ -208,11 +208,11 @@ x
 Încercări de tip iniĠial, 
 x 
 Incercări pe eúantioane din producĠia curentă. 
- 
+
 B. Controlul în unitatea de fabricaĠie, exercitat de către producător, este completat, în ceea 
 ce priveúte evaluarea úi supravegherea, de organisme notificate pentru certificarea 
 conformităĠii produselor pentru construcĠii, conform prevederilor HG 622/2004.   
- 
+
 Acest nivel de control este aplicabil următoarelor categorii de materiale care intră în alcătuirea 
 construcĠiilor din zidărie: 
 x 
@@ -229,9 +229,9 @@ Producătorul trebuie să realizeze aceleaúi operaĠii de control ca úi în ca
 În documentaĠiile referitoare la elementele pentru zidărie (standardele din seria SR EN 771) úi 
 la mortare (standardele din seria SR EN 998), acest sistem de atestare a conformităĠii este 
 notat &quot;2+&quot; conform prevederilor pct. 2 lit.C (de primul tip) din Anexa nr. 3 a HG 622/2004. 
- 
+
 Calitatea materialelor pentru zidărie  
- 
+
 Elementele pentru zidarie sau mortarele care se abat în mod semnificativ de la prevederile 
 standardelor din seria SR EN 771, respectiv SR EN 998, trebuie să fie conforme cu 
 agrementul tehnic european aferent emis în condiĠiile prevăzute de HG 622/2004.  
@@ -270,7 +270,7 @@ SR EN 771-1÷6 úi SR EN 998-2 sau agrementul tehnic european aferent, după caz
 corespunzătoare cerinĠelor Codului CR6 - 2006 úi ale standardului  SR EN 1996-1-1 úi, 
 pe cale de consecinĠă, nu se introduc în execuĠia construcĠiilor proiectate pe baza acestor 
 reglementări. 
- 
+
 C.1.1.(9)  
 Satisfacerea cerinĠelor din standardele SR EN privitoare la materialele pentru zidărie 
 constitue o condiĠie obligatorie pentru obĠinerea siguranĠei structurale úi a durabilităĠii 
@@ -365,7 +365,7 @@ x acĠiunea seismică perpendiculară pe planul peretelui;
 x acĠiunea seismică în planul peretelui care rezultă din deplasările impuse de structură; 
 x alte deformaĠii care pot fi provocate de deformaĠiile structurii inclusiv deformaĠiile de 
 lungă durată. 
- 
+
 ĺ Referitor la peretele de umplutură 
 DefiniĠie. PereĠii de umplutură sunt pereĠi executaĠi, la cadre din beton armat, din zidării 
 realizate cu materiale úi cu legături care influenĠează semnificativ comportarea structurilor în 
@@ -377,9 +377,9 @@ umplutură din zidărie, executaĠi după turnarea/montarea cadrelor, pot fi
 consideraĠi pereĠi structurali dacă sunt panouri pline sau cu un gol de uúă / 
 fereastră pentru care se poate identifica un sistem de diagonale comprimate care 
 transmit eforturile la cadru.  
- 
-                                                                   (a)                                              (b) 
- 
+
+(a)                                              (b) 
+
 Figura C.1. Zidărie de umplutură la cadre .  
 Sisteme de diagonale comprimate pentru (a) Panou plin (b) Panou cu gol de ferestră 
 8.6.1.1. (5) PereĠii din zidărie de umplutură din structurile din cadre se vor 
@@ -388,7 +388,7 @@ verifica la starea limită ultimă, separat, pentru:
 efectele rezultate din interacĠiunea cu structura; 
 - 
 efectele acĠiunii seismice perpendiculară pe planul peretelui conform   
-            8.6.1.2. 
+8.6.1.2. 
 8
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 389 bis/11.VI.2010
 &lt;/pre>
@@ -424,8 +424,8 @@ vigoare în România la data elaborării Codului CR6-2006. Pentru aplicarea prev
 Codului, proiectantul trebuie să Ġină seama de toate reglementările care au intrat în vigoare 
 ulterior apariĠiei Codului CR6/2006 precum úi de modificările apărute în timp la 
 reglementările menĠionate mai sus. 
- 
- 
+
+
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 389 bis/11.VI.2010
 9
 &lt;/pre>
@@ -435,7 +435,7 @@ MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 389 bis/11.VI.2010
 &lt;pre> 
 8
 CAPITOLUL 2.  BAZELE PROIECTĂRII CONSTRUCğIILOR  
-                              DIN ZIDĂRIE   
+DIN ZIDĂRIE   
 2.1. CerinĠe fundamentale 
 C.2.1.  
 CerinĠele fundamentale pe care trebuie să le satisfacă toate clădirile din Ġările membre ale 
@@ -497,7 +497,7 @@ standardului SR EN 1990 vor deveni obligatorii pentru România.
 C.2.1.2.(1)   
 Durata de exploatare a clădirilor cu structura din zidărie trebuie să fie în concordanĠă cu 
 durata de viaĠă  recomandată în Codul CR0-2005 aúa cum rezultă din tabelul C.1     
-                                                                                                                    Tabelul  C.1. 
+Tabelul  C.1. 
 Durata de viaĠă proiectată, în ani  
 Exemple  
  100  
@@ -548,10 +548,10 @@ r
 r
 cap
 cap
- 
+
 !
- 
-                                                                                (C.1) 
+
+(C.1) 
 RelaĠia reprezintă o premiză de realizare a cerinĠei de dirijare a zonelor de dezvoltare a 
 deformaĠiilor inelastice în secĠiunea de la bază. Gradul de acoperire a diagramei de  momente 
 de răsturnare depinde de valoarea raportului între efortul unitar de compresiune din încărcările 
@@ -591,8 +591,8 @@ constitue o avarie practic ireparabilă. Bordarea laterală a golului cu stâlpi
 aúa cum este prevăzut la art. 5.2.4. din Cod, poate asigura evitarea acestui tip de avarie dar 
 trebuie reĠinut că, în  cazul zidăriilor cu performanĠe termotehnice ridicate, prezenĠa 
 stâlpiúorilor reduce nivelul acestor performanĠe. 
- 
- 
+
+
 Figura C.2.Zdrobirea locală a zidăriei comprimate în zona de încastrare a unui element de beton armat 
 &#91;Lewicki,B.,Lechman,M.,Szczygielski, A A method of testing of floor-wall joints CIB W023 Meeting, Prague 2005&#93; 
 CondiĠiile enumerate la acest aliniat fac parte din măsurile pentru realizarea mecanismului 
@@ -643,7 +643,7 @@ t
 ¦
 ¦
 ¦
-                                          (C.2) 
+(C.2) 
 în care  
 ¦
 
@@ -669,7 +669,7 @@ MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 389 bis/11.VI.2010
 11
 CondiĠia de cedare a riglei din încovoiere înainte ca aceasta să cedeze prin forĠă tăietoare este 
 satisfăcută dacă se respectă relaĠia  
- 
+
 
 
 g
@@ -689,9 +689,9 @@ V
 
 
 t
-   
- 
-                                                      (C.3) 
+
+
+(C.3) 
 unde  
 x 
 Vrc este rezistenĠa la forĠă tăietoare a grinzilor de cuplare;   
@@ -744,8 +744,8 @@ MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 389 bis/11.VI.2010
 Argumentele de mai sus impun verificarea obligatorie a compatibilităĠii deformaĠiilor 
 structurii cu deformaĠiile admisibile ale elementelor pentru zidărie în cazul panourilor de 
 umplutură la cadre úi în cazul pereĠilor nestructurali neînrămaĠi. 
- 
-                                                             (a)                                       (b) 
+
+(a)                                       (b) 
 Figura C.3. Ruperea prin forĠă tăietoare a panourilor de zidărie cu blocuri din BCA                          
 &#91;Zepeda,J.A.,Otálora,A.M., Alcocer,S.M. Estudio de evaluación de las propiedades mecánicas del sistema Hebel, Centro 
 Nacional de Prevención de Desastres, Mexic, Abril 1998&#93; 
@@ -761,12 +761,12 @@ ruperea locală a zidăriei prin depăúirea capacităĠii de rezistenĠă a ele
 exemplu, expulzarea feĠelor laterale ale elementelor pentru zidărie cu goluri,- figura 
 C.4b) &#91;Tomazevic, M., Bosiljkov, V., Lutman,M  Masonry research for Eurocodes Meeting CIB W023, Wall 
 structures, Padova 2003&#93; 
- 
-                       
- 
-                                             (a)                                                             (b) 
+
+
+
+(a)                                                             (b) 
 Figura C.4. Ruperi fragile ale pereĠilor din zidărie 
- 
+
 14
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 389 bis/11.VI.2010
 &lt;/pre>
@@ -805,9 +805,9 @@ nestructurali sub efectul încărcărilor provenite din obiectele suspendate. Î
 nestructurali subĠiri (de exemplu din elemente -cărămizi- aúezate pe cant), greutatea 
 mobilierului (rafturi de bibliotecă, dulapuri de bucătărie) sau a echipamentelor (boilere) poate 
 reprezenta o încărcare critică.   
- 
- 
- 
+
+
+
 Figura C.5. Încărcarea pereĠilor nestructurali din zidărie cu mobilier/echipament suspendat 
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 389 bis/11.VI.2010
 15
@@ -837,7 +837,7 @@ rupere) această ipoteză nu mai este valabilă úi, în consecinĠă, relaĠiil
 nici o alternativă pentru calculul zidăriilor care au lege V-H de tip&quot; fragil&quot;. A se vedea úi 
 curbele V-H pentru elemente din argilă arsă cu pereĠi subĠiri din figura C.41 de la comentariul 
 C.4.1.2.1.     
- 
+
 Figura C.6. Lege V-H de tip &quot;fragil&quot; pentru zidărie cu elemente din BCA 
 &#91;Zepeda,J.A.,Otálora,A.M., Alcocer,S.M. Estudio de evaluación de las  propiedades mecánicas del sistema Hebel, Centro 
 Nacional de Prevención de Desastres, Mexic, Abril 1998&#93; 
@@ -851,7 +851,7 @@ valoarea medie;
 abaterea standard; 
 •
 legea de distribuĠie a valorilor. 
- 
+
 Dacă într-o serie de &quot;n&quot; încercări pentru determinarea unei anumite proprietăĠi  mecanice a 
 zidăriei (rezistenĠa de rupere la compresiune sau la forfecare, de exemplu) se obĠin rezultatele   
 16
@@ -871,8 +871,8 @@ n
 i
 med
 ¦
- 
-                                                                                      (C.4) 
+
+(C.4) 
 Împrăútierea rezultatelor individuale faĠă de valoarea medie, GRi = Ri - Rmed, este o măsură a 
 omogenităĠii proprietăĠilor zidăriei úi defineúte abaterea standard a valorilor caracteristicii 
 mecanice respective  prin relaĠia: 
@@ -884,9 +884,9 @@ n
 i
 R
 ¦G
- 
+
 V
-                                                                                     (C.5) 
+(C.5) 
 Raportul 
 med
 R
@@ -894,8 +894,8 @@ R
 R
 v
 V
- 
- reprezintă coeficientul de variaĠie al rezultatelor seriei de încercări. 
+
+reprezintă coeficientul de variaĠie al rezultatelor seriei de încercări. 
 Valoarea medie úi, în special, abaterea standard (sau coeficientul de variaĠie) constituie 
 indicatori de calitate a caracteristicilor mecanice ale zidăriei. 
 Din acest motiv unele reglementări tehnice limitează superior valoarea acceptabilă a 
@@ -918,12 +918,12 @@ fost adoptată úi în Codul CR6-2006 este următoarea:
 într-o serie de încercări presupusă (ipotetic) nelimitată&quot;.  
 DefiniĠia de mai sus se aplică rezistenĠelor zidăriei în raport cu toate solicitările (compresiune, 
 întindere, forfecare, încovoiere). 
- 
+
 Figura C.7 Definirea statistică a rezistenĠelor zidăriei  
 Conform acestei definiĠii, úi dacă se acceptă ipoteza distribuĠiei normale a seriei de rezultate, 
 rezistenĠa caracteristică se calculează din  valorile rezistenĠei medii úi a coeficientului de 
 variaĠie prin relaĠia: 
- 
+
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 389 bis/11.VI.2010
 17
 &lt;/pre>
@@ -933,13 +933,13 @@ MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 389 bis/11.VI.2010
 &lt;pre> 
 16
 Rk = Rmed (1-1.645vR)                                                                         
- (C.6) 
+(C.6) 
 În figura C.7. sunt reprezentate repartiĠiile statistice normale cu coeficienĠi de variaĠie          
 vR = 0.10 úi vR = 0.20 pentru o zidărie cu rezistenĠa medie la compresiune Rmed = 10N/mm2.  
 Din formula (C.6) rezultă următoarele valori ale rezistenĠei caracteristice: 
 x 
 Rk = 8.35 N/mm2 pentru vR
- = 0.10  Rk / Rmed § 0.83  
+= 0.10  Rk / Rmed § 0.83  
 x 
 Rk = 6.71 N/mm2 pentru vR = 0.20  Rk / Rmed § 0.67  
 DiferenĠa între cele două valori caracteristice arată că, pentru a se obĠine acelaúi nivel de 
@@ -1040,31 +1040,31 @@ MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 389 bis/11.VI.2010
 18
 clase, pe baza criteriilor generale formulate în standardul SR EN 1990 (valorile din standardul 
 SR EN 1996-1-1 sunt reproduse în tabelul C.2)  
- 
- 
- 
- 
-                                                                          
- 
- 
- 
-   
- 
- 
- 
- 
- 
-                               
- 
- 
- 
- 
- 
- 
- 
- 
- 
-                                                                                                                                      Tabelul C.2. 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Tabelul C.2. 
 Material 
 ȖM 
 Clasa de control 
@@ -1115,18 +1115,18 @@ Standardul SR EN 1996-1-1 permite ca valorile coeficienĠilor parĠiali ȖM care
 o anumită Ġară să fie stabilite prin Anexa naĠională a Ġării respective. 
 Anexa naĠională la standardul SR EN 1996-1-1 (mai 2008) prevede pentru coeficientul JM 
 valorile corespunzătoare claselor 3 úi 5 din tabelul C.2 care sunt reproduse în tabelul C.3. 
-                                                                                     
- 
- 
-                          Tabelul C.3. 
+
+
+
+Tabelul C.3. 
 Material 
-      ȖM 
+ȖM 
 Clasa 
 1 
 2 
 Zidărie executată cu: 
- 
- 
+
+
 A 
 Elemente de Categoria I, mortar performanta
 2,0 2,5 
@@ -1147,7 +1147,7 @@ Componente auxiliarec,d
 G 
 Buiandrugi conform standardului SR EN 845-2 
 2.0 2.5 
-     Note. Idem tabelul 4.1. 
+Note. Idem tabelul 4.1. 
 RelaĠia (C.3) pune în evidenĠă importanĠa omogenităĠii proprietăĠilor zidăriei, adică a 
 împrăútierii reduse a valorilor obĠinute prin încercări, asupra valorilor cu care se calculează 
 elementele structurii.  
@@ -1209,7 +1209,7 @@ proiectare ridicată (orientativ ag  0.20g).
 C.2.4.2.3.1.(8)   
 A se vedea comentariul  C.2.4.2.2.(4) 
 2.4.2.3.2. Valori de proiectare ale rezistenĠelor zidăriei pentru starea limită de  
-                serviciu (SLS) 
+serviciu (SLS) 
 C.2.4.2.3.2. (1)  
 În cazul stărilor limită de exploatare (SLS), standardul SR EN 1996-1-1 recomandă valoarea 
 coeficientului ȖM = 1.0. Anexa naĠională  la acest standard a adoptat valoarea recomandată 
@@ -1223,7 +1223,7 @@ celor nestructurali, pentru limitarea degradărilor la clădirile din clasa de i
 scurtarea duratei de remediere a avariilor după cutremurele cu perioada de revenire scurtă 
 definite la 2.1.(1) din Codul P100-1/2006. Pentru calculul pereĠilor nestructurali se va Ġine 
 seama úi de prevederile de la Capitolul 10 din Codul P100-1/2006. 
- 
+
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 389 bis/11.VI.2010
 21
 &lt;/pre>
@@ -1259,8 +1259,8 @@ SR EN 772-1;
 x 
 RezistenĠa caracteristică la compresiune medie în direcĠie perpendiculară pe 
 încărcările verticale, în planul peretelui  verificare SR EN 772-1. 
-      
- 
+
+
 Figura C.8.Marcajul CE pentru elemente din argilă arsă 
 22
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 389 bis/11.VI.2010
@@ -1295,18 +1295,18 @@ grosimea cumulată a pereĠilor interiori (6ti) úi exteriori (6te) pe fiecare d
 procente din dimensiunea elementului pe direcĠia respectivă); 
 x geometria pereĠilor interiori; 
 x geometria feĠelor exterioare. 
- 
- 
+
+
 Figura C.9.Definirea geometriei elementelor cu goluri 
- 
+
 C.3.1.2.2.(4&amp;5) 
 În cele ce urmează se prezintă o comparaĠie între cerinĠele referitoare la grosimea pereĠilor 
 interiori úi exteriori ai elementelor cu goluri verticale din standardele europene úi cele din 
 USA.         
- 
- 
- 
- 
+
+
+
+
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 389 bis/11.VI.2010
 23
 &lt;/pre>
@@ -1317,8 +1317,8 @@ MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 389 bis/11.VI.2010
 22
 Standardul SR EN 1996-1-1 clasifică elementele pentru zidărie din argilă arsă în patru grupe 
 în funcĠie de parametrii menĠionaĠi mai sus. 
- 
-                                                                                                                                    Tabelul C.4. 
+
+Tabelul C.4. 
 Parametrul 
 de referinĠă 
 Elemente 
@@ -1334,7 +1334,7 @@ Volumul
 golurilor (% 
 din volumul 
 brut) 
- 
+
 d 25% 
 &gt; 25% 
 d 55% 
@@ -1365,7 +1365,7 @@ pereĠilor
 interiori úi 
 exteriori 
 (mm) 
- 
+
 Nu se 
 limitează 
 Perete 
@@ -1396,8 +1396,8 @@ limitează
 t 16% 
 t 12 % 
 Nu se aplică 
- 
- 
+
+
 În USA, elementele pentru zidărie din argilă arsă sunt clasificate astfel: 
 x elemente pline (engl. solid units) pentru care procentul de goluri este  25%  (conform 
 standardelor ASTM C 62 úi ASTM C 216); 
@@ -1418,8 +1418,8 @@ măsură producerea ruperilor fragile prin expulzarea feĠelor exterioare úi pr
 elementelor o robusteĠe mult superioară. Aceasta este úi una dintre explicaĠiile realizării în 
 USA a unor clădiri cu mai multe niveluri decât cele care se execută cu elementele  produse în 
 Europa conform standardului SR EN 1996-1-1. 
- 
- 
+
+
 24
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 389 bis/11.VI.2010
 &lt;/pre>
@@ -1469,8 +1469,8 @@ atenĠia asupra eforturilor suplimentare care rezultă în cazul în care aceút
 în direcĠie perpendiculară pe planul peretelui. În cazul lipsei de continuitate (figura C.10.b) 
 forĠele de compresiune care se dezvoltă în planul peretelui de zidărie produc încovoierea 
 nervurilor interioare ale elementului normal pe planul peretelui. 
- 
- 
+
+
 Figura C.10 Efectul continuităĠii pereĠilor interiori în cazul elementelor cu goluri verticale 
 3.1.2.3. Gruparea în funcĠie de profilaĠia exterioară a elementului 
 C.3.1.2.3(2).  
@@ -1487,9 +1487,9 @@ MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 389 bis/11.VI.2010
 24
 care să stabilească în primul rând caracteristicile respective de rezistenĠă la forfecare úi la 
 încovoiere perpendicular pe planul peretelui (a se vedea úi comentariile C 4.1.1.3.1.(1). 
- 
- 
-                            
+
+
+
 Figura C.11.ProfilaĠia exterioară a diferitelor elemente cu îmbinare mecanică &quot;nut&amp;feder&quot;  
 3.1.3. ProprietăĠile elementelor pentru zidărie 
 3.1.3.1. ProprietăĠile mecanice ale elementelor pentru zidărie 
@@ -1515,7 +1515,7 @@ RezistenĠa la compresiune a elementelor pentru zidărie din argilă arsă depin
 de: 
 x calitatea materiei prime; 
 x procesul tehnologic de fabricaĠie: formare, uscare, ardere, răcire. 
- 
+
 Un studiu recent efectuat în Lituania asupra caracteristicilor mecanice úi fizice ale cărămizilor 
 din argilă arsă &#91;Kizinieviþ,V, Petrikaitis,F, Kizinieviþ,O., Influence of Technological Factors on the Physical-
 Mechanical Properties of Clay Masonry Units Materials Science (Medžiagotyra). Vol. 11, No. 1. 2005 &#93; a încercat să 
@@ -1529,7 +1529,7 @@ MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 389 bis/11.VI.2010
 
 &lt;pre> 
 25
- 
+
 Figura C.12. Factori care influenĠează rezistenĠa la compresiune a elementelor din argilă arsă                       
 &#91;Kizinieviþ,V, Petrikaitis,F, Kizinieviþ,O., Influence of Technological Factors on the Physical-Mechanical Properties of 
 Clay Masonry Units Materials Science (Medžiagotyra). Vol. 11, No. 1. 2005&#93; 
@@ -1603,7 +1603,7 @@ epruvetelor (fmed,cond):
 transformată în rezistenĠa elementelor condiĠionate în aer (fmed,cond), se multiplică cu 
 factorul de formă G determinat din tabelul A.1 din Anexa A (informativă) la standardul SR 
 EN 772-1: 
-  fb = G fmed,cond 
+ fb = G fmed,cond 
 Factorul de formă G depinde de înălĠimea elementului úi de cea mai mică dimensiune 
 orizontală a acestuia. Valorile factorului de formă į din tabelul A.1 al standardului SR EN 
 772-1 sunt reproduse în tabelul 3.1a din Cod.                                                                                                           
@@ -1624,8 +1624,8 @@ f
 med
 bk
 
- 
-                                                                                                   (C.7) 
+
+(C.7) 
 unde  
 x v - coeficientul de variaĠie al seriei de rezultate; 
 x k - coeficient care depinde de numărul probelor din serie (N), care are valorile din 
@@ -1643,7 +1643,7 @@ MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 389 bis/11.VI.2010
 acceptată de cele mai multe reglementări). În cazul elementelor cu coeficient de variaĠie mare 
 rezultă o diminuare drastică a rezistenĠei caracteristice (fbk) úi, prin urmare, a rezistenĠei de 
 proiectare (fbd), aúa cum rezultă din tabelul C.5 pentru valoarea limită acceptată v = 0.25.                                
-                                                                                                             Tabelul  C.5 
+Tabelul  C.5 
 N 
 10 
 12 
@@ -1681,7 +1681,7 @@ golurilor cât úi paralel cu aceasta, deoarece acĠiunea simultană a încărc�
 forĠelor orizontale din cutremur face să se  dezvolte în planul peretelui o stare de eforturi de 
 compresiune bidirecĠională, cu o componentă importantă paralelă cu rosturile orizontale (de 
 aúezare).  
- 
+
 Figura C.13. Determinarea rezistenĠei la compresiune a elementelor pentru zidărie                                                     
 RD 1 - perpendicular pe planul de aúezare (D1)    RD 2 - în planul peretelui (D2) 
 Încercările efectuate asupra cărămizilor cu goluri au arătat diferenĠe mari de comportare în 
@@ -1699,8 +1699,8 @@ fost de numai 1N/mm2. Acelaúi mod de rupere, prin spargerea feĠelor exterioare
 valoarea efortului unitar de rupere a fost de 2y3 ori mai mare. ParticularităĠile identificate 
 explică în mare măsură comportarea nefavorabilă a elementelor cu goluri orizontale, chiar úi 
 în cazul în care sunt folosite pentru panouri de umplutură la cadre din beton armat. 
- 
-                           (a)                                       (b)                                        (c) 
+
+(a)                                       (b)                                        (c) 
 Figura C.14. Ruperea la compresiune a elementelor cu volum mare de goluri                                                         
 &#91;Pereira dos Santos,A.M. Resistencia das alvenarias à compressao.Licenciatura em Engenharia Civil, Universidade 
 do Minho, 1998&#93; 
@@ -1879,7 +1879,7 @@ x
 8 ÷ 20%  pentru elementele de calitatea I-a úi a II-a. 
 Este recomandabil ca produsele folosite să se încadreze între limitele de mai sus chiar dacă 
 standardul SR EN 771-1 nu cere în mod explicit acest lucru. 
- 
+
 32
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 389 bis/11.VI.2010
 &lt;/pre>
@@ -1899,7 +1899,7 @@ apei úi cu greutatea specifică a betonului.
 compresiune în funcĠie de greutatea volumică a betonului pentru elementele din beton 
 conform standardului ASTM C 90, iar în tabelul C.7 sunt date aceleaúi valori pentru 
 cărămizile din beton conform standardului ASTM C 55. 
-                                                                                                              Tabelul C.6. 
+Tabelul C.6. 
 Categoria 
 betonului 
 Densitatea 
@@ -1935,8 +1935,8 @@ Normal
 240 
 13.1 
 11.7 
- 
-                                                                                                                   Tabelul C.7. 
+
+Tabelul C.7. 
 RezistenĠa medie la compresiune     
 pe aria brută (N/mm2) 
 AbsorbĠia maximă de apă (kg/m3) -        
@@ -1983,7 +1983,7 @@ Mecanismul degradării zidăriei sub efectul sulfaĠilor solubili este arătat �
 cimentul Portland, 
 3. Zona în care se produce umflarea úi sfărâmarea mortarului.   
 Aspectul zidăriei care rezultă din agresiunea sulfatică este arătat în figurile C.15(b) úi C.15(c). 
- 
+
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 389 bis/11.VI.2010
 33
 &lt;/pre>
@@ -2006,11 +2006,11 @@ MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 389 bis/11.VI.2010
 
 &lt;pre> 
 32
- 
-                      (a)                                      (b)                                    (c) 
+
+(a)                                      (b)                                    (c) 
 Figura C.15. Degradarea zidăriei din cauza sulfaĠilor solubili &#91;5.5&#93; 
 (a) Schema acĠiunii chimice  (b) (c) Aspectul zidăriei 
- 
+
 Fenomenul nu se produce dacă pentru fabricarea mortarului se foloseúte ciment rezistent la 
 acĠiunea sulfaĠilor. 
 Cunoaúterea conĠinutului de săruri solubile active (sodiu, potasiu, magneziu) este necesară, 
@@ -2018,7 +2018,7 @@ mai ales, în cazul în care elementele pentru zidărie sunt destinate a fi util
 limitată (de exemplu, numai cu un strat subĠire de tencuială).  
 Valoarea maximă procentuală a acestor substanĠe determină clasificarea elementelor pentru 
 zidărie în trei clase (S0, S1, S2), conform standardului  SR EN 771-1. 
-                                                                                       Tabelul  C.8 
+Tabelul  C.8 
 Clasa 
 Procentul total în masă d 
 Na+,K+
@@ -2032,7 +2032,7 @@ S1
 S2 
 0.06 
 0.03 
-  
+
 Utilizarea elementelor pentru zidărie din diferitele clase trebuie să fie corelată cu valorile 
 conĠinutului de săruri úi cu condiĠiile de expunere.  În cazul zidăriilor care rămân neprotejate 
 (aparente), proiectantul trebuie să precizeze explicit clasa elementelor care pot fi utilizate.  
@@ -2079,7 +2079,7 @@ precum úi datorită dificultăĠilor practice de utilizare (fabricare úi puner
 C.3.2.2.(2)  
 Conform Anexei naĠionale la standardul SR EN 1996-1-1, compoziĠiile de referinĠă ale 
 mortarelor de reĠetă sunt date în tabelul C.9. 
-                                                                                                          Tabelul C.9. 
+Tabelul C.9. 
 Clasa mortarului 
 Ciment 
 Nisip 
@@ -2155,14 +2155,14 @@ Grosimea stratului încercat.
 Din figura C.16 rezultă că valoarea rezistenĠei la compresiune creúte rapid dacă grosimea 
 stratului de mortar scade sub 25 mm iar rezistenĠa maximă se obĠine pentru grosimi care 
 corespund grosimii normale a rosturilor orizontale (circa 10 ÷ 12 mm). 
- 
+
 Figura C.16.VariaĠia rezistenĠei la compresiune a mortarului în funcĠie de grosimea stratului 
 &#91;Amrhein,J.E. Reinforced Masonry Engineering Handbook, Fifth Edition Updated, Masonry Institute of America, 1998&#93; 
- 
+
 x 
 Capacitatea de reĠinere a apei împotriva tendinĠei de infiltrare în blocuri care, la rândul 
 său, este funcĠie de tipul liantului.  
- 
+
 Figura C.17.VariaĠia rezistenĠei la compresiune úi a capacităĠii de reĠinere a apei în funcĠie de dozajul mortarului  
 &#91;Davison,J.I. Masonry Mortar Canadian Building Digest 163, National Research Council of Canada, Ottawa Ontario,1974&#93; 
 x 
@@ -2185,8 +2185,8 @@ R
 z
 
 
- 
-                                                                                           (C.8) 
+
+(C.8) 
 în care coeficientul &quot;a&quot; depinde de marca mortarului: 
 - 
 a = 1.75 pentru mortar M10 úi M5, 
@@ -2330,7 +2330,7 @@ mare de  absorbĠie.
 - 
 Textura/rugozitatea úi starea suprafeĠei elementului pe care se aplică mortarulЍ 
 AderenĠa este mai bună la cărămizi în comparaĠie cu  blocurile din BCA. 
- 
+
 Figura C.18.VariaĠia aderenĠei mortarelor în funcĠie de 
 capacitatea de absorbĠie a elementului pe care este aplicat 
 &#91;Sandin,K. Mortars for Masonry and Rendering, Choice and Application  Building Issues 1995 Vol.7  No.3&#93; 
@@ -2341,7 +2341,7 @@ Elemente absorbante: elemente uscate din argilă arsă sau din beton;
 x 
 Elemente neabsorbante: elemente umede din argilă arsă sau din beton, piatră 
 neporoasă. 
- 
+
 b. 
 Factori care depind de calitatea mortarului: 
 - 
@@ -2349,8 +2349,8 @@ Capacitatea mortarului de a reĠine apa
 ĺ Dincolo de anumite valori, aderenĠa scade semnificativ. 
 - 
 CompoziĠia mortarului 
-              Ѝ AderenĠa este mai mare în cazul mortarelor cu dozaj ridicat de ciment. 
- 
+Ѝ AderenĠa este mai mare în cazul mortarelor cu dozaj ridicat de ciment. 
+
 - 
 Utilizarea adaosurilor pentru îmbunătăĠirea lucrabilităĠii                                                         
 Ѝ Creúterea, peste anumite limite, a cantităĠii de adaosuri de tip antrenori de aer  
@@ -2359,8 +2359,8 @@ reduce aderenĠa.
 ContracĠia la priză úi întărire.                                                                                                        
 ĺ Afectează, în primul rând, mortarul din rosturile verticale (fără efort de 
 compresiune).   
- 
- 
+
+
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 389 bis/11.VI.2010
 39
 &lt;/pre>
@@ -2399,9 +2399,9 @@ x rezistenĠa unitară de aderenĠă.
 Gradul de aderare reprezintă raportul dintre suprafaĠa pe care s-a realizat efectiv aderenĠa 
 mortarului la elementul pentru zidărie úi suprafaĠa totală a elementului pe care este aplicat 
 mortarul.  
-                    
- 
-                                               (a)                                            (b) 
+
+
+(a)                                            (b) 
 Figura C.19. AderenĠa incompletă a mortarului pe element 
 (a) Pe zona poúată nu s-a realizat aderenĠa mortarului la element 
 &#91;Pluijm van der, R., Out-of-plane Bending of Masonry Behavior and Strength, PhD Thesis,                                               
@@ -2459,7 +2459,7 @@ x
 scăderea rezistenĠei la compresiune a mortarului; 
 x 
 creúterea aderenĠei. 
- 
+
 Figura C.20.VariaĠia rezistenĠei la compresiune úi a aderenĠei în funcĠie de raportul a/c 
 &#91;Isberner,A Properties of Masonry Cement Mortars Designing, Engineering and Constructing with Masonry Products, 
 F.Johnson, Ed.,Gulf Publishing. Houston Tx.1969&#93; 
@@ -2627,7 +2627,7 @@ pentru creúterea lucrabilităĠii trebuie făcută cu deosebită grijă deoarec
 antrenorilor de aer conduce la reducerea suprafeĠei de contact între mortar úi elementul pentru 
 zidărie úi prin aceasta la scăderea aderenĠei (scăderea rezistenĠei la întindere din încovoiere úi 
 a rezistenĠei iniĠiale la forfecare) úi la favorizarea pătrunderii umezelii în zidărie.  
- 
+
 Figura C.21 Efectul cantităĠii de adaos antrenor de aer asupra aderenĠei  
 &#91;Clay Brick and Paver Institute, Construction Guidelines for Clay Masonry, Australia, 2001&#93; 
 44
@@ -2645,8 +2645,8 @@ riscurile cunoscute privind reducerea aderenĠei în cazul unui volum mare de ae
 a evita folosirea unor mortare cu conĠinut excesiv de aer, proiectanĠii trebuie să specifice în 
 documentaĠie cantitatea maximă de aer antrenat acceptabilă pentru fiecare categorie de 
 mortar, iar executanĠii trebuie să folosească numai materialele conforme specificaĠiilor. 
-               
- 
+
+
 Figura C.22 Aparate pentru măsurarea conĠinutului de aer inclus 
 Adaosurile pentru reducerea timpului de priză (acceleratori de priză) - cum este  clorura de 
 calciu folosită pentru accelerarea hidratării cimentului la temperaturi scăzute - trebuie folosite, 
@@ -2724,7 +2724,7 @@ de aer poate fi stabilit, indirect, prin determinarea densităĠii mortarului pr
 din standardul SR EN 1015-6. 
 3.3. Beton  
 3.3.2. Prevederi specifice pentru betonul din elementele de confinare úi pentru  
-          stratul median al ZIA 
+stratul median al ZIA 
 C.3.3.2 (3)  
 Mortar-betonul (groutul) este definit în standardul SR EN 1996-1-1 ca  
 &quot;amestec foarte fluid din ciment, nisip úi apă destinat umplerii alveolelor sau 
@@ -2751,7 +2751,7 @@ Prin umplerea cu grout se obĠine un spor important de rezistenĠă la încărc�
 laterale în cazul zidăriilor cu elemente cu goluri mari úi se îmbunătăĠesc úi alte performanĠe 
 ale acestui tip de zidărie (atenuarea zgomotului, capacitatea de acumulare a căldurii, rezistenĠă 
 la foc).  
- 
+
 Figura C.23. Elemente pentru zidărie cu goluri mari umplute cu grout 
 În aceste condiĠii, rezistenĠele caracteristice úi valoarea modulului de elasticitate longitudinal 
 ale mortar-betonului se pot lua din standardul SR EN 1992-1-1, corespunzător betonului cu 
@@ -2776,10 +2776,10 @@ Un alt factor de care trebuie să se Ġină seama la alegerea agregatelor este �
 mortar-beton care se toarnă într-o singură etapă pentru a se evita segregarea componentelor. 
 Conform reglementărilor americane se stabilesc limitele de folosire pentru mortar-betonul 
 fin/grosier după cum urmează (valori rotunjite):        
- 
- 
- 
- 
+
+
+
+
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 389 bis/11.VI.2010
 47
 &lt;/pre>
@@ -2788,11 +2788,11 @@ MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 389 bis/11.VI.2010
 
 &lt;pre> 
 46
-                                                                                                                         Tabelul C.10 
- 
+Tabelul C.10 
+
 Tipul 
 mortar-betonului 
- 
+
 ÎnălĠimea maximă 
 de turnare (m) 
 Dimensiunea minimă a spaĠiilor 
@@ -2801,7 +2801,7 @@ Stratul central
 la ZIA 
 Elemente cu 
 goluri mari 
- 
+
 Fin 
 0.30 
 2.0 
@@ -2818,7 +2818,7 @@ Fin
 7.20 
 5.0 
 7.5 x 7.5 
- 
+
 Grosier 
 0.30 
 4.0 
@@ -2835,7 +2835,7 @@ Grosier
 7.20 
 7.5 
 7.5 x 10.0 
- 
+
 Alegerea tipului de grout depinde úi de densitatea armăturilor care sunt plasate în golurile 
 respective. Pentru a se realiza înglobarea armăturilor, în cazul mortar-betonului fin, trebuie să 
 se asigure un spaĠiu t 7 mm între armături úi elementul pentru zidărie în timp ce, dacă se 
@@ -2902,8 +2902,8 @@ betonul normal (în funcĠie de raportul apă/ciment), în cazul groutului fin, 
 20 y 25 cm iar în cazul groutului grosier între 17 y 20 cm.  
 Valoarea mare a tasării groutului se datorează faptului că amestecul are un conĠinut ridicat de 
 apă.   
-                                        
- 
+
+
 Figura C.24.ComparaĠia tasării între beton úi grout  
 &#91;Greenwald,J., FarnyJ. Masonry Construction.Self-Consolidating Grout Structure Magazine, May 2005&#93; 
 Cantitatea mare de apă necesară pentru obĠinerea lucrabilităĠii nu conduce la reducerea 
@@ -2943,7 +2943,7 @@ MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 389 bis/11.VI.2010
 
 &lt;pre> 
 48
- 
+
 Figura C.25. Formarea epruvetelor pentru încercarea groutului la compresiune 
 Folosirea groutului cu consistenĠă foarte redusă (tasare mare) este însoĠită de contracĠie mare 
 ceea ce poate reduce aderenĠa la elementele pentru zidărie sau chiar la formarea unor fisuri 
@@ -2974,7 +2974,7 @@ Mortar-beton grosier:
 apă până la obĠinerea tasării de 20y25 cm pentru conul etalon de 30 cm înălĠime. 
 În cazul zidăriilor cu elemente din argilă arsă, standardul ASTM C 476 recomandă reĠetele 
 din tabelul C.11.                                                                                              
-                                                                                                             Tabelul C.11 
+Tabelul C.11 
 Tipul 
 groutului 
 Ciment 
@@ -2998,7 +2998,7 @@ Grosier
 1y2 volumul total 
 al lianĠilor 
 (x) DefiniĠia agregatelor fine/grosiere este dată în standardul ASTM C 404. 
- 
+
 În standardul ACI 530/ASCE 5/TMS 402 se face precizarea că rezistenĠa la compresiune a 
 groutului trebuie să fie cel puĠin egală cu cea mai mare rezistenĠă a elementelor. În acelaúi 
 timp, se menĠionează că, pentru zidăriile cu elemente din beton, rezistenĠa minimă a groutului 
@@ -3031,7 +3031,7 @@ C.3.3.2.(6).
 Se recomandă ca, în cazul utilizării betonului pentru stratul median al ZIA,  să fie utilizate 
 aceleaúi dimensiuni ale agregatelor ca úi în cazul groutului (a se vedea comentariul 
 C.3.3.2.(3)). 
- 
+
 C.3.3.2.(7)  
 Alegerea adecvată a clasei de consistenĠă (lucrabilităĠii) este importantă pentru execuĠia 
 corectă a zidăriilor armate deoarece în marea majoritate a cazurilor elementele de beton armat 
@@ -3042,12 +3042,12 @@ esenĠială pentru realizarea conlucrării între cele două materiale úi se re
 prin prevederea unui beton cu consistenĠă adecvată.  Din acest motiv, în proiecte (planuri, 
 caiete de sarcini) trebuie să fie specificată clasa de consistenĠă a betonului pentru diferitele 
 categorii de elemente.  
- 
+
 Figura C.26. Defect de turnare la stâlpiúorii zidăriei confinate 
- 
+
 3.3.3. ProprietăĠile mecanice al betonului pentru elementele de confinare úi  
-          pentru ZIA 
- 
+pentru ZIA 
+
 C.3.3.3.(2).  
 Pentru rezistenĠele groutului a se vedea comentariul  C3.3.2 (3) 
 3.4.  OĠeluri pentru armături 
@@ -3074,7 +3074,7 @@ provenite din efecte termice sau din variaĠia umidităĠii.
 stratului median la zidăria cu inimă armată - ZIA); 
 2. Armarea elementelor de confinare (stâlpiúori úi centuri) úi a riglelor de cuplare la 
 pereĠii din zidărie cu goluri pentru uúi/ferestre; 
- 
+
 Utilizarea plaselor sudate STNB pentru armarea stratului median al pereĠilor din ZIA se 
 face numai în condiĠiile precizate în reglementările specifice (analog cerinĠelor stabilite 
 pentru folosirea plaselor STNB la pereĠii structurali din beton armat). 
@@ -3095,12 +3095,12 @@ Barele plaselor pot fi din oĠel rotund, neted sau profilat, sau din platbande.
 Dimensiunile barelor utilizate depind de grosimea rostului. Pentru rosturile normale 
 grosimea minimă a barelor longitudinale este de 3 mm, pentru utilizare structurală úi 1.25 
 mm pentru utilizare nestructurală 
- 
-          
- 
+
+
+
 (a) 
 (b) 
- 
+
 Figura C.27. Armături prefabricate pentru rosturi orizontale 
 (a) Plasă tip &quot;scară&quot;, cu bare longitudinale din platbande, pentru rost cu grosime normală 
 (b) Armături speciale pentru rost subĠire (3 mm) la zidărie din elemente tip BCA 
@@ -3118,7 +3118,7 @@ MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 389 bis/11.VI.2010
 51
 Detaliile de alcătuire pentru aceste armături úi calitatea oĠelului din care sunt realizate 
 plasele diferă de la un producător la altul. 
-      Pentru armarea rosturilor oĠelul este utilizat úi sub formă de: 
+Pentru armarea rosturilor oĠelul este utilizat úi sub formă de: 
 x plase de sârme Ġesute;  
 x plase de metal întins (cu grosime minimă 0.4 mm în cazul folosirii oĠelului zincat). 
 În cazul plaselor destinate utilizărilor structurale, conform standardului, producătorul 
@@ -3133,26 +3133,26 @@ C.3.4.(4)
 RestricĠionarea folosirii plaselor sudate pentru armarea stratului median al pereĠilor din ZIA 
 se datoarează lipsei de ductilitate a acestora. Prevederea este analoagă celei care se referă la 
 utilizarea plaselor sudate pentru pereĠii structurali din beton armat. 
- 
+
 3.5. Alte materiale pentru armarea zidăriei 
- 
+
 C.3.5.(1)  
- 
- 
-                                 (a)                                                        (b) 
+
+
+(a)                                                        (b) 
 Figura C.28. Grile polimerice de înaltă densitate úi rezistenĠă 
 &#91;Sofronie,R.,(ed) Application of ReinforcingTechniques with Polymer Grids for Masonry Buildings- Cooperative 
 Advancements in Seismic and Dynamic Experiments -CASCADE - Report no.5, January 2005&#93; 
 (a) Grile unidirecĠionale (b) Grile bidirecĠionale 
- 
-             
- 
-                                                           (a)                                                    (b)  
+
+
+
+(a)                                                    (b)  
 Figura C.29. Armarea zidăriei cu grile polimerice 
 &#91;Sofronie,R.,(ed) Application of ReinforcingTechniques with Polymer Grids for Masonry Buildings- Cooperative 
 Advancements in Seismic and Dynamic Experiments -CASCADE - Report no.5, January 2005&#93; 
 (a) InserĠia grilelor în rostul de aúezare  (b) InserĠia grilelor în tencuială  
- 
+
 Pentru lucrările de consolidare se pot folosi úi polimeri armaĠi cu fibre (FRP) sub formă de 
 bare (care se introduc în rosturile orizontale) sau sub formă de Ġesătură (care se înglobează în 
 tencuială). 
@@ -3166,8 +3166,8 @@ MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 389 bis/11.VI.2010
 52
 CAPITOLUL 4. ZIDĂRIE  
 4.1. ProprietăĠile mecanice ale zidăriei  
- 
- 
+
+
 4.1.1.1.1. RezistenĠa unitară caracteristică la compresiune a zidăriei 
 C.4.1.1.1.1.(2)  
 RelaĠia (4.1) este preluată din standardul SR EN 1996-1-1 
@@ -3193,7 +3193,7 @@ Considerând valoarea minimă admisă de standardul SR EN 1998-1 pentru rezisten
 compresiune pe direcĠie paralelă cu rostul de aúezare, fbh = 2.0 N/mm2, din formula (4.11a) 
 din Cod rezultă valorile minime ale rezistenĠei caracteristice a zidăriei la compresiune paralel 
 cu rosturile orizontale (în N/mm2) din tabelul C.12.  
-                                                                                                Tabelul C .12 
+Tabelul C .12 
 Elemente 
 RezistenĠa mortarului 
 M5 
@@ -3207,11 +3207,11 @@ Grupa 2
 0.60 
 0.75 
 0.90 
- 
- 
- 
- 
- 
+
+
+
+
+
 54
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 389 bis/11.VI.2010
 &lt;/pre>
@@ -3259,9 +3259,9 @@ N
 80
 .2
 f
- 
- 
- 
+
+
+
 x pentru mortarul M5c          
 2
 d
@@ -3276,9 +3276,9 @@ N
 85
 .0
 f
- 
- 
- 
+
+
+
 4.1.1.2. RezistenĠa zidăriei la forfecare în rost orizontal  
 C.4.1.1.2.  
 Comportarea zidăriei la forfecare sub efectul forĠelor aplicate în planul peretelui are 
@@ -3302,10 +3302,10 @@ MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 389 bis/11.VI.2010
 
 &lt;pre> 
 54
- 
+
 Figura C.30.Eforturi de forfecare în plan vertical la intersecĠia inimii cu talpa în pereĠi cu forme compuse (L,I,T) 
-    
- 
+
+
 Figura C.31.Ruperea zidăriei din forĠă tăietoare 
 (a) Rupere prin lunecare în rost orizontal  
 (b) Rupere pe secĠiuni înclinate din eforturi principale de întindere  
@@ -3389,7 +3389,7 @@ elemente cu înălĠimea hu d 200 mm);
 x 
 două elemente (engl. doublets) legate între ele printr-un singur rost de mortar (pentru 
 elemente cu înălĠimea hu &gt; 200 mm).      
- 
+
 Figura C.32. Schema dispozitivului de încercare la rupere prin forfecare cu trei elemente úi efort normal de 
 compresiune (C) conform standardului SR EN 1052-3 
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 389 bis/11.VI.2010
@@ -3402,7 +3402,7 @@ MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 389 bis/11.VI.2010
 56
 Se încearcă, până la rupere, câte trei epruvete, pentru fiecare din cele trei niveluri ale  forĠei de 
 precomprimare (perpendiculară pe rostul încercat) stabilite prin standard (tabelul C.13). 
-                                                                                                           Tabelul C.13 
+Tabelul C.13 
 fb 
 Efortul de precomprimare 
 (N/mm2) 
@@ -3415,8 +3415,8 @@ d 10N/mm2
 0.3 
 0.5 
 Modurile tipice de rupere sunt arătate în figura C.33. 
- 
-                        (a)                           (b)                  (c)                  (d) 
+
+(a)                           (b)                  (c)                  (d) 
 Figura C.33. Tipuri de rupere la forfecare 
 Cele patru situaĠii de rupere din figura C.33 sunt următoarele: 
 (a) Rupere prin forfecare pe suprafaĠa de legătură între cele două elemente (mortarul 
@@ -3432,7 +3432,7 @@ se determină prin regresie liniară, folosind valorile medii ale forĠelor de r
 cele trei niveluri de precomprimare. IntersecĠia acestei drepte cu axa verticală reprezintă 
 valoarea medie a rezistenĠei iniĠiale la forfecare (fv0) iar unghiul dreptei cu orizontala 
 reprezintă unghiul mediu de frecare internă (D). 
- 
+
 Figura C.34. Determinarea rezistenĠei la forfecare 
 Valorile caracteristice se determină cu relaĠiile: 
 x 
@@ -3441,7 +3441,7 @@ x
 unghiul caracteristic de frecare internă: tg Dk = tg 0.8D.   
 Determinarea rezistenĠei iniĠiale la forfecare (fvk0) se poate face úi direct, în absenĠa forĠei de 
 precomprimare, pe schema din figura C.35. 
- 
+
 58
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 389 bis/11.VI.2010
 &lt;/pre>
@@ -3450,10 +3450,10 @@ MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 389 bis/11.VI.2010
 
 &lt;pre> 
 57
- 
- 
- 
-                                               (a)                        (b) 
+
+
+
+(a)                        (b) 
 Figura C.35. Determinarea rezistenĠei iniĠiale la forfecare fără efort de compresiune. 
 (a) Schema dispozitivului (b) Incercarea unor elemente cu goluri  
 &#91;Baio Dias,A. Construção em tijolo cerâmico: das exigências normativas do produto à prática de aplicação Seminário sobre 
@@ -3506,24 +3506,24 @@ Prin Anexa naĠională la standardul SR EN 1996-1-1 s-a stabilit alegerea varian
 În cazul în care rezistenĠa caracteristică iniĠială la forfecare a zidăriei, fvk0 , nu este 
 determinată prin încercări conform standardelor SR EN 1052-3 sau SR EN 1052-4, valoarea 
 respectivă poate fi luată din tabelul C.14. 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Tabelul C.14 
 Elemente pentru 
 zidărie 
@@ -3539,7 +3539,7 @@ Argilă arsă
 M10 - M20 
 0,30 
 0,30 
- 
+
 0.15 
 M2,5 - M9 
 0,20 
@@ -3549,7 +3549,7 @@ Silico-calcare
 M10 - M20 
 0,20 
 0,40 
- 
+
 0.15 
 M2,5 - M9 
 0,15 
@@ -3559,9 +3559,9 @@ Beton din
 agregate 
 M10 - M20 
 0,20 
- 
+
 0.30 
- 
+
 0.15 
 Beton celular 
 autoclavizat 
@@ -3596,7 +3596,7 @@ standardul SR EN 1996-1-1 úi prin urmare nici cu cele din Codul CR6-2006.
 Lucrarea &#91;Tomazevic,M.,Lutman, M., Petkovic, L. Preliminary research in seismic behaviour of reinforced   
 masonry walls built with aseismic units Research report ZAG , 1996, Ljubljana&#93; comunică rezultatele 
 încercărilor efectuate cu elementele prezentate în figura C.36. 
-  
+
 60
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 389 bis/11.VI.2010
 &lt;/pre>
@@ -3618,13 +3618,13 @@ MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 389 bis/11.VI.2010
 
 &lt;pre> 
 59
- 
- 
+
+
 Figura C.36. Elemente cu pereĠi subĠiri pentru zidărie în zone seismice 
 În tabelul C.15 sunt date principalele rezultate ale încercărilor care permit să se constate că 
 valorile experimentale ale rezistenĠei la forfecare (fexp) sunt mult inferioare valorilor care 
 rezultă din aplicarea relaĠiilor din standardul  SR EN 1996-1-1,  notate fEC6. 
-                                                                                                                              Tabelul C.15 
+Tabelul C.15 
 Seria elementelor f exp(N/mm2) fEC6 (N/mm2)
 Raport 
 fexp/fEC6 
@@ -3644,14 +3644,14 @@ BZ
 0.39 
 0.65 
 0.60 
- 
+
 Prin urmare, extinderea domeniului de aplicare a relaĠiilor de calcul din standardul                       
 SR EN 1996-1-1 (care au stat la baza celor din Codul CR6-2006) pentru elementele cu pereĠi 
 subĠiri  poate conduce la subdimensionări periculoase, atât în ceea ce priveúte rezistenĠa la 
 forĠe orizontale cât úi în ceea ce priveúte mărimea deformaĠiilor laterale deoarece úi valorile 
 modulului de elasticitate transversal (G) calculate cu formula din  standardul SR EN 1996-1-1 
 rezultă a fi supraevaluate (a se vedea úi comentariul  4.1.2.2.2). 
- 
+
 4.1.1.3. RezistenĠa unitară la întindere din încovoiere perpendicular pe planul zidăriei 
 C.4.1.1.3.  
 RezistenĠa zidăriei la încovoiere intervine, în principal, la dimensionarea úi/sau  la verificarea  
@@ -3724,14 +3724,14 @@ de aúezare (fx1) iar prin încercarea pe schema (b) se determină valoarea rezi
 paralel cu rostul de aúezare (fx2).    
 Dimensiunile úi alcătuirea epruvetelor úi poziĠiile reazemelor (R) úi ale forĠelor exterioare (F) 
 sunt stabilite prin standard.  
- 
- 
-                                       (a)                                          (b) 
+
+
+(a)                                          (b) 
 Figura C.37. Scheme de încărcare pentru determinarea rezistenĠei la încovoiere a zidăriei conform                      
 standardului SR EN 1052-2  
 (a) Încovoiere în plan vertical  (b) Încovoiere în plan orizontal 
 Pe aceste scheme ruperea trebuie să se producă între liniile de rezemare. 
- 
+
 62
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 389 bis/11.VI.2010
 &lt;/pre>
@@ -3757,8 +3757,8 @@ F
 3
 f
 
- 
-                                                                                             (C.11) 
+
+(C.11) 
 în care:  
 x 
 l1 este distanĠa între liniile de reazeme (R - R); 
@@ -3788,7 +3788,7 @@ n
 i
 med
 ¦
- 
+
 ; 
 x se calculează valoarea de referinĠă 
 s.k
@@ -3797,8 +3797,8 @@ y
 med
 c
 
- 
- 
+
+
 unde  
 - 
 s  este abaterea standard a valorilor yi; 
@@ -3806,7 +3806,7 @@ s  este abaterea standard a valorilor yi;
 k este un parametru funcĠie de numărul probelor;  
 - 
 n  este numărul probelor. 
-                                                                                           Tabelul  C.16 
+Tabelul  C.16 
 n 
 6 
 7 
@@ -3819,17 +3819,17 @@ k
 2.01 
 1.96 
 1.92 
- 
+
 RezistenĠa caracteristică la încovoiere (în N/mm2) se obĠine din relaĠia: 
 c
 y
 xk
 10
 f
- 
-                                                                                                      (C.12) 
- 
- 
+
+(C.12) 
+
+
 C.4.1.1.3.1.(2)  
 Comparativ cu prevederile CR6-2006, standardul SR EN 1996-1-1 stabileúte valori mult mai 
 mici pentru rezistenĠele fxk1 úi fxk2  dar prevede posibilitatea de a fixa prin Anexa naĠională  
@@ -3860,10 +3860,10 @@ MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 389 bis/11.VI.2010
 în existenĠa a două scheme de rupere în cazul încovoierii cu plan de rupere perpendicular pe 
 rosturile de aúezare:  ruperea numai prin rosturi în zig-zag, pe un traseu mai lung, sau ruperea 
 prin rosturile verticale úi elemente. 
- 
+
 Figura C.38 Scheme posibile de rupere la încovoiere cu plan de rupere perpendicular pe rosturile de aúezare 
 Aúa cum se arată în lucrarea &#91;Drysdale,R.G., Hamid, A.A., Baker, L.R. Masonry Structures. Behavior and  
- Design Printice Hall, 1994&#93; variaĠia raportului R  depinde de mai mulĠi  factori care influenĠează, 
+Design Printice Hall, 1994&#93; variaĠia raportului R  depinde de mai mulĠi  factori care influenĠează, 
 în special, în valoarea rezistenĠei fx2: 
 x 
 RezistenĠa elementelor pentru zidărie în raport cu rezistenĠa de aderenĠă a mortarului; 
@@ -3881,8 +3881,8 @@ solicitaĠi de încărcări perpendiculare pe plan.
 Graficul din figura C.39 ilustrează acest efect important úi, prin aceasta, atrage atenĠia asupra 
 necesităĠii continuării cercetărilor asupra acestui subiect &#91;Hamid,A.A., Effect of Aspect ratio of the 
 Unit on Flexural Strength of Brick  Masonry  Journal of Masonry Society, vol.1. no.1 1981&#93;.   
- 
- 
+
+
 Figura C.39.VariaĠia raportului R = fx2/fx1 în funcĠie de  
 raportul dimensiunilor elementelor pentru zidărie  
 În cazul în care zidăria este supusă simultan la încovoiere pe ambele direcĠii, rezultă o 
@@ -3907,7 +3907,7 @@ x
 ,r
 1
 x
- 
+
 ¸¸
 ¹
 ·
@@ -3921,7 +3921,7 @@ x
 ¨¨
 ©
 § V
-                                                                                    (C.13) 
+(C.13) 
 unde: 
 64
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 389 bis/11.VI.2010
@@ -4014,8 +4014,8 @@ s-au aflat în aceste zone, deformaĠiile respective nu au mai putut  fi control
 x 
 Zona &quot;d&quot; se află în vecinătatea punctului de efort maxim úi pe ramura descendentă a 
 curbei. 
- 
-                                 (a)                                                                (b) 
+
+(a)                                                                (b) 
 Figura C.40.Curba experimentală V-H pentru zidărie 
 (a) Reprezentarea datelor experimentale (b) Curba V-H cu valori relative 
 În figura C.40(b) s-a notat 
@@ -4025,18 +4025,18 @@ max
 r
 V
 V
- 
+
 V
- 
+
 x 
 deformaĠia specifică relativă 
 90
 r
 H
 H
- 
+
 H
- 
+
 unde  H90 este deformaĠia specifică la efortul unitar relativ Vr = 0.9. 
 Pentru zidăria din elemente cu goluri din argilă arsă, curba poate avea forme geometrice úi 
 valori caracteristice diferite, aúa cum au arătat mai multe cercetări.         
@@ -4057,9 +4057,9 @@ MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 389 bis/11.VI.2010
 
 &lt;pre> 
 65
- 
- 
-                (a)                               (b)                                     (c) 
+
+
+(a)                               (b)                                     (c) 
 Figura C.41.Încercarea la compresiune a zidăriei cu acest tip de elemente 
 (a) Elementele încercate (b) Diagrama V-H pentru elemente preumezite (c) Diagrama   V-H  pentru elemente 
 uscate. UnităĠi: eforturi unitare N/mm2, deformaĠii specifice P=10-3. 
@@ -4080,10 +4080,10 @@ evidenĠă diagrame V - İ de formă liniară până la rupere, ceea ce confirm�
 considerării deformaĠiilor postelastice la calculul elementelor de construcĠie realizate cu astfel 
 de elemente.  Rezultate similare au fost obĠinute la Universitatea din Padova, de acelaúi 
 colectiv de cercetători, úi pentru zidăriile executate cu alte tipuri de elemente cu pereĠi subĠiri. 
- 
-            
- 
-                  (a)                                      (b)                                          (c) 
+
+
+
+(a)                                      (b)                                          (c) 
 Figura C.42. Comportarea la compresiune centrică a zidăriilor cu elemente cu pereĠi subĠiri úi                                           
 rosturi verticale neumplute încercată la Universitatea din Padova  
 (a) Elementul pentru zidărie  (b) Proba după încercare   (c) Curbele V-H pentru deformaĠiile verticale (valorile 
@@ -4095,7 +4095,7 @@ Vilnius, Estonia&#93;. În diagrama din figura C.43 este reprezentată comportar
 dimensiunile de 380 x 490 x 250 mm realizate din cărămizi 250 x 120 x 88 cu 21 de goluri cu 
 dimensiunea de 20 x 20 mm. RezistenĠa la compresiune a cărămizilor utilizate a fost de circa 
 30 N/mm2 iar rezistenĠa la compresiune a mortarului a fost de 30  N/mm2.  
- 
+
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 389 bis/11.VI.2010
 67
 &lt;/pre>
@@ -4104,7 +4104,7 @@ MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 389 bis/11.VI.2010
 
 &lt;pre> 
 66
- 
+
 Figura C.43. Diagrame V-H pentru panouri de pereĠi din elemente cu goluri  
 4.1.2.2. Modulul de elasticitate al zidăriei 
 4.1.2.2.1. Modulul de elasticitate longitudinal 
@@ -4128,7 +4128,7 @@ elementele cu greutate normală;
 x 
 modulul de elasticitate variază în funcĠie de tipul mortarului úi/sau de înălĠimea 
 elementelor pentru zidărie. 
- 
+
 Pentru a stabili influenĠa fiecăruia dintre factorii menĠionaĠi asupra valorii Ez este necesară o 
 analiză foarte laborioasă, practic imposibil de realizat cu grad satisfăcător de încredere.  
 ğinând însă seama că la execuĠie poate fi întâlnită o variabilitate largă a materialelor, a 
@@ -4142,9 +4142,9 @@ diferenĠelor între modalităĠile de definire, în reglementările tehnice sau
 încercări, a modulului de elasticitate longitudinal la compresiune al zidăriei.  
 Tabelul C.17 sintetizează câteva opĠiuni ale reglementărilor tehnice privind valorile Vinf úi 
 Vsup (limitele domeniului în care se calculează modulul de elasticitate secant).   
-                              
- 
-                                                                         Tabelul C.17                                             
+
+
+Tabelul C.17                                             
 Reglementarea 
 Vinf
 Vsup
@@ -4219,8 +4219,8 @@ E
 E
 E
 
- 
-                                                                          (C.14a) 
+
+(C.14a) 
 unde  
 x 
 Eez  - este modulul de elasticitate al elementelor; 
@@ -4232,7 +4232,7 @@ x
 Vm - este grosimea stratului de mortar.  
 Această relaĠie se scrie úi în funcĠie de grosimea relativă a stratului de mortar úi a elementelor 
 pentru zidărie după cum urmează: 
- 
+
 m
 m
 ez
@@ -4245,9 +4245,9 @@ E
 K
 
 K
- 
-                                                                                    (C.14b) 
- 
+
+(C.14b) 
+
 unde notaĠiile suplimentare sunt 
 x Kez = tez/(tez + tm) - grosimea relativă a elementului de zidărie (tEZ);  
 x Km = tm (tez + tm) - grosimea relativă a stratului de mortar (tm). 
@@ -4256,7 +4256,7 @@ grosimea stratului de mortar.  Astfel, dacă se admite raportul Eez = 3 Em úi s
 10 mm, pentru elemente cu înălĠimea tez = 65 mm se obĠine Ez § 0.80 Eez  iar pentru tez = 290 
 mm rezultă    Ez § Eez.  
 Pentru a Ġine seama de greutatea proprie a zidăriei &quot;w&quot;, Thomas Holme a propus relaĠia: 
-  
+
  
 5.0
 &#x27;
@@ -4267,9 +4267,9 @@ f
 w
 22
 E
- 
-                                                                                       (C.15) 
- 
+
+(C.15) 
+
 unde w este greutatea specifică a zidăriei, iar fm
 &#x27;  este rezistenĠa la compresiune specificată.                       
 CorecĠia este importantă pentru zidăriile uúoare. De exemplu, pentru aceleaúi valori ale 
@@ -4317,8 +4317,8 @@ inferioare, sunt apropiate de cele stabilite în 1984 de Grimm  úi preluate ult
 &#91;Drysdale,R.G., Hamid, A.A., Baker, L.R. Masonry Structures. Behavior and  Design Printice Hall, 1994&#93; unde este 
 dată limita inferioară egală cu Em § 210 fm
 &#x27;.  
-  
- 
+
+
 Figura C.44.  Domeniul de variaĠie al modulului de elasticitate pentru diferite tipuri de mortar 
 Determinarea modulului de elasticitate prin încercarea pereĠilor cu dimensiuni apropiate de 
 cele întâlnite curent în construcĠii este rar folosită, în principal, din considerente de cost. 
@@ -4328,20 +4328,20 @@ pe baza modulului de scurtă durată, prin relaĠia
 f
 I
 
- 1
+1
 E
 E
- term
+term
 long
-                                                                                      (C.16) 
+(C.16) 
 în care  
- 
+
 ) - 
 este coeficientul final de curgere lentă care are valori cuprinse între 0.5 úi 1.5. 
 Valorile ) date în tabelul 4.9 din Codul CR6-2006 sunt preluate din standardul SR EN 
 1996-1-1. 
- 
- 
+
+
 70
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 389 bis/11.VI.2010
 &lt;/pre>
@@ -4366,12 +4366,12 @@ longitudinal (E) úi cel transversal (G)
 
 X
 
- 
+
 1
 2
 E
 G
-                                                                                                          (C.17) 
+(C.17) 
 unde Q este coeficientul lui Poisson. 
 Încă din 1963 în &#91;Lekhnitskii, S. G. (1963). Theory of Elasticity of an anisotropic elastic body, P. Fern, 
 translator, Holden Day, SF&#93; s-a propus pentru zidărie valoarea Q = 0.25 ceea ce a condus la relaĠia 
@@ -4387,7 +4387,7 @@ compresiune pe diagonală, statică sau ciclică, reglementată în USA prin sta
 Diversitatea procedeelor de testare folosite de diferiĠi autori este prezentată în figura C45 úi 
 comentată în &#91;Bosiljkov,V, Totoev,Y.Z., Nichols,J.M. Shear modulus and stiffnes of brickwork  masonry: An 
 experimental perspective Structural Engineering and Mechanics, vol.20, 2005&#93;. 
- 
+
 Figura C45. Scheme de încărcare pentru determinarea modulului de elasticitate transversal  
 Principalele concluzii ale acestei cercetări sunt următoarele: 
 x 
@@ -4434,8 +4434,8 @@ G
 ©
 §
 
- 
-                                                                                              (C.19) 
+
+(C.19) 
 Cercetările experimentale &#91;Tomazevic,M.,Lutman, M., Petkovic, L. Preliminary research in seismic behaviour of 
 reinforced  masonry walls built with aseismic units Research report ZAG , 1996, Ljubljana &#93; efectuate pe zidăria cu 
 elemente cu pereĠi subĠiri din figura C.37 au arătat că formulele din standardul             SR EN 
@@ -4446,7 +4446,7 @@ reale sub efectul forĠei tăietoare pot fi de circa 4 ori mai mari decât cele 
 rezultat este încă o confirmare a faptului că prevederile standardului SR EN 1996-1-1  nu 
 sunt aplicabile tuturor categoriilor de elemente pentru zidărie úi mai ales elementelor cu 
 pereĠi subĠiri.  
-                                                                                                        Tabelul C.18 
+Tabelul C.18 
 Seria elementelor 
 Gexp (MPa) 
 GEC6(MPa) 
@@ -4565,25 +4565,25 @@ umezirea zidăriei úi expunerea acesteia la cicluri de îngheĠ/dezgheĠ.
 C.4.3.2.1. (1&amp;2)  
 Standardul SR EN 1996-2, anexa A, ilustrează localizarea situaĠiilor de expunere pentru 
 principalele elemente de construcĠie din clădirile curente. 
- 
+
 Figura C.46 Expunerea zidăriei la acĠiuni din mediul natural conform standardului SR EN 1996-2 
 1) streaúină dreaptă 2) balcon 3) piesă de acoperire 4) tencuială 5) parapet 6) streaúină cu proeminenĠă 7) cămin de 
 vizitare 8) perete izolat (neancorat) 9) pavaj 10) zid de sprijin pentru pământ 
 Severitatea expunerii relative la umezire a diferitelor părĠi de construcĠie este reprezentată pe 
 scara din figura C.48   
- 
+
 Figura C.47. Scara expunerii relative la umezire conform standardului SR EN 1996-2 
 P - protejat  ES - expunere severă 
 Acelaúi standard ilustrează efectele concepĠiei detaliilor de construcĠie asupra gradului de 
 expunere pentru câteva elemente de construcĠie specifice clădirilor din zidărie. 
- 
-                                    1                           2                         3                           4 
+
+1                           2                         3                           4 
 Figura C.48. Efectul detaliilor de execuĠie asupra expunerii relative la umiditate conform standardului 
 SR EN 1996-2 
-     A. Parapet din zidărie: 1. Piesă de acoperire cu proeminenĠă  2. Piesă de acoperire fără  
-            proeminenĠă (dală simplă) ĺ expunere severă în totalitate. 
-       B. Perete de faĠadă:  3.Glaf cu proeminenĠă   4. Glaf fără proeminenĠă (glaf plat) ĺ expunere  
-            severă a stratului exterior al zidăriei  
+A. Parapet din zidărie: 1. Piesă de acoperire cu proeminenĠă  2. Piesă de acoperire fără  
+proeminenĠă (dală simplă) ĺ expunere severă în totalitate. 
+B. Perete de faĠadă:  3.Glaf cu proeminenĠă   4. Glaf fără proeminenĠă (glaf plat) ĺ expunere  
+severă a stratului exterior al zidăriei  
 74
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 389 bis/11.VI.2010
 &lt;/pre>
@@ -4668,18 +4668,18 @@ RezistenĠa la îngheĠ-dezgheĠ a elementelor pentru zidărie ceramice are impo
 cazul zidăriilor care sunt expuse, fără protecĠie corespunzătoare, efectelor mediului natural.  
 În cazul zidăriilor netencuite, pătrunderea apei în pori sau în golurile elementelor cu perforaĠii 
 conduce, chiar după un număr redus de cicluri de îngheĠ-dezgheĠ, la distrugerea elementelor. 
-  
- 
- 
+
+
+
 Figura C.49. Zidărie cu elemente GVP după 15 ani de expunere la îngheĠ/dezgheĠ  
 fără tencuială în Bucureúti (colecĠia autorului) 
- 
+
 În vederea stabilirii, pentru întocmirea proiectului, a condiĠiilor de calitate privind gelivitatea 
 elementelor de zidărie este necesară, în primul rând, evaluarea condiĠiilor concrete de 
 expunere pentru fiecare element de construcĠie din zidărie.  
 Din punct de vedere al severităĠii, standardul SR EN 771-1 încadrează condiĠiile de expunere 
 la agenĠii din mediul înconjurător în trei categorii: 
- 
+
 76
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 389 bis/11.VI.2010
 &lt;/pre>
@@ -4731,7 +4731,7 @@ orice perete exterior rămas neprotejat cu tencuială;
 - 
 zidurile de sprijin neprotejate pe faĠa expusă sau pe faĠa în contact cu pământul.   
 B.ConĠinutul de săruri active 
- 
+
 În prezenĠa apei care migrează, existenĠa sulfaĠilor solubili în apă (sulfaĠii de sodiu, de potasiu 
 sau de magneziu) conduce, de regulă, la degradarea zidăriei, în special în condiĠiile unui nivel 
 ridicat de umiditate. De exemplu, prezenĠa unor cantităĠi mari de sulfat de magneziu produce 
@@ -4754,13 +4754,13 @@ MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 389 bis/11.VI.2010
 
 &lt;pre> 
 76
- 
- 
-                                  (a)                                  (b)                                      (c) 
+
+
+(a)                                  (b)                                      (c) 
 Figura C.50  Degradarea zidăriei din cauza sulfaĠilor solubili  
 (a) Schema acĠiunii chimice  (b) (c) Aspectul zidăriei 
 &#91;Piaggio,J.M.(ed) Mattoni faccia vista Produttori Andil Assolaterizi 2003&#93; 
- 
+
 Fenomenul nu se produce dacă pentru fabricarea mortarului se foloseúte ciment rezistent la 
 acĠiunea sulfaĠilor. 
 Cunoaúterea conĠinutului de săruri solubile active (sodiu, potasiu, magneziu) este necesară 
@@ -4768,7 +4768,7 @@ mai ales în cazul în care elementele pentru zidărie sunt destinate a fi utili
 limitată (de exemplu, numai un strat subĠire de tencuială).  
 Valoarea maximă procentuală a acestor substanĠe determină clasificarea elementelor pentru 
 zidărie în trei clase (S0, S1, S2), conform standardului SR EN 771-1. 
-                                                                                                Tabelul  C.19 
+Tabelul  C.19 
 Clasa 
 Procentul total în masă d 
 Na+,K+
@@ -4782,7 +4782,7 @@ S1
 S2 
 0.06 
 0.03 
-  
+
 Utilizarea elementelor pentru zidărie din diferitele clase trebuie să fie corelată cu valorile 
 conĠinutului de săruri úi cu condiĠiile de expunere. În cazul zidăriilor care rămân neprotejate 
 (aparente), proiectantul trebuie să precizeze explicit clasa elementelor care pot fi utilizate.  
@@ -4832,13 +4832,13 @@ eflorescenĠe; se recomandă să se folosească numai apă curată/potabilă.
 pătrundă în perete prin realizarea rosturilor etanúe. Se recomandă mortare cu conĠinut 
 ridicat de var care dau zidărie impermeabilă datorită aderenĠei, plasticităĠii úi 
 conĠinutului scăzut de săruri solubile. 
-      
- 
-                                           (a)                                             (b) 
+
+
+(a)                                             (b) 
 Figura C.51 EflorescenĠe pe zidăria aparentă  
 (a) EflorescenĠă intensă pe care se văd úi cristalele de săruri (b) EflorescenĠă difuză 
 &#91;Baratta,A., Efflorescenze, Costruire in Laterizio no.120, pp 54-57&#93; 
- 
+
 C.4.3.3.1 (2)    
 Zidăriile aparente (netencuite) trebuie să fie executate cu elemente cu densitate aparentă mai 
 mare de 1000 kg/m3. Considerând greutatea volumetrică de referinĠă a elementelor din argilă 
@@ -4846,7 +4846,7 @@ arsă J = 1800 kg/m3 rezultă că pentru zidăriile netencuite nu se pot utiliza
 volumul golurilor mai mare de 45%.  
 Această prevedere din standardul SR EN 771-1 nu elimină însă riscul consecinĠelor expunerii 
 prelungite a zidăriei la cicluri succesive de îngheĠ/dezgheĠ.  
- 4.3.3.2. Mortar 
+4.3.3.2. Mortar 
 C.4.3.3.2.  
 Pentru toate tipurile de mortare, durabilitatea creúte odată cu creúterea dozajului de ciment. 
 Mortarele fabricate pe baza conceptului de performanĠă (mortare proiectate) sunt astfel cele 
@@ -4914,7 +4914,7 @@ x Clasa de expunere MX 2.1 ĺ mortar M sau S
 x Clasa de expunere MX 2.2 ĺ mortar M sau S 
 x Clasa de expunere MX 3.1 ĺ mortar M sau S 
 x Clasa de expunere MX 3.2 ĺ mortar S 
- 
+
 80
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 389 bis/11.VI.2010
 &lt;/pre>
@@ -4967,11 +4967,11 @@ MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 389 bis/11.VI.2010
 
 &lt;pre> 
 80
- 
-                                                                                                                                Tabelul C.20 
+
+Tabelul C.20 
 Material 
 Clasa de expunere 
- 
+
 MX1 MX2 MX3 MX4 MX5 
 OĠel austenitic inoxidabil (aliaje de molibden, crom, 
 nichel) 
@@ -5017,7 +5017,7 @@ X
 X 
 X 
 X 
- 
+
 În tabelele C.20 úi C.23 notaĠiile referitoare la utilizarea materialelor respective sunt 
 următoarele: 
 x 
@@ -5041,7 +5041,7 @@ Standardul SR EN 1996-1-1 stabileúte grosimea minimă stratului de acoperire cu
 clasele de expunere, în funcĠie de dozajul de ciment úi de raportul apă/ciment al betonului. 
 În tabelul C.21 sunt date grosimile straturilor de acoperire în funcĠie de aceúti parametri 
 pentru cele cinci clase de expunere.  
- 
+
 Tabelul C.21 
 Clasa de expunere 
 Dozaj minim de ciment (kg/m3) 
@@ -5081,7 +5081,7 @@ MX4 ,MX5
 ---- 
 60 
 50 
- 
+
 82
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 389 bis/11.VI.2010
 &lt;/pre>
@@ -5112,7 +5112,7 @@ MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 389 bis/11.VI.2010
 
 &lt;pre> 
 81
- 
+
 C.4.3.3.3. (7)  
 Pentru asigurarea durabilităĠii necesare, în cazurile în care oĠelul carbon necesită protecĠie 
 conform tabelului C.20, armăturile trebuie să fie galvanizate conform prevederilor 
@@ -5185,7 +5185,7 @@ x
 condiĠiile de expunere; 
 x 
 condiĠiile de montaj. 
-  
+
 Materialele pentru fabricarea componentelor auxiliare úi sistemele lor de protecĠie 
 anticorosivă  sunt specificate complet în părĠile relevante ale standardelor din seria  SR EN 
 845 úi fiecare este indicat printr-o referinĠă unică &quot;material/acoperire&quot;. Această referinĠă nu 
@@ -5211,8 +5211,8 @@ Institute, Manual 7 Design of Clay Masonry for  Serviceability, Australia, 2001&
 au rezistat solicitărilor la care au fost supuse datorită degradărilor suferite în timp. Astfel s-a 
 constatat că, dintre ancorele care au cedat, numeroase erau complet distruse prin coroziune 
 datorită condiĠiilor de mediu în care s-au aflat pe durata de funcĠionare (figura C.52).   
- 
- 
+
+
 84
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 389 bis/11.VI.2010
 &lt;/pre>
@@ -5221,10 +5221,10 @@ MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 389 bis/11.VI.2010
 
 &lt;pre> 
 83
-  
-            
- 
-                                                       (a)                                                                      (b) 
+
+
+
+(a)                                                                      (b) 
 Figura C.52. Coroziunea ancorelor pentru zidărie 
 (a) Ancora complet distrusă de coroziune – observată după cutremurul din Newcastle – Australia (1989) 
 (b) Ancoră din oĠel galvanizat corodată în zona înglobată în mortar 
@@ -5232,7 +5232,7 @@ Ca urmare a acestor constatări, pentru ancorele din pereĠii dubli, standardele
 AS/NZS 2699.1, AS/NZ 2699 úi AS 3700 au stabilit rezistenĠa úi rigiditatea ancorelor în 
 funcĠie de condiĠiile de expunere úi de solicitare. In tabelul următor sunt date valorile pentru 
 ancorele de tip A în pereĠi dubli.  
-                                                                                                                         Tabelul C.22 
+Tabelul C.22 
 Clasificarea 
 ancorelor 
 RezistenĠa caracteristică (kN)
@@ -5271,8 +5271,8 @@ medie anuală de 15 g/m2, este necesară o acoperire de cel puĠin 750 g/m2 pent
 protecĠia necesară pe o durată de 50 de ani.  
 Materialele pentru agrafe, eclise, console úi ancore, conforme cu standardul SR EN 845-1, pot 
 fi alese folosind tabelul C.1 din standardul SR EN 1996-2 (reprodus în tabelul C.23). 
- 
-   
+
+
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 389 bis/11.VI.2010
 85
 &lt;/pre>
@@ -5288,11 +5288,11 @@ MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 389 bis/11.VI.2010
 
 &lt;pre> 
 84
-                                                                                                        
-                                                                                                                 Tabelul C.23 
+
+Tabelul C.23 
 N 
 Clasa de expunere 
- 
+
 MX1 MX2 MX3 MX4 MX5 
 OĠel austenitic inoxidabil (aliaje de molibden crom 
 nichel) 
@@ -5441,7 +5441,7 @@ X
 X 
 X 
 X 
- 
+
 86
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 389 bis/11.VI.2010
 &lt;/pre>
@@ -5481,7 +5481,7 @@ utilizează materiale relativ ieftine úi nu necesită mână de lucru cu califi
 C.5.1.(1)  
 Acest enunĠ exprimă esenĠa concepĠiei generale a procesului de proiectare ilustrată în figura 
 C.53 
- 
+
 Figura C.53 Schema logică a procesului de proiectare arhitectural-structurală 
 &#91;Petrovici,R., Teoria structurilor pentru arhitecĠi- Curs, Ed. UAUIM 2001&#93; 
 Legătura între configuraĠia arhitecturală a clădirii úi siguranĠa structurală sub acĠiunea 
@@ -5498,7 +5498,7 @@ MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 389 bis/11.VI.2010
 x 
 Arnold úi Reitherman &#91;Arnold,C.,Reitherman, R. Building Configuration and Seismic Design. The 
 Architecture of Earthquake Resistance. Building Systems Development, Inc. San Mateo California 1981&#93;: 
- &quot;Un aspect al proiectării antiseismice de importanĠă egală sau chiar 
+&quot;Un aspect al proiectării antiseismice de importanĠă egală sau chiar 
 mai mare decât calculul structurii este alegerea configuraĠiei 
 clădirii.&quot; 
 x Degenkolb &#91;Degenkolb, H.J. Seismic Design. Structural Concepts. Summer Seismic Institute for 
@@ -5512,7 +5512,7 @@ London  1988&#93;:
 &quot;1iciodată nu va fi în puterea unui inginer structurist să realizeze o 
 structură suficient de rezistentă la cutremur pentru o clădire prost 
 concepută.&quot; 
- 
+
 C.5.1.(2).  
 Etapele &quot;Proiectarea preliminară a structurii&quot; úi &quot;Evaluarea performanĠelor structurale 
 aúteptate&quot; reprezintă &quot;faze tehnice&quot; ale activităĠii inginerului structurist care permit 
@@ -5610,7 +5610,7 @@ complexe în plan úi în elevaĠie. Paradoxal, cele mai multe dintre sensibilit
 structuri erau cunoscute în literatura de specialitate, dar proiectanĠii respectivi le-au ignorat. 
 5.1.2. Alcătuirea clădirii în plan úi în elevaĠie 
 C.5.1.2.(1) 
- 
+
 Formele geometrice regulate ale clădirii, stabilite prin proiectul de arhitectură,  reprezintă 
 condiĠia necesară pentru proiectarea unor structuri simple, clare úi de preferinĠă simetrice 
 având valori comparabile ale rezistenĠei úi rigidităĠii ansamblului pe direcĠiile axelor de 
@@ -5638,9 +5638,9 @@ aripilor este mai mare (se produce chiar úi la clădiri cu forme simetrice faĠ
 H, de exemplu). În acest caz oscilaĠiile seismice ale clădirii sunt deosebit de complexe 
 deoarece în timp ce clădirea oscilează în ansamblu (de exemplu, pe direcĠiile principale) 
 aripile pot oscila fiecare separat, în special pe direcĠiile respective de rigiditate minimă.   
- 
- 
- 
+
+
+
 Figura C.54 OscilaĠiile clădirilor nesimetrice în timpul cutremurului 
 &#91;Petrovici,R., Teoria structurilor pentru arhitecĠi- Curs, Ed. UAUIM 2001&#93; 
 Deoarece construcĠia cu formă complexă reprezintă o unitate structurală pentru care însă, în 
@@ -5657,11 +5657,11 @@ MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 389 bis/11.VI.2010
 
 &lt;pre> 
 89
- 
- 
+
+
 Figura C.55. Zone critice (ZC) la clădirile cu forme compuse 
 &#91;Petrovici,R., Teoria structurilor pentru arhitecĠi- Curs, Ed. UAUIM 2001&#93; 
- 
+
 C.5.1.2.(4) 
 AbsenĠa sau rezistenĠa insuficientă a legăturilor între pereĠii structurali de pe cele două direcĠii 
 reprezintă o carenĠă structurală importantă deoarece: 
@@ -5672,9 +5672,9 @@ x
 sporeúte riscul de pierdere a stabilităĠii/avariere gravă a pereĠilor datorită acĠiunii 
 seismice perpendiculare pe planul lor deoarece lipsesc legăturile verticale de la 
 extremităĠi 
- 
+
 C.5.1.2.(6)  
- 
+
 Măsurile recomandate în acest aliniat pentru a realiza reducerea rezistenĠei úi/sau rigidităĠii 
 structurii pe înălĠime, în concordanĠă cu variaĠia eforturilor din încărcările verticale úi 
 orizontale, au în vedere menĠinerea regularităĠii structurale úi evitarea creării unor disimetrii 
@@ -5702,8 +5702,8 @@ nivel);
 în cazul clădirilor cu úarpantă, ancorarea acesteia de centurile de la ultimul nivel; 
 - 
 ancorarea de úarpantă a zidurilor în consolă peste ultimul nivel (calcane, frontoane).  
- 
- 
+
+
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 389 bis/11.VI.2010
 91
 &lt;/pre>
@@ -5714,19 +5714,19 @@ MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 389 bis/11.VI.2010
 90
 5.1.4. Separarea clădirii în tronsoane 
 C.5.1.4.(1) 
-  Alte exemple de tronsonare sunt date în cele ce urmează 
- 
- 
-                           Figura C.56 PosibilităĠi de tronsonare a clădirilor cu forme complexe 
-                              &#91;Petrovici,R., Teoria structurilor pentru arhitecĠi- Curs, Ed. UAUIM 2001&#93; 
+Alte exemple de tronsonare sunt date în cele ce urmează 
+
+
+Figura C.56 PosibilităĠi de tronsonare a clădirilor cu forme complexe 
+&#91;Petrovici,R., Teoria structurilor pentru arhitecĠi- Curs, Ed. UAUIM 2001&#93; 
 În funcĠie de dimensiunile úi proporĠiile respective, pentru clădirile care au forme complexe în 
 plan, pot exista mai multe posibilităĠi de a fi tronsonate prin rosturi antiseismice. 
- 
- 
- 
- 
- 
- 
+
+
+
+
+
+
 Figura C.57. Tronsonarea clădirilor cu forme complexe în funcĠie de proporĠii/dimensiuni    
 &#91;Petrovici,R., Teoria structurilor pentru arhitecĠi- Curs, Ed. UAUIM 2001&#93; 
 C.5.1.4.(2).  
@@ -5759,9 +5759,9 @@ Pentru cazul în care caracteristicile constructive ale tronsoanelor alăturate 
 similare (cum este cazul tronsoanelor  rezultate din segmentarea unei clădiri &quot;bară&quot;) lăĠimea 
 rostului antiseismic poate fi egală cu cea stabilită din condiĠia de dilatare termică (în condiĠiile 
 României, úi pentru clădiri cu dimensiuni curente, această lăĠime este de circa 2 - 3 cm). 
- 
+
 C.5.1.4.(7) 
- 
+
 Având în vedere rigiditatea importantă a clădirilor din zidărie, dimensiunile rosturilor de 
 dilatare/seismice sunt reduse. 
 Elementele de închidere a rosturilor trebuie să asigure oscilaĠiile libere ale tronsoanelor 
@@ -5773,25 +5773,25 @@ căderii de la înălĠime a elementelor sau părĠi de construcĠie úi să per
 uúurinĠă. 
 Se recomandă folosirea atât pentru rosturile verticale cât úi pentru cele orizontale a  unor 
 sisteme/dispozitive de închidere verificate în practică.    
-                                                                                                                                                                               
- 
-     (a)  
- 
- 
- 
-                                (b) 
- 
- 
- 
+
+
+(a)  
+
+
+
+(b) 
+
+
+
 (c) 
- 
+
 Fig. C.58. Detalii de rosturi seismice (documentaĠia firmei Couvraneuf) 
 (a) Rost orizontal (b) Racord rost orizontal-vertical (c) Rost în faĠadă 
- 
+
 Detaliile de principiu de mai sus permit, în alcătuiri diverse, preluarea deplasărilor relative 
 dintre două tronsoane adiacente prin rosturi de 5 ÷ 50 mm lăĠime úi chiar mai mari. 
- 
- 
+
+
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 389 bis/11.VI.2010
 93
 &lt;/pre>
@@ -5800,11 +5800,11 @@ MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 389 bis/11.VI.2010
 
 &lt;pre> 
 92
- 
+
 5.2. Proiectarea preliminară a subansamblurilor structurale verticale (pereĠi  
-       structurali) 
- 
- 
+structurali) 
+
+
 5.2.1.Alegerea sistemului de pereĠi structurali  
 C.5.2.1.(3) 
 Densitatea minimă constructivă este orientativă deoarece diversitatea soluĠiilor arhitectural-
@@ -5815,14 +5815,14 @@ necesare.
 rezistenĠă la încărcări verticale úi seismice. Aceste clădiri trebuie să răspundă însă unor 
 condiĠii de alcătuire mult mai severe decât cele din acest Cod úi din Codul P100-1/2006 úi nu 
 pot fi construite decât în zone de seismicitate slabă/moderată. 
-   
+
 C.5.2.1.(4) 
 În cazul în care dispunerea golurilor în perete este neregulată pe înălĠime (diferă de la etaj la 
 etaj), pentru stabilirea modelului de calcul este necesară identificarea panourilor cu 
 continuitate pe verticală úi care au cel puĠin dimensiunile minime stabilite de acest Cod 
 (panouri active).  
- 
- 
+
+
 Figura C.59 Identificare pereĠilor structurali (arii active) 
 (zonele poúate nu participă la preluarea forĠelor seismice) 
 C.5.2.1.(5) 
@@ -5875,7 +5875,7 @@ influenĠează rezistenĠa úi rigiditatea panoului úi ca atare, în prezenĠa 
 considerat plin. Prin amplasarea golurilor în zona centrală a panoului (zona 3) se reduc 
 rezistenĠa úi rigiditatea panoului în funcĠie de raportul între aria golului úi aria panoului. 
 Această reducere se cuantifică, de regulă, prin reducerea lăĠimii diagonalei echivalente. 
- 
+
 Figura C.60. PoziĠionarea golurilor în panourile de umplutură                                                 
 &#91;Kaushik, H.B. úi alĠii  Code Approaches to Seismic Design of Masonry-Infilled Reinforced Concrete Frames: A State-of-the-
 Art Review Earthquake Spectra, Volume 22, No. 4, pages 961–983, November 2006; © 2006, Earthquake Engineering 
@@ -5916,9 +5916,9 @@ gol
 ¨¨
 ©
 §
- 
+
 K
-                                                     (C.20a) 
+(C.20a) 
 Pentru cazurile în care Agol &gt; 0.6 Apanou contribuĠia panoului respectiv se neglijează (Kgol { 0). 
 În &#91;Mondal, G., Lateral Stiffness of Unreinforced Brick Infilled RC Frame with Central Opening,   Master of Technology 
 Thesis, Department of Civil Engineering, Indian Institute of Technology Kanpur, India, July 2003&#93; coeficientul de 
@@ -5931,21 +5931,21 @@ A
 A
 5.2
 1
- 
+
 K
-                                                                                (C.20b) 
+(C.20b) 
 cu condiĠia ca Agol
- d 0.4 Apanou .  
+d 0.4 Apanou .  
 Dacă Agol d 0.05 Apanou  efectul golului asupra lăĠimii diagonalei echivalente poate fi neglijat. 
- 
+
 Notă. Efectele posibile ale panourilor de umplutură asupra stării de solicitare a structurii în ansamblu (efectele de torsiune, 
 modificarea clasei de regularitate în plan sau în elevaĠie, etc.) úi efectele interacĠiunii panoului cu cadrul (în principal cele 
 legate de formarea stâlpilor scurĠi/grinzilor scurte) nu sunt comentate în această lucrare. 
- 
+
 5.2.2. Alegerea tipului de zidărie 
- 
+
 5.2.2.1. Zidăria nearmată (ZNA) 
- 
+
 C.5.2.2.1.(1) 
 Zidăria simplă (nearmată) poate fi caracterizată sintetic după cum urmează: 
 x 
@@ -5998,7 +5998,7 @@ completă a  tuturor rosturilor verticale;
 - 
 tratarea zidăriei după execuĠie (evitarea încărcării premature, a solicitărilor dinamice, 
 măsurile pe timp friguros, etc). 
- 
+
 C.5.2.2.1.(2) 
 Criteriile care au stat la baza stabilirii condiĠiilor de utilizare a zidăriei simple (ZNA) au fost 
 următoarele: 
@@ -6012,7 +6012,7 @@ x
 s-a considerat ca limită superioară a densităĠii pereĠilor valoarea p= 6% dincolo de care 
 spaĠiile care rezultă nu mai sunt utilizate corespunzător nici pentru locuinĠe modeste 
 sau este necesară îngroúarea excesivă a zidurilor. 
- 
+
 Codul P100-1/2006 a stabilit condiĠii mai severe pentru folosirea zidăriei simple cu elemente 
 din grupa 2S úi din BCA având în vedere următoarele argumente: 
 x 
@@ -6032,7 +6032,7 @@ pronunĠată a rosturilor verticale, expulzarea feĠei exterioare a elementelor,
 - 
 imposibilitatea practică de remediere a avariilor (aúa cum acestea sunt arătate în 
 figura C8.8 pentru valori ale driftului acceptate în Codul  P100-1/2006). 
- 
+
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 389 bis/11.VI.2010
 97
 &lt;/pre>
@@ -6041,8 +6041,8 @@ MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 389 bis/11.VI.2010
 
 &lt;pre> 
 96
-         
- 
+
+
 Figura C.60.  
 Degradarea panourilor de zidărie cu elemente din grupa 2S în stadii avansate de solicitare 
 x 
@@ -6057,7 +6057,7 @@ acceleraĠiei seismice de proiectare &#91;Uniform Building Code 1997, secĠiunea
 rezistenĠa la compresiune a elementelor GBN50 este inferioară valorii minime 
 stabilită la 8.2.1.2. din Codul P100-1/2006 (zidăria cu elemente de tip GBN 35 nu 
 este acceptată pentru pereĠii structurali). 
- 
+
 5.2.2.2. Zidăria armată (ZC, ZC+AR, ZIA) 
 C.5.2.2.2. 
 Zidăria armată, aúa cum este cunoscută astăzi, este rezultatul acumulării, în timp, a  
@@ -6082,7 +6082,7 @@ exemplu).
 ğinând seama de aceste calităĠi prezentul Cod úi Codul P100-1/2006 recomandă folosirea cu 
 precădere a zidăriilor armate, sub una din formele menĠionate, stabilind pentru acestea 
 domenii mult mai largi de folosire decât pentru zidăria nearmată. 
- 
+
 98
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 389 bis/11.VI.2010
 &lt;/pre>
@@ -6097,9 +6097,9 @@ C.5.2.3. (2).
 uúi/ferestre, contribuĠia acestora la rigiditatea la torsiune a ansamblului structurii este mai 
 scăzută úi este necesar să fie compensată prin creúterea rigidităĠii pereĠilor de la capetele 
 tronsoanelor (care beneficiază úi de avantajul distanĠei maxime până la centrul de rigiditate).  
-    
+
 5.2.4. Dispunerea stâlpiúorilor úi centurilor de beton armat la zidăria confinată 
- 
+
 C.5.2.4.(1).  
 PrezenĠa elementelor verticale de confinare îmbunătăĠeúte calitativ úi cantitativ comportarea 
 pereĠilor de zidărie înainte úi după fisurare (în domeniul elastic dar, mai ales, în domeniul post 
@@ -6118,9 +6118,9 @@ aceasta la realizarea conlucrării spaĠiale a subansamblurilor structurale vert
 stâlpiúorilor elimină avariile prin expulzarea zidăriei de la colĠurile clădirii.  Conlucrarea între 
 stâlpiúori úi zidărie este îmbunătăĠită prin executarea zidăriei în útrepi úi prin prevederea 
 armăturilor de legătură în rosturile orizontale. 
- 
-              
- 
+
+
+
 Figura C.61.  
 Expulzarea zidăriei la colĠuri la zidăria fără stâlpiúori 
 Prin comparaĠie cu stâlpiúorii realizaĠi în zidăriile cu elemente speciale (cu goluri mari) 
@@ -6132,8 +6132,8 @@ verticale sunt transmise direct panoului de zidărie, planúeul fiind legat cu c
 toarnă direct pe zidărie. În aceste condiĠii rezistenĠa la forfecare a panoului sporeúte Ġinând 
 seama de efectul forĠei de frecare care se dezvoltă pe zona comprimată (a se vedea relaĠiile 
 (4.3a)y(4.3c) din CR6-2006).  
- 
- 
+
+
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 389 bis/11.VI.2010
 99
 &lt;/pre>
@@ -6177,7 +6177,7 @@ Centurile contribuie úi la limitarea propagării fisurilor înclinate de la un 
 tip de avarie poate conduce la prăbuúirea peretelui sub efectul combinat acĠiunii seismice în 
 planul peretelui úi perpendicular pe planul lui.  Aportul armăturilor din centuri nu este luat în 
 considerare la calculul rezistenĠei la forĠă tăietoare pentru clădirile din ZNA. 
- 
+
 Figura  C.62. Propagarea fisurilor la clădiri din zidărie nearmată fără centuri (Friuli, Italia 1976) 
 Prevederea centurilor intermediare la clădirile cu pereĠi rari úi la clădirile tip &quot;sală/hală&quot; are ca 
 scop sporirea rezistenĠei peretelui la: 
@@ -6214,7 +6214,7 @@ cantitate redusă de energie. Când adoptarea unei asemenea configuraĠii a pere
 de considerente funcĠionale sau plastice, dimensionarea spaleĠilor se va face pentru forĠe 
 convenĠionale sporite rezultând grosimi mai mari de pereĠi úi sporirea armăturii din 
 elementele de confinare úi din rosturile orizontale. 
- 
+
 Fig. C.63. ProporĠionarea spaleĠilor úi riglelor de cuplare la pereĠi cu goluri 
 (a) alcătuire favorabilă    (b) alcătuire nefavorabilă 
 C.5.2.5.(4) 
@@ -6224,7 +6224,7 @@ schema de grindă cu zăbrele din figura 5.6. Nu se vor  folosi configuraĠii de
 permit formarea unei astfel de scheme. Dispunerea golurilor ca în figura C.63(b) crează zone 
 slăbite între goluri la nivelul riglelor de cuplare pe care se dirijează avariile (peretele se &quot;rupe&quot; 
 în cei doi montanĠi) 
- 
+
 Figura.C.64 Dispunerea golurilor &quot;în úah&quot; în pereĠii structurali 
 (a) dispunere favorabilă    (b) dispunere nefavorabilă 
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 389 bis/11.VI.2010
@@ -6235,22 +6235,22 @@ MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 389 bis/11.VI.2010
 
 &lt;pre> 
 100
- 
+
 C.5.2.5.(8)  
 Pentru elementele cu goluri cu pereĠi subĠiri încadrate în grupa 2S, în lipsa blocurilor de 
 completare, tăierea la úantier trebuie să fie făcută cu dispozitive speciale deoarece spargerea 
 &quot;clasică&quot; folosind ciocanul zidarului, duce, aproape în toate cazurile, la distrugerea 
 elementului. 
- 
- 
+
+
 Figura C.65. Dispozitiv pentru tăierea elementelor pentru zidărie cu pereĠi subĠiri 
 C.5.2.5.(9).  
 Prevederea urmăreúte eliminarea situaĠiilor în care pentru completarea înălĠimii peretelui se 
 folosesc cărămizi cu înălĠime diferită de cea din rândurile curente sau se introduc straturi 
 groase de mortar. Comportarea la cutremur a pereĠilor cu astfel de alcătuiri s-a dovedit 
 necorespunzătoare aúa cum se vede úi din figura C.66 
- 
- 
+
+
 Figura C.66. Panou de zidărie nemodulat, completat cu elemente de alte dimensiuni/alt tip  
 C.5.2.5.(10)  
 RezistenĠa spaleĠilor compuúi prin introducerea stâlpiúorilor din beton armat va fi verificată 
@@ -6264,7 +6264,7 @@ C.5.2.6.(1)
 siguranĠă structurală. Grosimea necesară pentru satisfacerea celorlalte cerinĠe se stabileúte prin 
 reglementările specifice. În proiect se va adopta cea mai mare dintre grosimile necesare 
 rezultate.  
- 
+
 102
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 389 bis/11.VI.2010
 &lt;/pre>
@@ -6282,9 +6282,9 @@ C.5.2.6.(3)
 CondiĠiile de limitare a raportului het/t date mai sus corespund următoarelor înălĠimi maxime 
 de etaj pentru care pot fi folosiĠi pereĠii respectivi: 
 x pentru perete cu grosime t = 25 cm  ĺ het,max (ZNA) = 3.00 m 
-                                                                ĺ het,max (ZC,ZIA) = 3.75 m 
+ĺ het,max (ZC,ZIA) = 3.75 m 
 x pentru perete cu grosime t = 30 cm  ĺ het,max  (ZNA) = 3.60 m 
-                                                                      ĺ het,max  (ZC,ZIA) = 4.50 m 
+ĺ het,max  (ZC,ZIA) = 4.50 m 
 Aceste valori arată că, în cazul clădirilor etajate curente care au înălĠimile de etaj maxime 
 stabilite la art. 5.2.1.1. úi 5.2.1.2., limitarea prevăzută la acest aliniat interesează numai pereĠii 
 structurali cu grosime de 25 cm dacă aceútia sunt executaĠi din ZNA. Rezultă deci concluzia 
@@ -6293,18 +6293,18 @@ cm, ceea ce constitue încă un argument pentru evitarea/limitarea folosirii ZNA
 C.5.2.6.(4) 
 A se vedea úi comentariul C.5.1.(1) 
 5.3. Proiectarea preliminară a subansamblurilor structurale orizontale (planúee,  
-       úarpantă) 
- 
+úarpantă) 
+
 5.3.1. Tipul planúeului 
- 
+
 C5.3.1.(1)  
 Pentru identificarea tipului de planúeu (rigid/flexibil) se poate Ġine seama de condiĠia dată în 
 &#91;Uniform Building Code, cap.21, 2003&#93;: &quot;Planúeul trebuie să fie considerat flexibil pentru distribuĠia 
 forĠei seismice de etaj úi a momentului de torsiune dacă deformaĠia laterală maximă a 
 planúeului (&#x27;max) este mai mare decât dublul deplasării relative de nivel (driftului) la etajul 
 considerat&quot; 
-       
- 
+
+
 Figura C.67  
 Definirea planúeelor flexibile în plan orizontal conform UBC-2003  
 sau de condiĠia dată în &#91;Jain, S.K. A Proposed Draft for IS 1893. Provisions on Seismic Design of Buildings:Part II: 
@@ -6328,9 +6328,9 @@ MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 389 bis/11.VI.2010
 &#x27;
 t
 &#x27;
-                                                                                                         (C.21) 
- 
- 
+(C.21) 
+
+
 Figura C.68. 
 Definirea planúeelor flexibile în plan orizontal conform relaĠiei  (C.21)  
 C. 5.3.1.(3).  
@@ -6338,9 +6338,9 @@ Planúeele din elemente ceramice fără suprabetonare nu oferă rezistenĠă úi
 orizontal satisfăcătoare nici chiar în zone seismice cu acceleraĠia de proiectare scăzută 
 (orientativ ag = 0.12g) deoarece în lipsa suprabetonării integritatea planúeului nu poate fi 
 controlată/garantată.  
- 
- 
-                                           (a)                                                                    (b) 
+
+
+(a)                                                                    (b) 
 Figura C.69. SoluĠii industrializate pentru planúee cu elemente ceramice fără suprabetonare utilizate în  Italia 
 (a) SoluĠie mixtă cu grinzi parĠial prefabricate completate cu beton monolit 
 (b) SoluĠie integral prefabricată (panou) 
@@ -6351,11 +6351,11 @@ unele alcătuiri să asigure un nivel satisfăcător de rigiditate în plan oriz
 planúeului cu elemente ceramice úi suprabetonare armată îi poate fi atribuită o rigiditate 
 semnificativă în plan orizontal trebuie să fie declarate de producător pe baza unor încercări 
 relevante. 
- 
- 
+
+
 Figura C.70.Planúeu cu elemente ceramice cu goluri úi suprabetonare executată monolit utilizate în Italia 
 (a) Cu nervuri pe o singură direcĠie (b) Cu nervuri pe ambele direcĠii 
- 
+
 104
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 389 bis/11.VI.2010
 &lt;/pre>
@@ -6379,7 +6379,7 @@ x toate planúeele construcĠiilor cu nniv d 3, din clasele de importanĠă III 
 seismică cu ag=0,08g (cu excepĠia planúeului peste subsol); 
 x planúeul peste ultimul nivel al construcĠiilor cu nniv d 2, din clasa de importanĠă IV, 
 situate în zonele seismice cu 0,12gag0,16g. 
- 
+
 5.4. Proiectarea preliminară a infrastructurii 
 5.4.1. FundaĠii 
 C.5.4.1.(1) &amp; (2)  
@@ -6395,9 +6395,9 @@ din presiunea convenĠională. Datorită înălĠimii reduse a clădirilor úi i
 încărcărilor seismice pentru care este acceptată soluĠia propusă, eforturile din grinzile care 
 susĠin pereĠii structurali din elevaĠie pot fi menĠinute, fără dificultăĠi constructive, în domeniul 
 elastic de comportare.  
- 
+
 5.4.2. Socluri 
- 
+
 C.5.4.2.(1)  
 Prevederea urmăreúte transmiterea încărcărilor la terenul de fundare fără ca efectul acestora să 
 fie amplificat de excentricităĠile relative ale elementelor de construcĠie (zidărie  soclu  
@@ -6417,8 +6417,8 @@ MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 389 bis/11.VI.2010
 104
 planului zidăriei parterului în raport cu faĠa soclului deoarece în această situaĠie  se 
 favorizează acumularea apei de ploaie úi a zăpezii úi migraĠia acesteia în elevaĠie.  
- 
- 
+
+
 C.5.4.2.(3) 
 Folosirea betonului armat este recomandabilă pentru a preveni  eventualele ruperi fragile ale 
 soclurilor sub efectul eforturilor secĠionale generate de acĠiunea seismică la baza pereĠilor (cu 
@@ -6468,13 +6468,13 @@ MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 389 bis/11.VI.2010
 dimensionare din STAS 10107/0-90). Proiectantul va examina în acelaúi timp úi oportunitatea 
 dispunerii unor armături minimale pentru prevenirea efectelor contracĠiei betonului (în aceste 
 condiĠii clasa betonului va fi stabilită pentru a asigura protecĠia armăturilor). 
- 
- 
+
+
 5.4.4. Planúee la infrastructură 
 C.5.4.4. (1) 
 Prevederea planúeului de beton peste subsol contribuie la realizarea cutiei rigide prin care 
 solicitările seismice aduse de pereĠii din elevaĠie se transmit la teren.  
- 
+
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 389 bis/11.VI.2010
 107
 &lt;/pre>
@@ -6484,7 +6484,7 @@ MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 389 bis/11.VI.2010
 &lt;pre> 
 106
 CAPITOLUL 6.  CALCULUL  CLĂDIRILOR  CU  PEREğI   
-                             STRUCTURALI  DIN  ZIDĂRIE 
+STRUCTURALI  DIN  ZIDĂRIE 
 6.1. Principii generale de calcul 
 C.6.1.(1) 
 Pentru a descrie exact comportarea reală a structurilor cu pereĠi din zidărie, modelul de calcul 
@@ -6499,13 +6499,13 @@ degradarea rezistenĠei úi a rigidităĠii datorită incursiunilor repetate în
 elastic; 
 x 
 particularităĠile fenomenului de disipare care depind de tipul zidăriei (simplă/armată).  
- 
+
 (a) 
 (b) 
 Figura C.71 Comportarea zidăriilor la solicitări alternante 
 (a) Lege constitutivă pentru zidăria simplă/confinată 
 (b) Comportarea zidăriei simple/confinate la solicitări ciclice alternante  
- 
+
 Astfel de modele complexe nu sunt în prezent disponibile pentru utilizarea practică iar sub 
 unele aspecte nu sunt clarificate nici la nivel teoretic. În plus, utilizarea lor nu este posibilă 
 decât cu ajutorul unor programe de calcul complexe. Din studiile existente s-a constatat că 
@@ -6540,11 +6540,11 @@ faza de rupere, considerând o lege constitutivă de tip elasto-plastic cu ducti
 explicitează diferitele moduri de cedare ale elementelor de construcĠie care, de fapt, depind de 
 alcătuirea geometrică úi mecanică a pereĠilor úi de direcĠia de acĠiune a forĠei seismice în 
 raport cu aceútia. 
- 
+
 6. 2. Calculul structurilor la încărcări verticale 
- 
+
 6.2.2. Metode de calcul pentru încărcări verticale 
- 
+
 6.2.2.2. Determinarea excentricităĠilor de aplicare a încărcărilor verticale 
 C.6.2.2.2 (1).  
 Calculul rezistenĠei zidăriei la compresiune axială sau excentrică nu se face fără a Ġine seama 
@@ -6557,10 +6557,10 @@ x
 rezistenĠa foarte mică/neglijabilă la întindere; 
 x 
 deformaĠiile diferenĠiate în timp. 
- 
+
 Figura C.72 .Schema pentru evaluarea efectelor de ordinul II 
 Zona fisurată este inactivă (se neglijează rezistenĠa la întindere a zidăriei) 
- 
+
 Evaluarea exactă a efectelor de ordinul II asupra pereĠilor din zidărie este complicată deoarece 
 depinde de mai mulĠi parametri: 
 x 
@@ -6595,9 +6595,9 @@ u
 d
 N
 N
- 
+
 )
-                                                                         
+
 unde Nd este rezistenĠa de proiectare, iar Nu este rezistenĠa ultimă pentru solicitarea 
 respectivă. 
 6.2.2.2.1. ExcentricităĠi provenite din alcătuirea structurii. 
@@ -6619,13 +6619,13 @@ este considerată că acĠionează în planul său median. Încărcările aduse 
 descarcă după o lege liniară. În cazurile în care pereĠii au aceiaúi înălĠime, iar planúeele sunt 
 dispuse pe ambele părĠi cu deschideri úi încărcări aproximativ egale excentricităĠile d1 úi d2 
 sunt practic nule.       
- 
+
 6.2.2.2.2. ExcentricităĠi datorate imperfecĠiunilor de execuĠie (excentricitate accidentală) 
 C.6.2.2.2.2.(2)  
 Pentru clădirile curente cu pereĠi structurali cu grosime  240 mm úi înălĠime de etaj  400 
 cm, valoarea excentricităĠii de calcul  ea (în cm)  rezultată din relaĠiile (6.2a) úi (6.2b) este dată 
 în tabelul C.24. 
-                                                                                        Tabelul C.24 
+Tabelul C.24 
 ÎnălĠimea 
 etajului (m) 
 Grosimea peretelui(cm) 
@@ -6647,14 +6647,14 @@ Grosimea peretelui(cm)
 1.27 
 4.00 
 1.33 
- 
+
 Excentricitatea accidentală Ġine seama de imperfecĠiunile de execuĠie.  
 Într-o variantă mai veche a standardului SR EN 1996-1-1 excentricitatea accidentală a fost 
 exprimată în funcĠie de înălĠimea efectivă a peretelui (ea = hef/450). Exprimarea actuală a 
 excentricităĠii accidentale în funcĠie de înălĠimea etajului are avantajul de a evita, calculul, 
 penru fiecare perete, a înălĠimii efective a acestuia conform metodologiei de la art. 6.6.2.1.3. 
- 
- 
+
+
 110
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 389 bis/11.VI.2010
 &lt;/pre>
@@ -6679,9 +6679,9 @@ C.6.2.2.2.3.(2)
 În cazul clădirilor cu pereĠi mai groúi un calcul mai exact al excentricităĠii în secĠiunea 
 mediană ehm ar trebui să tină seama úi de greutatea proprie a peretelui. Neglijarea acestei 
 încărcări este însă acoperitoare. 
- 
+
 6.3. Calculul structurilor din zidărie la încărcări orizontale. 
- 
+
 6.3.1. Modelul de calcul pentru forĠe seismice orizontale.  
 C.6.3.1.(9) 
 Rigiditatea laterală a unui panou de zidărie depinde de : 
@@ -6701,10 +6701,10 @@ deformaĠiile din forĠă tăietoare (o &#x27;V)
 &#x27; = &#x27;M +&#x27;V                                                                                                  (C.23) 
 Valoarea celor două componente depinde de schema statică (condiĠiile de fixare la 
 extremităĠi). 
- 
+
 1. Perete (montant) în consolă            2. Spalet dublu încastrat  
-      (fixat numai la bază):                         (fixat la ambele extremităĠi): 
- 
+(fixat numai la bază):                         (fixat la ambele extremităĠi): 
+
 p
 z
 3
@@ -6713,9 +6713,9 @@ I
 E
 3
 VH
- 
+
 &#x27;
-             (C.24a)                           
+(C.24a)                           
 p
 z
 3
@@ -6724,9 +6724,9 @@ I
 E
 12
 VH
- 
+
 &#x27;
-                          (C.24b) 
+(C.24b) 
 p
 z
 V
@@ -6734,9 +6734,9 @@ A
 G
 VH
 k
- 
+
 &#x27;
-             (C.25a)                           
+(C.25a)                           
 p
 z
 V
@@ -6744,9 +6744,9 @@ A
 G
 VH
 k
- 
+
 &#x27;
-                          (C.25b)        
+(C.25b)        
 p
 z
 p
@@ -6763,8 +6763,8 @@ H
 1
 R
 
- 
-  (C.26a)                             
+
+(C.26a)                             
 p
 z
 p
@@ -6781,8 +6781,8 @@ H
 1
 R
 
- 
-             (C.26b) 
+
+(C.26b) 
 Cu notaĠiile : 
 x 
 V - forĠa tăietoare 
@@ -6809,7 +6809,7 @@ MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 389 bis/11.VI.2010
 x 
 Gz - modulul de elasticitate transversal al zidăriei 
 x 
- k   - coeficient de formă: k = 1.2 pentru secĠiuni dreptunghiulare, k = 2.0y2.5 pentru 
+k   - coeficient de formă: k = 1.2 pentru secĠiuni dreptunghiulare, k = 2.0y2.5 pentru 
 secĠiuni I. 
 În cazul secĠiunilor dreptunghiulare cu grosimea panoului de zidărie tp úi Ġinând seama de 
 relaĠiile  Ez=1000 fk  úi Gz = 0.4 Ez  expresiile C.24….C.26 devin: 
@@ -6836,12 +6836,12 @@ t
 E
 R
 O
- 
+
 O
 
 O
- 
-               (C.27a) 
+
+(C.27a) 
 2. Spalet dublu încastrat         
  
 p
@@ -6864,27 +6864,27 @@ t
 E
 R
 O
- 
+
 O
 
 O
- 
-                  (C.27b) 
+
+(C.27b) 
 unde 
 p
 p
 l
 H
- 
+
 O
- este factorul de formă al panoului (zvelteĠea panoului). 
- 
+este factorul de formă al panoului (zvelteĠea panoului). 
+
 Figura C.73. 
 VariaĠia rigidităĠii panourilor de zidărie dreptunghiulare în funcĠie de proporĠia lor  
 În cazul pereĠilor compuúi din montanĠi úi spaleĠi, rigiditatea totală (echivalentă) este egală cu 
 suma rigidităĠilor panourilor componente:  
 Rtot = 6 Ri                                                                                                    (C.28) 
- 
+
 Figura  C.74 
 Rigiditatea peretelui compus din mai mulĠi montanĠi 
 În cazul pereĠilor a căror rigiditate scade pe verticală de la un etaj la altul (de exemplu ca 
@@ -6900,9 +6900,9 @@ MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 389 bis/11.VI.2010
 111
 ¦
 ¦
- 
+
 &#x27;
- 
+
 i
 i
 echiv
@@ -6912,13 +6912,13 @@ R
 C
 1
 R
-                                                                             (C.28a) 
+(C.28a) 
 unde  &#x27;Ci este deplasarea relativă a peretelui la nivelul &quot;i&quot; iar Ri este rigiditatea peretelui la 
 acest nivel. 
- 
+
 Figura C.75 
 Rigiditatea echivalentă a peretelui cu rigiditate variabilă pe înălĠime 
- 
+
 C.6.3.1.(10) 
 Pentru calculul rigidităĠii, problema cea mai controversată este determinarea caracteristicilor 
 de deformabilitate ale zidăriei ale căror valori sunt influenĠate de numeroúi factori.  
@@ -6947,9 +6947,9 @@ CR6-2006 pentru calculul caracteristicilor dinamice ale structurilor úi este fo
 1/2006. În plus, în CR6-2006, conform practicii curente din România, s-a prevăzut úi valoarea 
 Ez = 500fk pentru calculul deformaĠiilor la SLU.  
 A se vedea úi comentariul C.4.1.2.2.1.(2) 
- 
- 
- 
+
+
+
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 389 bis/11.VI.2010
 113
 &lt;/pre>
@@ -6976,22 +6976,22 @@ totală a clădirii G, pentru valorile q din P100-1/2006, (cu factorul de corec�
 Anexa A ) capătă, pentru nniv &gt; 2  valorile din tabelul C. (úi cu 6% mai puĠin pentru nniv d2). 
 ForĠa seismică de bază raportată la greutatea totală a clădirii pentru nniv &gt; 2 (Fb/G) 
 Factorul Fb/G  pentru clădiri din ZNA 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
-        Tabelul C.25 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Tabelul C.25 
 nniv 
 ag/g 
 0.08 
@@ -7019,7 +7019,7 @@ Nu se acceptă
 0.08 
 Nu se acceptă 
 Factorul Fb/G  pentru clădiri din ZC 
-                                                                                                 Tabelul C.26 
+Tabelul C.26 
 nniv 
 ag/g 
 0.08 
@@ -7046,9 +7046,9 @@ ag/g
 0.22 
 0.25 
 3 
- 
+
 0.05 
- 
+
 0.08 
 0.11 
 0.13 
@@ -7058,7 +7058,7 @@ Nu se acceptă
 Nu se acceptă 
 5 
 Nu se acceptă 
- 
+
 C.6.3.2.1.(5) 
 Creúterea drastică a valorilor forĠei de proiectare pentru clădirile din zidărie stabilită prin 
 standardul european EN 1998-1, a impus căutarea unor căi de proiectare raĠională care să 
@@ -7118,7 +7118,7 @@ capacitate portantă pot prelua parĠial încărcările suplimentare care le rev
 cedarea pereĠilor care au avut capacitate de rezistenĠă insuficientă). 
 Anexa naĠională la standardul SR EN 1998-1 a adoptat corecĠia factorilor de comportare q cu 
 factorii de suprarezistenĠă structurală după cum urmează: 
-                                                                                                                                                         Tabelul C.27 
+Tabelul C.27 
 Tipul zidăriei 
 Factorul de comportare q 
 Zidărie nearmată (ZNA), care satisface numai cerinĠele 
@@ -7155,7 +7155,7 @@ Valorile din expresia factorului de suprarezistenĠă
 1
 u /D
 D
- au următoarea definiĠie: 
+au următoarea definiĠie: 
 x 
 Du  reprezintă 90% din forĠa seismică orizontală pentru care, dacă efectele celorlalte 
 acĠiuni rămân constante, structura atinge valoarea maximă a forĠei laterale capabile; 
@@ -7200,7 +7200,7 @@ Cod).
 C.6.3.2.1.(7) 
 În cazul pereĠilor cu goluri suprapuse, pentru calculul eforturilor secĠionale, pot fi folosite mai 
 multe procedee bazate pe schematizările care sunt indicate în figura următoare.   
- 
+
 Figura C.77 Modelarea pereĠilor cu un singur úir de goluri 
 Modelul cu console legate se foloseúte în cazurile în care riglele de cuplare nu există (golurile 
 sunt înalte úi legătura se realizează numai prin centură/placa planúeului) sau, în cazul evaluării 
@@ -7208,12 +7208,12 @@ unor construcĠii existente din zidărie care au buiandrugi din lemn sau din zid
 O variantă simplificată a modelului cu console legate &#91;metoda POR/ Italia&#93; ia în considerare 
 numai deformaĠiile din forfecare úi încovoiere ale elementelor verticale considerate dublu 
 încastrate în dreptul planúeelor (cu rotire împiedicată). 
- 
- 
- 
- 
- 
-                                      Figura.C.68 Schematizarea peretelui în metoda POR 
+
+
+
+
+
+Figura.C.68 Schematizarea peretelui în metoda POR 
 116
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 389 bis/11.VI.2010
 &lt;/pre>
@@ -7237,8 +7237,8 @@ modelaĠi cu proprietăĠile elastice (geometrice úi mecanice) respective.
 Notă. Un procedeu similar, pentru pereĠi structurali cu goluri mari (walled-frames) din beton 
 armat a fost propus în lucrarea &#91;Muto,K., Butler, D.W.: Lateral Force Distribution Coefficients and Stress Analysis 
 for Walled Frames (1951)&#93;  
- 
- 
+
+
 Figura C.69. 
 Model de tip cadru pentru pereĠii structurali cu goluri 
 Cercetări mai recente au extins folosirea acestui model úi pentru a lua în considerare 
@@ -7247,7 +7247,7 @@ buildings under seismic actions 11th WCEE,Paper no1833&#93;.
 Pornind de la examinarea comportării specifice la cutremur a principalelor componente ale 
 unui perete din zidărie se poate realiza schematizarea sub forma &quot;cadrului înlocuitor&quot; folosind 
 macroelemente. 
- 
+
 Figura C.70 
 Schematizarea peretelui cu macroelemente 
 1- nod, 2 - plin orizontal, 3 - spalet 
@@ -7303,12 +7303,12 @@ MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 389 bis/11.VI.2010
 117
 reglementările tehnice relevante sau conform încercărilor producătorului. În cazul clădirilor 
 existente sunt necesare însă cercetări/teste extinse in-situ úi în laborator.  
- 
+
 6.4. Calculul pereĠilor structurali úi nestructurali la încărcări orizontale perpendiculare 
 pe planul peretelui. 
- 
+
 6.4.1. Modele de calcul pentru încărcări perpendiculare pe planul peretelui 
- 
+
 C.6.4.1.(1) 
 Determinarea corectă a eforturilor secĠionale în perete sub efectul încărcărilor perpendiculare 
 pe planul peretelui, prin echivalenĠa cu o placă elastică este condiĠionată, în mare măsură, de 
@@ -7316,7 +7316,7 @@ identificarea condiĠiilor reale de prindere/fixare pe contur a panoului de zid�
 simplă, încastrare elastică din continuitate, latură liberă). Subliniem faptul că modelarea ca 
 placă elastică poate furniza rezultate nerealiste în cazul pereĠilor cu anizotropie accentuată (cu 
 rosturi verticale neumplute sau cu îmbinări mecanice - tip &quot;nut úi feder&quot;).  
- 
+
 6.6.1.2. Ipoteze de calcul 
 C.6.6.1.2.(2)  
 În afara ipotezelor menĠionate la (2) la proiectare trebuie să se Ġină seama úi de următoarele 
@@ -7328,7 +7328,7 @@ x excentricităĠile &quot;structurale&quot; care provin din alcătuirea/geometr
 cu planúeele, etc;  
 x excentricităĠile &quot;de construcĠie&quot; datorate abaterilor geometrice de la valorile din 
 proiect, variaĠiilor (neuniformităĠii) proprietăĠilor materialelor.  
- 
+
 6.6.1.3.Caracteristici geometrice ale secĠiunii orizontale a peretelui  
 C.6.6.1.3.(1)  
 Grosimea peretelui care se ia în calcul este grosimea netă (fără tencuială). Conform 
@@ -7345,8 +7345,8 @@ menĠionate, rezistenĠa peretelui la încărcări verticale, la forĠă tăieto
 încovoiere se verifică prin calcul luând în considerare secĠiunea transversală 
 redusă. Standardul nu defineúte însă limita unghiului de înclinare până la care 
 se aplică prevederile respective&quot; 
- 
- 
+
+
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 389 bis/11.VI.2010
 119
 &lt;/pre>
@@ -7371,7 +7371,7 @@ Coeficientul de transformare pentru aceste elemente este G = 0.81. Pentru elemen
 satisfac cerinĠele Codului P100-1/2006. Prin urmare în România sunt acceptate numai 
 elementele pline cu fmed = 10 N/mm2. Pentru acestea valorile rezistenĠei de proiectare la 
 compresiune (fd în N/mm) sunt date în tabelul C.28.  
-                                                                                                                Tabelul C.28 
+Tabelul C.28 
 Elemente 
 Mortar fm = 5.0 N/mm2 
 Mortar fm= 10.0N/mm2 
@@ -7385,7 +7385,7 @@ JM = 2.5
 1.12 
 1.57 
 1.38 
- 
+
 A2. Zidărie cu elemente cu goluri verticale 240x115x88 mm 290x240x138 mm 290x140x88 
 mm  
 CoeficienĠii de transformare G pentru aceste elemente au, de asemenea, valori subunitare úi, 
@@ -7394,7 +7394,7 @@ standardizată fb &lt; 7.5 N/mm2 úi prin urmare aceste elemente nu sunt accepta
 stabilite de Codul P100-1/2006. 
 Pentru elementele cu rezistenĠa medie fmed = 10 N/mm2 valorile rezistenĠelor de proiectare la 
 compresiune, în condiĠiile zidirii fără rost longitudinal, sunt date în tabelul C.29.                                             
-                                                                                                                  Tabelul C.29. 
+Tabelul C.29. 
 Elemente 
 Mortar fm = 5.0 N/mm2 
 Mortar fm= 10.0N/mm2 
@@ -7408,19 +7408,19 @@ JM = 2.5
 1.32 (1.06) 
 1.86 (1.49) 
 1.64 (1.31) 
-                  Valorile din paranteze se folsesc în cazul zidirii cu rost longitudinal 
+Valorile din paranteze se folsesc în cazul zidirii cu rost longitudinal 
 A3. Zidărie cu elemente cu goluri verticale 240x115x138 mm, 290x140x138 mm 
 290x240x188 mm  
 Pentru aceste elemente G&gt;1.0 úi ca atare elementele cu fmed = 7.5 N/mm2 satisfac condiĠia               
 fb &gt; 7.5 N/mm2 úi corespund cerinĠelor pentru a fi folosite conform Codului P100-1/2006.  
 Valorile rezistenĠelor de proiectare la compresiune, în condiĠiile zidirii fără rost longitudinal, 
 sunt date în tabelul C.30. 
-                                  
- 
- 
- 
- 
- 
+
+
+
+
+
+
 120
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 389 bis/11.VI.2010
 &lt;/pre>
@@ -7440,7 +7440,7 @@ MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 389 bis/11.VI.2010
 
 &lt;pre> 
 119
-                                                                           Tabelul C.30. 
+Tabelul C.30. 
 Elemente 
 Mortar fm = 5.0 N/mm2 
 Mortar fm= 10.0N/mm2 
@@ -7459,32 +7459,32 @@ JM =2.5
 1.56(1.25) 
 2.18(1.74) 
 1.92(1.54) 
-                  Valorile din paranteze se folsesc în cazul zidirii cu rost longitudinal 
+Valorile din paranteze se folsesc în cazul zidirii cu rost longitudinal 
 B. RezistenĠele unitare de proiectare la forfecare în rost orizontal pentru elementele din 
 cele trei categorii, calculate prin împărĠirea valorilor caracteristice la coeficienĠii de 
 siguranĠă JM sunt date în tabelele C.31÷ C.34. 
 B1. Zidărie cu elemente pline  240 x 115 x 63 mm  (Elemente cu fmed = 10 N/mm2) 
-       
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Tabelul C.31  
 JM 
 Mortar 
@@ -7535,9 +7535,9 @@ M5
 0.128 
 0.144 
 0.160 
- 
+
 B2. Zidărie cu elemente cu goluri verticale  (Elemente cu fmed = 10 N/mm2) 
-                                                                                                                                   Tabelul.C.32. 
+Tabelul.C.32. 
 JM 
 Mortar 
 Effort unitar de compresiune Vd (N/mm2) 
@@ -7583,10 +7583,10 @@ M5
 0.096 
 0.112 
 0.128 
- 
+
 B3. Zidărie cu elemente cu goluri verticale (se foloseúte pentru elementele din tabelul C.32 cu 
 fmed = 7.5 N/mm2) 
-                                                                                                                                   Tabelul C.33. 
+Tabelul C.33. 
 JM 
 Mortar 
 Effort unitar de compresiune Vd (N/mm2) 
@@ -7628,11 +7628,11 @@ M10
 0.144 
 M5 
 0.096 
- 
+
 C. RezistenĠele unitare de proiectare la încovoiere perpendicular pe planul peretelui, 
 pentru elemente pline úi cu goluri verticale  pentru mortarele M10 úi M5 (valori 
 independente de rezistenĠa zidăriei la compresiune) sunt următoarele: 
-                                                                                 Tabelul C.34. 
+Tabelul C.34. 
 Coeficientul materialului 
 JM =2.2 
 JM = 2.5 
@@ -7644,13 +7644,13 @@ fxd2
 0.218 
 0.072 
 0.144 
- 
- 
- 
- 
- 
- 
- 
+
+
+
+
+
+
+
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 389 bis/11.VI.2010
 121
 &lt;/pre>
@@ -7700,7 +7700,7 @@ MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 389 bis/11.VI.2010
 &lt;pre> 
 120
 6.6.2. RezistenĠa de proiectare a pereĠilor la forĠă axială  
- 
+
 C.6.6.2.(1)  
 Pentru zidăriile care fac obiectul Codului CR6-2006 grosimea efectivă a peretelui (tef) este 
 egală cu grosimea reală a acestuia (t).  
@@ -7744,7 +7744,7 @@ C.6.6.2.1.3.(2)
 Standardul SR EN 1996-1-1 precizează că un perete poate fi considerat  rigidizat la o margine 
 verticală dacă nu există posibilitatea să se producă fisurarea între acesta úi peretele care îl 
 rigidizează. 
- 
+
 122
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 389 bis/11.VI.2010
 &lt;/pre>
@@ -7762,11 +7762,11 @@ x nu sunt aúteptate deformaĠii/deplasări diferenĠiate datorită contracĠiei
 x legăturile între perete úi pereĠii care îl rigidizează sunt proiectate pentru a putea prelua 
 eforturile de întindere/compresiune  prin legături mecanice (ancore, tiranĠi, sau alte 
 elemente similare). 
- 
+
 C.6.6.2.1.3.(7) 
 C1. Standardul SR EN 1996-1-1 aduce următoarele modificări relaĠiilor din tabelul 6.3: 
 x Pentru pereĠii cu h&gt; 3.5lw
-  se introduce limitarea inferioară U3  0.3; 
+se introduce limitarea inferioară U3  0.3; 
 x Pentru coeficientul U4, limita între cele două cazuri devine h = 1.15lw  (se obĠine astfel 
 racordarea celor două relaĠii în acest punct). 
 C2. Standardul SR EN 1996-1-1 stabileúte úi condiĠii limită pentru dispunerea pereĠilor de 
@@ -7779,7 +7779,7 @@ sunt consideraĠi pereĠi fixaĠi numai sus úi jos&quot;.
 Din această prevedere, pentru grosimile curente ale pereĠilor structurali rezultă următoarele 
 distanĠe maxime între pereĠii de rigidizare (pentru rigidizarea pe două laturi verticale) sau 
 între un perete úi o margine liberă (pentru rigidizarea pe o singură latură verticală). 
-                                                                                                               Tabelul C.35. 
+Tabelul C.35. 
 PoziĠia pereĠilor de 
 rigidizare 
 Lungimea maximă (lW - în metri) 
@@ -7797,8 +7797,8 @@ Cu aceste valori, pentru clădirile cu înălĠimi de etaj curente (h  3.20 m 
 &quot;fagure&quot; úi  h 4.00 pentru structuri tip &quot;celular&quot;) rapoartele lw/h din formulele tabelului 6.3 se 
 limitează la 2 pentru pereĠii rigidizaĠi pe o singură latură verticală úi la 4 pentru pereĠii 
 rigidizaĠi pe două laturi verticale.  
- 
- 
+
+
 Figura C.72. Exemplificarea rigidizării pereĠilor din zidărie prin pereĠi transversali 
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 389 bis/11.VI.2010
 123
@@ -7815,7 +7815,7 @@ MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 389 bis/11.VI.2010
 &lt;pre> 
 122
 6.6.3. RezistenĠa de proiectare la forĠă axială úi încovoiere în planul median a  
-          pereĠilor din zidărie  
+pereĠilor din zidărie  
 6.6.3.1.CondiĠii generale de calcul 
 C.6.6.3.1. 
 Ipoteza secĠiunilor plane adoptată în CR6-2006 nu este valabilă pentru toate cazurile. În mod 
@@ -7832,7 +7832,7 @@ central al secĠiunii. În cazul pereĠilor cu secĠiune dreptunghiulară, aceas
 limitarea excentricităĠii forĠei axiale la valoarea lw/5. 
 În cazul zidăriei confinate, CR6-2006 menĠine ipotezele acceptate în mod curent în practica 
 de proiectare din România. 
- 
+
 6.6.3.2. PereĠi din zidărie nearmată  
 C.6.6.3.2.(6) 
 RelaĠia (6.22) din Cod care corespunde zonei de &quot;excentricitate mică&quot; stabilită de STAS 
@@ -7858,7 +7858,7 @@ lc = 0.6 lw
 NRd = 0.48 Awfd 
 - 
 MRd = 0.576 Wwfd 
- 
+
 unde  
 x 
 Aw = t lw - aria secĠiunii orizontale a peretelui 
@@ -7869,23 +7869,23 @@ W
 2
 w
 w 
- - modulul de rezistenĠă al secĠiunii orizontale a peretelui 
- RelaĠia între forĠa axială úi momentul maxim asociat, cu condiĠia limitării excentricităĠii la 
+- modulul de rezistenĠă al secĠiunii orizontale a peretelui 
+RelaĠia între forĠa axială úi momentul maxim asociat, cu condiĠia limitării excentricităĠii la 
 1.2rsc poate fi reprezentată grafic în funcĠie de mărimile adimensionale:  
 x 
 N
 N
 n
 Rd
- 
- 
+
+
 x 
 M
 M
 m
 Rd
- 
- 
+
+
 124
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 389 bis/11.VI.2010
 &lt;/pre>
@@ -7895,7 +7895,7 @@ MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 389 bis/11.VI.2010
 &lt;pre> 
 123
 în care:  
- 
+
 x 
 n = Awfd 
 x 
@@ -7905,8 +7905,8 @@ w f
 6
 tl
 m 
- 
- 
+
+
 6.6.3.3. PereĠi din zidărie confinată cu sau fără armături în rosturile orizontale 
 C.6.6.3.3.(2) 
 Deoarece ruperea la compresiune a zidăriei cu elemente din grupa 2S este asociată în cele mai 
@@ -7914,10 +7914,10 @@ multe cazuri, cu valori mici ale deformaĠiei specifice (de regulă, Huz d 0.5y1
 rezistenĠă a betonului din stâlpiúori nu poate fi folosită decât parĠial (0.44y0.75%).  În aceste 
 condiĠii pentru calculul secĠiunii ideale de zidărie nu se mai poate utiliza relaĠia 6.24 din Cod. 
 De asemenea este contrazisă ipoteza blocului dreptunghiular al eforturilor de compresiune.  
- 
- 
-            (a)                               (b)                                   (c)                                          (d) 
-  Figura C.73.Încercarea la compresiune a zidăriei cu elemente din grupa 2S &#91;Menditto, G úi alĠii 
+
+
+(a)                               (b)                                   (c)                                          (d) 
+Figura C.73.Încercarea la compresiune a zidăriei cu elemente din grupa 2S &#91;Menditto, G úi alĠii 
 Comportamento di pannellature murarie in funzione delle caratteristiche dei giunti. Prove di compressione e 
 taglio su pannelli murari realizzati con blocchi di laterizio alveolato. Universita’ degli Studi di Ancona. Istituto 
 di Scienza e Tecnica delle Costruzioni. Consorzio Alveolater, Maggio 1999&#93; 
@@ -7927,12 +7927,12 @@ zidăriilor cu elemente 2S
 Această situaĠie este acoperită, drastic, de prevederile din standardul SR EN 1996-1-1 care 
 stabileúte următoarele condiĠii, independent de grupa din care fac parte elementele pentru 
 zidărie: 
- 
+
 6.6.1.(4) Dacă zona comprimată cuprinde atât zidărie cât úi beton de 
 umplutură, rezistenĠa la compresiune se calculează folosind diagrama 
 eforturilor unitare corespunzătoare rezistenĠei la compresiune a celui mai 
 slab dintre materiale.  
- 
+
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 389 bis/11.VI.2010
 125
 &lt;/pre>
@@ -7947,7 +7947,7 @@ zidărie armată date în acest E1 1996-1-1. Pentru determinarea valorii de
 proiectare a momentului capabil al unei secĠiuni se poate adopta ipoteza 
 distribuĠiei dreptunghiulare a eforturilor unitare bazată numai pe rezistenĠa 
 zidăriei. Armătura comprimată nu se ia în calcul. 
- 
+
 Aceste prevederi, care vor deveni obligatorii în România după intrarea în vigoare a 
 standardului SR EN 1996-1-1, conduc la momente capabile mult mai mici în cazul în care 
 zidăria se execută cu elemente pline sau cu goluri dar cu pereĠi mai groúi (aúa cum sunt 
@@ -7957,7 +7957,7 @@ cărămizile GVP din producĠia internă).
 C.6.6.4.1.(1) 
 Ruperea unui panou de zidărie sub efectul combinat al încărcărilor veriticale úi orizontale se 
 produce sub una din următoarele forme: 
- 
+
 Figura C.74. 
 Scheme de rupere a panourilor de zidărie din compresiune úi forĠă tăietoare 
 (a) V=0 Rupere din compresiune centrică    
@@ -7965,11 +7965,11 @@ Scheme de rupere a panourilor de zidărie din compresiune úi forĠă tăietoare
 (c) Rupere din forĠă tăietoare (lunecare în rost orizontal)  
 (d) Rupere din forĠă tăietoare (în scară, numai prin rosturi/ prin rosturi úi elemente)   
 Schemele din figura C.74 - cu aceleaúi notaĠii-  se regăsesc în imaginile din fig. C.75. 
- 
-   
-  
- 
-                  (b)                                     (c)                                     (d) 
+
+
+
+
+(b)                                     (c)                                     (d) 
 Figura C.75 
 Ruperea panourilor de zidărie - exemple 
 126
@@ -7983,10 +7983,10 @@ MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 389 bis/11.VI.2010
 C.6.6.4.3.(4)  
 Pentru armăturile curente din stâlpiúori valorile VRd2, (în tone) date de formula (6.33) se pot 
 lua direct din tabelul C.36. 
- 
- 
- 
-                                                                                                     Tabelul C.36 
+
+
+
+Tabelul C.36 
 Armarea stâlpiúorului 
 RezistenĠa oĠelului (N/mm2) 
 Numărul úi 
@@ -8017,7 +8017,7 @@ fyd =300
 1206 
 5.07 
 7.24 
- 
+
 C.6.6.4.3.(1) 
 Ipotezele reĠinute în Codul CR6-2006  nu sunt, în totalitate, în concordanĠă cu prevederile 
 referitoare la zidăria confinată din standardul SR EN 1996-1: 
@@ -8030,12 +8030,12 @@ C.6.6.4.4. (1)
 rosturile orizontale îmbunătăĠeúte úi comportarea peretelui la forĠe ciclice alternante aúa cum 
 rezultă din diagramele din figura C 76. În cazul zidăriei cu armături în rosturile orizontale, 
 rezistenĠa peretelui se degradează nesemnificativ după mai cicluri de încărcare-descărcare.   
- 
-  
- 
- 
+
+
+
+
 Figura C.76 Comportarea zidăriei armate în rosturile orizontale la forĠă tăietoare alternantă 
- 
+
 C.6.6.4.6. 
 Asigurarea rezistenĠei în aceste secĠiuni are o importanĠă majoră pentru realizarea conlucrării 
 spaĠiale a pereĠilor dispuúi pe cele două direcĠii principale ale clădirii. 
@@ -8066,15 +8066,15 @@ forĠele úi momentele provenite din acĠiunea seismică perpendiculară pe plan
 ExperienĠa cutremurelor trecute a arătat că, sub efectul acestei stări complexe de solicitare, în 
 multe cazuri, se produce cedarea legăturii între perete úi tălpi după una din schemele de mai 
 jos: 
- 
- 
-                                                              (a)                                     (b) 
-                                                       
+
+
+(a)                                     (b) 
+
 Figura C.77 
 Tipuri de avariere la interfaĠa inimă/talpă a pereĠilor compuúi 
- 
+
 6.6.5. RezistenĠa de proiectare a panourilor de zidărie de umplutură  
- 
+
 C.6.6.5.  
 RezistenĠa de proiectare a panourilor de zidărie de umplutură trebuie evaluată pentru ambele 
 situaĠii de solicitare în care panoul se poate afla, practic simultan, în timpul cutremurului: 
@@ -8142,7 +8142,7 @@ F
 F
 P
 #
-                                                                                          (C.30b) 
+(C.30b) 
 ReferinĠele bibliografice dau pentru P valori care diferă mult între ele: 
 x P= 0.3 y 0.8 &#91;Tassios, T. P., Meccanica delle murature, Liguori Editore, Napoli, 1988&#93;,  
 x 
@@ -8160,7 +8160,7 @@ sismiche di cui al decreto ministeriale 16 gennaio 1996, Supplemento Ordinario a
 CorecĠia este necesară úi pentru faptul că forĠa tăietoare datorată frecării se deteriorează relativ 
 rapid în cazul solicitărilor ciclice alternante. În consecinĠă valoarea dată de relaĠia din CR6-
 2006 trebuie considerată ca forĠa care iniĠiază acest mecanism de rupere.   
- 
+
 C.6.6.5.(3) &amp; (4) 
 Ieúirea din lucru a panoului se poate produce úi prin depăúirea rezistenĠei la compresiune a 
 zidăriei în diagonala comprimată (Rd2). 
@@ -8187,9 +8187,9 @@ Infilled Frames  Proceedings of the Institution of Civil Engineers, 1971&#93;.
 Determinarea caracteristicilor geometrice úi mecanice ale diagonalei comprimate - denumită 
 úi diagonala echivalentă ca rezistenĠă úi rigiditate cu panoul de umplutură - definită prin 
 lăĠimea de zidărie efectivă reprezintă problema cheie pentru stabilirea modelului de calcul. 
-                    
- 
-                                        (A)                                                                    (B) 
+
+
+(A)                                                                    (B) 
 Figura C.78 
 Diagonale comprimate în panouri de zidărie de umplutură 
 (A) Panou plin   (B) Panou cu gol central (schemă posibilă) 
@@ -8209,33 +8209,33 @@ x
 4
 D
 a 
- &#91;Paulay, T., and Priestley, M. J. N., Seismic design of reinforced concrete and  masonry buildings, John 
+&#91;Paulay, T., and Priestley, M. J. N., Seismic design of reinforced concrete and  masonry buildings, John 
 Wiley &amp; Sons, New York, 1992.&#93;    
 x 
 5
 D
 a 
- &#91;Penelis, G. G., &amp; Kappos, A. J., Earthquake-resistant concrete structures, E &amp; FN Spon,  
-        London, 1997&#93;     
+&#91;Penelis, G. G., &amp; Kappos, A. J., Earthquake-resistant concrete structures, E &amp; FN Spon,  
+London, 1997&#93;     
 x 
 10
 D
 a 
- &#91;*** Italia Ministero dei Lavori Pubblici, Circolare 10 Aprile 1997, Istruzioni per l&#x27;applicazione  delle 
+&#91;*** Italia Ministero dei Lavori Pubblici, Circolare 10 Aprile 1997, Istruzioni per l&#x27;applicazione  delle 
 norme tecniche per le costruzioni in zone sismiche di cui al decreto ministeriale 16 gennaio 1996, Supplemento 
 Ordinario alla Gazzetta Uficiale n. 97, 28 Aprile 1997&#93;  
 În CR6-2006 s-a adoptat valoarea 
 10
 D
 a 
- apreciind că valorile date de celelalte propuneri 
+apreciind că valorile date de celelalte propuneri 
 conduc la forĠe nerealist de mari în diagonala comprimată úi prin urmare la dimensionări 
 suplimentare excesive ale grinzilor úi stâlpilor. 
 Pentru cadre metalice, cercetări mai vechi, au propus o lăĠime úi mai mare a diagonalei:
 3
 D
 a 
- 
+
 &#91;Holmes, M., Steel frames with brickwork and concrete infilling&quot;, Proc. of the Institution of Civil Engineers, part 2, vol. 19, 
 pp. 473-478, London, 1961&#93;.    
 Un calcul mai exact a fost propus în &#91;Mainstone, R. J., Supplementary note on the stiffness and strenght of 
@@ -8268,7 +8268,7 @@ a
 O
 T
 #
- 
+
 - 
 în faza intermediară úi, suficient de exact, până la rupere 
 
@@ -8310,8 +8310,8 @@ Rd
 redus
 Rd
 A
- 
-                                                                                    (C.31) 
+
+(C.31) 
 cu                                  
 2
 4
@@ -8327,20 +8327,20 @@ U
 
 U
 
- 
-                                                                                       (C.32) 
+
+(C.32) 
 unde 
  
  
 A
 A
- 
+
 UA
 R
 E
 F
 F
- 
+
 NotaĠiile folosite mai sus sunt: 
 - 
 FE(A)  forĠa seismică uniform distribuită normală pe plan determinată conform P100-
@@ -8352,12 +8352,12 @@ FR(A)  forĠa capabilă uniform distribuită normală pe plan determinată confo
 kA coeficientul de reducere a capacităĠii de rezistenĠă în plan FRd(zu) datorită acĠiunii 
 seismice perpendiculară pe plan. 
 6.6.6. RezistenĠa de proiectare a pereĠilor supuúi la încovoiere perpendicular pe  
-          planul median 
+planul median 
 C.6.6.6.(1) 
 RezistenĠa la încovoiere perpendicular pe plan se poate dezvolta prin două mecanisme:  
 1. RezistenĠa la întindere din încovoiere a zidăriei - conform paragrafului 4.1.1.3.  
 2. Efectul de arc - perete rezemat lateral  (c) úi perete rezemat sus úi jos (d).  
- 
+
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 389 bis/11.VI.2010
 131
 &lt;/pre>
@@ -8366,12 +8366,12 @@ MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 389 bis/11.VI.2010
 
 &lt;pre> 
 130
-             
- 
+
+
 Figura C.79 
 RezistenĠa zidăriei la încovoiere perpendicular pe plan 
 C- forĠa de compresiune din efectul de arc 
- 
+
 Zidăria solicitată normal pe plan se comportă elastic până la fisurare. După fisurare, rezistenĠa 
 la încovoiere este realizată prin secĠiunea redusă, analog betonului simplu (se poate admite 
 Wpl # 1.75 We) iar apoi scade relativ rapid dacă nu se dezvoltă efectul de arc. 
@@ -8402,7 +8402,7 @@ reduce, pentru un panou, cu un coeficient subunitar care înmulĠeúte forĠa de
 ©
 §
 
- 
+
 A
 K
 panou
@@ -8415,17 +8415,17 @@ A
 .1
 )
 (
-                                                                               (C.33) 
+(C.33) 
 Dacă Agol d 0.2 Apanou  existenĠa golului poate fi neglijată. 
- 
- 
- 
- 
- 
- 
- 
- 
- 
+
+
+
+
+
+
+
+
+
 132
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 389 bis/11.VI.2010
 &lt;/pre>
@@ -8435,15 +8435,15 @@ MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 389 bis/11.VI.2010
 &lt;pre> 
 131
 6.8.1. Verificarea cerinĠei de rezistenĠă 
- 
+
 6.8.1.2.Verificarea cerinĠei de rezistenĠă pentru solicitările perpendiculare pe planul 
 peretelui  
- 
+
 C.6.8.1.2.(2)  
- 
+
 Pentru determinarea încărcării seismice perpendiculară pe plan exemplul nr.13 se bazează pe 
 prevederile Cap.10 din Codul P100-1/2006. 
- 
+
 C.6.8.2. (1) 
 Verificarea cerinĠei de rigiditate, prin limitarea driftului, trebuie să aibă în vedere úi starea 
 limită în raport cu care se face verificare.  
@@ -8480,11 +8480,11 @@ Zidărie confinată cu elemente pline sau cu goluri úi cu armături în rosturi
 ĺJlim = 0.0025; 
 x 
 Panouri de umplutură la structuri din cadre ĺ Jlim = 0.0060. 
- 
- 
- 
- 
- 
+
+
+
+
+
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 389 bis/11.VI.2010
 133
 &lt;/pre>
@@ -8494,8 +8494,8 @@ MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 389 bis/11.VI.2010
 &lt;pre> 
 132
 CAPITOLUL 7. PREVEDERI CONSTRUCTIVE PENTRU  
-                             CLĂDIRI DIN ZIDĂRIE 
- 
+CLĂDIRI DIN ZIDĂRIE 
+
 7.1.2.2.2. Prevederi referitoare la centuri 
 C.7.1.2.2  
 Prevederea centurilor din beton armat la nivelul planúeelor are ca scop asigurarea unei legături 
@@ -8588,7 +8588,7 @@ f
 .0
 p
 d
-                                                                                             (C.34) 
+(C.34) 
 În cazul zidăriilor confinate, efectul armăturii din rosturi este îmbunătăĠit dacă barele sunt 
 ancorate în stâlpiúorii de margine.       
 EficienĠa armăturii din rosturile orizontale depinde în mare măsură de calitatea zidăriei, în 
@@ -8597,7 +8597,7 @@ special de calitatea mortarului, deoarece, în timpul solicitării seismice alte
 fără a se atinge curgerea, úi, în consecinĠă, nu se mai produce, pe această cale, disiparea 
 energiei seismice.  
 C.7.1.2.2.4 (1) 
- Armăturile prevăzute la (1) elimină, de regulă, avarierea pereĠilor de faĠadă pe schema din 
+Armăturile prevăzute la (1) elimină, de regulă, avarierea pereĠilor de faĠadă pe schema din 
 figura C.77a, dar  nu pot preveni ruperea pe schema (b) mai ales dacă în zona respectivă 
 (dincolo de secĠiunea unde au fost oprite barele) în perete există úliĠuri verticale.  
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 389 bis/11.VI.2010
@@ -8626,20 +8626,20 @@ centură pe o lungime suficient de mare pentru a asigura ancorarea în beton. Se
 lungimea minimă de înglobare trebuie să fie de cel puĠin 12÷15 cm sau cel puĠin jumătate din 
 lăĠimea centurii. Legătura poate fi îmbunătăĠită cu piese metalice fixate de grinda de lemn úi 
 înglobate în beton. 
- 
+
 7.2. Prevederi constructive privind infrastructura 
 C.7.2.  
 Prevederile din acest articol au ca scop dimensionarea elementelor infrastructurii astfel încât 
 să se evite producerea deformaĠiilor inelastice în elementele acestui subansamblu structural 
 sau în terenul de fundare.  
- 
+
 C.7.3.1.(2)  
 PereĠii aúezaĠi pe planúee în consolă care nu sunt mărginiĠi de stâlpiúori úi centuri îúi pierd 
 stabilitatea datorită miúcării complexe la care sunt supuúi (acceleraĠii seismice pe două direcĠii 
 orizontale úi oscilaĠia verticală a planúeului în consolă). 
- 
- 
-            Figura C.80 Avarierea pereĠilor de faĠadă neînrămaĠi, aúezati pe console 
+
+
+Figura C.80 Avarierea pereĠilor de faĠadă neînrămaĠi, aúezati pe console 
 În absenĠa măsurilor prevăzute în acest aliniat, zidăria parapeĠilor constituie reazem lateral 
 intermediar pentru stâlpi úi conduce la scurtarea (secĠiunea de &quot;încastrare se deplasează la 
 nivelul superior al parapetului) úi la ruperea acestora.  
@@ -8651,9 +8651,9 @@ MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 389 bis/11.VI.2010
 
 &lt;pre> 
 135
- 
+
 Figura C.81 Ruperea stâlpilor de cadru datorită scurtării provocată de parapetul de zidărie 
- 
+
 C.7.3.3.(6) 
 Din analiza efectuată după cutremurul din 1940 de către A.A.Beleú - Cutremurul úi 
 ConstrucĠiile - Bucuresti 1941, cităm, cât mai aproape de exprimarea originară a autorului, 
@@ -8667,16 +8667,16 @@ sub acĠiunea fumului, a variaĠiilor de temperatură , a ploii, a îngheĠului 
 dezgheĠului  este în bună parte alterată. Chiar la coúuri joase care s-au 
 prăbuúit, în majoritatea cazurilor, zidăria se găsea complet dezagregată pe 
 învelitoare. 
- 
+
 C.7.3.3.(8)  
 Prevederea are în vedere evitarea/limitarea riscului prăbuúirii calcanelor/frontoanelor înalte 
 care nu au structură proprie sau nu sunt ancorate de elementele structurale. Prin cădere aceste 
 elemente pot produce accidente în exteriorul clădirii sau pot avaria clădirile adiacente care au 
 înălĠime mai mică.  
- 
- 
+
+
 Fig.C.82. Căderea calcanului a avariat clădirea vecină Bucureúti, 1977, 
- 
+
 C.7.3.3.(9) 
 Calculul stâlpiúorilor se face pentru forĠele seismice de proiectare determinate conform 
 Codului P100-1/2006, cap.10. În cazul în care elementele de beton ale calcanului (stâlpiúori 
@@ -8690,7 +8690,7 @@ MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 389 bis/11.VI.2010
 136
 úi/sau centuri) sunt legate úi de úarpanta clădirii aceasta va fi verificată pentru forĠele de 
 reacĠiune care se dezvoltă în punctele de prindere. 
-  
+
 C.7.3.3.(10) 
 Pentru realizarea corniúelor úi brâurilor prin zidire se recomandă ca avansarea în consolă la 
 fiecare asiză să nu depăúească 1/3 din lăĠimea elementului sau 1/2 din înălĠimea acestuia. În 
@@ -8699,32 +8699,32 @@ partea superioară se va prevedea o centură de beton armat continuă pe toată 
 corniúei. În funcĠie de valoarea eforturilor datorate acĠiunii seismice perpendiculare pe planul 
 corniúei în zidărie se vor prevedea stâlpiúori de beton armat în continuarea celor de la nivelul 
 inferior.    
- 
- 
+
+
 Figura C.83 Zidirea corniúelor úi brâurilor 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 138
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 389 bis/11.VI.2010
 &lt;/pre>
@@ -8734,43 +8734,43 @@ MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 389 bis/11.VI.2010
 &lt;pre> 
 137
 CAPITOLUL 8.  EXECUTIA CONSTRUCğIILOR DIN ZIDARIE 
- 
+
 8.1. Generalităti 
- 
+
 C 8.1.1.(1)  - Realizarea zidăriei trebuie să Ġină seama de reglementările impuse de 
 standardul SR EN 1996-2:2006 “Proiectarea structurilor din zidărie. Partea 2: Proiectare, 
 alegere materiale si execuĠie zidărie”.  
- 
+
 C 8.1.1.(2)  - Pentru zidării realizate cu rosturi subĠiri sau realizate cu elemente pentru zidărie 
 speciale din categoria I (ex. H, care au înglobate materiale de izolare fonică, etc.) punerea în 
 operă se va face pe baza altor prevederi (documentatiei tehnice puse la dispozitie de 
 producator) sau pe baza unui aviz tehnic pentru procedeul de realizare.  
- 
+
 C 8.1.1.(3)  - Instructiunile tehnice sau avizele tehnice trebuie să facă parte integrantă din 
 proiect (asimilate si agreate de către proiectant) úi cunoscute în totalitatea lor de către 
 executant. Executantul trebuie să facă dovada capabilitătii de aplicare a procedeului 
 respectiv.  
- 
- 
- 
+
+
+
 8.2. Materiale 
- 
+
 8.2.1. Acceptare, manipulare si depozitarea materialelor  
- 
- 
+
+
 C 8.2.1.(1) - Materialele utilizate pentru realizarea zidăriei trebuie să satisfacă cerintele 
 standardelor SR EN 771-1…..6 fiind obligatoriu să poarte marcajul CE.  
 Pentru utilizarea altor materiale de zidărie (fără marcaj CE) se vor aplica  prevederile 
 Hotararii de Guvern  nr. 622/2004 referitoare la “ Stabilirea condiĠiilor de introducere pe 
 piată a produselor pentru construcĠii”.   
-  
+
 C 8.2.1.(2) - Pentru produsele care nu sunt conforme cu standardul SR EN  771, sau pentru 
 produse recuperate, caracteristicile materialelor, metodele de verificare precum úi cerinĠele de 
 eúantionare se stabilesc prin specificaĠiile din  proiect.  
- 
+
 C 8.2.1.(3)  - Materialele pentru zidărie trebuie să fie capabile de a rezisĠa la acĠiunile la care 
 este probabil să fie expuse, inclusiv la acĠiunea mediului inconjurator.  
- 
+
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 389 bis/11.VI.2010
 139
 &lt;/pre>
@@ -8782,13 +8782,13 @@ MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 389 bis/11.VI.2010
 C 8.2.1 (4) - La acceptarea materialelor pentru zidărie se va Ġine seama de asigurarea 
 exigentelor de durabilitate pentru  conditiile de expunere ale zidăriei terminate. Incadrarea în 
 clasa de expunere se va face conform  SR EN 1996-2:2006 pct.2.1.2.1.   
- 
+
 8.2.3.Prepararea materialelor  
- 
+
 C 8.2.3 (1)  - Pentru asigurarea durabilitaĠii zidăriei, mortarele utilizate trebuie să satisfacă 
 cerintele claselor de expunere specificate in standardele SR EN 998-2 si SR EN 1996-2 
 anexa B.  
- 
+
 C 8.2.3 (2) – Folosirea mortarelor pentru rosturi subĠiri sau a mortarelor usoare 
 (termorezistente)  se va face pe baza unui aviz tehnic. Problema utilizarii acestor mortare nu 
 este reglementată în prezent în Romania, fiind necesare studii care sa puna în evidentă 
@@ -8809,13 +8809,13 @@ necesară utilizarea de armături speciale ( a se vedea comentariul C 3.4.1 (1) 
 dificultate la punerea în operă în cazul utilizării mortarelor pe bază de 
 polimeri;  
 C.8.2.3.(3) Specificatiile de la acest pct. sunt conforme cu standardul SR EN 1996-2:2006.   
- 
- 
- 
+
+
+
 8.2.3.1.Prepararea mortarelor úi betoanelor la úantier. GeneralităĠi 
- 
+
 8.2.3.2. Utilizarea mortarelor predozate 
- 
+
 C 8.2.3.2 (1) - Mortarele predozate trebuie utilizate înainte de expirarea duratei de utilizare 
 stabilită de producator.  
 140
@@ -8826,43 +8826,43 @@ MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 389 bis/11.VI.2010
 
 &lt;pre> 
 139
- 
+
 C 8.2.3.2 (2)  - Se recomanda, ca atunci cand sunt suspiciuni referitoare la modul de păstrare 
 pană la momentul preparării, să se preleveze eúantioane din lot úi să se efectueze incercările 
 referitoare la rezistentele mortarului proaspăt úi întărit în conformitate cu standardele SR EN 
 1015. 
 Utilizarea acestor mortare se va face numai după confirmarea calitatii lor. Se interzice 
 utilizarea mortarelor predozate depozitate în conditii improprii.  
- 
+
 8.2.2. Armături   
 C.8.2.2  - Armăturile utilizate sub formă de ancore (la zidăriile multistrat ale fatadelor 
 ventilate) trebuie să asigure durabilitatea în timp. Fiind amplasate în zone în care nu se poate 
 face un control al acestora, se recomandă utilizarea ancorelor executate din otel inox. 
 Durabilitatea acestor ancore trebuie să fie egală cu durabilitatea zidariei.   
- 
+
 8.3. Executarea zidăriilor 
- 
+
 8.3.1.GeneralităĠi  
- 
+
 C 8.3.1.(1) – Pentru elementele de zidărie, cu pereti subĠiri din grupa 2 S, taierea la santier a 
 unor elemente de completare se va face cu dispozitive speciale de tip disc diamantat sau cuter 
 tip aligator cu dinĠi diamantaĠi.  
- 
+
 Se interzice utilizarea metodei traditionale de spargere cu ciocanul.  
- 
+
 C 8.3.1 (2) – Elementele cu pereĠi subĠiri din grupa 2 S se vor poza prin utilizarea ciocanului 
 din cauciuc pentru a se evita spargerea elementului. In cazul utilizării metodei clasice cu 
 ciocanul metalic exista riscul de spargere a elementului de zidarie (microfisurare sau spargere 
 locala).  
- 
+
 C 8.3.1 (3) – Se interzice utilizarea elementelor cu pereĠi subĠiri de tip 2 S ce prezinta  fisuri 
 sau stirbituri semnificative.  
- 
+
 C 8.3.1 (4) -  Betoanele utilizate  la realizarea  elementelor de confinare verticale (stalpisori)  
 trebuie să aiba lucrabilitatea si dozajul corespunzator astfel încat la turnare să nu se producă 
 segregări sau caverne. 
- 
- 
+
+
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 389 bis/11.VI.2010
 141
 &lt;/pre>
@@ -8872,41 +8872,41 @@ MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 389 bis/11.VI.2010
 &lt;pre> 
 140
 8.3.2. Rosturi  
- 
+
 8.3.2.1.GeneralităĠi   
- 
+
 C 8.3.2.1 (1) – Pentru elemente de zidărie de forme speciale de tip “cu lacaú de mortar” 
 mortarul utilizat la umplerea lăcaúelor trebuie să aibă consistenta necesară pentru umplerea 
 integrală a acestora.  
- 
+
 C 8.3.2.1 (2) – Pentru blocurile ceramice cu goluri verticale stratul de mortar aplicat trebuie 
 să aibă grosimea necesară astfel încat sa se asigure intrarea mortarului in goluri nu mai mult 
 de 15 mm. 
- 
+
 8.3.2.5. Montarea armăturilor 
- 
+
 C 8.3.2.5 (1) – Armăturile sub formă de ancore la elementele de tip multistrat precum úi 
 armăturile de ancoraj in rosturi orizontale se vor poza pe masura executiei zidăriei, 
 concomitent in ambele elemente.  
- 
+
 C 8.3.2.5.(2) – La elementele de confinare ale zidăriei, pozarea armăturilor precum  úi a 
 elementelor de zidărie se va face astfel încat să se asigure stratul de acoperire cu beton 
 corespunzator zonei de  expunere.   
- 
+
 8.4. ProtecĠia zidăriei nou executate 
- 
+
 8.4.3. ProtecĠia împotriva îngheĠului 
- 
+
 C 8.4.3.(1) -  Nu se vor folosi la realizarea zidăriilor elemente de zidărie sau componente 
 (agregate) ce contin cristale de gheată sau incluziuni de apă inghetată.  
- 
+
 C 8.4.3.(2) – Nu se vor folosi săruri sau substante impotriva înghetului dacă acestea nu sunt 
 specificate în proiect.  
- 
+
 C 8.4.3 (3) -  Pentru elementele de zidărie cu absorbtie ridicată de apă si sensibilitate la 
 fenomene de gelinitate (elemente cu pereti subtiri) se recomandă utilizarea acestora, după 
 expunerea la procese de ingheĠ-dezgheĠ, numai după verificarea caracteristicilor mecanice.  
- 
+
 142
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 389 bis/11.VI.2010
 &lt;/pre>
@@ -8916,8 +8916,8 @@ MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 389 bis/11.VI.2010
 &lt;pre> 
 141
 8.4.4. Incărcarea zidăriei 
- 
- 
+
+
 C 8.4.4 (1) – Elemente auxiliare utilizate la execuĠia zidăriei (schele, esafodaje, etc)  nu se 
 vor sprijini de zidăria nou executată pană la atingerea unei rezistente corespunzatoare 
 preluării acestor solicitări.  
@@ -8927,8 +8927,8 @@ care pentru calcul structural depasirea este admisă. Acest lucru se va mentiona
 specificaĠiile de proiectare.  
 C 8.4.5 (2) – In cazul in care se folosesc blocuri pentru zidărie cu rosturi subĠiri abaterile 
 limită se vor preciza în avizele tehnice sau în documentaĠia de proiectare.   
- 
- 
+
+
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 389 bis/11.VI.2010
 143
 &lt;/pre>
@@ -8937,14 +8937,14 @@ MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 389 bis/11.VI.2010
 
 &lt;pre> 
 A-1
- 
+
 Anexa A 
 la Anexa I informativă - Comentarii referitoare la prevederile reglementării tehnice 
 „Cod de proiectare pentru structuri din zidărie”, indicativ CR 6-2006 
- 
- 
+
+
 STANDARDE EUROPENE ARMONIZATE ADOPTATE ÎN ROMÂNIA (SR EN) 
- 
+
 SpecificaĠii ale elementelor pentru zidărie 
 SR EN 771-1:2003; SR EN 771-1:2003/A1:2005 
 SpecificaĠii ale elementelor pentru zidărie. Partea 1: Elemente pentru zidărie de argilă arsă 
@@ -8962,10 +8962,10 @@ SpecificaĠii ale elementelor pentru zidărie. Partea 6: Elemente pentru zidări
 naturală 
 SR EN 1469:2005 
 Produse din piatră naturală. Plăci pentru pereĠi. CondiĠii 
- 
+
 SR EN 14618:2006  
 Piatră aglomerată. Terminologie úi clasificare 
- 
+
 Metode de încercare a elementelor pentru zidărie  
 SR EN 772-1:2001  
 Metode de încercare a elementelor pentru zidărie. Partea 1: Determinarea rezistenĠei la compresiune 
@@ -8973,19 +8973,19 @@ SR EN 772-2:2000; SR EN 772-2:2000/A1:2006
 Metode de încercare a elementelor pentru zidărie. Partea 2: Determinarea procentuală a ariei golurilor din 
 elementele pentru zidărie (prin amprentă pe hârtie) 
 SR EN 772-3:2000  
- 
+
 Metode de încercare a elementelor pentru zidărie. Partea 3: Determinarea prin cântărire hidrostatică a volumului 
 net úi a  procentului de goluri al elementelor pentru zidărie din argilă arsă 
 SR EN 772-5:2002  
- 
+
 Metode de încercare a elementelor pentru zidărie. Partea 5: Determinarea conĠinutului de săruri solubile active al 
 elementelor pentru zidărie din argilă arsă 
 SR EN 772-6:2002  
- 
+
 Metode de încercare a elementelor pentru zidărie. Partea 5: Determinarea rezistenĠei la tracĠiune prin încovoiere a 
 elementelor pentru zidărie de beton cu agregate 
 SR EN 772-7:2000  
- 
+
 Metode de încercare a elementelor pentru zidărie. Partea 7: Determinarea absorbĠiei de apă prin fierbere pentru 
 ruperea capilarităĠii elementelor pentru zidărie din argilă arsă 
 SR EN 772-9:2000; SR EN 772-9:2000/A1:2006 
@@ -8999,12 +8999,12 @@ MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 389 bis/11.VI.2010
 
 &lt;pre> 
 A-2
- 
+
 SR EN 772-10:2001 
 Metode de încercare a elementelor pentru zidărie. Partea 10 : Determinarea conĠinutului de umiditate a 
 elementelor pentru zidărie de silico-calcar úi de beton celular autoclavizat. 
 SR EN 772-11:2003; SR EN 772-11:2003/A1:2004  
- 
+
 Metode de încercare a elementelor pentru zidărie. Partea 11: Determinarea absorbĠiei de apă datorită acĠiunii 
 capilare a elementelor pentru zidărie de beton cu agregate, piatră artificială úi naturală úi viteza iniĠială de 
 absorbĠie a apei a elementelor pentru zidărie din argilă.                                                                                                                         
@@ -9060,7 +9060,7 @@ MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 389 bis/11.VI.2010
 
 &lt;pre> 
 A-3
- 
+
 SR EN 14617-12:2006  
 Piatră aglomerată. Metode de încercare. Partea 12: Determinarea stabilităĠii dimensionale  
 SR EN 14617-13:2006  
@@ -9074,10 +9074,10 @@ SR EN 679:2006
 Determinarea rezistenĠei la compresiune a betonului celular autoclavizat 
 SR EN 1354:2006  
 Determinarea rezistenĠei la compresiune a betonului cu agregate uúoare cu structura deschisă 
- 
- 
+
+
 Mortare úi materiale pentru mortare 
- 
+
 SR EN 934-1:2008 
 Aditivi pentru beton, mortar úi pastă. Partea 1: CerinĠe comune 
 SR EN 934-2:2009  
@@ -9099,7 +9099,7 @@ SpecificaĠie a mortarelor pentru zidărie - Partea 1: Mortare pentru tencuire �
 SR EN 998-2:2004 
 SpecificaĠie a mortarelor pentru zidărie - Partea 2: Mortare pentru zidărie 
 Încercarea mortarelor úi a materialelor pentru mortare 
- 
+
 SR EN 413-2:2005  
 Ciment pentru zidărie. Partea 2: Metode de încercare 
 SR EN 480-6:2006  
@@ -9121,7 +9121,7 @@ MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 389 bis/11.VI.2010
 
 &lt;pre> 
 A-4
- 
+
 SR EN 1015-6:2001; SR EN 1015-6:2001/A1:2007  
 Metode de încercare a mortarelor pentru zidărie. Partea 6: Determinarea densităĠii  aparente a mortarului proaspăt  
 SR EN 1015-7:2001    
@@ -9147,37 +9147,37 @@ mortarelor pentru tencuire úi gletuire
 SR EN 1015-21:2004  
 Metode de încercare a mortarelor pentru zidărie.Partea 21: Determinarea compatibilităĠii mortarelor de exterior 
 pentru tencuiala monostrat cu suporturile 
- 
+
 SpecificaĠii ale componentelor auxiliare pentru zidărie 
- 
+
 SR EN 845-1+A1:2008 
 SpecificaĠie a componentelor auxiliare pentru zidărie. Partea 1: Agrafe, bride de fixare, etriere suport úi console 
- 
+
 SR EN 845-2:2004 
 SpecificaĠie a componentelor auxiliare pentru zidărie. Partea 2: Buiandrugi 
- 
+
 SR EN 845-3+A1:2008 
 SpecificaĠie a componentelor auxiliare pentru zidărie. Partea 3: Plase de oĠel pentru armarea îmbinărilor 
 orizontale 
- 
+
 Metode de încercare a componentelor auxiliare pentru zidărie.
- 
+
 SR EN 846-2:2002 
 Metode de încercare a componentelor auxiliare pentru zidărie. Partea 2: Determinarea rezistenĠei la aderenĠă a 
 armăturilor din rosturile cu mortar 
- 
+
 SR EN 846-3:2002 
 Metode de încercare a componentelor auxiliare pentru zidărie. Partea 3: Determinarea rezistenĠei la forfecarea 
 sudurilor în armătura confecĠionată 
- 
+
 SR EN 846-4:2002; SR EN 846-4:2002/A1:2005 
 Metode de încercare a componentelor auxiliare pentru zidărie. Partea 4: Determinarea rezistenĠei úi 
 caracteristicilor deformării sub sarcină a bridelor de fixare 
- 
+
 SR EN 846-5:2002 
 Metode de încercare a componentelor auxiliare pentru zidărie. Partea 5: Determinarea rezistenĠei la tracĠiune úi 
 compresiune úi caracteristicile deformării legăturilor peretelui (încercare între două elemente) 
- 
+
 SR EN 846-6:2002 
 Metode de încercare a componentelor auxiliare pentru zidărie. Partea 6: Determinarea rezistenĠei la tracĠiune úi 
 compresiune úi caracteristicile deformării legăturilor peretelui montate la suprafaĠă (încercare pe faĠa 
@@ -9190,60 +9190,60 @@ MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 389 bis/11.VI.2010
 
 &lt;pre> 
 A-5
- 
- 
- 
+
+
+
 SR EN 846-7:2002 
 Metode de încercare a componentelor auxiliare pentru zidărie. Partea 7: Determinarea rezistenĠei la forfecare úi 
 caracteristicile deformării legăturilor la forfecare úi legăturilor la alunecare (încercare pe două elemente pentru 
 legăturile din rost) 
- 
+
 SR EN 846-8:2002 
 Metode de încercare a componentelor auxiliare pentru zidărie. Partea 8: Determinarea rezistenĠei úi 
 caracteristicile deformării etrierilor suport 
- 
+
 SR EN 846-9:2002 
 Metode de încercare a componentelor auxiliare pentru zidărie. Partea 9: Determinarea rezistenĠei la încovoiere úi 
 rezistenĠei la forfecare a buiandrugilor 
- 
+
 SR EN 846-10:2003 
 Metode de încercare a componentelor auxiliare pentru zidărie. Partea 10: Determinarea rezistenĠei úi 
 caracteristicile deformării sub sarcină a consolelor 
- 
+
 SR EN 846-11:2002 
 Metode de încercare a componentelor auxiliare pentru zidărie. Partea 11: Determinarea dimensiunilor úi curburii 
 buiandrugilor 
- 
+
 SR EN 846-13:2002 
 Metode de încercare a componentelor auxiliare pentru zidărie. Partea 13: Determinarea rezistenĠei la úoc 
 mecanic, abraziune úi coroziune a acoperirilor organice  
- 
+
 Metode de încercare a  zidăriei 
- 
+
 SR EN 1052-1:2001 
 Metode de încercare a zidăriei. Partea 1: Determinarea rezistenĠei la compresiune 
- 
+
 SR EN 1052-2:2001 
 Metode de încercare a zidăriei. Partea 2: Determinarea rezistenĠei la încovoiere 
- 
+
 SR EN 1052-3:2003; SR EN 1052-3:2003/A1:2007 
 Metode de încercare a zidariei. Partea 3: Determinarea rezistenĠei iniĠiale la forfecare 
- 
+
 SR EN 1052-4:2001 
 Metode de încercare a zidăriei. Partea 4: Determinarea rezistenĠei la forfecare Ġinând seama de umiditatea inclusă 
- 
+
 SR EN 1052-5:2005 
 Metode de încercare pentru zidărie. Partea 5: Determinarea rezistenĠei la rupere a îmbinării prin metoda 
 momentului de încovoiere aplicat în capătul peretelui 
- 
+
 Notă 
 Conform precizărilor ASRO: 
 1o. Este important ca utilizatorii standardelor române (SR EN) să se asigure că sunt în posesia 
 ultimei ediĠii úi a tuturor modificărilor. 
 2o. InformaĠiile referitoare la standardele române sunt publicate în Catalogul Standardelor 
 Române úi în Buletinul Standardizării. 
- 
- 
+
+
 148
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 389 bis/11.VI.2010
 &lt;/pre>
@@ -9256,7 +9256,7 @@ Anexa nr. 2
 la Ordinul M.D.R.T. nr. 1.372/2010 
 (A1EXA  II  - informativă la Reglementarea tehnică „Cod de proiectare pentru structuri din zidărie”, 
 indicativ CR 6-2006) 
- 
+
 EXEMPLE DE CALCUL 
 Lista exemplelor  
 EXEMPLUL NR.1 
@@ -9304,11 +9304,11 @@ MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 389 bis/11.VI.2010
 &lt;pre> 
 143
 EXEMPLUL NR.1
- 
+
 Calculul încărcărilor gravitaĠionale, permanente úi de exploatare, pe pereĠii structurali  
 ĺ Art. 6.2.2.1 
- 
- 
+
+
 1.Date generale 
 1.1. Aria construită pe nivel  
 x
@@ -9355,7 +9355,7 @@ tencuiala  2 cm                0.040 t/m2 (0.40 kN/m2)
 pardoseala + úapă            0.150 t/m2 (1.50 kN/m2) 
 -
 pereti despărĠitori uúori    0.080 t/m2 (0.80 kN/m2) 
-                                                Total   0.645 t/m2 (6.45 kN/m2) 
+Total   0.645 t/m2 (6.45 kN/m2) 
 x
 încărcare de exploatare: 
 -
@@ -9378,7 +9378,7 @@ ql
 q
 1
 1 
-   
+
 ĺ pe latura lungă (l2) : 
 )
 l
@@ -9392,8 +9392,8 @@ q
 1
 2
 
- 
- 
+
+
 -
 valorile încărcărilor pentru gruparea seismică sunt date în figura Ex.1.2 
 -
@@ -9409,10 +9409,10 @@ MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 389 bis/11.VI.2010
 
 &lt;pre> 
 145
-           
- 
+
+
 3. Încărcări din greutatea proprie a zidăriei úi planúee   
-                                                                                                    Tabelul Ex.1.1 
+Tabelul Ex.1.1 
 EZ 
 Azid 
 Volum 
@@ -9533,16 +9533,16 @@ TOTAL
 9769 
 1163 
 1705 
- 
- 
+
+
 Valorile încărcării totale raportată la aria construită pe nivel: 
 x
 G.F. :  170.5 / 106.0 = 1.60 t/m2 (16 kN/m2) 
 x
 G.S. :  116.3 / 106.0 = 1.09 t/m2 (10.9 kN/m2) 
 4. ForĠe axiale totale pe pereĠi din încărcările gravitaĠionale 
- 
- 
+
+
 152
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 389 bis/11.VI.2010
 &lt;/pre>
@@ -9567,8 +9567,8 @@ MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 389 bis/11.VI.2010
 
 &lt;pre> 
 146
- 
-                                                                                                           Tabelul Ex.1.2. 
+
+Tabelul Ex.1.2. 
 EZ 
 Nivel 4 
 Nivel 3 
@@ -9680,10 +9680,10 @@ EZ10
 345 
 320 
 460 
- 
+
 5. Eforturi unitare de compresiune în pereĠi  
- 
-                                                                                                       Tabelul Ex.1.3. 
+
+Tabelul Ex.1.3. 
 EZ 
 Nivel 4 
 Nivel 3 
@@ -9795,10 +9795,10 @@ EZ10
 378 
 352 
 504 
- 
- 
+
+
 Valorile medii ale efortului unitar de compresiune din încărcări gravitaĠionale pentru un nivel:  
- 
+
 x
 G.F. ĺ 
 2
@@ -9816,8 +9816,8 @@ m
 F.
 G
 (
- 
- 
+
+
 V
 (157 kN/m2) 
 x
@@ -9837,8 +9837,8 @@ m
 S.
 G
 (
- 
- 
+
+
 V
 (107 kN/ m2) 
 EXEMPLUL NR.2.
@@ -9846,8 +9846,8 @@ Calculul rezistenĠei de proiectare la compresiune axială NRd pentru un perete 
 nearmată ĺ Art. 6.6.2. 
 1. Date generale 
 1.1. Dimensiuni 
-        lw = 100 cm 
-        t = 25 cm (nivel curent) 
+lw = 100 cm 
+t = 25 cm (nivel curent) 
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 389 bis/11.VI.2010
 153
 &lt;/pre>
@@ -9887,8 +9887,8 @@ MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 389 bis/11.VI.2010
 
 &lt;pre> 
 147
-        t = 37.5 cm (parter) 
-        het = 300 cm 
+t = 37.5 cm (parter) 
+het = 300 cm 
 1.2 Încărcarea pe etaj  
 x
 Netaj (zid)  = 2.52 tone/etaj (25.2 kN/etaj)ĺ valoarea de proiectare Netaj,d(zid) = 1.35 x 
@@ -9903,7 +9903,7 @@ x
 N1 = 3 x 6.3 = 18.9 tone (189 kN) 
 x
 Excentricitatea forĠei N1 faĠă de axul peretelui de la parter 
- 
+
 cm
 t
 t
@@ -9921,12 +9921,12 @@ z
 37
 2
 1
- 
+
 
- 
+
 
- 
- 
+
+
 3. Încărcarea adusă de planúeul peste parter (forĠa notată N2 în figura Ex.2.1) 
 x
 N2  = 2.90 tone (29 kN) 
@@ -9940,10 +9940,10 @@ cm
 10
 3
 a 
- 
+
 x
 Excentricitatea forĠei N2 faĠă de axul peretelui de la parter 
- 
+
 cm
 75
 .8
@@ -9961,18 +9961,18 @@ d
 P
 z
 2
- 
+
 
- 
+
 
- 
- 
- 
- 
+
+
+
+
 Figura Ex.2.1.Determinarea excentricităĠii structurale ei0 
 4. Excentricitatea datorată încărcării excentrice – ei0 -  (formula 6.1 din Cod) 
-     Cele două forĠe au excentricităĠi de semne contrare faĠă de axul peretelui de la parter 
- 
+Cele două forĠe au excentricităĠi de semne contrare faĠă de axul peretelui de la parter 
+
 cm
 25
 .4
@@ -10003,14 +10003,14 @@ e
 1
 0
 i
- 
+
 
 
- 
+
 
 
- 
- 
+
+
 154
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 389 bis/11.VI.2010
 &lt;/pre>
@@ -10022,8 +10022,8 @@ MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 389 bis/11.VI.2010
 5. Excentricitatea accidentală ea 
 x
 în funcĠie de grosimea peretelui (formula 6.2a  din Cod) 
- 
- 
+
+
 cm
 25
 .1
@@ -10036,13 +10036,13 @@ e
 P
 z
 at
- 
- 
- 
+
+
+
 x
 în funcĠie de înălĠimea etajului (formula 6.2b din Cod) 
- 
- 
+
+
 cm
 00
 .1
@@ -10053,10 +10053,10 @@ h
 e
 et
 ah
- 
- 
- 
- 
+
+
+
+
 x
 ea = max(eat, eah) = 1.25 cm 
 Notă. Excentricitatea accidentală poate fi determinată direct din tabelul C 24 
@@ -10067,10 +10067,10 @@ pentru acest exemplu ilustrativ - pentru fiecare proiect presiunea vântului se 
 conform Codului NE-082-04 până la intrarea în vigoare a standardului SR EN 1991-1-4 
 úi a Anexei naĠionale la acesta). 
 Încărcarea din vânt pe fâúia aferentă de faĠadă (a se vedea figura 6.7 din Cod)         
-  ph = (0.60 x 1.00 +0.60) x 0.15 = 0.33 t/m (3.3 kN/m) 
+ph = (0.60 x 1.00 +0.60) x 0.15 = 0.33 t/m (3.3 kN/m) 
 x
 Momentul încovoietor din acĠiunea vântului pe faĠadă (formula 6.6 din Cod) 
-             
+
 tm
 25
 .0
@@ -10090,11 +10090,11 @@ et
 h
 hm
 hi
- 
- 
- 
- 
- (2.5 kNm) 
+
+
+
+
+(2.5 kNm) 
 x
 Excentricitatea forĠei verticale datorită momentului încovoietor produs de acĠiunea 
 vântului (formula 6.3 din Cod) 
@@ -10121,24 +10121,24 @@ e
 hm
 )i(
 hm
- 
- 
+
+
 
- 
-                                                                            
+
+
 În secĠiunea de la nivelul planúeului –eh(i) excentricitatea corespunzătoare momentului Mh(i)  
 este plasată către faĠa interioară a peretelui de la parter (în raport cu axul acestuia) deoarece 
 momentul Mh(i) întinde fibra exteriaoră a peretelui de faĠadă – a se vedea diagrama M din 
 figura 6.7 din Cod. Prin urmare eh(i) are semn opus excentricităĠii ei0 
 7. Excentricitatea totală de calcul se calculează cu formula 6.11 din Cod în care valoarea  
-    excentricităĠii accidentale se ia în poziĠia cea mai defavorabilă  
-    Rezultă :  
+excentricităĠii accidentale se ia în poziĠia cea mai defavorabilă  
+Rezultă :  
 ei = e0i – eh(i) + ea = 4.25 – 1.15 + 1.25 =4.35 cm &gt; 0.05 tzid = 0.05 x 37.5 = 1.875 cm 
 (condiĠia de limitare inferioară din relaĠia 6.11 este satisfăcută) 
 8. Coeficientul de reducere a rezistenĠei în secĠiunea de la extremitatea superioară a peretelui de 
 la parter se calculează cu formula 6.10 din Cod 
- 
- 
+
+
 768
 .0
 5.
@@ -10154,13 +10154,13 @@ e
 zid
 i
 i
- 
+
 
- 
+
 
- 
+
 )
- 
+
 9. Calculul coeficientului de reducere a rezistenĠei )m (în secĠiunea situată la 2/3 din înălĠimea  
 peretelui): 
 x
@@ -10183,7 +10183,7 @@ din Cod)
 x
 Excentricitatea em se calculează cu relaĠia 6.13 din Cod (în secĠiunea centrală 
 excentricităĠile ei0 úi ehm au acelaúi semn, iar ea se ia în situaĠia cea mai defavorabilă)  
- 
+
 mk
 a
 hm
@@ -10209,18 +10209,18 @@ e
 2
 e
 {
- 
+
 
 
- 
+
 
 
- 
- 
+
+
 x
 Coeficientul de reducere )m se determină, prin interpolare în tabelul 6.1 din Cod pentru 
 valorile  
- 
+
 50
 .7
 5.
@@ -10241,14 +10241,14 @@ ef
 zid
 mk
 #
- 
- 
- 
- 
+
+
+
+
 Rezultă )m = 0.685 &lt; )i = 0.768. 
 10. RezistenĠa de proiectare la compresiune centrică se determină cu formula 6.9 din Cod 
- 
- 
+
+
 NRd = )mAzidfd   
 unde  
 x
@@ -10258,8 +10258,8 @@ efortul unitar de proiectare se ia din tabelul 4.2a din Cod pentru cărămizi pl
 115 x 245 mm) cu rezistenĠa medie fmed = 10 N/mm2 zidite cu rost longitudinal cu 
 mortar M5 considerând coeficientul parĠial de siguranĠă JM=2.2 ; în aceste condiĠii avem 
 fd = 1.27 N/mm2 Ł 127 tone/m2 (1270 kN/m2) 
- Rezultă rezistenĠa de proiectare a elementului la parter 
- 
+Rezultă rezistenĠa de proiectare a elementului la parter 
+
 NRd = 0.685 x 0.375 x 127.0 = 32.6 tone  (326 kN) 
 EXEMPLUL Nr.3. 
 Calculul rezistenĠei de proiectare la compresiune excentrică - momentul încovoietor 
@@ -10285,8 +10285,8 @@ MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 389 bis/11.VI.2010
 
 &lt;pre> 
 150
- 
-                             (a)                                                  (b) 
+
+(a)                                                  (b) 
 Figura Ex.3.1. Calculul momentului capabil pentru o forĠă axială dată  
 1.2. Materiale 
 x
@@ -10360,18 +10360,18 @@ t
 1
 1t
 G
- 
+
 
 
 
- 
+
 
 
 
- 
+
 2.
 3 Momentul de inerĠie al secĠiunii transversale a peretelui în raport cu axa orizontală în G  
- 
+
 4
 6
 2
@@ -10430,7 +10430,7 @@ x
 x
 30
 I
- 
+
 
 
 
@@ -10441,8 +10441,8 @@ I
 
 
 
- 
- 
+
+
 2.4. Modulele de rezistenĠă ale secĠiunii transversale a peretelui 
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 389 bis/11.VI.2010
 157
@@ -10474,10 +10474,10 @@ x
 y
 I
 W
- 
- 
- 
- 
+
+
+
+
 x
 3
 6
@@ -10503,12 +10503,12 @@ y
 h
 I
 W
- 
+
 
- 
+
 
- 
- 
+
+
 2.5. Limitele sâmburelui central al secĠiunii transversale a peretelui 
 x
 cm
@@ -10530,10 +10530,10 @@ r
 tot
 sup
 inf
- 
- 
- 
- 
+
+
+
+
 x
 cm
 6.
@@ -10554,10 +10554,10 @@ r
 tot
 inf
 sup
- 
- 
- 
- 
+
+
+
+
 3. Calculul momentului capabil al peretelui pentru încărcări neseismice  art.6.6.3.2(1) 
 3.1. Aria zonei comprimate (formula 6.19 din Cod) 
 x
@@ -10577,10 +10577,10 @@ f
 8.0
 N
 A
- 
- 
- 
- 
+
+
+
+
 3.2. Momentul comprimă talpa inferioară 
 3.2.1. Dimensiunile zonei comprimate (figura Ex.3.1b)   
 x
@@ -10600,12 +10600,12 @@ i
 zc
 1
 c
- 
+
 
- 
+
 
- 
- 
+
+
 3.2.2. Centrul de greutate a zonei comprimate 
 x
 cm
@@ -10634,13 +10634,13 @@ y
 2
 1
 G
- 
+
 
 
- 
- 
+
+
 3.2.3. DistanĠa de la centrul de greutate al peretelui până la centrul de greutate al zonei  
-           comprimate 
+comprimate 
 x
 yzc,inf = yG - yG1 = 291.9 - 54.78 = 237.12 cm 
 3.3. Momentul comprimă talpa superioară 
@@ -10657,15 +10657,15 @@ cm
 7855
 t 2
 c
- 
+
 
- 
- 
+
+
 3.3.2. Centrul de greutate a zonei comprimate 
 x
 yG2 = hi - 0.5tc2 = 500 - 0.5x23.8= 488.1 cm 
 3.3.3. DistanĠa de la centrul de greutate al peretelui până la centrul de greutate al zonei  
-           comprimate 
+comprimate 
 x
 yzc,inf =  yG2 - yG = 488.1 - 291.9 = 196.2 cm 
 3.4. Momente capabile pentru NSd 
@@ -10751,9 +10751,9 @@ d
 Sd
 Rd
 #
- 
- 
- 
+
+
+
 2.2. Momentul încovoietor de proiectare (formula 6.20a din Cod) 
 x
 
@@ -10776,11 +10776,11 @@ Rd
 w
 Sd
 Rd
- 
+
 
- 
+
 
- 
+
 (1080 kNm) 
 3. Calculul momentului încovoietor de proiectare pentru încărcări seismice NEd  art. 
 6.6.3.2(6) 
@@ -10799,9 +10799,9 @@ M
 Ed
 w
 Rd
- 
- 
- 
+
+
+
 (800 kNm)ĺ (formula 6.20b) 
 EXEMPLUL NR.5
 Calculul rezistenĠei de proiectare la compresiune excentrică - momentul încovoietor 
@@ -10815,7 +10815,7 @@ x
 t = 30 cm 
 x
 stâlpiúori 30 x 30 cm  
- 
+
 Figura Ex.5.1 
 ZC - zona comprimată 
 1.2. Materiale  
@@ -10847,7 +10847,7 @@ cd
 N/mm
 5.9
 f
- 
+
 = 95 daN/cm2  
 x
 OĠel PC52 ĺ Ra =  300 N/mm2 = 3000 daN/cm2 
@@ -10878,9 +10878,9 @@ d
 cd
 ech
 #
- 
- 
- 
+
+
+
 x
 lăĠimea tălpii echivalente bechiv = 30 x 4.7 = 141 cm 
 x
@@ -10893,7 +10893,7 @@ d
 Ed
 c
 cm
- 
+
 6623
 1.
 15
@@ -10902,14 +10902,14 @@ cm
 0.8f
 N
 A
- 
- 
- 
+
+
+
 x
- 
+
 x
 lungimea comprimată pe inima peretelui 
-                
+
 cm
 8.
 79
@@ -10927,16 +10927,16 @@ echiv
 echiv
 c
 c
- 
+
 
- 
+
 
- 
+
 x
- 
+
 x
 lungimea totală a zonei comprimate  
-             
+
 150cm
 0.3x500
 0.3l
@@ -10949,15 +10949,15 @@ x
 w
 t
 c
- 
- 
+
+
 
- 
+
 
- 
+
 
- 
-     OK! 
+
+OK! 
 3.2 Centrul de greutate al zonei comprimate 
 34.85cm
 6623
@@ -10967,13 +10967,13 @@ x30
 .5x79.8
 79.8x30x(0
 yzc
- 
+
 
 
- 
- 
+
+
 3.3 Momentul capabil al secĠiunii ideale de zidărie 
- 
+
 x
 172.0tm
 0.35)
@@ -10990,13 +10990,13 @@ zc
 w
 Ed
 Rd
- 
+
 
- 
+
 
- 
+
 (1720 kNm) 
- 
+
 3.4. Momentul capabil al armăturilor din stâlpiúori ĺ relaĠia (6.27) 
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 389 bis/11.VI.2010
 161
@@ -11024,22 +11024,22 @@ s
 s
 s
 Rd
- 
- 
- 
- 
+
+
+
+
 (1134 kNm) 
 3.5. Momentul capabil total 
 x
 MRd = MRd(zna,i) + MRd (As) = 172.0+113.4 = 285.4 tm (2854 kNm) 
- 
+
 EXEMPLUL NR.6.
 Calculul rezistenĠei de proiectare maxime la compresiune excentrică  pentru un perete 
 din zidărie confinată cu secĠiune dreptunghiulară 
- 
+
 Se consideră peretele de zidărie confinată cu caracteristicile geometrice úi mecanice din 
 exemplul nr.5. 
- 
+
 1. ForĠa axială maximă corespunde zonei comprimate cu lungimea x = 0.3lw = 0.3x500 = 150 
 cm 
 1.1. Aria de zidărie comprimată corespunzătoare lungimii maxime este 
@@ -11048,12 +11048,12 @@ Azc = (x-bt)t + bechivbt = (150-30)x30+141x30= 7830 cm2
 1.2. ForĠa axială maximă capabilă corespunzătoare zonei Azc 
 x
 Ncap = 7830 x 0.8 x 15.1 = 94.6x103 daN = 94.6 tone (946 kN) 
- 
+
 2. Calculul momentului capabil al secĠiunii ideale de zidărie 
 x
 centrul de greutate al zonei comprimate maxime 
- 
- 
+
+
 49.5cm
 7830
 x30
@@ -11062,14 +11062,14 @@ x30
 5x120
 120x30x(0.
 yzc
- 
+
 
 
- 
- 
+
+
 x
 momentul capabil al secĠiunii ideale de zidărie corespunzător Ncap 
- 
+
 tm
 7.
 189
@@ -11087,15 +11087,15 @@ zc
 w
 cap
 Rd
- 
+
 
- 
+
 
- 
+
 (1897 kNm) 
 3. Calculul momentului capabil al peretelui de zidărie confinată 
- 
- 
+
+
 MRd = MRd(zna,i) + MRd (As) = 189.7+113.4 = 303.1 tm (3031 kNm) 
 EXEMPLUL NR.7.
 Calculul rezistenĠei de proiectare la compresiune excentrică - momentul încovoietor 
@@ -11130,7 +11130,7 @@ x
 Coeficientul parĠial de siguranĠă pentru zidărie ȖM = 2.2 ĺ art. 2.4.2.3.1.(1) 
 x
 RezistenĠa de proiectare la compresiune a zidăriei  
-            ĺ fd = 3.50/2.2 = 1.59 N/mm2 = 15.9daN/cm2 
+ĺ fd = 3.50/2.2 = 1.59 N/mm2 = 15.9daN/cm2 
 x
 Beton armat (în stratul median) C12/15 ĺ
 2
@@ -11139,7 +11139,7 @@ cd
 N/mm
 5.9
 f
- 
+
 = 95 daN/cm2  
 x
 OĠel OB37 (în stratul median) ĺ Ra =  210 N/mm2 = 2100 daN/cm2 
@@ -11152,7 +11152,7 @@ ForĠa axială  NEd = 120.0 tone (1200 kN)
 2. Caracteristicile geometrice 
 x
 coeficientul de echivalenĠă ĺ relaĠia (6.24) 
-   
+
 4.48
 1.59
 9.5
@@ -11165,14 +11165,14 @@ d
 *
 cd
 ech
- 
- 
- 
- 
+
+
+
+
 x
 grosimea echivalentă a secĠiunii ideale de zidărie nearmată ĺrelaĠia (6.29) 
-     tech = 2tz + nechtm = 2 x 11.5 + 4.48 x 10 = 67.8 cm 
- 
+tech = 2tz + nechtm = 2 x 11.5 + 4.48 x 10 = 67.8 cm 
+
 Figura Ex.7.1 
 3. Calculul momentului capabil al secĠiunii echivalente de zidărie nearmată 
 3.1. Aria zonei comprimate  
@@ -11194,12 +11194,12 @@ zc
 0.8f
 N
 A
- 
- 
- 
- 
+
+
+
+
 3.2. Lungimea zonei comprimate 
-      
+
 OK!
 150cm
 0.3x500
@@ -11215,13 +11215,13 @@ ech
 zc
 c
 o
- 
- 
+
+
 
- 
- 
- 
- 
+
+
+
+
 3.3. DistanĠa de la centrul de greutate al zonei comprimate până la centrul de greutate al 
 secĠiunii ideale de zidărie  
 yzci = 0.5lw  - 0.5lc = 0.5 x 500 - 0.5 x 139.1 = 180 cm 
@@ -11249,28 +11249,28 @@ s
 s
 Rd
 
- 
- 
- 
- (1098 
+
+
+
+(1098 
 kNm) 
 5. Momentul capabil al peretelui de zidărie cu inimă armată ĺrelaĠia (6.28) 
-       MRd (ZIA) = MRd (zna,i) + MRd (as) = 216.0 + 109.8 = 325.8 tm  (3258 kNm) 
+MRd (ZIA) = MRd (zna,i) + MRd (as) = 216.0 + 109.8 = 325.8 tm  (3258 kNm) 
 EXEMPLUL NR.8.
 Calculul rezistenĠei de proiectare la forĠă tăietoare (VRd) pentru un perete din zidărie 
 nearmată cu secĠiune dreptunghiulară  - art.6.6.4.2. 
- 
+
 1. Date de intrare 
- 
+
 1.1. Geometria peretelui 
- 
+
 x
 lw = 500 cm 
 x
 t   = 25 cm 
- 
+
 1.2. Materiale 
- 
+
 x
 Elemente pentru zidărie din argilă arsă pline (240 x 115 x 63 mm) cu fb = 10N/mm2 , 
 clasa I;   
@@ -11296,7 +11296,7 @@ MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 389 bis/11.VI.2010
 158
 2. Determinarea zonei comprimate 
 2.1. Excentricitatea forĠei axiale 
-       
+
 75cm
 80.0x10
 60.0x10
@@ -11306,18 +11306,18 @@ e
 3
 5
 0
- 
- 
- 
-  
- 
- 
+
+
+
+
+
+
 2.2 Lungima zonei comprimate 
-  
+
 lc = 2 x (0.5lw - e0) = 2 x ( 0.5 x 500 - 75) = 350 cm 
 2.3. Efortul unitar de compresiune pe zona comprimată 
- 
- 
+
+
 2
 2
 c
@@ -11331,23 +11331,23 @@ l
 N
 ı
 
- 
- 
- 
- 
- 
+
+
+
+
+
 2.4. Calculul rezistenĠei unitare caracteristice ĺ valoarea minimă din relaĠiile (4.3a) úi (4.3b) 
 din Cod. 
- 
+
 x
 fvk = fvk0 + 0.4ıd = 0.20 + 0.4 x 0.91 = 0.564 N/mm2 ĺ relaĠia (4.3a) 
 x
 fvk = 0.034fb +0.14ıd = 0.034 x 10 + 0.14 x 0.91 = 0.466 N/mm2 ĺrelaĠia (4.3b)   
 Nota. Valoarea se găseúte în tabelul 4.4a din Cod  
- 
+
 2.5. Calculul rezistenĠei unitare de proiectare ĺ relaĠia (4.4) 
- 
- 
+
+
 2
 2
 M
@@ -11364,16 +11364,16 @@ f
 m
 f
 
- 
- 
- 
- 
+
+
+
+
 3. Calculul rezistenĠei de proiectare la forĠă tăietoare ĺ relaĠia (6.31) 
- 
-     VRd = fvdtlc = 1.59 x 25 x 350 § 13900 daN  13.9 tone (139 kN) 
- 
+
+VRd = fvdtlc = 1.59 x 25 x 350 § 13900 daN  13.9 tone (139 kN) 
+
 EXEMPLUL NR.9.
- 
+
 Calculul rezistenĠei de proiectare la forĠă tăietoare pentru un perete din zidărie confinată 
 cu secĠiune dreptunghiulară  ĺ art.6.6.4.3 
 (peretele din exemplul nr 5) 
@@ -11413,7 +11413,7 @@ cd
 N/mm
 5.9
 f
- 
+
 = 95 daN/cm2  
 x
 OĠel PC52 ĺ Ra =  300 N/mm2 = 3000 daN/cm2 
@@ -11446,9 +11446,9 @@ d
 cd
 ech
 #
- 
- 
- 
+
+
+
 x
 lăĠimea tălpii echivalente bechiv = 30 x 4.7 = 141 cm 
 x
@@ -11458,7 +11458,7 @@ grosimea tălpii echivalente  bt = 30 cm
 3.1. Calculul ariei de zidărie comprimată  
 x
 excentricitatea forĠei axiale faĠă de cetrul de greutate al secĠiunii transversale a peretelui 
-            
+
 75cm
 80.0x10
 60.0x10
@@ -11468,15 +11468,15 @@ e
 3
 5
 0
- 
- 
- 
- 
+
+
+
+
 x
 centrul de greutate al ariei comprimate trebuie să se afle la distanĠa e0 de centrul de 
 greutate al secĠiunii transversale a peretelui; cu notaĠiile din figură valoarea &quot;a&quot; rezultă 
 din ecuaĠia   
-           
+
 1.41x0.3
 0.3a
 .5x0.3
@@ -11487,15 +11487,15 @@ din ecuaĠia
 
 
 
- 
-   a =4.02 m = 402 cm 
+
+ a =4.02 m = 402 cm 
 x
 lungimea zonei comprimate a inimii peretelui 
-            lc = 402 + 30 = 432 cm 
+lc = 402 + 30 = 432 cm 
 x
 aria totală a zonei comprimate, care include úi talpa, conform art.6.6.4.2.(2)   
- 
- 
+
+
 Azc = 402 x 30 + 141 x 30 = 16290 cm2 
 166
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 389 bis/11.VI.2010
@@ -11520,10 +11520,10 @@ A
 N
 ı
 
- 
- 
- 
- 
+
+
+
+
 3.3. Calculul rezistenĠei unitare caracteristice la forfecare în rost orizontal  
 x
 ıd = 0.358 + 0.9(0.371-0.358) = 0.371 N/mm2 ĺ interpolare în tabelul 4.4b din Cod 
@@ -11545,11 +11545,11 @@ f
 m
 f
 
- 
- 
- 
- 
- 3.5 RezistenĠa de proiectare la forfecare în rost orizontal a secĠiunii de zidărie nearmată           
+
+
+
+
+3.5 RezistenĠa de proiectare la forfecare în rost orizontal a secĠiunii de zidărie nearmată           
 x
 VRd1 = fvd tlc = 1.67 x 30 x 432 § 21600 daN  21.6 tone (216 kN) 
 4. Calculul rezistenĠei de proiectare la forfecare a armăturii din stâlpiúorul comprimat 
@@ -11558,9 +11558,9 @@ VRd2 = 0.2Aascfyd = 0.2 x 8.04 x 3000 = 4.8 tone (48 kN)ĺ relaĠia (6.33)
 5. Calculul rezistenĠei de proiectare a peretelui de zidărie confinată  
 x
 VRd = VRd1 + VRd2 = 21.6 + 4.8  = 26.4 tone (264 kN)ĺ relaĠia (6.32) 
- 
+
 EXEMPLUL NR.10.
- 
+
 Calculul rezistenĠei de proiectare la forĠă tăietoare pentru un perete din zidărie confinată 
 úi armată în rosturile orizontale cu secĠiune dreptunghiulară  ĺ art.6.6.4.4. (peretele din 
 exemplul nr 9.) 
@@ -11589,10 +11589,10 @@ sw
 w
 Rd3
 
- 
- 
- 
- (187 kN) 
+
+
+
+(187 kN) 
 3. RezistenĠa de proiectare la forĠă tăietoare a peretelui de zidărie confinată úi armatăîn 
 rosturile orizontale  
 x
@@ -11620,7 +11620,7 @@ x
 grinzi 25 x 50 cm (toate nivelurile) 
 x
 beton C16/20 
- 
+
 1.2 Panoul de zidărie  
 x
 panou de zidărie din cărămidă plină, t = 25 cm 
@@ -11632,12 +11632,12 @@ x
 materiale pentru zidărie: 
 -
 varianta Za (valori minime), 
-           cărămidă C7.5 (fmed { fb = 7.5 N/mm2 o P100-1/2006 , 8.2.1.2.)   
-               mortar  M5    o CR6-2006, 3.2.3.1., tab.3.2 
+ cărămidă C7.5 (fmed { fb = 7.5 N/mm2 o P100-1/2006 , 8.2.1.2.)   
+mortar  M5    o CR6-2006, 3.2.3.1., tab.3.2 
 -
 varianta Zb (valori maxime) 
-                    cărămidă C10 (fmed { fb = 10 N/mm2) 
-                        mortar M 10 
+ cărămidă C10 (fmed { fb = 10 N/mm2) 
+mortar M 10 
 1.3. Caracteristicile mecanice de rezistenĠă úi deformabilitate ale materialelor: 
 x
 beton: 
@@ -11664,11 +11664,11 @@ N
 3.2
 f
 f
- 
- 
+
+
 J
- 
- (o 
+
+(o 
 art.4.1.1.2.2., relaĠia (4.4) cu mz = 1.0) 
 rezistenĠa unitară caracteristică la forfecare sub efort de compresiune zero : fvk0 
 = 0.20 N/mm2 (o art. 4.1.1.2.1, tab.4.3) 
@@ -11689,11 +11689,11 @@ N
 .0
 f
 f
- 
- 
+
+
 J
- 
- 
+
+
 modulul de elasticitate longitudinal al zidăriei Ez = 500 fk = 500 x 2.3 = 1150 
 N/mm2 (o art. 4.1.2.2.1., tab.4.9, deformaĠii pentru SLU) 
 -
@@ -11716,11 +11716,11 @@ N
 .3
 f
 f
- 
- 
+
+
 J
- 
- (o 
+
+(o 
 art. 4.1.1.2.2. relaĠia (4.4) cu mz = 1.0) 
 168
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 389 bis/11.VI.2010
@@ -11749,14 +11749,14 @@ N
 .0
 f
 f
- 
- 
+
+
 J
- 
- 
+
+
 modulul de elasticitate longitudinal al zidăriei Ez = 500 fk = 500 x 3.45 = 1725 
 N/mm2 (o art. 4.1.2.2.1., tab.4.9, deformaĠii pentru SLU) 
- 
+
 1.4 Caracteristicile geometrice úi mecanice ale panoului de zidărie:  
 x
 lungimea panoului : lp = 500 - 45 = 455 cm 
@@ -11780,10 +11780,10 @@ p
 p
 #
 
- 
+
 
- 
-    
+
+
 x
 lăĠimea diagonalei echivalente 
 cm
@@ -11795,9 +11795,9 @@ D
 d
 p
 p
- 
- 
- 
+
+
+
 (oP100-1/2006, 8.6.1.(6)) 
 x
 737
@@ -11813,14 +11813,14 @@ cos
 2
 p
 p
- 
+
 T
 
- 
- 
- 
+
+
+
 T
- 
+
 x
 aria diagonalei echivalente pentru panoul plin:  
 x
@@ -11840,9 +11840,9 @@ x
 12
 45
 I
- 
- 
- 
+
+
+
 1.6. Panouri cu gol de fereastră 
 x
 Raportul 
@@ -11858,12 +11858,12 @@ A
 A
 panou
 gol
- 
- 
- 
+
+
+
 x
 Coeficientul de reducere a lăĠimii diagonalei echivalente 
-            
+
 778
 .0
 1
@@ -11889,10 +11889,10 @@ gol
 panou
 gol
 gol
- 
+
 
 
- 
+
 
 
 ¸¸
@@ -11901,9 +11901,9 @@ gol
 ¨¨
 ©
 §
- 
+
 K
- (oC.8.7.3.) 
+(oC.8.7.3.) 
 x
 LăĠimea diagonalei echivalente dp (gol) = 0.778 x 53 = 41.2 cm 
 2. RezistenĠele de proiectare ale panourilor de zidărie  
@@ -11927,7 +11927,7 @@ h
 .0
 p
 p
- 
+
 ¸
 ¹
 ·
@@ -11935,7 +11935,7 @@ p
 ©
 §
 
- 
+
 ¸¸
 ¹
 ·
@@ -11943,7 +11943,7 @@ p
 ©
 §
 
- 
+
 D
 (oart. 6.6.5, relaĠia 6.41) 
 ii.
@@ -11967,8 +11967,8 @@ Rd
 D
 
 T
- 
- (oart. 6.6.5, relaĠia 6.40) 
+
+(oart. 6.6.5, relaĠia 6.40) 
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 389 bis/11.VI.2010
 169
 &lt;/pre>
@@ -11977,7 +11977,7 @@ MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 389 bis/11.VI.2010
 
 &lt;pre> 
 163
-      ii.1.  Pentru varianta Za     
+ii.1.  Pentru varianta Za     
 kN
 2.
 132
@@ -11997,11 +11997,11 @@ x
 F
 1
 Rd
- 
+
 
- 
- 
-      ii.2. Pentru varianta  Zb     
+
+
+ii.2. Pentru varianta  Zb     
 kN
 6.
 197
@@ -12021,10 +12021,10 @@ x
 F
 1
 Rd
- 
+
 
- 
- (+49%) 
+
+(+49%) 
 2.2. RezistenĠa de proiectare corespunzătoare mecanismului de rupere prin strivirea diagonalei 
 comprimate (FRd2) se determină cu relaĠia (o art. 6.6.5, relaĠia 6.42): 
 4
@@ -12051,11 +12051,11 @@ zu
 (
 F
 T
- 
-  
- 
- 
- 
+
+
+
+
+
 i.
 Pentru varianta Za 
 kN
@@ -12089,11 +12089,11 @@ F
 2
 2
 Rd
- 
- 
- 
+
+
+
 ii. Pentru varianta Zb 
- 
+
 kN
 5.
 201
@@ -12125,13 +12125,13 @@ F
 2
 2
 Rd
- 
- 
- 
+
+
+
 2.3. RezistenĠa de proiectare corespunzătoare mecanismului de rupere prin fisurarea în scară în 
 lungul diagonalei comprimate (FRd3) se determină cu relaĠia (o art. 6.6.5, relaĠia 6.43): 
 T
- 
+
 cos
 6.0
 t
@@ -12147,9 +12147,9 @@ p
 vd
 3
 Rd
-  
- 
- 
+
+
+
 i.
 Pentru varianta Za         
 kN
@@ -12170,9 +12170,9 @@ zu
 F
 3
 Rd
- 
- 
- 
+
+
+
 ii. Pentru varianta Zb         
 kN
 301
@@ -12192,19 +12192,19 @@ zu
 F
 3
 Rd
- 
- 
- 
+
+
+
 2.4. RezistenĠa de proiectare a panoului corespunde mecanismului de lunecare în rost orizontal: 
 i.
 Varianta Za        FRd = 132.2 kN (o FRd1) 
 ii. Varianta Zb        FRd = 197.6 kN (o FRd1) 
- 
+
 EXEMPLUL Nr.12
- 
+
 Determinarea coeficientului de reducere a lăĠimii diagonalei la panourile de zidărie de 
 umplutură  
- 
+
 1.
 Dimensiunile panoului de zidărie P1 : 5.40 x 2.70 m ĺ Apanou(1) = 14.58 m2 
 Gol de fereastră mare: 1.50 x 2.40 m =  3.60 m2 &lt; 0.4 Apanou(1) = 0.4 x 14.58 =5.83m2  
@@ -12241,14 +12241,14 @@ gol
 panou
 gol
 gol
- 
+
 
 
 ¸¹
 ·
 ¨©
 §
- 
+
 
 
 ¸¸
@@ -12257,8 +12257,8 @@ gol
 ¨¨
 ©
 §
- 
- 
+
+
 0.38
 14.58
 3.60
@@ -12272,17 +12272,17 @@ A
 panou
 gol
 gol
- 
+
 
- 
+
 
- 
-    
- 
- 
- 
- 
- 
+
+
+
+
+
+
+
 1.2 Gol de fereastră mic: 1.20 x 1.80 m =  2.16 m2 
 x
 Coeficientul de reducere a lăĠimii diagonalei ĺ 
@@ -12309,14 +12309,14 @@ gol
 panou
 gol
 gol
- 
+
 
 
 ¸¹
 ·
 ¨©
 §
- 
+
 
 
 ¸¸
@@ -12325,8 +12325,8 @@ gol
 ¨¨
 ©
 §
- 
-  
+
+
 x
 0.63
 14.58
@@ -12341,16 +12341,16 @@ A
 panou
 gol
 gol
- 
+
 
- 
+
 
- 
- 
- 
+
+
+
 2.
 Dimensiunile panoului de zidărie P2 : 3.60 x 2.70 m ĺ Apanou(2) = 9.72 m2  
- 
+
 Gol de fereastră mare : 1.50 x 2.40 m =  3.60 m2 &lt; 0.4 Apanou(1) = 0.4 x 9.72 = 3.89m2  
 x
 Coeficientul de reducere a lăĠimii diagonalei ĺ 
@@ -12377,14 +12377,14 @@ gol
 panou
 gol
 gol
- 
+
 
 
 ¸¹
 ·
 ¨©
 §
- 
+
 
 
 ¸¸
@@ -12393,8 +12393,8 @@ gol
 ¨¨
 ©
 §
- 
-   
+
+
 0.07
 9.72
 3.60
@@ -12408,14 +12408,14 @@ A
 panou
 gol
 gol
- 
+
 
- 
+
 
- 
-    
- 
- 
+
+
+
+
 2.2. Gol de fereastră mic: 1.20 x 1.80 m =  2.16 m2 
 x
 Coeficientul de reducere a lăĠimii diagonalei ĺ 
@@ -12443,14 +12443,14 @@ gol
 panou
 gol
 gol
- 
+
 
 
 ¸¹
 ·
 ¨©
 §
- 
+
 
 
 ¸¸
@@ -12459,8 +12459,8 @@ gol
 ¨¨
 ©
 §
- 
-  
+
+
 x
 0.33
 9.72
@@ -12475,13 +12475,13 @@ A
 panou
 gol
 gol
- 
+
 
- 
+
 
- 
- 
- 
+
+
+
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 389 bis/11.VI.2010
 171
 &lt;/pre>
@@ -12491,7 +12491,7 @@ MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 389 bis/11.VI.2010
 &lt;pre> 
 165
 EXEMPLUL NR.13.
- 
+
 Calculul rezistenĠei de proiectare a unui perete despărĠitor din zidărie de cărămidă 
 pentru acĠiunea seismică perpendiculară pe plan - art. 6.6.6. 
 1.1.Date generale 
@@ -12533,15 +12533,15 @@ Modulul de rezistenĠă elastic
 2
 el
 cm
- 
+
 2205
- 
+
 6
- x11.5
+x11.5
 100
 W
- 
- 
+
+
 /m 
 1.4. Calculul rezistenĠei peretelui (momente încovoietoare capabile) 
 x
