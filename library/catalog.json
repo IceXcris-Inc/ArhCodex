@@ -210,6 +210,22 @@
       "assets": []
     },
     {
+      "id": "C-142-1985",
+      "title": "Normativul pentru executarea şi recepţionarea termoizolaţiilor la elementele de instalaţii.",
+      "category": "Normative",
+      "domain": "Construcții",
+      "edition": "Original PDF arhivat (23 pagini, OCR 300 DPI Tesseract 5.4 ron, conf=71.3%)",
+      "legal_status": "Reproducere din sursă PDF oficială arhivată cu rol consultativ. Statut juridic actual necertificat.",
+      "legal_checked_at": "2026-12-23",
+      "integrity": "complet",
+      "path": "documents/C-142-1985.md",
+      "sha256": "31a4b0a1e0d0b98ef7f584a3f87b1c7f45125f505ef5baa7fe92289358ed3903",
+      "source_url": "https://legislatie.just.ro",
+      "redistribution": "approved",
+      "rights_evidence": "Art. 9 lit. b) din Legea 8/1996; act normativ/reglementare tehnică oficială. Publicare aprobată de proprietar la 23.12.2026 (Admin #49).",
+      "assets": []
+    },
+    {
       "id": "C-155-2013",
       "title": "Normativ privind prepararea şi utilizarea betoanelor cu agregate uşoare.",
       "category": "Normative",
@@ -3122,6 +3138,22 @@
       "rights_evidence": "Text legislativ oficial: Legea 8/1996 art. 9 lit. b); fără imagini; fidelitate față de forma Portal verificată tehnic și prin QA editorială independentă automatizată."
     },
     {
+      "id": "HG-622-2004",
+      "title": "Hotărâre nr. 622/2004 privind stabilirea condițiilor de introducere pe piață a produselor pentru construcții",
+      "category": "Hotărâri de Guvern",
+      "domain": "Construcții",
+      "edition": "Consolidarea din 25.04.2012 (Portal Legislativ legislatie.just.ro, portal 136599)",
+      "legal_status": "Reproducere din sursă oficială legislatie.just.ro cu rol consultativ. Statut juridic actual necertificat.",
+      "legal_checked_at": "2026-12-23",
+      "integrity": "complet",
+      "path": "documents/HG-622-2004.md",
+      "sha256": "58c424e89dba9bc7f62efa1a25a47893068edbecb21428736192611b87bca9aa",
+      "source_url": "https://legislatie.just.ro/Public/DetaliiDocumentAfis/136599",
+      "redistribution": "approved",
+      "rights_evidence": "Art. 9 lit. b) din Legea 8/1996; act normativ oficial. Publicare aprobată de proprietar la 23.12.2026 (Admin #49).",
+      "assets": []
+    },
+    {
       "id": "HG-668-2017",
       "title": "Hotărâre privind stabilirea condițiilor pentru comercializarea produselor pentru construcții",
       "category": "Hotărâri de Guvern",
@@ -3611,6 +3643,22 @@
       "source_url": "https://legislatie.just.ro",
       "redistribution": "approved",
       "rights_evidence": "Art. 9 lit. b) din Legea 8/1996; reglementare tehnică oficială. Publicare aprobată de proprietar la 23.12.2026 (Admin #49).",
+      "assets": []
+    },
+    {
+      "id": "I-36-2001",
+      "title": "Ghid pentru proiectarea automatizării instalaţiilor din centrale şi puncte termice.",
+      "category": "Ghiduri",
+      "domain": "Construcții",
+      "edition": "Original PDF arhivat (53 pagini, OCR 300 DPI Tesseract 5.4 ron, conf=65.6%)",
+      "legal_status": "Reproducere din sursă PDF oficială arhivată cu rol consultativ. Statut juridic actual necertificat.",
+      "legal_checked_at": "2026-12-23",
+      "integrity": "complet",
+      "path": "documents/I-36-2001.md",
+      "sha256": "1878d90be932e13c1b5e5be9a8612d58c04ff5008fcdc02b56383f655a5752e4",
+      "source_url": "https://legislatie.just.ro",
+      "redistribution": "approved",
+      "rights_evidence": "Art. 9 lit. b) din Legea 8/1996; act normativ/reglementare tehnică oficială. Publicare aprobată de proprietar la 23.12.2026 (Admin #49).",
       "assets": []
     },
     {
