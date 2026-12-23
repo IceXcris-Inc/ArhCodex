@@ -51,3 +51,13 @@ test("keeps ordinary topical searches independent from indicative aliases", () =
   assert.equal(matchesDocument(legal,"locuinte"),true);
   assert.equal(matchesDocument(legal,"locuinței 1996"),true);
 });
+test("accepts the way people write acts", () => {
+  const law = {...housing, id:"LEGE-50-1991", title:"Autorizarea executării lucrărilor"};
+  const decision = {...housing, id:"HG-907-2016", title:"Conținutul-cadru"};
+  const fire = {...housing, id:"P-118-3-2015", title:"Securitatea la incendiu"};
+  for (const q of ["Legea 50/1991","Legea nr. 50/1991","Legea 50"]) assert.equal(matchesDocument(law,q),true,q);
+  for (const q of ["Hotărârea 907/2016","Hotărârea Guvernului nr. 907/2016"]) assert.equal(matchesDocument(decision,q),true,q);
+  assert.equal(matchesDocument(fire,"P118/3-2015"),true);
+  assert.equal(matchesDocument(law,"Legea 51/1991"),false);
+  assert.equal(matchesDocument(fire,"P118/2-2013"),false);
+});
