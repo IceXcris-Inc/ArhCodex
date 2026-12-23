@@ -692,6 +692,28 @@
       "legal_checked_at": "2026-12-11"
     },
     {
+      "id": "LEGE-169-2026",
+      "title": "LEGE nr. 169 din 5 august 2026 privind Codul amenajării teritoriului, urbanismului și construcțiilor (CATUC)",
+      "category": "Legi",
+      "domain": "Amenajarea teritoriului, urbanism și construcții",
+      "edition": "14.10.2026 (consolidare afișată cu rectificarea MO 862/14.10.2026)",
+      "legal_status": "În vigoare din 25.08.2026 (MO 661/10.08.2026), rectificată prin MO 862/14.10.2026. Reproducere electronică arhivată cu rol consultativ.",
+      "legal_checked_at": "2026-12-23",
+      "integrity": "complet",
+      "path": "documents/LEGE-169-2026.md",
+      "sha256": "6a0086044c0709338a5a8a601494091ad0d5fb9c1788b6f09d80f62ca04f9e3f",
+      "source_url": "https://legislatie.just.ro/Public/DetaliiDocumentAfis/314302",
+      "redistribution": "approved",
+      "rights_evidence": "Art. 9 lit. b) din Legea 8/1996; act normativ oficial al Parlamentului României. Distribuirea textului și formulei aprobată de proprietar (PR Admin #43, 15.12.2026 și 23.12.2026).",
+      "assets": [
+        {
+          "path": "documents/LEGE-169-2026/314302_A3874.jpg",
+          "sha256": "3c896c3fedccb341e5fb1ea0f266ceec5844fa7ae265c2d79b479e906cce5419",
+          "rights_evidence": "Formula matematică din art. 352 alin. (8) al Legii nr. 169/2026; art. 9 lit. a) și b) din Legea 8/1996. Inspecție vizuală individuală, fără atribuire terță."
+        }
+      ]
+    },
+    {
       "id": "LEGE-17-2000",
       "title": "LEGEA nr. 17 din 6 martie 2000 (republicată) privind asistența socială a persoanelor vârstnice",
       "category": "Legi",
