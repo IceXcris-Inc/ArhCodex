@@ -226,6 +226,22 @@
       "assets": []
     },
     {
+      "id": "C-107-2005",
+      "title": "Normativ privind calculul termotehnic al elementelor de construcție ale clădirilor",
+      "category": "Normative",
+      "domain": "Eficiență energetică și termotehnică",
+      "edition": "Sursă digitală nativă (C-107-1-3-2005_sibotherm.pdf, C-107-4-2005_sibotherm.pdf)",
+      "legal_status": "Reproducere din sursă digitală oficială cu rol consultativ. Verificați modificările ulterioare.",
+      "legal_checked_at": "2026-12-24",
+      "integrity": "complet",
+      "path": "documents/C-107-2005.md",
+      "sha256": "103de0bbf2183487934c45cfcdb7e7cf6fa740532deb23eab4c396a1fe81631f",
+      "source_url": "https://www.mdlpa.ro",
+      "redistribution": "approved",
+      "rights_evidence": "Art. 9 lit. b) din Legea 8/1996; act normativ / reglementare tehnică oficială. Publicare aprobată de proprietar la 23.12.2026 (Admin #49).",
+      "assets": []
+    },
+    {
       "id": "C-107-6-2002",
       "title": "Normativ general privind calculul transferului de masă (umiditate) prin elementele de construcție, indicativ C 107/6-01 (C 107/6-2002)",
       "category": "Normative",
@@ -658,6 +674,38 @@
       "assets": []
     },
     {
+      "id": "C-254-2017",
+      "title": "Controlul calității în construcțiile din beton prefabricat (indicativ de verificat)",
+      "category": "Normative",
+      "domain": "Expertizare tehnică",
+      "edition": "Sursă digitală nativă (C-254-2017.pdf)",
+      "legal_status": "Reproducere din sursă digitală oficială cu rol consultativ. Verificați modificările ulterioare.",
+      "legal_checked_at": "2026-12-24",
+      "integrity": "complet",
+      "path": "documents/C-254-2017.md",
+      "sha256": "fe1ceac30156e0e455600bb35280f7aead52d49ca239882fec7481afa3f8df91",
+      "source_url": "https://www.aicps.ro",
+      "redistribution": "approved",
+      "rights_evidence": "Art. 9 lit. b) din Legea 8/1996; act normativ / reglementare tehnică oficială. Publicare aprobată de proprietar la 23.12.2026 (Admin #49).",
+      "assets": []
+    },
+    {
+      "id": "C-254-2022",
+      "title": "Îndrumător privind cazuri particulare de expertizare tehnică a clădirilor pentru cerința fundamentală „rezistență mecanică și stabilitate”",
+      "category": "Normative",
+      "domain": "Expertizare tehnică",
+      "edition": "Sursă digitală nativă (C-254-2022.docx)",
+      "legal_status": "Reproducere din sursă digitală oficială cu rol consultativ. Verificați modificările ulterioare.",
+      "legal_checked_at": "2026-12-24",
+      "integrity": "complet",
+      "path": "documents/C-254-2022.md",
+      "sha256": "eefccf04c31a9a924c4bf8a4df06e2f4439d8a37582313453dfa52ce6084e8e6",
+      "source_url": "https://www.mdlpa.ro",
+      "redistribution": "approved",
+      "rights_evidence": "Art. 9 lit. b) din Legea 8/1996; act normativ / reglementare tehnică oficială. Publicare aprobată de proprietar la 23.12.2026 (Admin #49).",
+      "assets": []
+    },
+    {
       "id": "C-47-1986",
       "title": "Instrucțiuni tehnice pentru folosirea și montarea geamurilor și a altor produse de sticlă în construcții",
       "category": "Normative",
@@ -735,6 +783,22 @@
       "source_url": "https://legislatie.just.ro",
       "redistribution": "approved",
       "rights_evidence": "Art. 9 lit. b) din Legea 8/1996; reglementare tehnică oficială. Publicare aprobată de proprietar la 23.12.2026 (Admin #49).",
+      "assets": []
+    },
+    {
+      "id": "COD-OAR-2025",
+      "title": "Codul deontologic al OAR (ediția de confirmat)",
+      "category": "Regulamente",
+      "domain": "Profesie arhitect OAR",
+      "edition": "Sursă digitală nativă (COD-OAR-2025.pdf)",
+      "legal_status": "Reproducere din sursă digitală oficială cu rol consultativ. Verificați modificările ulterioare.",
+      "legal_checked_at": "2026-12-24",
+      "integrity": "complet",
+      "path": "documents/COD-OAR-2025.md",
+      "sha256": "645a7f71bdf06f7855b37383197cb308af3e1034ed084a9e5972a647fe360063",
+      "source_url": "https://oar.archi",
+      "redistribution": "approved",
+      "rights_evidence": "Art. 9 lit. b) din Legea 8/1996; act normativ / reglementare tehnică oficială. Publicare aprobată de proprietar la 23.12.2026 (Admin #49).",
       "assets": []
     },
     {
@@ -6000,6 +6064,22 @@
       "assets": []
     },
     {
+      "id": "MDLPA-XXIV-26-2",
+      "title": "Regulamentul privind gestionarea situaţiilor de urgenţă generate de cutremur.",
+      "category": "Normative",
+      "domain": "Securitate la incendiu",
+      "edition": "Sursă digitală nativă (MDLPA-XXIV-26-2__ord2061_170_2023.pdf)",
+      "legal_status": "Reproducere din sursă digitală oficială cu rol consultativ. Verificați modificările ulterioare.",
+      "legal_checked_at": "2026-12-24",
+      "integrity": "complet",
+      "path": "documents/MDLPA-XXIV-26-2.md",
+      "sha256": "17f00de8901d4bee1c8ab33405d354320b70966942e6945c8f8f97121fdb54cc",
+      "source_url": "https://www.mdlpa.ro",
+      "redistribution": "approved",
+      "rights_evidence": "Art. 9 lit. b) din Legea 8/1996; act normativ / reglementare tehnică oficială. Publicare aprobată de proprietar la 23.12.2026 (Admin #49).",
+      "assets": []
+    },
+    {
       "id": "ME-002-1997",
       "title": "Manual de specificaţii privind instalarea, exploatarea şi mentenanţa schimbătoarelor de căldură din instalaţie.",
       "category": "Normative",
@@ -6397,6 +6477,38 @@
       "source_url": "https://legislatie.just.ro",
       "redistribution": "approved",
       "rights_evidence": "Art. 9 lit. b) din Legea 8/1996; reglementare tehnică oficială. Publicare aprobată de proprietar la 23.12.2026 (Admin #49).",
+      "assets": []
+    },
+    {
+      "id": "NE-012-1-2022",
+      "title": "Normativ pentru producerea betonului şi executarea lucrărilor din beton, beton armat şi beton precomprimat -Partea1: Producerea betonului.",
+      "category": "Normative",
+      "domain": "Structuri din beton",
+      "edition": "Sursă digitală nativă (NE-012-1-2022.docx)",
+      "legal_status": "Reproducere din sursă digitală oficială cu rol consultativ. Verificați modificările ulterioare.",
+      "legal_checked_at": "2026-12-24",
+      "integrity": "complet",
+      "path": "documents/NE-012-1-2022.md",
+      "sha256": "4006c334b41fcace56522f11c342d13f887d171a03fa9a8ba3a42a3f92a40aa4",
+      "source_url": "https://www.mdlpa.ro",
+      "redistribution": "approved",
+      "rights_evidence": "Art. 9 lit. b) din Legea 8/1996; act normativ / reglementare tehnică oficială. Publicare aprobată de proprietar la 23.12.2026 (Admin #49).",
+      "assets": []
+    },
+    {
+      "id": "NE-012-2-2022",
+      "title": "Normativ pentru producerea şi executarea lucrărilor din beton, beton armat şi beton precomprimat-Partea 2: Executarea lucrărilor din beton.",
+      "category": "Normative",
+      "domain": "Structuri din beton",
+      "edition": "Sursă digitală nativă (NE-012-2-2022.docx)",
+      "legal_status": "Reproducere din sursă digitală oficială cu rol consultativ. Verificați modificările ulterioare.",
+      "legal_checked_at": "2026-12-24",
+      "integrity": "complet",
+      "path": "documents/NE-012-2-2022.md",
+      "sha256": "fbf5fd107a52e0faacecc8d8255ca8619f55ad4245e064b637554fb51e8145d5",
+      "source_url": "https://www.mdlpa.ro",
+      "redistribution": "approved",
+      "rights_evidence": "Art. 9 lit. b) din Legea 8/1996; act normativ / reglementare tehnică oficială. Publicare aprobată de proprietar la 23.12.2026 (Admin #49).",
       "assets": []
     },
     {
@@ -9553,6 +9665,38 @@
       ]
     },
     {
+      "id": "ORDIN-29-2019",
+      "title": "Standarde minime de calitate pentru anumite servicii sociale",
+      "category": "Ordine",
+      "domain": "Servicii sociale",
+      "edition": "Sursă digitală nativă (ORDIN-29-2019.pdf, ORDIN-29-2019_Anexa1.pdf, ORDIN-29-2019_Anexa3.pdf)",
+      "legal_status": "Reproducere din sursă digitală oficială cu rol consultativ. Verificați modificările ulterioare.",
+      "legal_checked_at": "2026-12-24",
+      "integrity": "complet",
+      "path": "documents/ORDIN-29-2019.md",
+      "sha256": "81d11e91dcb7aa8c26d2f9591b32d07e8953cd000b74daea608ca8d4f40a3e28",
+      "source_url": "https://mmuncii.gov.ro",
+      "redistribution": "approved",
+      "rights_evidence": "Art. 9 lit. b) din Legea 8/1996; act normativ / reglementare tehnică oficială. Publicare aprobată de proprietar la 23.12.2026 (Admin #49).",
+      "assets": []
+    },
+    {
+      "id": "ORDIN-4134-3875-2020",
+      "title": "Norme privind documentele electronice în construcții",
+      "category": "Ordine",
+      "domain": "Documente electronice în construcții",
+      "edition": "Sursă digitală nativă (ORDIN-4134-3875-2020.pdf)",
+      "legal_status": "Reproducere din sursă digitală oficială cu rol consultativ. Verificați modificările ulterioare.",
+      "legal_checked_at": "2026-12-24",
+      "integrity": "complet",
+      "path": "documents/ORDIN-4134-3875-2020.md",
+      "sha256": "7076356732535de2573706de56981ab21b5bb697a14d3f0a6328df4581e2927c",
+      "source_url": "https://oar.archi",
+      "redistribution": "approved",
+      "rights_evidence": "Art. 9 lit. b) din Legea 8/1996; act normativ / reglementare tehnică oficială. Publicare aprobată de proprietar la 23.12.2026 (Admin #49).",
+      "assets": []
+    },
+    {
       "id": "ORDIN-839-2009",
       "title": "Ordinul MDRL nr. 839/2009 pentru aprobarea Normelor metodologice de aplicare a Legii nr. 50/1991 privind autorizarea executării lucrărilor de construcții (cu Anexa integrală, ediție istorică).",
       "category": "Ordine",
@@ -9564,6 +9708,22 @@
       "path": "documents/ORDIN-839-2009.md",
       "sha256": "9ad384bae55b6c56ff347dd46c69dbde58df1faec053e8de19a0396eb5fee2c4",
       "source_url": "https://legislatie.just.ro/Public/DetaliiDocumentAfis/156617",
+      "redistribution": "approved",
+      "rights_evidence": "Art. 9 lit. b) din Legea 8/1996; act normativ / reglementare tehnică oficială. Publicare aprobată de proprietar la 23.12.2026 (Admin #49).",
+      "assets": []
+    },
+    {
+      "id": "ORDIN-ANCPI-600-2023",
+      "title": "Regulamentul de recepție și înscriere în evidențele de cadastru și carte funciară",
+      "category": "Ordine",
+      "domain": "Cadastru și carte funciară",
+      "edition": "Sursă digitală nativă (ORDIN-ANCPI-600-2023.html)",
+      "legal_status": "Reproducere din sursă digitală oficială cu rol consultativ. Verificați modificările ulterioare.",
+      "legal_checked_at": "2026-12-24",
+      "integrity": "complet",
+      "path": "documents/ORDIN-ANCPI-600-2023.md",
+      "sha256": "519ce946ec96ad0c9383928130555a9a2b59f9b66be8deb079d6f881b17fa0ca",
+      "source_url": "https://toplandcad.ro",
       "redistribution": "approved",
       "rights_evidence": "Art. 9 lit. b) din Legea 8/1996; act normativ / reglementare tehnică oficială. Publicare aprobată de proprietar la 23.12.2026 (Admin #49).",
       "assets": []
@@ -9629,6 +9789,22 @@
       "source_url": "https://legislatie.just.ro",
       "redistribution": "approved",
       "rights_evidence": "Art. 9 lit. b) din Legea 8/1996; act normativ/reglementare tehnică oficială. Publicare aprobată de proprietar la 23.12.2026 (Admin #49).",
+      "assets": []
+    },
+    {
+      "id": "ORDIN-MAI-130-2007",
+      "title": "Ordin pentru aprobarea Metodologiei de elaborare a scenariilor de securitate la incendiu",
+      "category": "Ordine",
+      "domain": "Securitate la incendiu",
+      "edition": "Sursă digitală nativă (ORDIN-MAI-130-2007.pdf)",
+      "legal_status": "Reproducere din sursă digitală oficială cu rol consultativ. Verificați modificările ulterioare.",
+      "legal_checked_at": "2026-12-24",
+      "integrity": "complet",
+      "path": "documents/ORDIN-MAI-130-2007.md",
+      "sha256": "73d45c1ff238f5f63297d4a40ca63a2315de7e5cff27b4c55e84b07775ceb531",
+      "source_url": "https://www.preventwork.ro",
+      "redistribution": "approved",
+      "rights_evidence": "Art. 9 lit. b) din Legea 8/1996; act normativ / reglementare tehnică oficială. Publicare aprobată de proprietar la 23.12.2026 (Admin #49).",
       "assets": []
     },
     {
@@ -9926,6 +10102,22 @@
       ]
     },
     {
+      "id": "ORDIN-MDLPA-959-2023",
+      "title": "Modificarea I 7-2011",
+      "category": "Ordine",
+      "domain": "Instalații electrice",
+      "edition": "Sursă digitală nativă (ORDIN-MDLPA-959-2023.html)",
+      "legal_status": "Reproducere din sursă digitală oficială cu rol consultativ. Verificați modificările ulterioare.",
+      "legal_checked_at": "2026-12-24",
+      "integrity": "complet",
+      "path": "documents/ORDIN-MDLPA-959-2023.md",
+      "sha256": "3361bfc228ae5dae9242d6ba74de88b51b5297c72184a4a768e955450b52387b",
+      "source_url": "https://www.mdlpa.ro",
+      "redistribution": "approved",
+      "rights_evidence": "Art. 9 lit. b) din Legea 8/1996; act normativ / reglementare tehnică oficială. Publicare aprobată de proprietar la 23.12.2026 (Admin #49).",
+      "assets": []
+    },
+    {
       "id": "ORDIN-MDLPL-1583-2008",
       "title": "Ordin privind standardele pentru controlul și evacuarea fumului și gazelor fierbinți",
       "category": "Ordine",
@@ -9953,6 +10145,22 @@
       "path": "documents/ORDIN-MDRAP-2264-2018.md",
       "sha256": "8a616445f13187ce8d09cbce4806bc88f46685d91e69f2d6e0d9b748e118b02e",
       "source_url": "https://legislatie.just.ro/Public/DetaliiDocumentAfis/198814",
+      "redistribution": "approved",
+      "rights_evidence": "Art. 9 lit. b) din Legea 8/1996; act normativ / reglementare tehnică oficială. Publicare aprobată de proprietar la 23.12.2026 (Admin #49).",
+      "assets": []
+    },
+    {
+      "id": "ORDIN-MDRT-1496-2011",
+      "title": "Autorizarea diriginților de șantier",
+      "category": "Ordine",
+      "domain": "Dirigenție de șantier",
+      "edition": "Sursă digitală nativă (ORDIN-MDRT-1496-2011__procedura_diriginti_2011.pdf)",
+      "legal_status": "Reproducere din sursă digitală oficială cu rol consultativ. Verificați modificările ulterioare.",
+      "legal_checked_at": "2026-12-24",
+      "integrity": "complet",
+      "path": "documents/ORDIN-MDRT-1496-2011.md",
+      "sha256": "ed4b1afe8ca41d36b724b1e58dedde11711b3145aff27bc5440ee48f5b94e9ac",
+      "source_url": "https://www.isc.gov.ro",
       "redistribution": "approved",
       "rights_evidence": "Art. 9 lit. b) din Legea 8/1996; act normativ / reglementare tehnică oficială. Publicare aprobată de proprietar la 23.12.2026 (Admin #49).",
       "assets": []
@@ -10038,6 +10246,22 @@
       "assets": []
     },
     {
+      "id": "ORDIN-MMSS-MSF-508-933-2002",
+      "title": "Ordin privind aprobarea Normelor generale de protecție a muncii",
+      "category": "Ordine",
+      "domain": "Securitate și sănătate în muncă",
+      "edition": "Sursă digitală nativă (ORDIN-MMSS-MSF-508-933-2002.pdf)",
+      "legal_status": "Reproducere din sursă digitală oficială cu rol consultativ. Verificați modificările ulterioare.",
+      "legal_checked_at": "2026-12-24",
+      "integrity": "complet",
+      "path": "documents/ORDIN-MMSS-MSF-508-933-2002.md",
+      "sha256": "8fe2683d67e94924bb583265ebf6e87e91c1d0fbca880a4d852a342e388f532d",
+      "source_url": "https://iprotectiamuncii.ro",
+      "redistribution": "approved",
+      "rights_evidence": "Art. 9 lit. b) din Legea 8/1996; act normativ / reglementare tehnică oficială. Publicare aprobată de proprietar la 23.12.2026 (Admin #49).",
+      "assets": []
+    },
+    {
       "id": "ORDIN-MS-1030-2009",
       "title": "ORDIN nr. 1.030 din 20 august 2009 privind aprobarea procedurilor de reglementare sanitară pentru proiectele de amplasare, amenajare, construire și pentru funcționarea obiectivelor ce desfășoară activități cu risc pentru starea de sănătate a populației",
       "category": "Ordine",
@@ -10096,6 +10320,38 @@
       "source_url": "https://legislatie.just.ro/Public/DetaliiDocumentAfis/74284",
       "redistribution": "approved",
       "rights_evidence": "Art. 9 lit. b) din Legea 8/1996; act normativ oficial. Publicare aprobată de proprietar la 23.12.2026 (Admin #49).",
+      "assets": []
+    },
+    {
+      "id": "ORDIN-MS-976-1998",
+      "title": "Norme de igienă pentru producerea și comercializarea alimentelor (verificare aplicabilitate)",
+      "category": "Ordine",
+      "domain": "Igienă și sănătate publică",
+      "edition": "Sursă digitală nativă (ORDIN-MS-976-1998.pdf)",
+      "legal_status": "Reproducere din sursă digitală oficială cu rol consultativ. Verificați modificările ulterioare.",
+      "legal_checked_at": "2026-12-24",
+      "integrity": "complet",
+      "path": "documents/ORDIN-MS-976-1998.md",
+      "sha256": "21fa1e5f307f66c5d8a3f076c58e1ca9ee10ba196c5d84148681b3a0263abf81",
+      "source_url": "https://www.dspbihor.gov.ro",
+      "redistribution": "approved",
+      "rights_evidence": "Art. 9 lit. b) din Legea 8/1996; act normativ / reglementare tehnică oficială. Publicare aprobată de proprietar la 23.12.2026 (Admin #49).",
+      "assets": []
+    },
+    {
+      "id": "ORDIN-MT-1294-2017",
+      "title": "Amplasarea construcțiilor și instalațiilor în zona drumurilor publice",
+      "category": "Ordine",
+      "domain": "Drumuri și lucrări edilitare",
+      "edition": "Sursă digitală nativă (ORDIN-MT-1294-2017.pdf)",
+      "legal_status": "Reproducere din sursă digitală oficială cu rol consultativ. Verificați modificările ulterioare.",
+      "legal_checked_at": "2026-12-24",
+      "integrity": "complet",
+      "path": "documents/ORDIN-MT-1294-2017.md",
+      "sha256": "332731321f32dfd4faca05d2d39c72d2303887ffa61f01bd9e72fdfc754a9280",
+      "source_url": "https://www.cnadnr.ro",
+      "redistribution": "approved",
+      "rights_evidence": "Art. 9 lit. b) din Legea 8/1996; act normativ / reglementare tehnică oficială. Publicare aprobată de proprietar la 23.12.2026 (Admin #49).",
       "assets": []
     },
     {
@@ -10317,6 +10573,22 @@
       "assets": []
     },
     {
+      "id": "ORDIN-MT-50-1998",
+      "title": "Norme tehnice pentru străzile din localitățile rurale",
+      "category": "Ordine",
+      "domain": "Drumuri și străzi rurale",
+      "edition": "Sursă digitală nativă (ORDIN-MT-50-1998.pdf)",
+      "legal_status": "Reproducere din sursă digitală oficială cu rol consultativ. Verificați modificările ulterioare.",
+      "legal_checked_at": "2026-12-24",
+      "integrity": "complet",
+      "path": "documents/ORDIN-MT-50-1998.md",
+      "sha256": "ea94ea55a140ce8504ea672eec8c0c16e7c9c8ed8644dd3e87a4227781a01056",
+      "source_url": "https://www.cnadnr.ro",
+      "redistribution": "approved",
+      "rights_evidence": "Art. 9 lit. b) din Legea 8/1996; act normativ / reglementare tehnică oficială. Publicare aprobată de proprietar la 23.12.2026 (Admin #49).",
+      "assets": []
+    },
+    {
       "id": "ORDIN-MT-50-1998-ANEXA",
       "title": "Norme tehnice privind proiectarea şi realizarea străzilor în localităţile rurale.",
       "category": "Ordine",
@@ -10346,6 +10618,22 @@
       "source_url": "https://legislatie.just.ro",
       "redistribution": "approved",
       "rights_evidence": "Art. 9 lit. b) din Legea 8/1996; act normativ/reglementare tehnică oficială. Publicare aprobată de proprietar la 23.12.2026 (Admin #49).",
+      "assets": []
+    },
+    {
+      "id": "ORDIN-MTCT-MAI-1822-394-2004",
+      "title": "Ordin pentru aprobarea regulamentului privind clasificarea produselor pentru construcții după comportarea la foc",
+      "category": "Ordine",
+      "domain": "Securitate la incendiu",
+      "edition": "Sursă digitală nativă (ORDIN-MTCT-MAI-1822-394-2004.pdf)",
+      "legal_status": "Reproducere din sursă digitală oficială cu rol consultativ. Verificați modificările ulterioare.",
+      "legal_checked_at": "2026-12-24",
+      "integrity": "complet",
+      "path": "documents/ORDIN-MTCT-MAI-1822-394-2004.md",
+      "sha256": "c3db0e1c3869cf1f2cf9aef426327bc14d1f3ec5bc7e1cde6fd61d0264638658",
+      "source_url": "https://www.drimand.ro",
+      "redistribution": "approved",
+      "rights_evidence": "Art. 9 lit. b) din Legea 8/1996; act normativ / reglementare tehnică oficială. Publicare aprobată de proprietar la 23.12.2026 (Admin #49).",
       "assets": []
     },
     {
@@ -11245,6 +11533,22 @@
       "assets": []
     },
     {
+      "id": "PT-R2-2010",
+      "title": "Prescripție tehnică ISCIR pentru ascensoare",
+      "category": "Normative",
+      "domain": "Instalații sub presiune și ridicat",
+      "edition": "Sursă digitală nativă (PT-R2-2010_iscir.pdf)",
+      "legal_status": "Reproducere din sursă digitală oficială cu rol consultativ. Verificați modificările ulterioare.",
+      "legal_checked_at": "2026-12-24",
+      "integrity": "complet",
+      "path": "documents/PT-R2-2010.md",
+      "sha256": "f262797b5c65a178260f00e76d5577beff5240f4cc784b6df207fa34f444d83d",
+      "source_url": "https://www.iscir.ro",
+      "redistribution": "approved",
+      "rights_evidence": "Art. 9 lit. b) din Legea 8/1996; act normativ / reglementare tehnică oficială. Publicare aprobată de proprietar la 23.12.2026 (Admin #49).",
+      "assets": []
+    },
+    {
       "id": "REG-CE-1907-2006",
       "title": "Regulamentul REACH privind înregistrarea, evaluarea, autorizarea și restricționarea substanțelor chimice",
       "category": "Regulamente",
@@ -11277,6 +11581,22 @@
       "assets": []
     },
     {
+      "id": "REGULAMENTUL-CE-852-2004",
+      "title": "Igiena produselor alimentare",
+      "category": "Regulamente",
+      "domain": "Igiena produselor alimentare",
+      "edition": "Sursă digitală nativă (REGULAMENTUL-CE-852-2004.pdf)",
+      "legal_status": "Reproducere din sursă digitală oficială cu rol consultativ. Verificați modificările ulterioare.",
+      "legal_checked_at": "2026-12-24",
+      "integrity": "complet",
+      "path": "documents/REGULAMENTUL-CE-852-2004.md",
+      "sha256": "acee5ef6cc6392c9c805a4170f5a22e54ef5889c35d8cdea7063224391549e6f",
+      "source_url": "https://publications.europa.eu/resource/celex/02004R0852-20210324",
+      "redistribution": "approved",
+      "rights_evidence": "Art. 9 lit. b) din Legea 8/1996; act normativ / reglementare tehnică oficială. Publicare aprobată de proprietar la 23.12.2026 (Admin #49).",
+      "assets": []
+    },
+    {
       "id": "REGULAMENTUL-UE-2024-3110",
       "title": "Comercializarea produselor pentru construcții",
       "category": "Normative",
@@ -11293,6 +11613,22 @@
       "assets": []
     },
     {
+      "id": "ROF-OAR-2025",
+      "title": "Regulamentul de organizare și funcționare a OAR (ediția de confirmat)",
+      "category": "Regulamente",
+      "domain": "Profesie arhitect OAR",
+      "edition": "Sursă digitală nativă (ROF-OAR-2025.pdf)",
+      "legal_status": "Reproducere din sursă digitală oficială cu rol consultativ. Verificați modificările ulterioare.",
+      "legal_checked_at": "2026-12-24",
+      "integrity": "complet",
+      "path": "documents/ROF-OAR-2025.md",
+      "sha256": "d8a6491ce923ff513705dbd19cef4af5b06003f67e923f611329af8845dae39c",
+      "source_url": "https://oar.archi",
+      "redistribution": "approved",
+      "rights_evidence": "Art. 9 lit. b) din Legea 8/1996; act normativ / reglementare tehnică oficială. Publicare aprobată de proprietar la 23.12.2026 (Admin #49).",
+      "assets": []
+    },
+    {
       "id": "RTC-1-2022",
       "title": "Ghid pentru realizarea de lucrări de intervenții integrate la clădirile rezidențiale multifamiliale și la clădirile publice",
       "category": "Ghiduri",
@@ -11306,6 +11642,38 @@
       "source_url": "https://aaecr.ro/wp-content/uploads/2022/12/Monitorul-Oficial-Partea-I-nr.-1213Bis-2022.pdf",
       "redistribution": "approved",
       "rights_evidence": "Art. 9 lit. b) din Legea 8/1996; reglementare tehnică oficială. Publicare aprobată de proprietar la 23.12.2026 (Admin #49).",
+      "assets": []
+    },
+    {
+      "id": "RTC-10-2022",
+      "title": "Metodologie de evaluare vizuală rapidă a clădirilor",
+      "category": "Ghiduri",
+      "domain": "Evaluare seismică",
+      "edition": "Sursă digitală nativă (RTC-10-2022_mdlpa.docx)",
+      "legal_status": "Reproducere din sursă digitală oficială cu rol consultativ. Verificați modificările ulterioare.",
+      "legal_checked_at": "2026-12-24",
+      "integrity": "complet",
+      "path": "documents/RTC-10-2022.md",
+      "sha256": "d33b497e72c1c85e83a0e307f99f9de20a7a013f05a7679e98edfbf84b5df905",
+      "source_url": "https://www.mdlpa.ro",
+      "redistribution": "approved",
+      "rights_evidence": "Art. 9 lit. b) din Legea 8/1996; act normativ / reglementare tehnică oficială. Publicare aprobată de proprietar la 23.12.2026 (Admin #49).",
+      "assets": []
+    },
+    {
+      "id": "RTC-12-2022",
+      "title": "Ghid de bune practici privind măsuri de protecție aplicabile clădirilor existente și clădirilor noi, situate în zone inundabile",
+      "category": "Ghiduri",
+      "domain": "Protecție la inundații",
+      "edition": "Sursă digitală nativă (RTC-12-2022.pdf)",
+      "legal_status": "Reproducere din sursă digitală oficială cu rol consultativ. Verificați modificările ulterioare.",
+      "legal_checked_at": "2026-12-24",
+      "integrity": "complet",
+      "path": "documents/RTC-12-2022.md",
+      "sha256": "e6fb8f0499ca58d79b534ee97cb01fdc501ee640afea5b44b95f48540de67c28",
+      "source_url": "https://inundatii.ro",
+      "redistribution": "approved",
+      "rights_evidence": "Art. 9 lit. b) din Legea 8/1996; act normativ / reglementare tehnică oficială. Publicare aprobată de proprietar la 23.12.2026 (Admin #49).",
       "assets": []
     },
     {
@@ -11437,6 +11805,22 @@
       "assets": []
     },
     {
+      "id": "RTC-5-2022",
+      "title": "Canalizații de telecomunicații (CTc). Fibră optică. Proiectare, execuție, utilizare, întreținere și verificare",
+      "category": "Ghiduri",
+      "domain": "Telecomunicații și fibră optică",
+      "edition": "Sursă digitală nativă (RTC-5-2022.docx)",
+      "legal_status": "Reproducere din sursă digitală oficială cu rol consultativ. Verificați modificările ulterioare.",
+      "legal_checked_at": "2026-12-24",
+      "integrity": "complet",
+      "path": "documents/RTC-5-2022.md",
+      "sha256": "705c6668b6efc03f138b80c744c2b01cd465d8722d0b2205b878d6d759110038",
+      "source_url": "https://www.mdlpa.ro",
+      "redistribution": "approved",
+      "rights_evidence": "Art. 9 lit. b) din Legea 8/1996; act normativ / reglementare tehnică oficială. Publicare aprobată de proprietar la 23.12.2026 (Admin #49).",
+      "assets": []
+    },
+    {
       "id": "RTC-6-2022",
       "title": "Ghid privind metodele de remediere în clădiri existente pentru reducerea nivelului de expunere la radon",
       "category": "Ghiduri",
@@ -11466,6 +11850,22 @@
       "source_url": "https://legislatie.just.ro",
       "redistribution": "approved",
       "rights_evidence": "Art. 9 lit. b) din Legea 8/1996; act normativ/reglementare tehnică oficială. Publicare aprobată de proprietar la 23.12.2026 (Admin #49).",
+      "assets": []
+    },
+    {
+      "id": "RTC-8-2022",
+      "title": "Ghid privind managementul și monitorizarea informațiilor generate în sistem BIM",
+      "category": "Ghiduri",
+      "domain": "Digitalizare și BIM",
+      "edition": "Sursă digitală nativă (RTC-8-2022.docx)",
+      "legal_status": "Reproducere din sursă digitală oficială cu rol consultativ. Verificați modificările ulterioare.",
+      "legal_checked_at": "2026-12-24",
+      "integrity": "complet",
+      "path": "documents/RTC-8-2022.md",
+      "sha256": "e8314264674a4ed70d01964a9cc403e4f46e53ab507501a75cf15993684b02d2",
+      "source_url": "https://www.mdlpa.ro",
+      "redistribution": "approved",
+      "rights_evidence": "Art. 9 lit. b) din Legea 8/1996; act normativ / reglementare tehnică oficială. Publicare aprobată de proprietar la 23.12.2026 (Admin #49).",
       "assets": []
     },
     {
