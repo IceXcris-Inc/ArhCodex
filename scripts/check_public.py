@@ -114,6 +114,8 @@ def check_markdown(text, rel, allowed):
     require(not re.search(r"(?m)^[ \t]*(?:(?:>[ \t]*|(?:[-+*]|[0-9]{1,9}[.)])[ \t]+))*\[(?:\\[^\r\n]|[^\[\]\\]){1,999}\]:", text), f"Use explicit inline links: {rel}")
     # HTMLParser and browser HTML comment recovery differ; no declarations are needed.
     require(not re.search(r"<!|<\?", text), f"Unsupported HTML declaration: {rel}")
+    # Escaped structural tags would be shown to readers as raw code.
+    require(not re.search(r"&lt;/?(?:div|span|table|tr|td)>", text), f"Escaped HTML markup: {rel}")
     parser = FormattingHTML(rel)
     parser.feed(text)
     parser.close()
