@@ -1,3 +1,5 @@
+import collections
+from html import unescape
 import re
 import json
 from pathlib import Path
@@ -9,6 +11,8 @@ import zipfile
 import hashlib
 import shutil
 
+from markdown_it import MarkdownIt
+
 ROOT = Path(__file__).resolve().parents[1]
 # Independent expected inventory: the public web contract, not build_web.SITE.
 PUBLIC_SITE = {
@@ -17,7 +21,23 @@ PUBLIC_SITE = {
     "README.md", "METHODOLOGY.md", "PRIVACY.md", "REFERENCES.md",
     "SUPPORT.md", "TERMS.md", "references.json",
     "assets/brand.svg", "assets/mark.svg", "assets/site.css", "assets/site.js",
+    "assets/act.css", "assets/act.js",
 }
+# Independent of act_page: headings that become page bars, the editorial sheet or the page title.
+MOVED = re.compile(r"PDF p\. \d|Pagina (PDF )?\d+$|Pagina tipărită \d+ \(PDF|Fișa editorială ArhCodex"
+                   r"|Text(ul)? (confruntat cu originalul|oficial afișat de Portalul Legislativ)$")
+
+
+def words(html):
+    return collections.Counter(re.findall(r"\w+", unescape(re.sub(r"<[^>]*>", " ", html))))
+
+
+def act_text(html):
+    """Act text and editorial sheet, without the navigation the page adds."""
+    main = html.split('<main id="text">', 1)[1].split("</main>")[0]
+    sheet = html.split("<summary>Fișa editorială</summary>", 1)[1].split("<p>Integritate:")[0]
+    return sheet + re.sub(r'<a class="(num|orig)".*?</a>|<button type="button" class="cite">.*?</button>', "", main)
+
 
 class WebBundleTests(unittest.TestCase):
     def build(self, out):
@@ -46,16 +66,29 @@ class WebBundleTests(unittest.TestCase):
                 for d in catalog["documents"]:
                     self.assertEqual(d["redistribution"], "approved")
                     source = "library/" + d["path"]
-                    page = source[:-3] + ".html"
+                    page = f"acte/{d['id']}/index.html"
                     readers.add(page)
                     expected.add(page)
-                    self.assertIn(f'href="{page}"'.encode(), listing)
+                    self.assertIn(f'href="acte/{d["id"]}/"'.encode(), listing)
                     self.assertIn(f'href="{source}"'.encode(), listing)
-                    raw = z.read(source).decode()
+                    raw = z.read(source).decode().replace("&lt;pre>", "<pre>").replace("&lt;/pre>", "</pre>")
                     html = z.read(page).decode()
                     self.assertIn('lang="ro"', html)
-                    self.assertIn(f'href="{d["id"]}.md"', html)
-                    body = html.split("<main>", 1)[1].split("</main>")[0]
+                    self.assertIn(f'href="../../{source}"', html)
+                    body = act_text(html)
+                    md = MarkdownIt("commonmark", {"html": True}).enable("table").disable("lheading")
+                    moved = collections.Counter()
+                    for m in re.finditer(r"^#{1,6} +(.*)$", raw, re.M):
+                        if m.start() == 0 or MOVED.match(m[1].strip()):
+                            moved += words(md.renderInline(m[1]))
+                    before, after = words(md.render(raw)), words(body)
+                    self.assertFalse(after - before, page)
+                    self.assertFalse(before - after - moved, page)
+                    anchors = re.findall(r' id="([^"]+)"', html)
+                    self.assertEqual(len(anchors), len(set(anchors)), page)
+                    self.assertLessEqual(set(re.findall(r'href="#([^"]+)"', html)), set(anchors), page)
+                    for target in re.findall(r'<a class="act" href="\.\./([^"]+)/"', body):
+                        self.assertIn(f"acte/{target}/index.html", names)
                     pipes = re.findall(r"^ *\| *:?-{3,}.*\|", raw, re.M)
                     self.assertEqual(body.count("<table"), raw.count("<table") + len(pipes), page)
                     rows = re.findall(r"^ *(\|.*\|) *$", raw, re.M)
@@ -72,7 +105,9 @@ class WebBundleTests(unittest.TestCase):
                     for marker, attr in (("!", "src"), ("", "href")):
                         urls = [url for prefix, url in re.findall(r"(!?)\[[^\]\n]*\]\(([^)]+)\)", raw)
                                 if prefix == marker]
-                        self.assertEqual(urls, re.findall(rf' {attr}="([^"]+)"', body), page)
+                        found = re.findall(rf' {attr}="([^"]+)"', re.sub(r'<a class="act"[^>]*>', "", body))
+                        self.assertEqual(sorted(urls), sorted(u.removeprefix("../../library/documents/")
+                                                              for u in found), page)
                         for url in urls:
                             if not url.startswith("https://"):
                                 self.assertIn("library/documents/" + url, names)
@@ -109,7 +144,7 @@ class WebBundleSafetyTests(unittest.TestCase):
         self.root = self.temp / "repo"
         self.root.mkdir()
         (self.root / "scripts").mkdir()
-        for name in ("build_web.py", "check_public.py", "build_pages.py",
+        for name in ("build_web.py", "act_page.py", "check_public.py", "build_pages.py",
                      "build_catalog_page.py", "build_references.py"):
             shutil.copyfile(ROOT / "scripts" / name, self.root / "scripts" / name)
         for name in PUBLIC_SITE:
@@ -184,13 +219,35 @@ class WebBundleSafetyTests(unittest.TestCase):
         result = self.build(output)
         self.assertEqual(result.returncode, 0, result.stderr)
         with zipfile.ZipFile(output) as archive:
-            page = archive.read("library/documents/TEST-1.html").decode()
+            page = archive.read("acte/TEST-1/index.html").decode()
+            self.assertIn('<form id="go" hidden>', page)
             self.assertIn("Știință &lt;/title&gt;&lt;script&gt;", page)
             self.assertNotIn("<script>", page)
+            self.assertIn("script-src 'self'", page)
         self.doc_path.write_text('<div onclick="alert(1)">text</div>')
         self.doc["sha256"] = self.digest(self.doc_path)
         self.catalog()
         self.rejected("Active or unsupported HTML attribute")
+
+    def test_page_anchors_pdf_links_and_ocr_warning(self):
+        self.doc.update(source_url="https://example.invalid/act.pdf", edition="Text OCR")
+        self.doc_path.write_text(
+            "# Titlu\n\n## PDF p. 2 / pagina tipărită 7 / Monitorul Oficial p. 3\n\nPrimul punct:\n- unu\n\n"
+            "## PDF p. 3 / fără folio\n\nAl doilea.\n", encoding="utf-8")
+        self.doc["sha256"] = self.digest(self.doc_path)
+        self.catalog()
+        for script, args in (("check_public.py", ["--write-index"]), ("build_catalog_page.py", [])):
+            subprocess.run([sys.executable, str(self.root / "scripts" / script), *args],
+                           check=True, capture_output=True)
+        self.commit()
+        result = self.build()
+        self.assertEqual(result.returncode, 0, result.stderr)
+        with zipfile.ZipFile(self.temp / "site.zip") as archive:
+            page = archive.read("acte/TEST-1/index.html").decode()
+        for part in ('id="pagina-7"', 'href="https://example.invalid/act.pdf#page=2"',
+                     "<span>Monitorul Oficial p. 3</span>", 'id="pdf-3"', "<span>fără folio</span>",
+                     'class="warn"'):
+            self.assertIn(part, page)
 
     def test_existing_manifest_not_overwritten(self):
         manifest = self.temp / "site.manifest.json"
@@ -253,7 +310,7 @@ class WebBundleSafetyTests(unittest.TestCase):
         with zipfile.ZipFile(self.temp / "site.zip") as archive:
             self.assertEqual(set(archive.namelist()), PUBLIC_SITE | {
                 "library/catalog.json", "library/INDEX.md", "library/ACCESS-CHECK.md",
-                "library/documents/TEST-1.md", "library/documents/TEST-1.html"})
+                "library/documents/TEST-1.md", "acte/TEST-1/index.html"})
             self.assertNotIn("unregistered.txt", archive.namelist())
 
     def test_credential_signature_in_committed_allowed_file_rejected(self):
