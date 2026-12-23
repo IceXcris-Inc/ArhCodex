@@ -229,6 +229,12 @@ class WebBundleSafetyTests(unittest.TestCase):
         self.catalog()
         self.rejected("Active or unsupported HTML attribute")
 
+    def test_escaped_structural_markup_rejected(self):
+        self.doc_path.write_text("&lt;div>Articolul 1&lt;/div>")
+        self.doc["sha256"] = self.digest(self.doc_path)
+        self.catalog()
+        self.rejected("Escaped HTML markup")
+
     def test_page_anchors_pdf_links_and_ocr_warning(self):
         self.doc.update(source_url="https://example.invalid/act.pdf", edition="Text OCR")
         self.doc_path.write_text(
