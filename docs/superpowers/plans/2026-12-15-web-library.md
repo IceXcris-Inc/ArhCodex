@@ -32,16 +32,4 @@ Constraints: FREE-FIRST, PAYG OFF, one writer, separate merge/deploy/distributio
 - [ ] Verify actual Hostinger capacity and permitted library use; pilot only approved public documents. Private evidence and backup remain separate.
 - [ ] Do not delete Git history or originals. Test restoration and SHA-256 parity before any storage migration.
 
-### Hostinger static dry run
-
-After merge, restrict the production-arhcodex environment to main and require owner review before releasing credentials. Configure these five environment secrets only.
-
-- `DEPLOY_HOST` — SSH hostname or IPv4 address
-- `DEPLOY_PORT` — numeric SSH port
-- `DEPLOY_USER` — `u681577196`
-- `DEPLOY_SSH_KEY` — dedicated noninteractive private key
-- `DEPLOY_KNOWN_HOSTS` — independently verified OpenSSH host key lines matching the host and port (use `[host]:port` for nonstandard ports)
-
-Confirm quota, hosting policy, SSH/SFTP and Python 3 availability first. Only icexcris may dispatch or rerun from main. Supply the full lowercase 40-character SHA of a reviewed main commit with a successful push run of `.github/workflows/ci.yml` on main for that exact SHA. Rerun all jobs together because artifacts are attempt-specific. Review the artifact and manifest before approving staging.
-
-Each approved dry run leaves a private `/home/u681577196/.arhcodex.*` directory, possibly incomplete on failure. Review and remove obsolete staging directories individually to reclaim quota. The workflow never publishes. The sole future live target is `/home/u681577196/domains/icexcris.com/public_html/archcodex`. Require independent review, a verified backup and rollback procedure, and separate explicit owner approval for that exact SHA and artifact digest before implementing or running a live promotion. Keep Pages and MCP unchanged pending the acceptance and separate distribution approvals above.
+Hostinger was dropped on 2026-12-23. The site is published through GitHub Pages (`.github/workflows/pages.yml`).
