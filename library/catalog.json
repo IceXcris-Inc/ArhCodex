@@ -98,6 +98,22 @@
       "assets": []
     },
     {
+      "id": "AND-563-2001",
+      "title": "Instrucțiuni tehnice privind metodologia de determinare a planeității suprafeței drumurilor cu ajutorul analizorului de profil longitudinal APL 72.",
+      "category": "Normative",
+      "domain": "Transporturi",
+      "edition": "PDF oficial digital nativ (17 pagini, MDLPA / Monitorul Oficial)",
+      "legal_status": "Reproducere din sursă PDF oficială (MDLPA / Monitorul Oficial) cu rol consultativ. Verificați modificările ulterioare.",
+      "legal_checked_at": "2026-12-24",
+      "integrity": "complet",
+      "path": "documents/AND-563-2001.md",
+      "sha256": "419c05dfc7fd1510e515de2dc07ab582e1991c7e50bc5c9792c54c48a3a6a268",
+      "source_url": "https://www.mdlpa.ro/userfiles/reglementari/Domeniul_XXVI/26_67_AND_563_2000.pdf",
+      "redistribution": "approved",
+      "rights_evidence": "Art. 9 lit. b) din Legea 8/1996; reglementare tehnică oficială. Publicare aprobată de proprietar la 23.12.2026 (Admin #49).",
+      "assets": []
+    },
+    {
       "id": "AND-565-2001",
       "title": "Instrucțiuni tehnice privind metodologia de determinare a planeității suprafețelor drumurilor cu ajutorul BUMP Integratorului BI.",
       "category": "Normative",
@@ -146,6 +162,22 @@
       "assets": []
     },
     {
+      "id": "BC-7-1997",
+      "title": "Metodologie privind executarea lucrărilor de introducere a cadastrului imobiliar din localităţi. Metodologie privind executarea lucrărilor de introducere a cadastrului reţelelor edilitare în localităţi.",
+      "category": "Normative",
+      "domain": "Geodezie și cadastru",
+      "edition": "PDF oficial digital nativ (71 pagini, MDLPA / Monitorul Oficial)",
+      "legal_status": "Reproducere din sursă PDF oficială (MDLPA / Monitorul Oficial) cu rol consultativ. Verificați modificările ulterioare.",
+      "legal_checked_at": "2026-12-24",
+      "integrity": "complet",
+      "path": "documents/BC-7-1997.md",
+      "sha256": "1e892ffd6acad36631ac4b7f6303cc77568db8bdcba127f79206369c1af13226",
+      "source_url": "https://www.mdlpa.ro/userfiles/reglementari/Domeniul_XVI/16_2_bc_7_1997.pdf",
+      "redistribution": "approved",
+      "rights_evidence": "Art. 9 lit. b) din Legea 8/1996; reglementare tehnică oficială. Publicare aprobată de proprietar la 23.12.2026 (Admin #49).",
+      "assets": []
+    },
+    {
       "id": "C-107-0-2002",
       "title": "Normativ pentru proiectarea și execuția lucrărilor de izolații termice de clădiri",
       "category": "Normative",
@@ -157,6 +189,38 @@
       "path": "documents/C-107-0-2002.md",
       "sha256": "6bd008bb9c82460faf964438ce302891a6462b93cbde68e9ee6d486959ad0066",
       "source_url": "https://legislatie.just.ro",
+      "redistribution": "approved",
+      "rights_evidence": "Art. 9 lit. b) din Legea 8/1996; reglementare tehnică oficială. Publicare aprobată de proprietar la 23.12.2026 (Admin #49).",
+      "assets": []
+    },
+    {
+      "id": "C-107-1-2005-COMPLETARE-1",
+      "title": "Normativ privind calculul termotehnic al elementelor de construcţie ale clădirilor.",
+      "category": "Normative",
+      "domain": "Izolații",
+      "edition": "PDF oficial digital nativ (5 pagini, MDLPA / Monitorul Oficial)",
+      "legal_status": "Reproducere din sursă PDF oficială (MDLPA / Monitorul Oficial) cu rol consultativ. Verificați modificările ulterioare.",
+      "legal_checked_at": "2026-12-24",
+      "integrity": "complet",
+      "path": "documents/C-107-1-2005-COMPLETARE-1.md",
+      "sha256": "1f2133c405d5b7ad4145f409d46c3de47ddae820366afe19f044aa2022a3da24",
+      "source_url": "https://www.mdlpa.ro/userfiles/reglementari/Domeniul_IX/09_21_2_C_107_2013_completare_1.pdf",
+      "redistribution": "approved",
+      "rights_evidence": "Art. 9 lit. b) din Legea 8/1996; reglementare tehnică oficială. Publicare aprobată de proprietar la 23.12.2026 (Admin #49).",
+      "assets": []
+    },
+    {
+      "id": "C-107-1-2005-COMPLETARE-2",
+      "title": "Normativ privind calculul termotehnic al elementelor de construcţie ale clădirilor.",
+      "category": "Normative",
+      "domain": "Izolații",
+      "edition": "PDF oficial digital nativ (838 pagini, MDLPA / Monitorul Oficial)",
+      "legal_status": "Reproducere din sursă PDF oficială (MDLPA / Monitorul Oficial) cu rol consultativ. Verificați modificările ulterioare.",
+      "legal_checked_at": "2026-12-24",
+      "integrity": "complet",
+      "path": "documents/C-107-1-2005-COMPLETARE-2.md",
+      "sha256": "2c7749829f68fdfe561b564d9d4a482891607da4b1775fd53fa59434eb503537",
+      "source_url": "https://www.mdlpa.ro/userfiles/reglementari/Domeniul_IX/09_21_3_C_107_2013_completare_2.pdf",
       "redistribution": "approved",
       "rights_evidence": "Art. 9 lit. b) din Legea 8/1996; reglementare tehnică oficială. Publicare aprobată de proprietar la 23.12.2026 (Admin #49).",
       "assets": []
@@ -205,6 +269,22 @@
       "path": "documents/C-116-1982.md",
       "sha256": "71f54d206c785e5ac5da888ea150ce38966a3b91dbccbdab549ac55678be2cf9",
       "source_url": "https://legislatie.just.ro",
+      "redistribution": "approved",
+      "rights_evidence": "Art. 9 lit. b) din Legea 8/1996; reglementare tehnică oficială. Publicare aprobată de proprietar la 23.12.2026 (Admin #49).",
+      "assets": []
+    },
+    {
+      "id": "C-125-2013",
+      "title": "Normativ privind acustica în construcții și zone urbane",
+      "category": "Normative",
+      "domain": "Acustică",
+      "edition": "PDF oficial digital nativ (298 pagini, MDLPA / Monitorul Oficial)",
+      "legal_status": "Reproducere din sursă PDF oficială (MDLPA / Monitorul Oficial) cu rol consultativ. Verificați modificările ulterioare.",
+      "legal_checked_at": "2026-12-24",
+      "integrity": "complet",
+      "path": "documents/C-125-2013.md",
+      "sha256": "3070a3aca2e250f1493c491fd0aa08104d50e55c9a521b0865089b4cee1589c2",
+      "source_url": "https://www.mdlpa.ro/userfiles/reglementari/Domeniul_IX/09_24_C_125__1_2013.pdf",
       "redistribution": "approved",
       "rights_evidence": "Art. 9 lit. b) din Legea 8/1996; reglementare tehnică oficială. Publicare aprobată de proprietar la 23.12.2026 (Admin #49).",
       "assets": []
@@ -786,6 +866,22 @@
       "assets": []
     },
     {
+      "id": "CR-2-1-1-1-2022",
+      "title": "Cod de proiectare a construcţiilor cu pereţi structurali de beton armat.",
+      "category": "Normative",
+      "domain": "Calcul structuri",
+      "edition": "PDF oficial digital nativ (61 pagini, MDLPA / Monitorul Oficial)",
+      "legal_status": "Reproducere din sursă PDF oficială (MDLPA / Monitorul Oficial) cu rol consultativ. Verificați modificările ulterioare.",
+      "legal_checked_at": "2026-12-24",
+      "integrity": "complet",
+      "path": "documents/CR-2-1-1-1-2022.md",
+      "sha256": "522bf8e66029d4c5440fd505a7b90bc0c0f923acbe12cf1bfddb36f42148bb29",
+      "source_url": "https://www.mdlpa.ro/uploads/articole/attachments/65c0cd199ad03245215073.pdf",
+      "redistribution": "approved",
+      "rights_evidence": "Art. 9 lit. b) din Legea 8/1996; reglementare tehnică oficială. Publicare aprobată de proprietar la 23.12.2026 (Admin #49).",
+      "assets": []
+    },
+    {
       "id": "CR-6-2006",
       "title": "Cod de proiectare pentru structuri din zidărie.",
       "category": "Normative",
@@ -861,6 +957,22 @@
       "path": "documents/GE-001-1996.md",
       "sha256": "4c3c787ed44d622a9e992da1b87856e703d8869bab9ef14f936ad8a72ce743ff",
       "source_url": "https://legislatie.just.ro",
+      "redistribution": "approved",
+      "rights_evidence": "Art. 9 lit. b) din Legea 8/1996; reglementare tehnică oficială. Publicare aprobată de proprietar la 23.12.2026 (Admin #49).",
+      "assets": []
+    },
+    {
+      "id": "GE-002-1996",
+      "title": "Ghid de utilizare pentru minibetoniere care se deplasează pe şenile de cauciuc.",
+      "category": "Ghiduri",
+      "domain": "Utilaje",
+      "edition": "PDF oficial digital nativ (7 pagini, MDLPA / Monitorul Oficial)",
+      "legal_status": "Reproducere din sursă PDF oficială (MDLPA / Monitorul Oficial) cu rol consultativ. Verificați modificările ulterioare.",
+      "legal_checked_at": "2026-12-24",
+      "integrity": "complet",
+      "path": "documents/GE-002-1996.md",
+      "sha256": "c78309cbb7e6a441c86543f607425a5e950122d00ccae66d00085565e6f565fb",
+      "source_url": "https://www.mdlpa.ro/userfiles/reglementari/Domeniul_XXIII/23_10_11_GE_002_1996.pdf",
       "redistribution": "approved",
       "rights_evidence": "Art. 9 lit. b) din Legea 8/1996; reglementare tehnică oficială. Publicare aprobată de proprietar la 23.12.2026 (Admin #49).",
       "assets": []
@@ -1618,6 +1730,22 @@
       "assets": []
     },
     {
+      "id": "GP-046-1998",
+      "title": "Ghid de proiectare şi execuţie pentru construcţiile aferente căii de rulare a tramvaielor. Satisfacerea exigenţelor de calitate.",
+      "category": "Ghiduri",
+      "domain": "Transporturi",
+      "edition": "PDF oficial digital nativ (48 pagini, MDLPA / Monitorul Oficial)",
+      "legal_status": "Reproducere din sursă PDF oficială (MDLPA / Monitorul Oficial) cu rol consultativ. Verificați modificările ulterioare.",
+      "legal_checked_at": "2026-12-24",
+      "integrity": "complet",
+      "path": "documents/GP-046-1998.md",
+      "sha256": "080b302b50f4060199b4c1afcc62e39e11eb5c39d28673838dfab8f426b12a88",
+      "source_url": "https://www.mdlpa.ro/userfiles/reglementari/Domeniul_XXVI/26_30_36_GP_046_1999.pdf",
+      "redistribution": "approved",
+      "rights_evidence": "Art. 9 lit. b) din Legea 8/1996; reglementare tehnică oficială. Publicare aprobată de proprietar la 23.12.2026 (Admin #49).",
+      "assets": []
+    },
+    {
       "id": "GP-051-2000",
       "title": "Ghid de proiectare, execuţie şi exploatare a centralelor termice mici.",
       "category": "Ghiduri",
@@ -2365,6 +2493,22 @@
       "path": "documents/GT-001-1996.md",
       "sha256": "96f0496277ec8796738f566f50cd9de6a9d11345fc17a20d2188b12f552f6f90",
       "source_url": "https://legislatie.just.ro",
+      "redistribution": "approved",
+      "rights_evidence": "Art. 9 lit. b) din Legea 8/1996; reglementare tehnică oficială. Publicare aprobată de proprietar la 23.12.2026 (Admin #49).",
+      "assets": []
+    },
+    {
+      "id": "GT-014-1997",
+      "title": "Ghid tehnic privind diagnosticarea regimului de funcţionare şi a comportării în exploatare a aerotermelor de perete şi tavan. Ghid pentru proiectarea şi utilizarea cofrajelor în construcţii.",
+      "category": "Ghiduri",
+      "domain": "Termice, HVAC, gaze Organizare șantier",
+      "edition": "PDF oficial digital nativ (15 pagini, MDLPA / Monitorul Oficial)",
+      "legal_status": "Reproducere din sursă PDF oficială (MDLPA / Monitorul Oficial) cu rol consultativ. Verificați modificările ulterioare.",
+      "legal_checked_at": "2026-12-24",
+      "integrity": "complet",
+      "path": "documents/GT-014-1997.md",
+      "sha256": "79a9075c15eb868ab685d80c86b57fda4210714b94b53592fb0adeaf49d1d418",
+      "source_url": "https://www.mdlpa.ro/userfiles/reglementari/Domeniul_XIV/14_10_GT_014_1997.pdf",
       "redistribution": "approved",
       "rights_evidence": "Art. 9 lit. b) din Legea 8/1996; reglementare tehnică oficială. Publicare aprobată de proprietar la 23.12.2026 (Admin #49).",
       "assets": []
@@ -3723,6 +3867,22 @@
       "source_url": "https://legislatie.just.ro",
       "redistribution": "approved",
       "rights_evidence": "Art. 9 lit. b) din Legea 8/1996; act normativ/reglementare tehnică oficială. Publicare aprobată de proprietar la 23.12.2026 (Admin #49).",
+      "assets": []
+    },
+    {
+      "id": "I-7-2011",
+      "title": "Instalații electrice aferente clădirilor, cu modificările ulterioare",
+      "category": "Normative",
+      "domain": "Construcții și reglementări tehnice",
+      "edition": "PDF oficial digital nativ (471 pagini, MDLPA / Monitorul Oficial)",
+      "legal_status": "Reproducere din sursă PDF oficială (MDLPA / Monitorul Oficial) cu rol consultativ. Verificați modificările ulterioare.",
+      "legal_checked_at": "2026-12-24",
+      "integrity": "complet",
+      "path": "documents/I-7-2011.md",
+      "sha256": "71c5bd4e882b7fe0af73034613656acc10f51093cc828d9b4b323e8345a39789",
+      "source_url": "https://www.mdlpa.ro/userfiles/reglementari/Domeniul_XII/12_6_I_7_2011.pdf",
+      "redistribution": "approved",
+      "rights_evidence": "Art. 9 lit. b) din Legea 8/1996; reglementare tehnică oficială. Publicare aprobată de proprietar la 23.12.2026 (Admin #49).",
       "assets": []
     },
     {
@@ -8966,6 +9126,22 @@
       "assets": []
     },
     {
+      "id": "NP-127-2009",
+      "title": "Normativ de securitate la incendiu a parcajelor subterane pentru autoturisme",
+      "category": "Normative",
+      "domain": "Incendiu",
+      "edition": "PDF oficial digital nativ (14 pagini, MDLPA / Monitorul Oficial)",
+      "legal_status": "Reproducere din sursă PDF oficială (MDLPA / Monitorul Oficial) cu rol consultativ. Verificați modificările ulterioare.",
+      "legal_checked_at": "2026-12-24",
+      "integrity": "complet",
+      "path": "documents/NP-127-2009.md",
+      "sha256": "0db0e1c849bf258dbf19e0d2c5d7e2c7d0f6070a1e29a00624378b0774d6bab7",
+      "source_url": "https://www.mdlpa.ro/userfiles/reglementari/Domeniul_XXVIII/28_14_NP_127_2009.pdf",
+      "redistribution": "approved",
+      "rights_evidence": "Art. 9 lit. b) din Legea 8/1996; reglementare tehnică oficială. Publicare aprobată de proprietar la 23.12.2026 (Admin #49).",
+      "assets": []
+    },
+    {
       "id": "NP-128-2011",
       "title": "Normativ privind calculul loviturii de berbec la conductele pentru transportul apei.",
       "category": "Normative",
@@ -10471,6 +10647,22 @@
       "assets": []
     },
     {
+      "id": "P-118-2-2013",
+      "title": "Normativ privind securitatea la incendiu a construcțiilor, partea a II-a - Instalații de stingere",
+      "category": "Normative",
+      "domain": "Incendiu, instalații de stingere",
+      "edition": "PDF oficial digital nativ (302 pagini, MDLPA / Monitorul Oficial)",
+      "legal_status": "Reproducere din sursă PDF oficială (MDLPA / Monitorul Oficial) cu rol consultativ. Verificați modificările ulterioare.",
+      "legal_checked_at": "2026-12-24",
+      "integrity": "complet",
+      "path": "documents/P-118-2-2013.md",
+      "sha256": "6f20fdf7a5e2e9e78c5b2fa342638d02a08f5cd141b276953053c01f22466166",
+      "source_url": "https://www.mdlpa.ro/userfiles/reglementari/Domeniul_XXVIII/28_15_P118_2_2013.pdf",
+      "redistribution": "approved",
+      "rights_evidence": "Art. 9 lit. b) din Legea 8/1996; reglementare tehnică oficială. Publicare aprobată de proprietar la 23.12.2026 (Admin #49).",
+      "assets": []
+    },
+    {
       "id": "P-118-3-2015",
       "title": "Normativ privind securitatea la incendiu a construcțiilor, Partea a III-a, Instalații de detectare, semnalizare și alarmare incendiu",
       "category": "Normative",
@@ -10877,6 +11069,22 @@
       "assets": []
     },
     {
+      "id": "PCC-002-1999",
+      "title": "Proceduri pentru atestarea conformitatii produselor destinate constructiilor la furnizor: produse pentru stingerea incendiilor.",
+      "category": "Normative",
+      "domain": "Organizare șantier",
+      "edition": "PDF oficial digital nativ (17 pagini, MDLPA / Monitorul Oficial)",
+      "legal_status": "Reproducere din sursă PDF oficială (MDLPA / Monitorul Oficial) cu rol consultativ. Verificați modificările ulterioare.",
+      "legal_checked_at": "2026-12-24",
+      "integrity": "complet",
+      "path": "documents/PCC-002-1999.md",
+      "sha256": "853e2ae50968784cd136713432c7b4a8c0b6da578ba0cf22fd58f124ddcb3e16",
+      "source_url": "https://www.mdlpa.ro/userfiles/reglementari/Domeniul_XX/20_4_PCC_022_1999.pdf",
+      "redistribution": "approved",
+      "rights_evidence": "Art. 9 lit. b) din Legea 8/1996; reglementare tehnică oficială. Publicare aprobată de proprietar la 23.12.2026 (Admin #49).",
+      "assets": []
+    },
+    {
       "id": "PCC-003-1999",
       "title": "Proceduri pentru atestarea conformităţii produselor destinate construcţiilor la furnizor: ancoraje şi blocaje pentru precomprimarea betonului.",
       "category": "Normative",
@@ -11085,6 +11293,22 @@
       "assets": []
     },
     {
+      "id": "RTC-1-2022",
+      "title": "Ghid pentru realizarea de lucrări de intervenții integrate la clădirile rezidențiale multifamiliale și la clădirile publice",
+      "category": "Ghiduri",
+      "domain": "Cerințe fundamentale",
+      "edition": "PDF oficial digital nativ (76 pagini, MDLPA / Monitorul Oficial)",
+      "legal_status": "Reproducere din sursă PDF oficială (MDLPA / Monitorul Oficial) cu rol consultativ. Verificați modificările ulterioare.",
+      "legal_checked_at": "2026-12-24",
+      "integrity": "complet",
+      "path": "documents/RTC-1-2022.md",
+      "sha256": "2a7cadbf88a31d205b5756f3b6f5af546d30eeabdbb8c2297157a6ee931d5e1f",
+      "source_url": "https://aaecr.ro/wp-content/uploads/2022/12/Monitorul-Oficial-Partea-I-nr.-1213Bis-2022.pdf",
+      "redistribution": "approved",
+      "rights_evidence": "Art. 9 lit. b) din Legea 8/1996; reglementare tehnică oficială. Publicare aprobată de proprietar la 23.12.2026 (Admin #49).",
+      "assets": []
+    },
+    {
       "id": "RTC-13-2024",
       "title": "Ghid informativ privind stabilirea compoziției betonului în funcție de nivelurile de performanță ale betonului.",
       "category": "Normative",
@@ -11178,6 +11402,38 @@
       "source_url": "https://legislatie.just.ro",
       "redistribution": "approved",
       "rights_evidence": "Art. 9 lit. b) din Legea 8/1996; act normativ/reglementare tehnică oficială. Publicare aprobată de proprietar la 23.12.2026 (Admin #49).",
+      "assets": []
+    },
+    {
+      "id": "RTC-3-2022",
+      "title": "Ghid privind implementarea măsurilor de creștere a performanței energetice aplicabile clădirilor existente, în etapele de proiectare, execuție și recepție, exploatare și urmărire a comportării în timp pentru îndeplinirea cerințelor nZEB",
+      "category": "Ghiduri",
+      "domain": "Energie",
+      "edition": "PDF oficial digital nativ (148 pagini, MDLPA / Monitorul Oficial)",
+      "legal_status": "Reproducere din sursă PDF oficială (MDLPA / Monitorul Oficial) cu rol consultativ. Verificați modificările ulterioare.",
+      "legal_checked_at": "2026-12-24",
+      "integrity": "complet",
+      "path": "documents/RTC-3-2022.md",
+      "sha256": "64400306281a99cd8670362b19c2ccba2f40cddc650b1bf2ceafe33a8dff83ed",
+      "source_url": "https://aaecr.ro/wp-content/uploads/2022/11/Monitorul-Oficial-Partea-I-nr.-1098Bis.pdf",
+      "redistribution": "approved",
+      "rights_evidence": "Art. 9 lit. b) din Legea 8/1996; reglementare tehnică oficială. Publicare aprobată de proprietar la 23.12.2026 (Admin #49).",
+      "assets": []
+    },
+    {
+      "id": "RTC-4-2022",
+      "title": "Ghid privind implementarea măsurilor de creștere a performanței energetice aplicabile clădirilor noi, în etapele de proiectare,execuție și recepție, exploatare și urmărire a comportării în timp pentru îndeplinirea cerințelor nZEB",
+      "category": "Ghiduri",
+      "domain": "Energie",
+      "edition": "PDF oficial digital nativ (148 pagini, MDLPA / Monitorul Oficial)",
+      "legal_status": "Reproducere din sursă PDF oficială (MDLPA / Monitorul Oficial) cu rol consultativ. Verificați modificările ulterioare.",
+      "legal_checked_at": "2026-12-24",
+      "integrity": "complet",
+      "path": "documents/RTC-4-2022.md",
+      "sha256": "b9f8a0014d713a68459083361697404a5e5b57144e6c7443f1489eb476810137",
+      "source_url": "https://aaecr.ro/wp-content/uploads/2022/11/Monitorul-Oficial-Partea-I-nr.-1099Bis.pdf",
+      "redistribution": "approved",
+      "rights_evidence": "Art. 9 lit. b) din Legea 8/1996; reglementare tehnică oficială. Publicare aprobată de proprietar la 23.12.2026 (Admin #49).",
       "assets": []
     },
     {
