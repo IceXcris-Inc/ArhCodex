@@ -178,6 +178,22 @@
       "assets": []
     },
     {
+      "id": "CR-0-2012",
+      "title": "Cod de proiectare.Bazele proiectării construcțiilor.",
+      "category": "Normative",
+      "domain": "Calcul structuri",
+      "edition": "Original PDF arhivat (33 pagini, conversie PDF v3 PASS_TECHNICAL_CANDIDATE)",
+      "legal_status": "Reproducere din sursă PDF oficială arhivată cu rol consultativ. Statut juridic actual necertificat.",
+      "legal_checked_at": "2026-12-23",
+      "integrity": "complet",
+      "path": "documents/CR-0-2012.md",
+      "sha256": "73281f361c99ad9dede53fb2d767b9935b13e7b01d695aeea046c436e555a645",
+      "source_url": "https://legislatie.just.ro",
+      "redistribution": "approved",
+      "rights_evidence": "Art. 9 lit. b) din Legea 8/1996; reglementare tehnică oficială. Publicare aprobată de proprietar la 23.12.2026 (Admin #49).",
+      "assets": []
+    },
+    {
       "id": "CR-0-2012-COMPLETARE",
       "title": "Completare la Cod de proiectare.Bazele proiectării construcțiilor",
       "category": "Normative",
@@ -239,6 +255,22 @@
       "source_url": "https://legislatie.just.ro",
       "redistribution": "approved",
       "rights_evidence": "Art. 9 lit. b) din Legea 8/1996; act normativ/reglementare tehnică oficială. Publicare aprobată de proprietar la 23.12.2026 (Admin #49).",
+      "assets": []
+    },
+    {
+      "id": "CR-1-1-4-2012-COMPLETARE",
+      "title": "Completare la Cod de proiectare. Evaluarea acțiunii vântului asupra construcțiilor",
+      "category": "Normative",
+      "domain": "Calcul structuri",
+      "edition": "Original PDF arhivat (136 pagini, conversie PDF v3 PASS_TECHNICAL_CANDIDATE)",
+      "legal_status": "Reproducere din sursă PDF oficială arhivată cu rol consultativ. Statut juridic actual necertificat.",
+      "legal_checked_at": "2026-12-23",
+      "integrity": "complet",
+      "path": "documents/CR-1-1-4-2012-COMPLETARE.md",
+      "sha256": "5601099717a46231caaf3f95397e04aad27e90105a95472d8a1eab4553c3a3be",
+      "source_url": "https://legislatie.just.ro",
+      "redistribution": "approved",
+      "rights_evidence": "Art. 9 lit. b) din Legea 8/1996; reglementare tehnică oficială. Publicare aprobată de proprietar la 23.12.2026 (Admin #49).",
       "assets": []
     },
     {
@@ -1390,6 +1422,1063 @@
       "legal_checked_at": "2026-12-11"
     },
     {
+      "id": "LEGE-121-2019",
+      "title": "Evaluarea și gestionarea zgomotului ambiant",
+      "category": "Legi",
+      "domain": "necunoscut",
+      "edition": "Ediție electronică oficială arhivată (Portal 256165)",
+      "legal_status": "Reproducere electronică oficială arhivată cu rol consultativ. Statut juridic actual necertificat.",
+      "legal_checked_at": "2026-12-23",
+      "integrity": "complet",
+      "path": "documents/LEGE-121-2019.md",
+      "sha256": "04ed49fa6042ba6c8fe60fc60daf91372db91be1b8157c406ac7289e94ba6457",
+      "source_url": "https://legislatie.just.ro/Public/DetaliiDocumentAfis/256165",
+      "redistribution": "approved",
+      "rights_evidence": "Art. 9 lit. b) din Legea 8/1996; act normativ oficial. Publicare aprobată de proprietar la 23.12.2026 (Admin #49).",
+      "assets": [
+        {
+          "path": "documents/LEGE-121-2019/256165_216510A281.jpg",
+          "sha256": "505a1bad4f6710772459c6a175dbe3a8cd4630a0b3382e60f8adb09c99410a5b",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_216510A674.jpg",
+          "sha256": "bf11c7637d098d95233b72d3acaf82b8cf9dbf2366d8f70065aecadb410cb627",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_216510A708.jpg",
+          "sha256": "07aeada50d74eda549920ec2ec6c12204e081b6719b78696da1e6a235322557a",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_256141A689.jpg",
+          "sha256": "59b1b5bc75c2d4cce5dd678417eaeb7a18e1cee83403b02a5a032ecaa2f83dd1",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_256141A717.jpg",
+          "sha256": "54c0d4e960bdb716e525991ef5ab62a8a77353a6d18cf13946977952e98c2d40",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_256141A721.jpg",
+          "sha256": "f3be09c07e7ff7474638ebba27973a5dde3dfc9c8751990126197681918e270b",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_256141A723.jpg",
+          "sha256": "14c5db4714a870af8f653a800adc1803df2dc1081c7cc443cba9004054257314",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_256141A731.jpg",
+          "sha256": "c9c79e2b258228b8e343dd5d7f3c7a7896db24b185d8a0aef10de6ba61c91e69",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_256141A751.jpg",
+          "sha256": "b9369cb269242f942c6e73685566eceef6db3598acd6bb204b9a555128ac6532",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A1037.jpg",
+          "sha256": "36f41aeb7a283c3e53ddd0e98de12f6f768684574d5fb5a14b75bc4572a5478f",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A1062.jpg",
+          "sha256": "2a4c632bc14188dd43d3f01a3685c181f7ba91edb6d7f6e6baff37b0d59cdc2a",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A1073.jpg",
+          "sha256": "b5fbf6c8d3cbfba15013e3edb92882e0498aaab7bc7353b5d826b9cf79ab84b5",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A1080.jpg",
+          "sha256": "1891f5d8e0fbe6901d0f710e3f397714103b5bf0caf2135221117f8cb2e6f220",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A1083.jpg",
+          "sha256": "e9a463a2b0870e8c14c90163df2f633a00575da9281dded7bf0d8fd6a67d03af",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A1089.jpg",
+          "sha256": "22ded4a5e590717fd47b69ed32848e1f4f1f0f819dcad26790e2bb1c654bc8d0",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A1104.jpg",
+          "sha256": "b56d89e88cc4e7fae31318bce6af9394e012e506560bf03ec4e7f38307769c81",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A1113.jpg",
+          "sha256": "839a484c91e70342a2f78bb7ed6b5a6b4ce95193a8736cc0370c61a4729f5e92",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A1124.jpg",
+          "sha256": "6b95d4c09aa726cb15f774d856d72a5cd41f3f6bd3809a17a32cd36442bc07a5",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A1128.jpg",
+          "sha256": "bd08ea6a64b21c68f0351e39a2422b0c5355f2dc4fa65afaaa87ac60e6596938",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A1134.jpg",
+          "sha256": "c188a1c1a5e7dd15c01d99b7d7c49c3bde86dbad8879e44b6e477323d0dcb779",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A1138.jpg",
+          "sha256": "0af122bb32fdde88d55a39d20451c90c67a2160e45f5bc9fce8ac456377ae2ef",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A1161.jpg",
+          "sha256": "2939d75c533c8351550bc773f0714b65a2fe491fad660e9724884e25f1bbd254",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A1171.jpg",
+          "sha256": "eab8ef532b75338d61f54a7ecc43929198ffd017db0c5833c367b8b9021917d2",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A1177.jpg",
+          "sha256": "096e028826dfe5d8d4c6311852c475ea77748aae2aa21b25fc045b13933d1b7f",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A1235.jpg",
+          "sha256": "8492e227162316da87ef1d6d69df6a670c876efc473bca6538d5d6ab2fefb278",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A1258.jpg",
+          "sha256": "280d86503836be76434ad9162289ebf3825887808cb88b52a6c0ca54c131ed92",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A1267.jpg",
+          "sha256": "6b818c61fc8eb319295e547f550ea4c4d8e82302515b726037c2843a617c2e14",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A1275.jpg",
+          "sha256": "4b3991dbd3de4c2f8cfe768784898520540b8eed7edb58c055b9bbea5418d5b6",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A1279.jpg",
+          "sha256": "053e724403d8f4d3c1ad9ff590070453ae2dc5b3e6b6e17c584d0e0b5f4c62f9",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A1282.jpg",
+          "sha256": "dad8555a45862ec4dd5a62e25424c37804c1e7dbc20e9f34e1cdbae6aed70551",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A1298.jpg",
+          "sha256": "683f7a4630e308773d294acd926f5487f95a6e649f607d0f96c29a51e2021cba",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A1301.jpg",
+          "sha256": "f3fe09a63b95f4c7b88a5a0935c247de19ee0d7a47600e19583fa1db6b005ee4",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A1314.jpg",
+          "sha256": "a5f150a92aae29c78f451f217311937768c8a81d12bd7c261838c2572e691ad7",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A1317.jpg",
+          "sha256": "cb8873c267f2d8b3cbd3de3bc9314bfb8a2e4e14fb2d3da2edec19d085c739f0",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A1334.jpg",
+          "sha256": "e10c21e983bb0bb0ac6ca132ef262746765670f0f7228c452d0a25ce4551ed90",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A1339.jpg",
+          "sha256": "d285b42e5c12e390c0e9218993830969fda100d2f7e087e15bb3db55359ec8bf",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A1347.jpg",
+          "sha256": "e7de5a85ec6e46db85dedf703486c0657ad6250ed6c82c03d9aa1301850bd625",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A1354.jpg",
+          "sha256": "56d17f5b7e6a01926f6a02a4e8fc83b6f805032394e343bfc68e0746fa9273a0",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A1359.jpg",
+          "sha256": "947146355deda37aebd6858bdc4e318687b2b0ee9004c15beb873eaa75aeb3aa",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A1448.jpg",
+          "sha256": "6398b1f4909d04130476f1f184b88d8a846198dcb3d6e7696acd5a648277b6b1",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A1456.jpg",
+          "sha256": "9ebd86645ef5274c8c6102855d6f158d4ce4e66961cf1757df39a2ad2bb19eb6",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A1500.jpg",
+          "sha256": "1a1dee0a4ece5ac8f8f3c6f8e59f4097bf7a7a58ace5c49158038a8101c3a96f",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A1503.jpg",
+          "sha256": "0c2ea6e0f9f960d26a4a354c5babbaaafc93e82c971606c7e0285f2b3ed8bbd1",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A1506.jpg",
+          "sha256": "47ff636d3171df50efe16bcd5565ac881f775727e054b1e63568b22ae42f8600",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A1509.jpg",
+          "sha256": "c3e378e3e837449348772c2d06bf8318409d510a7f634bb5e74dbcff392c5b1d",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A1512.jpg",
+          "sha256": "99753be573359e5174c7b83cb2b344ac61df23273c150674ece14c2c6d14e801",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A1525.jpg",
+          "sha256": "237f33078f73d6ee10798d9e764c6fcdb38e6f5e0bbeb2b58afda37aedc1a38b",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A1528.jpg",
+          "sha256": "95de88a62df0ffa093ab24d0adc83d5cf18e64defe568b9b19712e7e5a185a87",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A1555.jpg",
+          "sha256": "099327fa28dc60b58187e8c581f0f138487b0c76a82e4f297bca753a8fc398a1",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A1572.jpg",
+          "sha256": "d2925198fc65e6fdc85d9a88b31ae5ba6d9d566acd304a5941bc65bec5fb1ea8",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A1575.jpg",
+          "sha256": "2772422b7f8753acb5905f3e219daf4c3945da429d08ee92fe8e05de0e39bf63",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A1590.jpg",
+          "sha256": "d298e43bbca3ee3b37960945743f94ac2505288d2d49ef88263c217d6f8f957c",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A1597.jpg",
+          "sha256": "197f86ca66ea62e573ed826ad30a5f6e5fd0b5d058f71e00c0e16a0acedd1ca2",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A1599.jpg",
+          "sha256": "621f8a5fcf41ce4a0a8e3bb69e7643e0d7614d88eba970326eb77475da1f0460",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A1603.jpg",
+          "sha256": "f6b1b303417a42c9e34bd8638ab2cf376066e09c19cf2af602a76227f3f891c3",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A1607.jpg",
+          "sha256": "c29a37fcaa2655127ac233f4ad318bea36a775015c26f9f427191873bd48983a",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A1610.jpg",
+          "sha256": "363132e518973938789cbe01eee6413ece2fee70614e0e5815373f6e63bf6c4a",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A1626.jpg",
+          "sha256": "061e2460ecff9ba9963010fe1ef37e0869a33dbe0bd23dd098ca2abe04f9fc8d",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A1668.jpg",
+          "sha256": "fac7d2146e28e7bdfd967f7e4ce7c590a869baaa17566dbbff1835255da6f00d",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A1672.jpg",
+          "sha256": "ef4c1f30d93465f79bc6f8c073338f25c0ade29f251ef6fe3596630e0c8346a2",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A1679.jpg",
+          "sha256": "56a2369931943f2982452fa2ed3ebb747685a22d6db02dfd0bc73f0a20d19498",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A1684.jpg",
+          "sha256": "b68ef7183f4c0af6cd10eae50f3d21defe317a33dbef120b1c4c8c2abf0ec064",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A1686.jpg",
+          "sha256": "92b414ff27b067489e822ac52c77be458e74332bfef6128b1dc9839b4d5a4824",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A1690.jpg",
+          "sha256": "40557667229458eaf676d2d45f8f74c787f44b10002157dfdb9ca66f913058ac",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A1693.jpg",
+          "sha256": "682d1033d7372873269c1cb23d52257cf4148bf5fa87b1f7d740f69fde00619f",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A1696.jpg",
+          "sha256": "353112d824a945f4eb724e0a742aed915f3fa83d1c130d043e24683c2eeb1fe3",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A1851.jpg",
+          "sha256": "44afc88fd8214504fddb73512d6bfc598ae4b71c4a7bebbbc8f30a7a4e8dcad9",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A1959.jpg",
+          "sha256": "7302959228d7868f6d7a7190afba3a30c26c2f2bfce2b27a7eb82cb799fcf71d",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A1968.jpg",
+          "sha256": "4d3e55049a1b7d1680b640ebc09bf9e47d0dc412c666782bee119d5fbc6c8e53",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A1972.jpg",
+          "sha256": "dd3639d1aa3ae1c3a6948022ad5203b992ad7b283d1a1d6d805d73002f167641",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A1977.jpg",
+          "sha256": "fe8b637ff7c53ddc323d91e491f770e6111bb70b32256d575bc7c00d958552ed",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A2041.jpg",
+          "sha256": "dd1a21580b7eeffe6b9ba0c1b00db05b2349e7a6f6c5233ddc0698e90f56a918",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A2044.jpg",
+          "sha256": "408204cfb2f71af31a069c9536480756c817d7ce3975ea5d2eca2d420e6edc85",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A207.jpg",
+          "sha256": "3971c6d3659f6bb7d991689e7c31bbd1e70e35fbfa31538b69d9b0e4d74d3bef",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A213.jpg",
+          "sha256": "b0418ec9f61ea3d82a594ec9dbe0994749bf86348ebabea8715b9c3af72dcf42",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A2152.jpg",
+          "sha256": "25f8f8b604dfe4a6a2b5caf3e491b2b9cce85d5023b3ec057836cd8401703726",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A2156.jpg",
+          "sha256": "de68ebfd584bda3edca57dc156b3a20335b66db1dbe67268ad02854459eb6d57",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A2199.jpg",
+          "sha256": "f1da9eb5866ff170d2bde086130ecdadde28cf7e8438447e1525ea822ca164cf",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A2202.jpg",
+          "sha256": "20b173a15386a4d09b929610f6ef20bf13043a33ca2915dca6ffefb7d08b0bca",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A2211.jpg",
+          "sha256": "41d4bd098a3ae8e00f816603e0c2bc8ac379c2b8db5df19733ff28944b69d918",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A2219.jpg",
+          "sha256": "cbeb9fc5e002df612dae4970713fdd404a57b879cf31085c67cc23d01b3aa5f3",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A2223.jpg",
+          "sha256": "a2c8849889f44b6159a45ade480e36a4aa83f5ede2950c5954b64720f0ab9272",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A2239.jpg",
+          "sha256": "79866ae433b5ffbd4ec91ea7228caa70fa144f915ae9a8ef3f2edc85486acef7",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A2241.jpg",
+          "sha256": "fa1870c24b305b21a0b14fbb53fab2d2991451d7c4ac534afecbe5ee0d7cf4d5",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A2243.jpg",
+          "sha256": "a3af2bb42c585756d0eeb4a611d33ff582a95ab09536debb384462b36927c42c",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A2276.jpg",
+          "sha256": "809d2dc9fb4eebdf43b9f810d93aefe89a0846333c473ba0f359ef2d3c0488ad",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A2290.jpg",
+          "sha256": "e555339ca0f02f16e97e37832b474680fd2ec9fcf85e7abe9ea8595ac21f6aa4",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A2293.jpg",
+          "sha256": "9883ad4e6ff4b83cca968ac547716d217d7bbbea435ead249953e7c4c5e0a1f7",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A2305.jpg",
+          "sha256": "3379ad058e24de2d637d6f7851ed730b945aef11c7c212f9c63f9ffc1d7741b3",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A2309.jpg",
+          "sha256": "a0d167a8bbb7a19596c8567d33dbb6cae0581630dce399c65a53be04193e0c69",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A2312.jpg",
+          "sha256": "1db84252426404c9bde6af0edda5261cbfd5a8a5faa1e96e1b7339b5d474dd44",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A2314.jpg",
+          "sha256": "7208a6507fcf1cd0ab1da857f79aad90c5af91524a80af6a077278692d46bb61",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A2316.jpg",
+          "sha256": "12fb2c19e8bee3aaca02ca12cfc64a8dbef9d6ef031d8ed186a32d4e73dd2dc5",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A2318.jpg",
+          "sha256": "5f437a766a3f781c7a2652db8282eebddb4b374a0bf36ab2dd4de47a62554e12",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A2319.jpg",
+          "sha256": "1f1b3087423ceabd471f48131198a4d8c9377dba567c011f1f152cf422d8c1ca",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A2321.jpg",
+          "sha256": "1779238b2146222955133088226d476c40f4e918f3668335cad4b3f00bd3f3e6",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A2324.jpg",
+          "sha256": "4c98905266c0fa4f38e26d424d72979d6b03fa74dfa25f826b9c136cc1f4da91",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A2332.jpg",
+          "sha256": "882208b1d8e1e2aabaa03b3579cba8932478e42986be577395d6cdc1a6f0d379",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A2415.jpg",
+          "sha256": "22803af3b8158337b87c2e4396973220860dc2a9beb76bf9e9742a8ebbfdd693",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A2437.jpg",
+          "sha256": "fa8ff8be7d6e4f021a42b528138fa05fc5e908367811dad0dc35cee861bd3219",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A2452.jpg",
+          "sha256": "b9aa776ffab86b7b225c613d4b06124d5827cbd16d3609371fcee35ffed7e2c7",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A2457.jpg",
+          "sha256": "2b66d7c4bca267246b20501955833b9da047c63f0e96e5af7023dbb0b865a28b",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A2461.jpg",
+          "sha256": "f3f4825fdc189218903b40f180dd9133f802dd5bfa9f770eccd0234d4e95281a",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A2467.jpg",
+          "sha256": "6b0b38d0869c3fd8d5c4408398f9a77e0d27ab730f26e4b3b05a322def2f5d75",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A284.jpg",
+          "sha256": "59429148d9b14698ae227cba4337dc7e80c76a8e09f49e69114a6f2fc7065bc5",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A303.jpg",
+          "sha256": "ee7e88743af8dcfbc1f158d92ec2a17aea33e9185a8d5aba7d134fcac44332df",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A309.jpg",
+          "sha256": "0c94fbebba8cff050edbde5a4e8daba991a85f5301ef27208d2baed4d13ad593",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A320.jpg",
+          "sha256": "f54b963dd50d1e6a2fc915445e2f20d8670d15155a3062d8ff2bab6aebfa9302",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A335.jpg",
+          "sha256": "d168f02870cf6d7c024cb65d19986c41f72fbc165adb7884a83af545864e78a0",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A3396.jpg",
+          "sha256": "22172138f7bb77caea6993748d0c45fc202ea933f457b6cf1084f58a3d288c0e",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A359.jpg",
+          "sha256": "b10c8256bfb0f37d1e1f30256ac29c2f0e0d5988e889120d91335cf3796eff01",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A362.jpg",
+          "sha256": "6e422dfc0b5a1318e343dd529b84091f0f2493e68d9915032633413882d5ad67",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A364.jpg",
+          "sha256": "a14817f5966271d5ede3a2427a710c6678851af4c8eb91c054e8a457eef3c618",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A374.jpg",
+          "sha256": "b68f26f6c62d01df5bb64f700414107e0bb43bb7313e502137eb8f95aec08feb",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A375.jpg",
+          "sha256": "92e8760799514424fc45cbd1c10e1c935edfb653d18fd8127414a0cc4e588687",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A377.jpg",
+          "sha256": "38b1a363e6b7ac857c5c3841c73c38ca7fba309f4754a8e6520e9d2516315f4e",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A379.jpg",
+          "sha256": "68a31bc116a6a48bfd3c1ac5fb0d1adbdd8815d2c05bf3da97bfbe4f5e983527",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A381.jpg",
+          "sha256": "1744f59354d0b6fe0ed761aab71c0e5f3c2417591fc02d76a14d2884e89a6cb1",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A383.jpg",
+          "sha256": "3089f2e86570872c1dbff39689cad6763ab7a84f7c96c0046e5733185a4188db",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A386.jpg",
+          "sha256": "aac7c8362454b968e6cf1877180fc4d197f8c4a5eba165955affc666e152f06b",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A388.jpg",
+          "sha256": "5d2f4523bdae8f963b6d22f21994b6ebfa720ef8dd758552328854fa658f140c",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A419.jpg",
+          "sha256": "edbec7acc52ef3f032564f45e7315e4fc77e3ceb12ac675a45586c7ce22aac0f",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A421.jpg",
+          "sha256": "04fb4d34b906f7609028a8f4de6461630e2f377c08a3d17c384087c862093f2e",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A427.jpg",
+          "sha256": "a4b65fa67428b2ab9b98ff637c2b2c62c1e1a19719237a95e1896a1051d47343",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A429.jpg",
+          "sha256": "d1344e0d3a8e5d60ffac9f7d7d9f902125c585db1f7da47c4f40dd1ab545f555",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A431.jpg",
+          "sha256": "121199c21424985d79fac97e58c69bd71ea8f3a8d19fb12f1d1d1fd27094b6f6",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A433.jpg",
+          "sha256": "4c8f757832b9e66ab27bc96ec2040162aa3083df4d47d54434ade67f181aaf9a",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A435.jpg",
+          "sha256": "4bb8bbb021b7b656da90c0712a044c0fe2bbc15819f0961ee3b32fdb9d79ca80",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A438.jpg",
+          "sha256": "fba61bbbeaf4fdda096c89674e5bd73753b8fec3b06a815ecfb471b0520a8977",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A441.jpg",
+          "sha256": "c4dd3be95b8058da1451a1198c1bd2d4a06f06d32da6646120dfbd1a8109371f",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A453.jpg",
+          "sha256": "b5427aa5e3411e6770890f151ed6874b933b0abf1214c9f2c84ad2abf186c0aa",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A467.jpg",
+          "sha256": "49e3b9bf32f71af18245a6f032aab9abeb72890a2cecb48c964313c0a6f51c55",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A474.jpg",
+          "sha256": "a69bb768e46a185e629461b30bc41670190b76d3f286c0aba12e1a6af4dfcc95",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A476.jpg",
+          "sha256": "9ea97c4d8d50571b89c0aefc7ff24e04ac322f5c14d7f18ee8020ccea878721e",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A481.jpg",
+          "sha256": "638b4891e160cb5e2f6ed54ba33639d640ceb1124e3dd0fba0a2affb50a0c316",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A485.jpg",
+          "sha256": "d716f251a3b9310610a3205f9509502c65751fe5fc0b3e891376b1cbaf7e670c",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A487.jpg",
+          "sha256": "c1ca494b79905078d990e8f89057ff11c02c1b601536afe9d1427651e743e662",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A489.jpg",
+          "sha256": "f5e41ab67491eaffffb4be74a89638ff064b90c30c94a155fa11029a912cbb05",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A509.jpg",
+          "sha256": "191997a30f4f191d0faabc3e7d0ff8b8796b5aa4e9456f17f0d8eda89512a9b9",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A512.jpg",
+          "sha256": "487fd074c4dcceecfd1a3380cf11ff0ed28157797ffd73c1272d48bd4da33871",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A514.jpg",
+          "sha256": "ac1c171e0eec403ac8919bd92eab168075b7d1c81d2195f5b3c616504841f07c",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A517.jpg",
+          "sha256": "10b9062b1f8389e6ea01b44e3121fffd8451215b76e5b816c04908a0a6de7296",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A519.jpg",
+          "sha256": "43d2d7cb6d67cd9ca51e5a68f5ebe8e23db9e371a45d59aab3f64536502adb7a",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A526.jpg",
+          "sha256": "c0b48a2e6de6dca83fc767e50ba2af7dca1606bd7b52908a8c3b292ec7449e03",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A531.jpg",
+          "sha256": "fab72bdb780cef74c95aff0acda46a5dd1ec2dc0a82feca25237ca3ac99f5f0a",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A540.jpg",
+          "sha256": "46e6621d039465f3fb313a8369e7e4a426d69fbd403596b598e2cfe9168705eb",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A547.jpg",
+          "sha256": "3bf484d808e0dde6645870186778943cda0a3313512a08c81c7d4e86249464af",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A582.jpg",
+          "sha256": "c9c6f21c84023ec50c64531002d870ae6c19f362e12db4e345003c9651d592e4",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A586.jpg",
+          "sha256": "06e9690c77a0cadd9d61ed2da7885eac0008f2a0d645d6eb281dfa2f8504adbf",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A595.jpg",
+          "sha256": "96c226ca98dbbc05e04837b076566f4dab2f985158d20424b889acbaa513eb54",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A597.jpg",
+          "sha256": "722c1606987553bdc97f358747f036af19f0e77effbec5b2a2a70e2d1b538b35",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A603.jpg",
+          "sha256": "6a65a27915ddde1f02f65e256486130476b8c016ee9dc60932831d4c5c6a5d74",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A607.jpg",
+          "sha256": "5650266525fe61c1b049eaf4ba8e759598a345dec41008fb9572e1e634a8d851",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A611.jpg",
+          "sha256": "8b19cd5f24b456632a9dc97bfbf45e0d1965773cb7bf1b2df33d8b4b1d3b8dc1",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A617.jpg",
+          "sha256": "b707648acd494e4c51e89467a78834d54e62fb9f8750acf29c0e6b4e71459bec",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A619.jpg",
+          "sha256": "50bfc75a114caecf6bc01fdf23d49e3abd4ea73632f178693a46b519c4e54656",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A622.jpg",
+          "sha256": "37a06a1c00374bf75a2fbf3c2b6fb8f0f82c81a0272ba38e64e52c4b5a18064d",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A626.jpg",
+          "sha256": "8e44e65191a5dd82e52c3a0dd2b25f46daf213670a77edd74f2f2420385377ca",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A629.jpg",
+          "sha256": "319c50698542e90a15d39967bb6e64156ff46e9d2f8609fe2bdc0f62d8f9b426",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A631.jpg",
+          "sha256": "3d78d99471e85d876b635fa5f961d30b52cb4403f4297db47529e7341e4e16be",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A662.jpg",
+          "sha256": "7fd181dd11034b9f3ff5379a3fa112424c2af936b162d2f853c65db933372c49",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A665.jpg",
+          "sha256": "17e80c5b63c7767b2a60db88fb3fe550b45e53b169f2ecc7afbb3cf663653f89",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A668.jpg",
+          "sha256": "3f89182e5b3a6afe45354024333755ba174595b42bb84a92c8db23bb79caf308",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A670.jpg",
+          "sha256": "b8cf86e712aeb438fed830cee645bf4ac173ef63dbb627db4403358679a728b8",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A672.jpg",
+          "sha256": "5e6424b9c97a4442c7bc1eb04da3082b3a596af043c4387f3508f71fd7275164",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A674.jpg",
+          "sha256": "8436685436186e4b72beaed3831f7df1e12b97f98f529a248f094d9818ac56ae",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A680.jpg",
+          "sha256": "ce07e049db5a4b7452aae33f3ceb33bae83e140447599a716d7ebfb3a9974e88",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A685.jpg",
+          "sha256": "fe6bd5ae2a3e9bbfa6a393d5294b0844197c8b588c00a93503cea7726954b5ec",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A687.jpg",
+          "sha256": "38a632a84b0d04a3b3a67c4d1acf2eb8072cecb354dcf91c1f2b990210d6322b",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A689.jpg",
+          "sha256": "401bf46598a51e89b3147b9f719abb20018e7684c299685268fe3d6459677530",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A691.jpg",
+          "sha256": "9f4cf6002f9529584e7021a3fd946d0dd16369f6a61aa075f57fd4b65413168a",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A693.jpg",
+          "sha256": "952ca6c450ccefcb6b2963377e8d537d1443ebdce4a0dc398cd929fc5814d863",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A695.jpg",
+          "sha256": "c00c5c9ae474cd81bbf511592a41c79d0f168c270b3eeb477c78e08cd3d52d67",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A702.jpg",
+          "sha256": "65746a9658434ffd8e8c29278f4cb331be11e9194d4a49951e60abafaab58d5b",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A705.jpg",
+          "sha256": "3a64d81ea1c62b063bc36e5b57fd4ec045814f440d6462258c3718c8811f888e",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A708.jpg",
+          "sha256": "f1c96c71665212715f1ed3e52431ace27ba74ca7f0e1767323369c3c211b6ced",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A712.jpg",
+          "sha256": "e69d51be4270ca574b8d73d3cf49df59fb8831501473504d284e7f99844db33b",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A714.jpg",
+          "sha256": "c89a143cde11cedf629c43e7044d0f9a8025831bb471975d55713ab08c3ae99d",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A716.jpg",
+          "sha256": "80e55265f2a3a7bf5e8403e9e7d618093378b9fe92e474730c78594e9871d8dc",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A720.jpg",
+          "sha256": "b2f6005c1553c83d649d5657713c7e7b6ec52187302f311cb4d0e0a96ab39bf2",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A723.jpg",
+          "sha256": "e9d7a19e011ed943992160c3849284eed95c6df589e1b72412762fc102d1ce85",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A725.jpg",
+          "sha256": "49db6d1a076bfefcc7edfc69c724444db45a7d3aa3f8da762f9f01533e9b946c",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A726.jpg",
+          "sha256": "e2a28e2298ea3ebea1a6457c154fd86c6899aa20cd714c23da60d8a181b8a5e6",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A729.jpg",
+          "sha256": "eb5a9980db810b40c4b788118243070c01250ce6e4f3e966026c90fd7f63766f",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A730.jpg",
+          "sha256": "1085cbf0390b905ed933857e29ab4065390594ee55e23dcccb4b4afff878a3b4",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A733.jpg",
+          "sha256": "417a12882e254da34c8852437ab7d3b4be97a52719780bb5db66d59e56f9e1de",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A736.jpg",
+          "sha256": "955867329a3cdddee1038f3881ab7fbbf240bbf5d1d4e287d169eb1a48df7ed2",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A739.jpg",
+          "sha256": "15112579dbbd16ddce572aad0b75175bdbf1b4ba5cd0b2a2cd73694502ec874b",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A740.jpg",
+          "sha256": "d612af054ca4f71b2ffa26e89455248a61e52174929bb1a724a6f189e7499d5a",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A745.jpg",
+          "sha256": "7d715f68c46b7c37fb55fb08692b62bbfa68a008ad0889ae8cacdf0f8e123cfd",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A748.jpg",
+          "sha256": "6c757d839024e82905b508eb6aa414f6c43fb175c5e0202625244fd85a10b48f",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A751.jpg",
+          "sha256": "18318b0f471b17ca6ebc85c35880cfe85dfde63d91c89f03f8e8e60637360270",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A754.jpg",
+          "sha256": "5b1c7192618484e702f3485bdd34364dbafc88d04b9673071cf528053d614db4",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A757.jpg",
+          "sha256": "a631d66d8a199c09ae79bb22c638511dd38d0f6501f9775f7c20d8fa7b83ded2",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A763.jpg",
+          "sha256": "4616ee5288c92672f99e9745f2a369ed3a3fa6f42cf762c77f638ca17e1b4707",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A765.jpg",
+          "sha256": "7f5c91704f10bdfbcf1f98a29f7f937e252f322040d1f05b3c01419a7a873fe9",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A774.jpg",
+          "sha256": "1b79c4265adc255dd9a66b3dd2c7fb43ab9311a4e5d28f8370cb0ef37bb15dfd",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A780.jpg",
+          "sha256": "8fa88b00ac9f46967f6b166587fa9955971d6fa27d07d4d002acb8badbb52384",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A99921647.jpg",
+          "sha256": "1ff8f8258b243d4cb9e11f55e12f4f0d074e625a40ec5e155b7b9e88dac228a4",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A99921650.jpg",
+          "sha256": "d3a86b24398001bd9e273bfc6ef839594bc6e3f6e0b979344d97fd4ec6930f6b",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A99990727.jpg",
+          "sha256": "e0546b750b514f04a75c7ad3f67c5c4c9de66779c0da0f82823cb3e449e3d53e",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A99990729.jpg",
+          "sha256": "43fb998b940970a462dba4cdd8dfcb50068a21ba00df7672bb9017f2a5729a57",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A99990731.jpg",
+          "sha256": "a2a0afc07bd0921be1dcd4511cf67728fd9392c20a9be77c496b79eed108acd5",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A99990733.jpg",
+          "sha256": "64d83e29623de4a1cbe9fbd7943994ec1c32b9fd22d50df01012379584ba4b7a",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A99990735.jpg",
+          "sha256": "5b60eca39bd3f640d27fb9dada62cbaaa9d36180f27569f2f555b3ea35bd34c9",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A99990737.jpg",
+          "sha256": "b5714365b36cfb71bd201ec80132f2ccbe9e0f8ffed0600b396e1da8a5fe8bae",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A99990739.jpg",
+          "sha256": "96e77f246e9cca8061eea7f0fb2648a294ad2df4c0710a0a320836e7ef366db3",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-121-2019/256165_A99990741.jpg",
+          "sha256": "6eb8c34b7aa6f3799136bed9668530e6c008ae9b0abfcc0fc4d66876b678a7db",
+          "rights_evidence": "Imagine oficială din LEGE-121-2019; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        }
+      ]
+    },
+    {
       "id": "LEGE-123-2012",
       "title": "LEGE nr. 123 din 10 iulie 2012 energiei electrice și a gazelor naturale",
       "category": "Legi",
@@ -1485,6 +2574,48 @@
       "source_url": "https://legislatie.just.ro/Public/DetaliiDocument/278365",
       "redistribution": "approved",
       "rights_evidence": "Art. 9 lit. b) din Legea 8/1996; text legislativ oficial arhivat. Revizuire limitată; termenii Portalului consultați anterior, acces live 12.12.2026 indisponibil (403). Distribuirea fișierelor exacte aprobată de proprietar la 13.12.2026."
+    },
+    {
+      "id": "LEGE-171-1997",
+      "title": "PATN, Secțiunea a II-a, apa",
+      "category": "Legi",
+      "domain": "necunoscut",
+      "edition": "Ediție electronică oficială arhivată (Portal 11916)",
+      "legal_status": "Reproducere electronică oficială arhivată cu rol consultativ. Statut juridic actual necertificat.",
+      "legal_checked_at": "2026-12-23",
+      "integrity": "complet",
+      "path": "documents/LEGE-171-1997.md",
+      "sha256": "e31e34d633dbf2e38e1fbe65b879fa44bf60b0485af2088ba7e013bce5766ad8",
+      "source_url": "https://legislatie.just.ro/Public/DetaliiDocumentAfis/11916",
+      "redistribution": "approved",
+      "rights_evidence": "Art. 9 lit. b) din Legea 8/1996; act normativ oficial. Publicare aprobată de proprietar la 23.12.2026 (Admin #49).",
+      "assets": [
+        {
+          "path": "documents/LEGE-171-1997/285785338.jpg",
+          "sha256": "a9be4dcac75f26b75d7f3a9076142ea1b061bb0aa7cf8d6023fe04f989294c06",
+          "rights_evidence": "Imagine oficială din LEGE-171-1997; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-171-1997/338703834.jpg",
+          "sha256": "1bdfe6562bb49b909bd668265e49bae66e471284ec2cbe34279a75c094202dc3",
+          "rights_evidence": "Imagine oficială din LEGE-171-1997; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-171-1997/379283753.jpg",
+          "sha256": "2a1d91c0e3673d2d724e13358a005cdd87331cf824241c9ef806ad881baa59c5",
+          "rights_evidence": "Imagine oficială din LEGE-171-1997; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-171-1997/425368567.jpg",
+          "sha256": "00448b4158c32317c13693fd880b2eeff1353a82b31b6e55e45dee7f0c51f5ca",
+          "rights_evidence": "Imagine oficială din LEGE-171-1997; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/LEGE-171-1997/843762690.jpg",
+          "sha256": "c1d6356746126a7f981cd958cb51174cc9949dfd76ac3b80686ac047e684aba6",
+          "rights_evidence": "Imagine oficială din LEGE-171-1997; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        }
+      ]
     },
     {
       "id": "LEGE-18-1991",
@@ -4038,6 +5169,22 @@
       ]
     },
     {
+      "id": "ORDIN-ANRE-89-2018",
+      "title": "Norme tehnice pentru sistemele de alimentare cu gaze naturale",
+      "category": "Ordine",
+      "domain": "necunoscut",
+      "edition": "Ediție electronică oficială arhivată (Portal 264093)",
+      "legal_status": "Reproducere electronică oficială arhivată cu rol consultativ. Statut juridic actual necertificat.",
+      "legal_checked_at": "2026-12-23",
+      "integrity": "complet",
+      "path": "documents/ORDIN-ANRE-89-2018.md",
+      "sha256": "575bb7b821f092fd4b90e0684c2c4f37d1440c4ed219cf60137efe51d81901a8",
+      "source_url": "https://legislatie.just.ro/Public/DetaliiDocumentAfis/264093",
+      "redistribution": "approved",
+      "rights_evidence": "Art. 9 lit. b) din Legea 8/1996; act normativ oficial. Publicare aprobată de proprietar la 23.12.2026 (Admin #49).",
+      "assets": []
+    },
+    {
       "id": "ORDIN-MAI-118-2010",
       "title": "ORDIN nr. 118 din 20 mai 2010 pentru aprobarea Dispoziţiilor generale de apărare împotriva incendiilor la structuri de primire turistice, unităţi de alimentaţie publică şi unităţi de agrement",
       "category": "Ordine",
@@ -4169,6 +5316,140 @@
       "redistribution": "approved",
       "rights_evidence": "Text legislativ oficial: Legea 8/1996 art. 9 lit. b); ediție electronică oficială arhivată, QA independentă PASS. Fără garanție exhaustivă asupra drepturilor terților. Distribuirea fișierelor exacte aprobată de proprietar la 11.12.2026.",
       "legal_checked_at": "2026-12-11"
+    },
+    {
+      "id": "ORDIN-MAI-262-2010",
+      "title": "ORDIN-MAI-262-2010",
+      "category": "Ordine",
+      "domain": "Arhitectură, urbanism și construcții",
+      "edition": "Ediție electronică oficială arhivată (Portal 124377)",
+      "legal_status": "Reproducere electronică oficială arhivată cu rol consultativ. Statut juridic actual necertificat.",
+      "legal_checked_at": "2026-12-23",
+      "integrity": "complet",
+      "path": "documents/ORDIN-MAI-262-2010.md",
+      "sha256": "d61a98ba08a83abe1d35ab98d53160c18bee3e8f4bbaf692c11a16f996413e05",
+      "source_url": "https://legislatie.just.ro/Public/DetaliiDocumentAfis/124377",
+      "redistribution": "approved",
+      "rights_evidence": "Art. 9 lit. b) din Legea 8/1996; act normativ oficial. Publicare aprobată de proprietar la 23.12.2026 (Admin #49).",
+      "assets": []
+    },
+    {
+      "id": "ORDIN-MDLPA-170-2023",
+      "title": "Modificarea I 13-2015",
+      "category": "Ordine",
+      "domain": "necunoscut",
+      "edition": "Ediție electronică oficială arhivată (Portal 264765)",
+      "legal_status": "Reproducere electronică oficială arhivată cu rol consultativ. Statut juridic actual necertificat.",
+      "legal_checked_at": "2026-12-23",
+      "integrity": "complet",
+      "path": "documents/ORDIN-MDLPA-170-2023.md",
+      "sha256": "2db250f3e4743007c60fd59ff7a8f9442b269815db5b3e161366423870d54b26",
+      "source_url": "https://legislatie.just.ro/Public/DetaliiDocumentAfis/264765",
+      "redistribution": "approved",
+      "rights_evidence": "Art. 9 lit. b) din Legea 8/1996; act normativ oficial. Publicare aprobată de proprietar la 23.12.2026 (Admin #49).",
+      "assets": [
+        {
+          "path": "documents/ORDIN-MDLPA-170-2023/264765_A566.jpg",
+          "sha256": "de54decf963f30542b832a60cc4d9a1cb264a82961368da8b5813c7fbeb710de",
+          "rights_evidence": "Imagine oficială din ORDIN-MDLPA-170-2023; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/ORDIN-MDLPA-170-2023/264765_A579.jpg",
+          "sha256": "0420f4c5d59d2d3848664a53839e8b116d9ef35fd4e828178a0fb3a9898153f8",
+          "rights_evidence": "Imagine oficială din ORDIN-MDLPA-170-2023; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/ORDIN-MDLPA-170-2023/264765_A583.jpg",
+          "sha256": "aaa8f0df212a988146a0943bad5acc2862ca80065903e8a48086ba0ba057ad91",
+          "rights_evidence": "Imagine oficială din ORDIN-MDLPA-170-2023; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/ORDIN-MDLPA-170-2023/264765_A586.jpg",
+          "sha256": "a65ad28771fe8fe2cdd3b5e27589767fc71f08de5a81246df87e42f5b90c99af",
+          "rights_evidence": "Imagine oficială din ORDIN-MDLPA-170-2023; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/ORDIN-MDLPA-170-2023/264765_A591.jpg",
+          "sha256": "6efa93b5fd83f4d2f27a98b1636ea277ca1ba3de65dc624ee1f03742813180fc",
+          "rights_evidence": "Imagine oficială din ORDIN-MDLPA-170-2023; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/ORDIN-MDLPA-170-2023/264765_A594.jpg",
+          "sha256": "a3e85d45639922d11437db8d66bd866e277b8d5d1ce12be554ca4f26532ba48f",
+          "rights_evidence": "Imagine oficială din ORDIN-MDLPA-170-2023; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/ORDIN-MDLPA-170-2023/264765_A597.jpg",
+          "sha256": "4a0eb091a2f520f5e0d1c1e33b67bce48ca2d65ba964a9c9d54969432cfb6512",
+          "rights_evidence": "Imagine oficială din ORDIN-MDLPA-170-2023; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/ORDIN-MDLPA-170-2023/264765_A600.jpg",
+          "sha256": "6231bba2e4807893dbf5bb28780f0de1c46d839176713f1fb966a0774450e3f3",
+          "rights_evidence": "Imagine oficială din ORDIN-MDLPA-170-2023; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/ORDIN-MDLPA-170-2023/264765_A603.jpg",
+          "sha256": "5d5e0d605beb6aee53b3fe1df665181e00c6b5820579bf1e2bc475d3e6877391",
+          "rights_evidence": "Imagine oficială din ORDIN-MDLPA-170-2023; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/ORDIN-MDLPA-170-2023/264765_A606.jpg",
+          "sha256": "0c51a457b764be2131835b50be01671dba1bcc463f6c00c1383a2c58032dd78c",
+          "rights_evidence": "Imagine oficială din ORDIN-MDLPA-170-2023; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/ORDIN-MDLPA-170-2023/264765_A615.jpg",
+          "sha256": "c0934fdd9e387989c121428a0b1acf662a3fd7d1dc8c9aabd45e45741bcf39bf",
+          "rights_evidence": "Imagine oficială din ORDIN-MDLPA-170-2023; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/ORDIN-MDLPA-170-2023/264765_A619.jpg",
+          "sha256": "feeb44b2535d1bf36e62c239396a0b534e41ee54d079e0c663688127b22076ee",
+          "rights_evidence": "Imagine oficială din ORDIN-MDLPA-170-2023; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/ORDIN-MDLPA-170-2023/264765_A623.jpg",
+          "sha256": "f45db265a6b0bcfd74ba825a8cb4ee795ff0b8675d32bd1d9c19e036dac24b60",
+          "rights_evidence": "Imagine oficială din ORDIN-MDLPA-170-2023; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/ORDIN-MDLPA-170-2023/264765_A626.jpg",
+          "sha256": "a6886b93c81f7726e4c83728c577b47f00962257fbe6b711bc993c013e2c53bf",
+          "rights_evidence": "Imagine oficială din ORDIN-MDLPA-170-2023; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/ORDIN-MDLPA-170-2023/264765_A634.jpg",
+          "sha256": "0bad1db56a9e504c56489a3acedf9f47045ec19764f85f7241e87cdfe5fbdff5",
+          "rights_evidence": "Imagine oficială din ORDIN-MDLPA-170-2023; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/ORDIN-MDLPA-170-2023/264765_A645.jpg",
+          "sha256": "60b1ca53b0d8396f0f21f1d2ba63283bdd23200ad3d66e6258fbc8cbf5fcb7f6",
+          "rights_evidence": "Imagine oficială din ORDIN-MDLPA-170-2023; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/ORDIN-MDLPA-170-2023/264765_A658.jpg",
+          "sha256": "0d848df2c78c5a1f18c0885c0e7b8a35b36385d7938c33449e6e588ffb676cf0",
+          "rights_evidence": "Imagine oficială din ORDIN-MDLPA-170-2023; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        }
+      ]
+    },
+    {
+      "id": "ORDIN-MDLPA-267-2025",
+      "title": "Aprobarea P 118/1-2025",
+      "category": "Ordine",
+      "domain": "necunoscut",
+      "edition": "Ediție electronică oficială arhivată (Portal 295242)",
+      "legal_status": "Reproducere electronică oficială arhivată cu rol consultativ. Statut juridic actual necertificat.",
+      "legal_checked_at": "2026-12-23",
+      "integrity": "complet",
+      "path": "documents/ORDIN-MDLPA-267-2025.md",
+      "sha256": "42f04e23bea3d585a9eab81346fd03336a7f8adc1e54396694f6228d6acb8013",
+      "source_url": "https://legislatie.just.ro/Public/DetaliiDocumentAfis/295242",
+      "redistribution": "approved",
+      "rights_evidence": "Art. 9 lit. b) din Legea 8/1996; act normativ oficial. Publicare aprobată de proprietar la 23.12.2026 (Admin #49).",
+      "assets": []
     },
     {
       "id": "ORDIN-MDLPA-817-2021",
@@ -4336,6 +5617,128 @@
       "redistribution": "approved",
       "rights_evidence": "Text legislativ oficial: Legea 8/1996 art. 9 lit. b); ediție electronică oficială arhivată, QA independentă PASS. Fără garanție exhaustivă asupra drepturilor terților. Distribuirea fișierelor exacte aprobată de proprietar la 11.12.2026.",
       "legal_checked_at": "2026-12-11"
+    },
+    {
+      "id": "ORDIN-MT-1296-2017",
+      "title": "Proiectarea și modernizarea drumurilor",
+      "category": "Ordine",
+      "domain": "necunoscut",
+      "edition": "Ediție electronică oficială arhivată (Portal 311623)",
+      "legal_status": "Reproducere electronică oficială arhivată cu rol consultativ. Statut juridic actual necertificat.",
+      "legal_checked_at": "2026-12-23",
+      "integrity": "complet",
+      "path": "documents/ORDIN-MT-1296-2017.md",
+      "sha256": "17ee4188b50518db3ffcd1539e5ced310f9500792139f7db5db5f0e112f8f277",
+      "source_url": "https://legislatie.just.ro/Public/DetaliiDocumentAfis/311623",
+      "redistribution": "approved",
+      "rights_evidence": "Art. 9 lit. b) din Legea 8/1996; act normativ oficial. Publicare aprobată de proprietar la 23.12.2026 (Admin #49).",
+      "assets": [
+        {
+          "path": "documents/ORDIN-MT-1296-2017/311624_A112.jpg",
+          "sha256": "41975b34e3ce29de51071452cbc30be164980f5025a1f5a6fda6c6bb36418eb9",
+          "rights_evidence": "Imagine oficială din ORDIN-MT-1296-2017; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/ORDIN-MT-1296-2017/311624_A115.jpg",
+          "sha256": "6b614e5714265d8fcef459f2f6a739104b5fbdb04dc219c4ae18dba68900973d",
+          "rights_evidence": "Imagine oficială din ORDIN-MT-1296-2017; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/ORDIN-MT-1296-2017/311624_A280.jpg",
+          "sha256": "d55f3ec78b8e53362ca21898f1fe45a69884f7666b9795b153a88726cbac1f30",
+          "rights_evidence": "Imagine oficială din ORDIN-MT-1296-2017; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/ORDIN-MT-1296-2017/311624_A281.jpg",
+          "sha256": "091c93d8e7c0949694cc144398908ddda1d0a3c682884eb8622a410eeb61f85f",
+          "rights_evidence": "Imagine oficială din ORDIN-MT-1296-2017; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/ORDIN-MT-1296-2017/311624_A282.jpg",
+          "sha256": "bb63428cbd93dedc935a3256f0f83616f2c073aa84ff89b5b724441ed1443e70",
+          "rights_evidence": "Imagine oficială din ORDIN-MT-1296-2017; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/ORDIN-MT-1296-2017/311624_A283.jpg",
+          "sha256": "239528d6f3452398dc1243b5a71e0c781d7ac04106a848680e11e010f6fe8235",
+          "rights_evidence": "Imagine oficială din ORDIN-MT-1296-2017; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/ORDIN-MT-1296-2017/311624_A284.jpg",
+          "sha256": "55d4b1a87c1b02b94e2dc3a5df851b96bf0c40a00d35e3ef0c5f10bf0e89e3eb",
+          "rights_evidence": "Imagine oficială din ORDIN-MT-1296-2017; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/ORDIN-MT-1296-2017/311624_A285.jpg",
+          "sha256": "fa2b720b44a35c5b3a2639f1073207a65fec05fda4735fc5b7c34caef096bb81",
+          "rights_evidence": "Imagine oficială din ORDIN-MT-1296-2017; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/ORDIN-MT-1296-2017/311624_A286.jpg",
+          "sha256": "dd2f72829588f09830164d51c3cf6c4824356acdc53af9b5a30a9f7943ae1cbd",
+          "rights_evidence": "Imagine oficială din ORDIN-MT-1296-2017; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/ORDIN-MT-1296-2017/311624_A290.jpg",
+          "sha256": "7c72f3553309a403d5a2df97aedc83b5e9a4e8582b48d4826f437e7c96cace78",
+          "rights_evidence": "Imagine oficială din ORDIN-MT-1296-2017; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/ORDIN-MT-1296-2017/311624_A96747926.jpg",
+          "sha256": "95506aee214f1d060caa420bbcd51e352863377d625367da54df0b259dee2503",
+          "rights_evidence": "Imagine oficială din ORDIN-MT-1296-2017; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/ORDIN-MT-1296-2017/311624_A96747928.jpg",
+          "sha256": "69502440b95cd478268d583b6371e84bf05ca01a5b4bdf0dbd384f269bcfcec7",
+          "rights_evidence": "Imagine oficială din ORDIN-MT-1296-2017; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/ORDIN-MT-1296-2017/311624_A96747929.jpg",
+          "sha256": "224d79cacad119addd681fca0241fca62a8d7c27772435ce028b6dc51106b935",
+          "rights_evidence": "Imagine oficială din ORDIN-MT-1296-2017; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/ORDIN-MT-1296-2017/311624_A96747932.jpg",
+          "sha256": "82ad617031d2100f074f62c02b9f245f29326f8d827e2a28d30279d52e19ff24",
+          "rights_evidence": "Imagine oficială din ORDIN-MT-1296-2017; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/ORDIN-MT-1296-2017/311624_A96747934.jpg",
+          "sha256": "d4fda3b53392ea9969b5b21899c7507602f66b7daa7e9532d904b68963231373",
+          "rights_evidence": "Imagine oficială din ORDIN-MT-1296-2017; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/ORDIN-MT-1296-2017/311624_A96747942.jpg",
+          "sha256": "175d420fd614532e85c76a8b8cb4b4dbf2ee50af77f12d4b5795813c506fa5b3",
+          "rights_evidence": "Imagine oficială din ORDIN-MT-1296-2017; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/ORDIN-MT-1296-2017/311624_A96747947.jpg",
+          "sha256": "acfa7ca895fbfba10f1b2aec7f395a538472b133660cacf6ff66d2ef2cd5aa62",
+          "rights_evidence": "Imagine oficială din ORDIN-MT-1296-2017; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/ORDIN-MT-1296-2017/311624_A96747949.jpg",
+          "sha256": "58628bdee2982ac4108fc19e7fafa97d5b3f13708e01c2ca56465855d99c06a8",
+          "rights_evidence": "Imagine oficială din ORDIN-MT-1296-2017; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/ORDIN-MT-1296-2017/311624_A96747953.jpg",
+          "sha256": "d6d531e295b3b4de272b3f71a6fbf285ee9677396af065bfa3028b164d502c18",
+          "rights_evidence": "Imagine oficială din ORDIN-MT-1296-2017; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/ORDIN-MT-1296-2017/311624_A96747956.jpg",
+          "sha256": "a55eefa6f5183f2bc477aed8d6b8f95b8eca464550413f11fdf589212d55513d",
+          "rights_evidence": "Imagine oficială din ORDIN-MT-1296-2017; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        },
+        {
+          "path": "documents/ORDIN-MT-1296-2017/311624_A96747958.jpg",
+          "sha256": "b80f415d68524108b818cfd090d18c9c9153a13bbbfb3ed768f37edd61fa7d0b",
+          "rights_evidence": "Imagine oficială din ORDIN-MT-1296-2017; art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
+        }
+      ]
     },
     {
       "id": "ORDIN-MT-43-1998-ANEXA",
@@ -4601,6 +6004,22 @@
       "source_url": "https://legislatie.just.ro",
       "redistribution": "approved",
       "rights_evidence": "Art. 9 lit. b) din Legea 8/1996; act normativ/reglementare tehnică oficială. Publicare aprobată de proprietar la 23.12.2026 (Admin #49).",
+      "assets": []
+    },
+    {
+      "id": "P-100-1-2013",
+      "title": "Cod de proiectare seismică – Partea I–Prevederi de proiectare pentru clădiri.",
+      "category": "Normative",
+      "domain": "Calcul structuri",
+      "edition": "Original PDF arhivat (919 pagini, conversie PDF v3 PASS_TECHNICAL_CANDIDATE)",
+      "legal_status": "Reproducere din sursă PDF oficială arhivată cu rol consultativ. Statut juridic actual necertificat.",
+      "legal_checked_at": "2026-12-23",
+      "integrity": "complet",
+      "path": "documents/P-100-1-2013.md",
+      "sha256": "804e4bac002954a12d0bfb8980de6eaacd3ee0f852797433c1c22592bd0e0440",
+      "source_url": "https://legislatie.just.ro",
+      "redistribution": "approved",
+      "rights_evidence": "Art. 9 lit. b) din Legea 8/1996; reglementare tehnică oficială. Publicare aprobată de proprietar la 23.12.2026 (Admin #49).",
       "assets": []
     },
     {
