@@ -450,6 +450,22 @@
       "assets": []
     },
     {
+      "id": "C-244-1993",
+      "title": "Ghid pentru inspectare şi diagnosticare privind durabilitatea construcţiilor din beton armat şi precomprimat.",
+      "category": "Ghiduri",
+      "domain": "Construcții",
+      "edition": "Original PDF arhivat (14 pagini, OCR optimizat 2x Tesseract 5.4 ron, conf=65.4%)",
+      "legal_status": "Reproducere din sursă PDF oficială arhivată cu rol consultativ. Statut juridic actual necertificat.",
+      "legal_checked_at": "2026-12-23",
+      "integrity": "complet",
+      "path": "documents/C-244-1993.md",
+      "sha256": "2436b7711683ece042eb515df1d0acdf9b3ad63ffa4a37e353d71162b91a7b83",
+      "source_url": "https://legislatie.just.ro",
+      "redistribution": "approved",
+      "rights_evidence": "Art. 9 lit. b) din Legea 8/1996; act normativ/reglementare tehnică oficială. Publicare aprobată de proprietar la 23.12.2026 (Admin #49).",
+      "assets": []
+    },
+    {
       "id": "C-247-1993",
       "title": "Îndrumător cadru privind exploatarea și întreținerea clădirilor de locuit urbane în proprietatea autorităților publice",
       "category": "Ghiduri",
@@ -1394,6 +1410,22 @@
       "assets": []
     },
     {
+      "id": "GP-004-1997",
+      "title": "Ghid de proiectare şi execuţie a membranelor pentru construcţii demontabile.",
+      "category": "Ghiduri",
+      "domain": "Construcții",
+      "edition": "Original PDF arhivat (25 pagini, OCR optimizat 2x Tesseract 5.4 ron, conf=67.2%)",
+      "legal_status": "Reproducere din sursă PDF oficială arhivată cu rol consultativ. Statut juridic actual necertificat.",
+      "legal_checked_at": "2026-12-23",
+      "integrity": "complet",
+      "path": "documents/GP-004-1997.md",
+      "sha256": "51f05de4aee62ec2156fa358a970cbb1f1648102b97e43987d018275792fbf87",
+      "source_url": "https://legislatie.just.ro",
+      "redistribution": "approved",
+      "rights_evidence": "Art. 9 lit. b) din Legea 8/1996; act normativ/reglementare tehnică oficială. Publicare aprobată de proprietar la 23.12.2026 (Admin #49).",
+      "assets": []
+    },
+    {
       "id": "GP-014-1997",
       "title": "Ghid de proiectare. Calculul terenului de fundare la acţiuni seismice în cazul fundării directe.",
       "category": "Ghiduri",
@@ -2079,6 +2111,22 @@
       "source_url": "https://legislatie.just.ro",
       "redistribution": "approved",
       "rights_evidence": "Art. 9 lit. b) din Legea 8/1996; reglementare tehnică oficială. Publicare aprobată de proprietar la 23.12.2026 (Admin #49).",
+      "assets": []
+    },
+    {
+      "id": "GP-110-2004",
+      "title": "Ghid privind reabilitarea termică a blocurilor până la P+9E prin transformarea teraselor în acoperișuri înclinate cu poduri sau mansarde",
+      "category": "Ghiduri",
+      "domain": "Construcții",
+      "edition": "Original PDF arhivat (138 pagini, OCR optimizat 2x Tesseract 5.4 ron, conf=65.8%)",
+      "legal_status": "Reproducere din sursă PDF oficială arhivată cu rol consultativ. Statut juridic actual necertificat.",
+      "legal_checked_at": "2026-12-23",
+      "integrity": "complet",
+      "path": "documents/GP-110-2004.md",
+      "sha256": "365347e56166cd4db214a68628dae1ec2303b1fb5c59d57b355de2e7e95c95a5",
+      "source_url": "https://legislatie.just.ro",
+      "redistribution": "approved",
+      "rights_evidence": "Art. 9 lit. b) din Legea 8/1996; act normativ/reglementare tehnică oficială. Publicare aprobată de proprietar la 23.12.2026 (Admin #49).",
       "assets": []
     },
     {
@@ -10333,6 +10381,22 @@
       ]
     },
     {
+      "id": "P-127-1994",
+      "title": "Norme tehnice de proiectare şi execuţie a protecţiei anticorozive şi izolaţiei termice la coşurile din beton armat monolit.",
+      "category": "Normative",
+      "domain": "Construcții",
+      "edition": "Original PDF arhivat (21 pagini, OCR optimizat 2x Tesseract 5.4 ron, conf=65.2%)",
+      "legal_status": "Reproducere din sursă PDF oficială arhivată cu rol consultativ. Statut juridic actual necertificat.",
+      "legal_checked_at": "2026-12-23",
+      "integrity": "complet",
+      "path": "documents/P-127-1994.md",
+      "sha256": "e6eea6dfe4bee29b2b00d67190feb0bf263d0e47dfe8f84e53a7bd414fb042d3",
+      "source_url": "https://legislatie.just.ro",
+      "redistribution": "approved",
+      "rights_evidence": "Art. 9 lit. b) din Legea 8/1996; act normativ/reglementare tehnică oficială. Publicare aprobată de proprietar la 23.12.2026 (Admin #49).",
+      "assets": []
+    },
+    {
       "id": "P-130-2025",
       "title": "Normativ privind urmărirea comportării în exploatare a construcțiilor",
       "category": "Normative",
@@ -11175,6 +11239,22 @@
       "integrity": "complet",
       "path": "documents/ST-050-2006.md",
       "sha256": "b5e928fdba2962a8f6d9c1150ea2dbdde1532b4bd592eb7f582e9f1bb138439d",
+      "source_url": "https://legislatie.just.ro",
+      "redistribution": "approved",
+      "rights_evidence": "Art. 9 lit. b) din Legea 8/1996; act normativ/reglementare tehnică oficială. Publicare aprobată de proprietar la 23.12.2026 (Admin #49).",
+      "assets": []
+    },
+    {
+      "id": "ST-051-2013",
+      "title": "Specificație tehnică privind produse pentru construcții. Caracteristici esențiale, niveluri și clase de performanță",
+      "category": "Normative",
+      "domain": "Construcții",
+      "edition": "Original PDF arhivat (1227 pagini, text integral, fără pierdere de conținut)",
+      "legal_status": "Reproducere din sursă PDF oficială arhivată cu rol consultativ. Statut juridic actual necertificat.",
+      "legal_checked_at": "2026-12-23",
+      "integrity": "complet",
+      "path": "documents/ST-051-2013.md",
+      "sha256": "7148f264356cadccb087e8e7daa8b81d2000af2f7b107c23576327e0ea912edf",
       "source_url": "https://legislatie.just.ro",
       "redistribution": "approved",
       "rights_evidence": "Art. 9 lit. b) din Legea 8/1996; act normativ/reglementare tehnică oficială. Publicare aprobată de proprietar la 23.12.2026 (Admin #49).",
