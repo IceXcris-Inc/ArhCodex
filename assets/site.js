@@ -25,9 +25,16 @@ function matchIdentifier(identifier, words, firstNumeric) {
     return numericKey(value) === numericKey(word);
   });
 }
+// Same rules as actQuery in mcp/worker.mjs.
+function actQuery(words) {
+  return tokens(words.join(" ")
+    .replace(/\blegea?(?: nr)?(?= \d)/g, "lege")
+    .replace(/\bhotararea?(?: guvernului)?(?: nr)?(?= \d)/g, "hg")
+    .replace(/\b([a-z]{1,3})(?=\d)/g, "$1 "));
+}
 function matchesDocument(document, query, category = "") {
   if (category && document.category !== category) return false;
-  const words = tokens(query);
+  const words = actQuery(tokens(query));
   const firstNumeric = words.findIndex(isNumber);
   const isIndicative = firstNumeric >= 0 && words.slice(firstNumeric).every(isNumber) &&
     ((firstNumeric === 0 && words.length >= 2) ||

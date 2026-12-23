@@ -21,6 +21,8 @@ const ok=(id,result)=>json({jsonrpc:"2.0",id,result});
 const output=(value)=>({content:[{type:"text",text:JSON.stringify(value)}]});
 const problem=(message)=>({content:[{type:"text",text:message}],isError:true});
 const normalize=(s)=>s.normalize("NFD").replace(/\p{M}/gu,"").toLowerCase().replace(/[-/]/g," ").replace(/\s+/g," ").trim();
+// Same rules as actQuery in assets/site.js; this module is deployed alone.
+const actQuery=(s)=>s.replace(/\blegea?(?: nr\.?)?(?= \d)/g,"lege").replace(/\bhotararea?(?: guvernului)?(?: nr\.?)?(?= \d)/g,"hg").replace(/\b([a-z]{1,3})(?=\d)/g,"$1 ");
 function validArgs(schema,a) {
  if(!a || typeof a!=="object" || Array.isArray(a)) return false;
  if(schema.required.some(k=>!Object.hasOwn(a,k))) return false;
@@ -72,7 +74,7 @@ function endSafe(t,n){return n>0&&n<t.length&&/[\uDC00-\uDFFF]/.test(t[n])?n-1:n
 async function call(name,a){
  const {docs,catalog_sha256}=await catalog();
  if(name==="search_documents"){
-  const terms=normalize(a.query??"").split(" ").filter(Boolean);
+  const terms=actQuery(normalize(a.query??"")).split(" ").filter(Boolean);
   const hits=docs.filter(d=>{const s=normalize([d.id,d.title,d.domain,d.category].join(" "));return terms.every(q=>s.includes(q));});
   const offset=a.offset??0,limit=a.limit??20;
   return {catalog_sha256,total:hits.length,next_offset:offset+limit<hits.length?offset+limit:null,documents:hits.slice(offset,offset+limit).map(meta)};
