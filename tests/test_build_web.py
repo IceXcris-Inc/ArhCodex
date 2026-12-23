@@ -235,6 +235,20 @@ class WebBundleSafetyTests(unittest.TestCase):
         self.catalog()
         self.rejected("Escaped HTML markup")
 
+    def test_drawn_tables_keep_columns(self):
+        self.doc_path.write_text("<pre>\u250c\u2500\u2510</pre>\n\n<pre>&#9474; a</pre>\n\n<pre>" + "-" * 30
+                                 + "</pre>\n\n<pre>text simplu " + "-" * 30 + ",7</pre>\n", encoding="utf-8")
+        self.doc["sha256"] = self.digest(self.doc_path)
+        self.catalog()
+        self.commit()
+        result = self.build()
+        self.assertEqual(result.returncode, 0, result.stderr)
+        with zipfile.ZipFile(self.temp / "site.zip") as archive:
+            page = archive.read("acte/TEST-1/index.html").decode()
+        self.assertEqual(page.count('<div class="dw" tabindex="0"><pre>'), 3)
+        self.assertIn("<pre>text simplu", page)
+        self.assertNotIn('"><pre>text simplu', page)
+
     def test_page_anchors_pdf_links_and_ocr_warning(self):
         self.doc.update(source_url="https://example.invalid/act.pdf", edition="Text OCR")
         self.doc_path.write_text(

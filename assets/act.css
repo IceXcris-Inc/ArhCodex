@@ -39,6 +39,7 @@ aside li.p{display:inline-block}aside li.p a{width:38px;text-align:center;font-v
 aside a[aria-current]{color:var(--link);font-weight:600}
 main,.fisa{grid-column:2;min-width:0}
 pre{white-space:pre-wrap;font:inherit;margin:0 0 1em}
+.dw{overflow-x:auto;margin:0 0 1em}.dw pre{white-space:pre;margin:0;font:14px/1.25 Consolas,Menlo,"DejaVu Sans Mono",monospace}
 main{padding-top:30px;font:18px/1.68 var(--serif);overflow-wrap:break-word}
 main p{margin:0 0 1em}
 main h2,main h3,main h4{line-height:1.3;margin:2em 0 .6em;text-wrap:balance}
@@ -74,4 +75,4 @@ th{font-weight:600;border-bottom-color:#8d968e}tr:last-child td{border-bottom:0}
 aside{position:static;max-height:none;padding:0;border-block:1px solid var(--line)}aside ol{max-height:55vh;overflow:auto;margin-bottom:14px}
 #toc summary{list-style:revert;cursor:pointer;padding:14px 0}#f{margin-top:0}
 main{font-size:17px;padding-top:8px}main h3.cap+p{font-size:24px}.tw table{min-width:520px}}
-@media print{.top,aside,#msg,.cite,.orig,.skip{display:none}.layout{display:block;padding:0;max-width:none}main{font-size:11pt}.pg{float:none;width:auto;margin:14pt 0 6pt}}
+@media print{.top,aside,#msg,.cite,.orig,.skip{display:none}.layout{display:block;padding:0;max-width:none}main{font-size:11pt}.pg{float:none;width:auto;margin:14pt 0 6pt}.dw{overflow:visible}.dw pre{font-size:7pt}}

@@ -2,7 +2,7 @@
 
 Textul normativ nu se modifică; se adaugă numai navigare, ancore și antet.
 """
-from html import escape
+from html import escape, unescape
 import re
 import unicodedata
 from urllib.parse import urlsplit
@@ -51,6 +51,12 @@ def unique(name, used):
 
 def outside(href, css=""):
     return f'<a{css} href="{escape(href)}" target="_blank" rel="noopener">'
+
+
+def drawings(body):
+    """Schemele și tabelele desenate din caractere își păstrează coloanele; restul textului curge."""
+    return re.sub(r"<pre>(.*?)</pre>", lambda m: f'<div class="dw" tabindex="0">{m[0]}</div>'
+                  if re.search(r"[\u2500-\u257f]|(?<!\S)-{30,}(?!\S)", unescape(m[1])) else m[0], body, flags=re.S)
 
 
 def link_acts(body, ids, own):
@@ -159,6 +165,7 @@ def reading_page(doc, data, ids):
     require("".join(text).strip() or not "".join(sheet).strip(), f"Text only in editorial sheet: {doc['id']}")
 
     body = link_acts("".join(text), ids, doc["id"])
+    body = drawings(body)
     body = body.replace("<table>", '<div class="tw" tabindex="0"><table>').replace("</table>", "</table></div>")
     nav = contents(heads)
     toc = "".join(f'<li class="{"a" if tag in ("h2", "h3") else "b"}"><a href="#{anchor}">{escape(title)}</a></li>'
