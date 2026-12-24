@@ -1,0 +1,14388 @@
+# Lista agrementelor tehnice avizate în anul 2024
+
+- **Indicativ / ID:** `MDLPA-AGREMENTE-AVIZATE-2024`
+- **Categorie:** Ghiduri
+- **Tip document:** Ghid / Document informativ oficial (NU act normativ)
+- **Emitent / Sursă:** MDLPA
+- **URL sursă oficială:** https://www.mdlpa.ro/uploads/articole/attachments/68ff212d4652c792522286.pdf
+- **SHA-256 fișier sursă:** `780cadc8a97f2e28b9266bee70c26ea44d7b67868f8d8cc5c3ed767588649d4c`
+- **Pagini sursă:** 155
+- **Regim drepturi:** Act oficial / document public instituțional (art. 9 lit. b Legea 8/1996)
+
+---
+
+## Pagina 1
+
+Ministerul Dezvoltării, Lucrărilor Publice și Administrației 
+ 
+Lista agrementelor tehnice avizate în anul 2024 în baza ordinului MDLPA nr. 60/2021, 
+cu modificările și completările ulterioare 
+Nr. 
+crt. 
+Număr agrement tehnic 
+Denumirea agrementului tehnic 
+în construcţii 
+Producător 
+Valabilitate 
+agrement tehnic/ 
+aviz tehnic 
+1.  
+003-01/188-2024 
+OȚEL BETON LAMINAT LA CALD TIP 
+B500B, BARE DE LA 8 MM LA 32 MM
+PJSC ARCELORMITTAL KRYVYI 
+RIH 50095 KRYVYI RIH, Ucraina
+17.01.2027
+17.01.2026 
+2.  
+003-01/189-2024 
+OȚEL BETON LAMINAT LA CALD TIP 
+B500B ŞI B500C, COLACI DE LA 8 
+MM LA 16 MM 
+PJSC ARCELORMITTAL KRYVYI 
+RIH 50095 KRYVYI RIH, Ucraina
+17.01.2027 
+17.01.2026 
+3.  
+003-01/190-2024 
+OŢEL BETON ALUNGIT LA RECE DE 
+TIP B500B ŞI B500C, COLACI DE LA 
+8 MM LA 16 MM 
+Şos Giurgiului, nr. 3-5, Bucureşti
+17.01.2027 
+17.01.2026 
+4.  
+003-01/192-2024 
+PROCEDEU DE ȊMBINARE MECANICĂ
+A BARELOR DE OȚEL BETON CU 
+FILET PARALEL ŞI CUPLE BARTEC-
+FORTEC BF 
+DEXTRA MANUFACTURING Co. 
+Ltd., THAILANDA 
+17.01.2027 
+17.01.2026 
+5.  
+003-01/193-2024 
+PRODUS PENTRU UMPLEREA ŞI 
+IMPERMEABILIZAREA PUŢURILOR 
+FORATE, PENTRU INSTALAŢII 
+GEOTERMALE DE TRANSFER A 
+ENERGIEI DIN SOL ÎN SISTEME 
+TERMICE, TIP RAUGEO FILL 
+REHAU INDUSTRIES SE & Co 
+Ytterbium 4 
+91058 Erlangen-Eltersdorf, 
+GERMANIA 
+06.03.2027 
+06.03.2026 
+6.  
+003-01/196-2024 
+OȚEL BETON LAMINAT LA CALD TIP 
+B500C, 
+BARE Ø8...Ø40 mm, COLACI 
+Ø8...Ø16 mm 
+METALFER STEEL MILL, d.o.o. 
+22000 Sremska Mitrovica, 
+Republica Serbia 
+06.03.2027 
+06.03.2026 
+7.  
+003-01/197-2024 
+TOROANE PENTRU BETON 
+PRECOMPRIMAT 
+YAZICI IRON & STEEL INC
+(YAZICI DEMIR-ÇELIK SAN.VE 
+TURIZM TIC.A.Ş.) 
+Dilovasi Kocaeli, Turcia 
+19.06.2027 
+19.06.2026
+
+## Pagina 2
+
+Ministerul Dezvoltării, Lucrărilor Publice și Administrației 
+8.  
+003-02/672-2024 
+BOLȚARI DIN BETON CU CONȚINUT 
+DE STICLĂ RECICLATĂ GRANULATĂ
+S.C. GARDA BLOK S.R.L.
+Comuna Teasc, Sat Secui 
+17.01.2027
+17.01.2026 
+9.  
+Prelungire aviz tehnic 
+003-05/1001-2022 
+Staţie de epurare ape uzate, tip 
+biocos 
+METAL MANAGEMENT SPOL 
+S.R.O.- CEHIA 
+Rachova 
+02.09.2025 
+02.09.2025 
+10. 
+Prelungire aviz tehnic 
+003-05/1007-2022 
+SPRINKLERE FIRELOCK® 
+V4601/V4603 
+VICTAULIC COMPANY- SUA
+4901 KESSLERSVILLEROAD 
+EASTON, PA 18044 – SUA 
+21.10.2025 
+21.10.2025 
+11. 
+003-05/1050-2024 
+DRENCERE(SPRINKLERE DESCHISE ) 
+– V10, PENTRU FERESTRE 
+VICTAULIC COMPANY- SUA,
+2010 Enterprise Drive NE, 
+Leland, 
+North Carolina 28451 – SUA 
+28.03.2027 
+28.03.2026 
+12. 
+003-05/1053-2024 
+DRENCERE (SPRINKLERE DESCHISE ) 
+– V12, CU PULVERIZARE 
+DIRECTIONALA 
+VICTAULIC COMPANY- SUA,
+2010 Enterprise Drive NE, 
+Leland, North Carolina 28451 – 
+SUA 
+02.02.2027 
+02.02.2026 
+13. 
+003-05/1063-2024 
+DRENCERE (SPRINKLERE DESCHISE ) 
+CU PULVERIZARE DIRECTIONALA 
+VIKING SA
+Zone Industrielle Haneboesch 
+Differdange L 4562 - Luxemburg
+02.02.2027 
+02.02.2026 
+14. 
+003-05/1096-2024 
+SPRINKLERE ELO PENTRU 
+INSTALAȚII DE STINGERE A 
+INCENDIILOR 
+VIKING SA
+Zone Industrielle Haneboesch 
+Differdange L 4562 - Luxemburg
+02.02.2027 
+02.02.2026 
+15. 
+003-05/1113-2024 
+DUZE PENTRU PULVERIZARE CU 
+CEAȚĂ DE APĂ DE ÎNALTĂ PRESIUNE
+MARIOFF CORPORATION OY
+, Finlanda 
+28.03.2027
+28.03.2026 
+16. 
+003-05/1116-2023 
+REZERVOARE METALICE 
+SUPRATERANE PENTRU STOCAREA 
+APEI 
+S.C. WATER STORAGE TANK 
+S.R.L. 
+02.02.2027 
+02.02.2026 
+17. 
+003-05/1118-2024 
+ŢEVI ŞI FITINGURI DIN PEID PENTRU 
+ALIMENTARE CU 
+GAZE NATURALE  COMBUSTIBILE 
+KONTI HIDROPLAST
+1480 Gevgelija, 
+Macedonia de Nord 
+28.02.2027 
+28.02.2026 
+18. 
+003-05/1120-2024 
+RACORDURI FLEXIBILE SI 
+EXTENSIBILE DIN OTEL INOXIDABIL 
+PENTRU GAZE NATURALE 
+TAIZHOU LONGCHUAN PIPE CO., 
+LTD.- CHINA 
+ 
+02.02.2027 
+02.02.2026
+
+## Pagina 3
+
+Ministerul Dezvoltării, Lucrărilor Publice și Administrației 
+19. 
+003-05/1121-2024 
+REGULATOR GAZE NATURALE 
+YUHUAN HEAPE VALVE CO.LTD.-
+CHINA 
+02.02.2027
+02.02.2026 
+20. 
+003-05/1123-2024 
+ARMĂTURI DE INCHIDERE PENTRU 
+INSTALAŢII DE CANALIZARE 
+AVK INTERNATIONAL A/S
+Bizonevej I, Skovby DK – 8464 
+Galten Danemarca 
+02.02.2027 
+02.02.2026 
+21. 
+003-05/1129-2024 
+VANE CU CLAPETĂ FLUTURE - VAG
+VAG s.r.o Member of VAG Group 
+Lipova Alej 3087/1 
+69501 Hodonin, Cehia 
+02.02.2027 
+02.02.2026 
+22. 
+003-05/1130-2024 
+ARMĂTURI DE ÎNCHIDERE CU 
+SERTAR - VAG 
+VAG s.r.o Member of VAG Group
+Lipova Alej 3087/1 
+69501 Hodonin, Cehia 
+02.02.2027 
+02.02.2026 
+23. 
+003-05/1132-2024 
+ 
+ROBINETE DIN ALAMĂ  PENTRU 
+INSTALAȚII 
+KALDE KLIMA – Orta Basinç
+-  Istanbul , TURCIA 
+28.03.2027
+28.03.2026 
+24. 
+003-05/1133-2024 
+TEVI SI FITINGURI DIN PPR, PENTRU 
+INSTALATII DE APA; 
+KALDE KLIMA ORTA BASINÇ 
+FITTINGS VE VALF SAN. A.Ş. – 
+TURCIA, ADNAN KAHVECI MAH. 
+BŰYŰKDERE CAD. NO. 20, 
+BEYLIKDŰZŰ – ISTANBUL, TURCIA
+02.02.2027 
+02.02.2026 
+25. 
+003-05/1134-2024 
+ 
+TEVI MULTISTRAT SI FITINGURI DIN 
+PPR, PENTRU INSTALATII DE APA;
+KALDE KLIMA ORTA BASINÇ 
+FITTINGS VE VALF SAN. A.Ş. – 
+TURCIA, ADNAN KAHVECI MAH. 
+BŰYŰKDERE CAD. NO. 20, 
+BEYLIKDŰZŰ – ISTANBUL, TURCIA
+02.02.2027 
+02.02.2026 
+ 
+26. 
+003-05/1135-2024 
+ 
+FITINGURI DIN ALAMA, PENTRU 
+INSTALATII DE APA 
+KALDE KLIMA ORTA BASINÇ 
+FITTINGS VE VALF SAN. A.Ş. – 
+TURCIA, ADNAN KAHVECI MAH. 
+BŰYŰKDERE CAD. NO. 20, 
+BEYLIKDŰZŰ – ISTANBUL, TURCIA
+02.02.2027 
+02.02.2026 
+ 
+27. 
+003-05/1137-2024 
+ 
+FITINGURI PENTRU REŢELE ŞI 
+INSTALAŢII DE APĂ 
+JENTRO NV – BELGIA Wingepark 
+59b, B-3110 ROTSELAAR - 
+BELGIA 
+02.02.2027 
+02.02.2026 
+28. 
+003-05/1148-2024 
+ŢEVI DIN PE100 PENTRU INSTALAŢII 
+DE APĂ 
+GLOBAL ONUR PLAS SRL 
+28.02.2027
+28.02.2026
+
+## Pagina 4
+
+Ministerul Dezvoltării, Lucrărilor Publice și Administrației 
+29. 
+003-05/1154-2024 
+ 
+ARMĂTURI DE INCHIDERE PENTRU 
+INSTALAŢII DE APĂ 
+SAINT - GOBAIN PAM 
+CANALISATION 
+21, Avenue Camille Cavallier – 
+BP 129, 54705 PONT-A-MOUSSON 
+CEDEX – Franţa 
+28.03.2027 
+28.03.2026 
+30. 
+003-05/1160-2024 
+ 
+Țevi si fitinguri din 
+pe100/pe100rc marca konti 
+hidroplast 
+KONTI HIDROPLAST
+Str. Industriska bb 
+1480 Gevgelija, 
+Macedonia de Nord 
+27.06.2027 
+27.06.2026 
+31. 
+Prelungire aviz tehnic 
+003-01/173-2022 
+ 
+CABLURI DE SUSPENDARE - TIP 
+GRIPPLE 
+GRIPPLE Ltd
+The Old West Gun Works 
+Savile Street East 
+Sheffield – MAREA BRITANIE 
+29.07.2025 
+29.07.2025 
+32. 
+Prelungire aviz tehnic 
+003-01/168-2022 
+CABLURI DE SUSPENDARE CU 
+DISPOZITIVE DE BLOCARE ZIP CLIP
+ZIP-CLIP LTD.
+Marea Britanie 
+25.05.2025
+25.05.2025 
+33. 
+Prelungire aviz tehnic 
+003-03/418-2022 
+Uși și ferestre tehnice rezistente la 
+foc după criteriile de etanșeitate
+la  foc și izolare termică la foc și 
+cu caracteristici de etanșare la 
+fum realizate din  profile de 
+aluminiu 
+Aluprof seriile MB-60E EI și MB-78EI
+Wiśniowski Sp. z o.o. S.K.A 
+- Polonia 
+22.02.2025 
+22.02.2025 
+34. 
+Prelungire aviz tehnic 
+003-03/419-2022 
+Pereți nestructurali rezistenți la 
+foc după criteriile de etanșeitate 
+la foc și izolare termică la foc 
+realizați din profile de aluminiu 
+Aluprof seriile MB-60E EI, MB-78 EI 
+și MB-118 EI 
+Wiśniowski Sp. z o.o. S.K.A 
+- Polonia 
+22.02.2025 
+22.02.2025 
+35. 
+Prelungire aviz tehnic 
+003-03/423-2022 
+UȘI ȘI FERESTRE TEHNICE 
+REZISTENTE LA FOC DUPĂ 
+CRITERIILE DE ETANȘEITATE 
+LA  FOC ȘI IZOLARE TERMICĂ LA 
+FOC ȘI CU CARACTERISTICI DE 
+S.C. SNOOPY Impex S.R.L 
+Vidra - judet Ilfov 
+12.04.2025 
+12.04.2025
+
+## Pagina 5
+
+Ministerul Dezvoltării, Lucrărilor Publice și Administrației 
+ETANȘARE LA FUM REALIZATE DIN  
+PROFILE DE ALUMINIU ALUPROF 
+SERIILE MB-60E EI ȘI MB-78EI 
+36. 
+Prelungire aviz tehnic 
+003-03/424-2022 
+PEREȚI NESTRUCTURALI 
+REZISTENȚI LA FOC DUPĂ 
+CRITERIILE DE ETANȘEITATE LA 
+FOC ȘI IZOLARE TERMICĂ LA FOC 
+REALIZAȚI DIN PROFILE DE 
+ALUMINIU 
+ALUPROF SERIILE MB-60E EI, MB-78 
+EI ȘI MB-118 EI 
+S.C. SNOOPY Impex S.R.L 
+Vidra - judet Ilfov 
+12.04.2025 
+12.04.2025 
+37. 
+Prelungire aviz tehnic 
+003-03/425-2022 
+Pereți nestructurali rezistenți la 
+foc după criteriile de etanșeitate 
+la foc și izolare termică la foc 
+realizați din profile de aluminiu 
+Aluprof seriile MB-60E EI, MB-78 EI 
+și MB-118 EI 
+S.C. SSS GLASS CONSTRUCT 
+S.R.L. 
+Bucureşti 
+22.02.2025 
+22.02.2025 
+38. 
+Prelungire aviz tehnic 
+003-03/426-2022 
+Uși și ferestre tehnice rezistente la 
+foc după criteriile de etanșeitate
+la  foc și izolare termică la foc și 
+cu caracteristici de etanșare la 
+fum realizate din  profile de 
+aluminiu 
+Aluprof seriile MB-60E EI și MB-78EI
+S.C. SSS GLASS CONSTRUCT 
+S.R.L. 
+Bucureşti 
+22.02.2025 
+22.02.2025 
+39. 
+Prelungire aviz tehnic 
+003-03/427-2022 
+PRODUS PREDOZAT PENTRU 
+PROTECŢIA LA FOC A BETONULUI, 
+„PARAFOC F” 
+S.C. PARAFOC PROD S.R.L
+LOCALITATEA TĂRTĂȘEȘTI, SAT 
+GULIA, JUD DÂMBOVIȚA 
+25.05.2025 
+25.05.2025 
+40. 
+Prelungire aviz tehnic 
+003-03/432-2022 
+ 
+UȘI ȘI FERESTRE TEHNICE 
+REZISTENTE LA FOC DUPĂ 
+CRITERIILE DE ETANȘEITATE LA  
+FOC ȘI IZOLARE TERMICĂ LA FOC ȘI 
+CU CARACTERISTICI DE ETANȘARE 
+LA FUM 
+S.C. Compania Sigma Construct 
+S.R.L., Str. Carpaților nr. 60 - 
+Brașov, România 
+ 
+29.07.2025 
+29.07.2025
+
+## Pagina 6
+
+Ministerul Dezvoltării, Lucrărilor Publice și Administrației 
+REALIZATE DIN  PROFILE DE 
+ALUMINIU ALUPROF SERIILE MB-60E 
+EI ȘI MB-78EI 
+41. 
+Prelungire aviz tehnic 
+003-03/434-2022 
+ 
+UȘI ȘI FERESTRE TEHNICE 
+REZISTENTE LA FOC DUPĂ 
+CRITERIILE DE ETANȘEITATE LA  
+FOC ȘI IZOLARE TERMICĂ LA FOC ȘI 
+CU CARACTERISTICI DE ETANȘARE 
+LA FUM 
+REALIZATE DIN  PROFILE DE 
+ALUMINIU ALUPROF SERIILE MB-60E 
+EI ȘI MB-78EI 
+S.C. SMART & FAST Construct 
+SRL 
+șos.Industrială nr.9,Construcția 
+C1, biroul 1-Constanța 
+29.07.2025 
+29.07.2025 
+42. 
+Prelungire aviz tehnic 
+003-03/436-2022 
+ 
+UȘI ȘI FERESTRE TEHNICE 
+REZISTENTE LA FOC DUPĂ 
+CRITERIILE DE ETANȘEITATE LA  
+FOC ȘI IZOLARE TERMICĂ LA FOC ȘI
+CU CARACTERISTICI DE ETANȘARE 
+LA FUM 
+REALIZATE DIN  PROFILE DE 
+ALUMINIU ALUPROF SERIILE MB-60E 
+EI ȘI MB-78EI 
+S.C. Conteam S.R.L., 
+str. Târgu Neamț nr.32,bl. A6 
+sc.D ap.54-București 
+ 
+29.07.2025 
+29.07.2025 
+43. 
+Prelungire aviz tehnic 
+003-03/441-2022 
+ 
+PEREȚI NESTRUCTURALI 
+REZISTENȚI LA FOC DUPĂ 
+CRITERIILE DE ETANȘEITATE LA 
+FOC ȘI IZOLARE TERMICĂ LA FOC 
+REALIZAȚI DIN PROFILE DE 
+ALUMINIU ALUPROF SERIILE MB-60E 
+EI, MB-78 EI ȘI MB-118 EI 
+S.C. Conteam S.R.L., 
+str. Târgu Neamț nr.32,bl. A6 
+sc.D ap.54-București 
+19.10.2025 
+19.10.2025 
+44. 
+Prelungire aviz tehnic 
+003-03/443-2022 
+ 
+PEREȚI NESTRUCTURALI 
+REZISTENȚI LA FOC DUPĂ 
+CRITERIILE DE ETANȘEITATE LA 
+FOC ȘI IZOLARE TERMICĂ LA FOC 
+REALIZAȚI DIN PROFILE DE 
+S.C. Compania Sigma Construct 
+S.R.L., Str.Carpaților nr. 60  - 
+Brașov, România 
+19.10.2025 
+19.10.2025
+
+## Pagina 7
+
+Ministerul Dezvoltării, Lucrărilor Publice și Administrației 
+ALUMINIU ALUPROF SERIILE MB-60E 
+EI, MB-78 EI ȘI MB-118 EI 
+45. 
+Prelungire aviz tehnic 
+003-03/444-2022 
+ 
+PEREȚI NESTRUCTURALI 
+REZISTENȚI LA FOC DUPĂ 
+CRITERIILE DE ETANȘEITATE L 
+FOC ȘI IZOLARE TERMICĂ LA FOC 
+REALIZAȚI DIN PROFILE DE 
+ALUMINIU ALUPROF SERIILE MB-60E 
+EI, MB-78 EI ȘI MB-118 EI 
+S.C. SMART & FAST Construct 
+SRL șos.Industrială 
+nr.9,Construcția C1, biroul 1-
+Constanța 
+ 
+19.10.2025 
+19.10.2025 
+46. 
+003-03/484-2024 
+Extinde 003-03/435-2022 
+ 
+UȘI ȘI FERESTRE TEHNICE 
+REZISTENTE LA FOC DUPĂ 
+CRITERIILE DE ETANȘEITATE LA  
+FOC ȘI IZOLARE TERMICĂ LA FOC ȘI 
+CU CARACTERISTICI DE ETANȘARE 
+LA FUM 
+REALIZATE DIN  PROFILE DE 
+ALUMINIU ALUPROF SERIILE MB-60E 
+EI ȘI MB-78EI 
+S.C. Arcade  Doors  S.R.L., Bd. 
+Mircea Eliade nr. 18, Intrarea A, 
+etaj 5, București -România 
+19.06.2027 
+19.06.2026 
+47. 
+003-03/485-2024 
+Extinde 003-03/439-2022 
+ 
+PEREȚI NESTRUCTURALI 
+REZISTENȚI LA FOC DUPĂ 
+CRITERIILE DE ETANȘEITATE LA 
+FOC ȘI IZOLARE TERMICĂ LA FOC 
+REALIZAȚI DIN PROFILE DE 
+ALUMINIU ALUPROF SERIILE MB-60E
+EI, MB-78 EI ȘI MB-118 EI 
+S.C. Arcade  Doors  S.R.L., Bd. 
+Mircea Eliade nr. 18, Intrarea A, 
+etaj 5, București – România 
+19.06.2027 
+19.06.2026 
+48. 
+003-03/488-2024 
+Extinde 
+003-03/422-2022 
+ 
+UȘI ȘI FERESTRE TEHNICE 
+REZISTENTE LA FOC DUPĂ 
+CRITERIILE DE ETANȘEITATE LA  
+FOC ȘI IZOLARE TERMICĂ LA FOC ȘI 
+CU CARACTERISTICI DE ETANȘARE 
+LA FUM 
+SC PROD AL CONF SRL 
+str. Unirii, nr. 31,  Slătioara 
+Judeţul Olt 
+ 
+29.05.2027 
+29.05.2026
+
+## Pagina 8
+
+Ministerul Dezvoltării, Lucrărilor Publice și Administrației 
+REALIZATE DIN  PROFILE DE 
+ALUMINIU ALUPROF SERIILE MB-60E 
+EI ȘI MB-78EI 
+49. 
+003-03/489-2024 
+Extinde 
+003-03/421-2022 
+ 
+PEREȚI NESTRUCTURALI 
+REZISTENȚI LA FOC DUPĂ 
+CRITERIILE DE ETANȘEITATE LA 
+FOC ȘI IZOLARE TERMICĂ LA FOC 
+REALIZAȚI DIN PROFILE DE 
+ALUMINIU ALUPROF SERIILE MB-60E 
+EI, MB-78 EI ȘI MB-118 EI 
+SC PROD AL CONF SRL 
+str. Unirii, nr. 31,  Slătioara 
+Judeţul Olt 
+ 
+29.05.2027 
+29.05.2026 
+50. 
+Prelungire aviz tehnic 
+003-03/486-2024 
+ 
+UȘI ȘI FERESTRE TEHNICE 
+REZISTENTE LA FOC DUPĂ 
+CRITERIILE DE ETANȘEITATE LA  
+FOC ȘI IZOLARE TERMICĂ LA FOC ȘI 
+CU CARACTERISTICI DE ETANȘARE 
+LA FUM REALIZATE DIN  PROFILE DE 
+ALUMINIU ALUPROF SERIILE MB-60E 
+EI ȘI MB-78EI 
+S.C. ARCOM Glass S.R.L 
+Şos. Berceni, nr. 8, bl. Obiectiv 
+C21, București - România 
+ 
+29.07.2025 
+29.07.2025 
+51. 
+Prelungire aviz tehnic 
+003-03/487-2024 
+ 
+PEREȚI NESTRUCTURALI 
+REZISTENȚI LA FOC DUPĂ 
+CRITERIILE DE ETANȘEITATE LA 
+FOC ȘI IZOLARE TERMICĂ LA FOC 
+REALIZAȚI DIN PROFILE DE 
+ALUMINIU ALUPROF SERIILE MB-60E 
+EI, MB-78 EI ȘI MB-118 EI 
+S.C. ARCOM Glass S.R.L 
+Şos. Berceni, nr. 8, bl. Obiectiv 
+C21,București  - România 
+19.10.2025 
+19.10.2025 
+52. 
+Prelungire aviz tehnic 
+003-03/490-2024 
+ 
+UȘI ȘI FERESTRE TEHNICE 
+REZISTENTE LA FOC DUPĂ 
+CRITERIILE DE ETANȘEITATE LA  
+FOC ȘI IZOLARE TERMICĂ LA FOC ȘI 
+CU CARACTERISTICI DE ETANȘARE 
+LA FUM REALIZATE DIN  PROFILE DE 
+ALUMINIU ALUPROF SERIILE MB-60E 
+EI ȘI MB-78EI 
+S.C. Inter Max S.R.L., str. Pitești 
+nr.44, 230104 – Slatina - 
+România, 
+ 
+29.07.2025 
+29.07.2025
+
+## Pagina 9
+
+Ministerul Dezvoltării, Lucrărilor Publice și Administrației 
+53. 
+003-03/491-2024 
+Extinde 003-03/442-2022 
+ 
+PEREȚI NESTRUCTURALI 
+REZISTENȚI LA FOC DUPĂ 
+CRITERIILE DE ETANȘEITATE LA 
+FOC ȘI IZOLARE TERMICĂ LA FOC 
+REALIZAȚI DIN PROFILE DE 
+ALUMINIU ALUPROF SERIILE MB-60E 
+EI, MB-78 EI ȘI MB-118 EI 
+S.C. Inter Max S.R.L., 
+str. Pitești nr.44, 230104 – 
+Slatina - România 
+19.06.2027 
+19.06.2026 
+54. 
+003-03/493-2024 
+Extinde 003-03/448-2023 
+ 
+PEREȚI NESTRUCTURALI 
+REZISTENȚI LA FOC DUPĂ 
+CRITERIILE DE ETANȘEITATE LA 
+FOC ȘI IZOLARE TERMICĂ LA FOC 
+REALIZAȚI DIN PROFILE DE 
+ALUMINIU ALUPROF SERIILE MB-60E 
+EI, MB-78 EI ȘI MB-118 EI 
+S.C. FEREASTRA GECO  S.R.L., 
+Cluj-Napoca, 
+strada Giordano Bruno, nr 9A 
+ 
+19.06.2027 
+19.06.2026 
+55. 
+021-02/081-2024 
+ 
+Panouri termoizolante -TRUE 
+BLUE 
+TRUE BLUE INVESTMENTS SRL
+sat Poiana, jud. Constanța 
+19.06.2027
+19.06.2026 
+56. 
+Prelungire aviz tehnic 
+003-03/494-2024 
+ 
+UȘI ȘI FERESTRE TEHNICE 
+REZISTENTE LA FOC DUPĂ 
+CRITERIILE DE ETANȘEITATE LA  
+FOC ȘI IZOLARE TERMICĂ LA FOC ȘI 
+CU CARACTERISTICI DE ETANȘARE 
+LA FUM 
+REALIZATE DIN  PROFILE DE 
+ALUMINIU ALUPROF SERIILE MB-60E 
+EI ȘI MB-78EI 
+S.C. Full Service XXL S.R.L 
+str. Dambului nr. 113, sector 4, 
+București- România 
+29.07.2025 
+29.07.2025 
+57. 
+Prelungire aviz tehnic 
+003-05/939-2022 
+ 
+PROCEDEU DE FABRICAŢIE A 
+CANALELOR DE AER ŞI A PIESELOR 
+SPECIALE CU SECŢIUNE 
+RECTANGULARĂ, DIN TABLĂ 
+ZINCATĂ 
+S.C. RADCO INSTALAŢII S.R.L., 
+Str. Bistriţei, bloc 3, parter, cod 
+120212 , BUZĂU 
+26.01.2025 
+26.01.2025 
+58. 
+Prelungire aviz tehnic 
+003-05/944-2022 
+ 
+BATERII   AMESTECĂTOARE   
+MONOCOMANDĂ 
+GROHE AG  – GERMANIA
+Industriepark  Edelburg, 58675 
+Hemer 
+23.02.2025 
+23.02.2025
+
+## Pagina 10
+
+Ministerul Dezvoltării, Lucrărilor Publice și Administrației 
+59. 
+Prelungire aviz tehnic 
+003-05/945-2022 
+ 
+BATERII AMESTECĂTOARE TIP 
+GROHE, CU COMANDĂ SPECIALĂ 
+GROHE AG  – GERMANIA
+Industriepark  Edelburg, 58675 
+Hemer 
+23.02.2025 
+23.02.2025 
+60. 
+Prelungire aviz tehnic 
+003-05/946-2022 
+ 
+BATERII AMESTECĂTOARE CU 
+TERMOSTAT, TIP GROHE 
+GROHE AG  – GERMANIA
+Industriepark  Edelburg, 58675 
+Hemer 
+23.02.2025 
+23.02.2025 
+61. 
+Prelungire aviz tehnic 
+003-05/947-2022 
+ 
+MODULE  DE SPĂLARE VAS WC ŞI 
+PIŞOAR, TIP GROHE 
+GROHE AG  – GERMANIA
+Industriepark  Edelburg, 58675 
+Hemer 
+23.02.2025 
+23.02.2025 
+62. 
+Prelungire aviz tehnic 
+003-05/950-2022 
+CLEME DE FIXARE  HILTI  PENTRU 
+INSTALAŢII 
+HILTI AKTIENGESELLSCHAFT-
+LIECHTENSTEIN 
+13.04.2025
+13.04.2025 
+63. 
+Prelungire aviz tehnic 
+003-05/952-2022 
+ 
+BATERII  DE AMESTEC  CU DUBLA  
+COMANDĂ 
+GROHE AG  – GERMANIA
+Industriepark  Edelburg, 58675 
+Hemer 
+23.02.2025 
+23.02.2025 
+64. 
+Prelungire aviz tehnic 
+003-05/956-2022 
+CAPACE ŞI GRĂTARE CU RAMĂ DIN 
+FONTĂ DUCTILĂ, PENTRU CĂMINE
+HOWRAH FERROUS LIMITED –
+INDIA 18R.N. Mukherjee Road, 
+4th Floor, Kolkata – 700001, 
+West Bengal - INDIA 
+13.04.2025 
+13.04.2025 
+65. 
+Prelungire aviz tehnic 
+003-05/957-2022 
+CAPACE ŞI GRĂTARE DIN MATERIAL 
+COMPOZIT PENTRU CĂMINE 
+SC SAV SISTEM SRL Str. Constatin
+Brâncoveanu nr.214, Doiceşti, 
+Judeţ Dâmboviţa 
+13.04.2025 
+13.04.2025 
+66. 
+Prelungire aviz tehnic 
+003-05/959-2022 
+GASFLEX RISER - CAPAT DE 
+BRANSAMENT FARA ANOD DE 
+PROTECTIE 
+S.C. TEHNO  WORLD S.R.L. jud. 
+Suceava, România 
+13.04.2025 
+13.04.2025 
+67. 
+Prelungire aviz tehnic 
+003-05/960-2022 
+CĂMINE DIN MATERIAL PLASTIC, 
+PENTRU INSTALAŢII DE CANALIZARE
+S.C. TEHNO  WORLD S.R.L. jud. 
+Suceava, România 
+13.04.2025
+13.04.2025 
+68. 
+Prelungire aviz tehnic 
+003-05/961-2022 
+ŢEVI CORUGATE, DIN PEID, PENTRU 
+INSTALAŢII DE CANALIZARE ŞI 
+DRENAJ 
+S.C. TEHNO  WORLD S.R.L. jud. 
+Suceava, România 
+13.04.2025 
+13.04.2025 
+69. 
+Prelungire aviz tehnic 
+003-05/965-2022 
+ŢEVI DIN PEÎD PENTRU INSTALAŢII 
+DE APĂ - PEŠTAN 
+PEŠTAN d.o.o.1300 Kaplara 
+18934301 Bukovik, Serbia 
+23.02.2025
+23.02.2025 
+70. 
+Prelungire aviz tehnic 
+003-05/966-2022 
+ARMĂTURI ŞI ACCESORII TIP HL, 
+PENTRU INSTALAŢII DE CANALIZARE
+HL HUTTERER & LECHNER  
+G.m.b.H Austria 
+13.04.2025
+13.04.2025
+
+## Pagina 11
+
+Ministerul Dezvoltării, Lucrărilor Publice și Administrației 
+71. 
+Prelungire aviz tehnic 
+003-05/968-2022 
+CĂMINE DE VIZITARE MODULARE 
+INJECTATE DIN PP-C – KONTI 
+HIDROPLAST 
+KONTI HIDROPLAST Macedonia 
+de Nord 
+13.04.2025 
+13.04.2025 
+72. 
+Prelungire aviz tehnic 
+003-05/969-2022 
+ 
+CONDUCTE ŞI FITINGURI 
+PREIZOLATE TERMIC 
+S.C. HIDROTERMIZ S.R.L., 
+Comuna Popricani , jud. Iaşi, 
+România 
+13.04.2025 
+13.04.2025 
+73. 
+Prelungire aviz tehnic 
+003-05/972-2022 
+ELEMENTE DE SUSTINERE, TIP BIS, 
+PENTRU CONDUCTE 
+Walraven B.V.- OLANDA 
+24.05.2025
+24.05.2025 
+74. 
+Prelungire aviz tehnic 
+003-05/974-2022 
+TUBURI ŞI FITINGURI – PAM, DIN 
+FONTĂ DUCTILĂ PENTRU SISTEME 
+DE ALIMENTARE CU APĂ 
+SAINT - GOBAIN PAM 
+Canalisation – Franţa 
+24.05.2025 
+24.05.2025 
+75. 
+Prelungire aviz tehnic 
+003-05/975-2022 
+CONDUCTE FLEXIBILE PENTRU 
+INSTALATII DE VENTILARE 
+AFS FLEXIBLE KANAL TICARETI 
+A.S. - TURCIA 
+24.05.2025
+24.05.2025 
+76. 
+Prelungire aviz tehnic 
+003-05/976-2022 
+ 
+ŢEVI ŞI FITINGURI DIN 
+POLIPROPILENĂ PPR-C, SANICA 
+SANICA ISI SANAYI AS
+(SANICA DIS TICARET AS) Kavakli 
+Mahallesi, Caddesi No: 8/10, 
+Bezlikduzu Istambul, Turcia 
+21.06.2025 
+21.06.2025 
+77. 
+Prelungire aviz tehnic 
+003-05/981-2022 
+ECHIPAMENT DE PROTECTIE 
+IMPOTRIVA TRASNETULUI - ELLIPS
+LIGHTING PROTECTION SYSTEMS 
+FRANCE Franța 
+24.05.2025
+24.05.2025 
+78. 
+Prelungire aviz tehnic 
+003-05/983-2022 
+CLEME DIN MATERIAL PLASTIC  
+PENTRU INSTALAŢII 
+HILTI AKTIENGESELLSCHAFT, 
+LIECHTENSTEIN 
+13.04.2025
+13.04.2025 
+79. 
+Prelungire aviz tehnic 
+003-05/984-2022 
+ARMĂTURI DIN FONTĂ DUCTILĂ ŞI 
+ACCESORII DE MONTAJ PENTRU 
+INSTALAŢII DE APĂ, TIP FUCOLI 
+FUCOLI SOMEPAL S.A. Estrada de 
+Coselhas 3000-125 Coimbra – 
+Portugalia 
+24.05.2025
+24.05.2025 
+ 
+80. 
+Prelungire aviz tehnic 
+003-05/985-2022 
+ 
+ARMĂTURI DIN FONTĂ DUCTILĂ ŞI 
+ACCESORII DE MONTAJ PENTRU 
+INSTALAŢII DE APĂ, TIP ÖZKAN 
+ÖZKAN MAKINA ELEMANLARI 
+SAN. TIC. A.S..10032 Sokak 
+No:27 A.O.S.B. 35620 Cigli – 
+IZMIR Turcia 
+24.05.2025 
+24.05.2025 
+81. 
+Prelungire aviz tehnic 
+003-05/987-2022 
+ 
+CANALE FLEXIBILE DIN ALUMINIU 
+PENTRU INSTALAȚII DE VENTILARE
+IȘIL MÜHENDISLIK MAK. Ve INȘ. 
+SAN.TIC.A.Ș. Via Yayalar Mh. 
+Akın Sokak No:18/1 , Pendik, 
+ISTANBUL – Turcia 
+21.06.2025 
+21.06.2025
+
+## Pagina 12
+
+Ministerul Dezvoltării, Lucrărilor Publice și Administrației 
+82. 
+Prelungire aviz tehnic 
+003-05/988-2022 
+ 
+REZERVOARE DIN POLIESTER 
+ARMAT CU FIBRE DE STICLĂ 
+PENTRU LICHIDE 
+S.C. CRIBER NET S.R.L.Str. 
+Gheorghe Caranfil Nr. 13 
+Localitatea Săvineşti, jud. 
+Neamț 
+21.06.2025 
+21.06.2025 
+83. 
+Prelungire aviz tehnic 
+003-05/989-2022 
+COLIERE HILTI DIN OTEL ZINCAT SI 
+OTEL INOXIDABIL PENTRU 
+CONDUCTE 
+HILTI AKTIENGESELLSCHAFT 
+,LIECHTENSTEIN 
+24.05.2025 
+24.05.2025 
+84. 
+003-03/465-2024 
+ 
+UȘI ȘI FERESTRE TEHNICE 
+REZISTENTE LA FOC DUPĂ 
+CRITERIILE DE ETANȘEITATE LA  
+FOC ȘI IZOLARE TERMICĂ LA FOC ȘI 
+CU CARACTERISTICI DE ETANȘARE 
+LA FUM 
+REALIZATE DIN  PROFILE DE 
+ALUMINIU ALUPROF SERIILE MB-60E 
+EI ȘI MB-78EI 
+BAU STARK SRL 
+Chitila, jud. Ilfov  - România 
+06.03.2027 
+06.03.2026 
+85. 
+003-03/466-2024 
+PEREȚI NESTRUCTURALI 
+REZISTENȚI LA FOC DUPĂ 
+CRITERIILE DE ETANȘEITATE LAFOC 
+ȘI IZOLARE TERMICĂ LA FOC 
+REALIZAȚI DIN PROFILE DE 
+ALUMINIU ALUPROF SERIILE MB-60E 
+EI, MB-78 EI ȘI MB-118 EI 
+BAU STARK SRL 
+Chitila, jud. Ilfov  - România 
+06.03.2027 
+06.03.2026 
+86. 
+003-03/467-2024 
+PEREȚI NESTRUCTURALI 
+REZISTENȚI LA FOC DUPĂ 
+CRITERIILE DE ETANȘEITATE LA 
+FOC ȘI IZOLARE TERMICĂ LA FOC 
+REALIZAȚI DIN PROFILE DE 
+ALUMINIU ALUPROF SERIILE MB-60E 
+EI, MB-78 EI ȘI MB-118 EI 
+DAKO Design SRL 
+comuna Mărăcineni- județul 
+Buzău -România 
+17.01.2027 
+17.01.2026 
+87. 
+003-03/468-2024 
+UȘI ȘI FERESTRE TEHNICE 
+REZISTENTE LA FOC DUPĂ 
+CRITERIILE DE ETANȘEITATE LA  
+DAKO Design SRL comuna 
+Mărăcineni- județul Buzău -
+România 
+17.01.2027 
+17.01.2026
+
+## Pagina 13
+
+Ministerul Dezvoltării, Lucrărilor Publice și Administrației 
+FOC ȘI IZOLARE TERMICĂ LA FOC ȘI 
+CU CARACTERISTICI DE ETANȘARE 
+LA FUM 
+REALIZATE DIN  PROFILE DE 
+ALUMINIU ALUPROF SERIILE MB-60E 
+EI ȘI MB-78EI 
+88. 
+003-03/473-2024 
+ 
+PEREȚI NESTRUCTURALI 
+REZISTENȚI LA FOC DUPĂ 
+CRITERIILE DE ETANȘEITATE LA 
+FOC ȘI IZOLARE TERMICĂ LA FOC 
+REALIZAȚI DIN PROFILE DE 
+ALUMINIU ALUPROF SERIILE MB-60E 
+EI, MB-78 EI ȘI MB-118 EI 
+LORALEX SRL 
+Sat. Halânga, com Izvorul Bârzii
+Nr. 1C, jud. Mehedinți - 
+România 
+ 
+29.05.2027 
+29.05.2026 
+89. 
+003-03/474-2024 
+ 
+UȘI ȘI FERESTRE TEHNICE 
+REZISTENTE LA FOC DUPĂ 
+CRITERIILE DE ETANȘEITATE LA  
+FOC ȘI IZOLARE TERMICĂ LA FOC ȘI 
+CU CARACTERISTICI DE ETANȘARE 
+LA FUM 
+REALIZATE DIN  PROFILE DE 
+ALUMINIU ALUPROF SERIILE MB-60E 
+EI ȘI MB-78EI 
+LORALEX SRL 
+Sat. Halânga, com Izvorul Bârzii
+Nr. 1C, jud. Mehedinți - 
+România 
+ 
+29.05.2027 
+29.05.2026 
+90. 
+003-03/480-2024 
+ 
+UȘI ȘI FERESTRE TEHNICE 
+REZISTENTE LA FOC DUPĂ 
+CRITERIILE DE ETANȘEITATE LA  
+FOC ȘI IZOLARE TERMICĂ LA FOC ȘI 
+CU CARACTERISTICI DE ETANȘARE 
+LA FUM 
+REALIZATE DIN  PROFILE DE 
+ALUMINIU ALUPROF SERIILE MB-60E 
+EI ȘI MB-78EI 
+X-PERT ALUMINIU SRL. 
+Str.Piramidei, nr.6A, Ploiești, 
+(sos. Ploiești – Târgoviște, nr. 8) 
+jud. Prahova -România 
+ 
+29.05.2027 
+29.05.2026 
+91. 
+003-03/481-2024 
+ 
+PEREȚI NESTRUCTURALI 
+REZISTENȚI LA FOC DUPĂ 
+X-PERT ALUMINIU SRL.
+Str.Piramidei, nr.6A, Ploiești, 
+29.05.2027
+29.05.2026
+
+## Pagina 14
+
+Ministerul Dezvoltării, Lucrărilor Publice și Administrației 
+CRITERIILE DE ETANȘEITATE LA 
+FOC ȘI IZOLARE TERMICĂ LA FOC 
+REALIZAȚI DIN PROFILE DE 
+ALUMINIU ALUPROF SERIILE MB-60E 
+EI, MB-78 EI ȘI MB-118 EI 
+(sos. Ploiești – Târgoviște, nr. 8) 
+jud. Prahova -România 
+ 
+92. 
+003-03/486-2024 
++ PR EX 003-03/429-2022 
+ 
+UȘI ȘI FERESTRE TEHNICE 
+REZISTENTE LA FOC DUPĂ 
+CRITERIILE DE ETANȘEITATE LA  
+FOC ȘI IZOLARE TERMICĂ LA FOC ȘI 
+CU CARACTERISTICI DE ETANȘARE 
+LA FUM 
+REALIZATE DIN  PROFILE DE 
+ALUMINIU ALUPROF SERIILE MB-60E 
+EI ȘI MB-78EI 
+S.C. ARCOM Glass S.R.L 
+Şos. Berceni, nr. 8, bl. Obiectiv 
+C21, 
+București  - România 
+tel: 004-0310 050 491, 
+e-mail: office@arcomglass.ro 
+ 
+ 
+29.05.2027 
+29.05.2026 
+ 
+93. 
+003-03/487-2024 
++ PR EX 003-03/440-2022 
+ 
+PEREȚI NESTRUCTURALI 
+REZISTENȚI LA FOC DUPĂ 
+CRITERIILE DE ETANȘEITATE LA 
+FOC ȘI IZOLARE TERMICĂ LA FOC 
+REALIZAȚI DIN PROFILE DE 
+ALUMINIU ALUPROF SERIILE MB-60E 
+EI, MB-78 EI ȘI MB-118 EI 
+S.C. ARCOM Glass S.R.L 
+Şos. Berceni, nr. 8, bl. Obiectiv 
+C21, 
+București  - România 
+ 
+29.05.2027 
+29.05.2026 
+ 
+94. 
+003-03/488-2024 
+EX 003-03/422-2022 
+ 
+UȘI ȘI FERESTRE TEHNICE 
+REZISTENTE LA FOC DUPĂ 
+CRITERIILE DE ETANȘEITATE LA  
+FOC ȘI IZOLARE TERMICĂ LA FOC ȘI 
+CU CARACTERISTICI DE ETANȘARE 
+LA FUM 
+REALIZATE DIN  PROFILE DE 
+ALUMINIU ALUPROF SERIILE MB-60E 
+EI ȘI MB-78EI 
+SC PROD AL CONF SRL 
+str. Unirii, nr. 31,  Slătioara 
+Judeţul Olt 
+ 
+29.05.2027 
+29.05.2026 
+95. 
+003-03/489-2024 
+EX 003-03/421-2022 
+ 
+PEREȚI NESTRUCTURALI 
+REZISTENȚI LA FOC DUPĂ 
+CRITERIILE DE ETANȘEITATE LA 
+SC PROD AL CONF SRL
+str. Unirii, nr. 31,  Slătioara 
+Judeţul Olt 
+29.05.2027 
+29.05.2026
+
+## Pagina 15
+
+Ministerul Dezvoltării, Lucrărilor Publice și Administrației 
+FOC ȘI IZOLARE TERMICĂ LA FOC 
+REALIZAȚI DIN PROFILE DE 
+ALUMINIU ALUPROF SERIILE MB-60E 
+EI, MB-78 EI ȘI MB-118 EI 
+96. 
+003-03/490-2024 
++PR EX 003-03/431-2022 
+ 
+UȘI ȘI FERESTRE TEHNICE 
+REZISTENTE LA FOC DUPĂ 
+CRITERIILE DE ETANȘEITATE LA  
+FOC ȘI IZOLARE TERMICĂ LA FOC ȘI 
+CU CARACTERISTICI DE ETANȘARE 
+LA FUM 
+REALIZATE DIN  PROFILE DE 
+ALUMINIU ALUPROF SERIILE MB-60E 
+EI ȘI MB-78EI 
+S.C. Inter Max S.R.L., 
+str. Pitești nr.44, 230104 – 
+Slatina - România, 
+ 
+29.05.2027 
+29.05.2026 
+ 
+97. 
+003-03/492-2024 
+EX 003-03/492-2023 
+ 
+UȘI ȘI FERESTRE TEHNICE 
+REZISTENTE LA FOC DUPĂ 
+CRITERIILE DE ETANȘEITATE LA  
+FOC ȘI IZOLARE TERMICĂ LA FOC ȘI 
+CU CARACTERISTICI DE ETANȘARE 
+LA FUM 
+REALIZATE DIN  PROFILE DE 
+ALUMINIU ALUPROF SERIILE MB-60E 
+EI ȘI MB-78EI 
+S.C. FEREASTRA GECO  S.R.L., 
+Cluj-Napoca, 
+strada Giordano Bruno, nr 9A 
+ 
+29.05.2027 
+29.05.2026 
+98. 
+003-03/494-2024 
++PR EX 003-03/430-2022 
+ 
+UȘI ȘI FERESTRE TEHNICE 
+REZISTENTE LA FOC DUPĂ 
+CRITERIILE DE ETANȘEITATE LA  
+FOC ȘI IZOLARE TERMICĂ LA FOC ȘI 
+CU CARACTERISTICI DE ETANȘARE 
+LA FUM 
+REALIZATE DIN  PROFILE DE 
+ALUMINIU ALUPROF SERIILE MB-60E 
+EI ȘI MB-78EI 
+S.C. Full Service XXL S.R.L 
+str. Dambului nr. 113, sector 4, 
+București- România, 
+ 
+29.05.2027 
+29.05.2026
+
+## Pagina 16
+
+Ministerul Dezvoltării, Lucrărilor Publice și Administrației 
+99. 
+003-03/475-2024 
+ 
+UȘI ȘI FERESTRE TEHNICE 
+REZISTENTE LA FOC DUPĂ 
+CRITERIILE DE ETANȘEITATE LA  
+FOC ȘI IZOLARE TERMICĂ LA FOC ȘI 
+CU CARACTERISTICI DE ETANȘARE 
+LA FUM 
+REALIZATE DIN  PROFILE DE 
+TEHNOSERV PRO SRL Str. Podul 
+Zamfirii, com Vânători, Sat 
+Jorăști, jud. Vrancea 
+17.01.2027 
+17.01.2026 
+100. 
+003-03/477-2024 
+ 
+PEREȚI NESTRUCTURALI 
+REZISTENȚI LA FOC DUPĂ 
+CRITERIILE DE ETANȘEITATE LA 
+FOC ȘI IZOLARE TERMICĂ LA FOC 
+REALIZAȚI DIN PROFILE DE 
+ALUMINIU ALUPROF SERIILE MB-60E 
+EI, MB-78 EI ȘI MB-118 EI 
+EURODESIGN SRL 
+jud. Suceava - România 
+ 
+27.03.2027 
+27.03.2026 
+101. 
+003-03/479-2024 
+ 
+PEREȚI NESTRUCTURALI 
+REZISTENȚI LA FOC DUPĂ 
+CRITERIILE DE ETANȘEITATE LA 
+FOC ȘI IZOLARE TERMICĂ LA FOC 
+REALIZAȚI DIN PROFILE DE 
+ALUMINIU ALUPROF SERIILE MB-60E 
+EI, MB-78 EI ȘI MB-118 EI 
+BARRIER SRL  Bacău - Romania 
+ 
+27.03.2027 
+27.03.2026 
+102. 
+003-04/493-2024 
+BORDURI ȘI PAVELE DIN BETON CU 
+CONȚINUT DE STICLĂ RECICLATĂ 
+GRANULATĂ 
+S.C. GARDA BLOK S.R.L.
+Comuna Teasc, Sat Secui 
+ 
+17.01.2027 
+17.01.2026 
+103. 
+003-05/1146-2024 
+ 
+FITINGURI ŞI ACCESORII PENTRU 
+RACORDAREA ŢEVILOR ÎN REŢELELE 
+DE CANALIZARE 
+FUNKE KUNSTOFFE GmbH-
+GERMANIA 
+ 
+28.02.2027 
+28.02.2026 
+104. 
+003-05/1160-2024 
+ 
+Țevi si fitinguri din 
+pe100/pe100rc marca konti 
+hidroplast 
+KONTI HIDROPLAST
+Str. Industriska bb 
+1480 Gevgelija, 
+Macedonia de Nord 
+Str. Industriska bb 
+27.06.2027 
+27.06.2026
+
+## Pagina 17
+
+Ministerul Dezvoltării, Lucrărilor Publice și Administrației 
+105. 
+003-05/1165-2024 
+ 
+STAŢIE  DE  EPURARE  APE  UZATE 
+PENTRU MAI MULT DE 50 L.E. 
+GALAXY TERMO TRADING 
+S.R.L., PITEŞTI, JUD.ARGEŞ 
+23.05.2027 
+23.05.2026 
+106. 
+003-05/1166-2024 
+ 
+Fitinguri  din fontă pentru 
+instalaţii de apă 
+Qingdao Valves & Pipe Fittings 
+Co. Ltd. - China 
+Ducun Town, 
+JiaozhounDistrict,Quingdao, 
+Shandong, China 
+27.06.2027 
+27.06.2026 
+107. 
+003-05/1171-2024 
+ 
+Cuplaje  din fontă ductila pentru 
+instalaţii 
+Qingdao Valves & Pipe Fittings 
+Co. Ltd. - China 
+Ducun Town 
+27.06.2027 
+27.06.2026 
+108. 
+003-05/1174-2024 
+ 
+Baterii cu termostat pentru 
+instalaţii sanitare – 
+laveo/kuchinox 
+KUCHINOX SP Z O.O.
+AL. KOŚCIUSZKI 3 
+90-418 LODZ, Polonia 
+27.06.2027 
+27.06.2026 
+109. 
+003-05/1175-2024 
+ 
+Baterii cu dublă comandă pentru 
+instalaţii sanitare – laveo/ 
+kuchinox 
+KUCHINOX SP Z O.O.
+AL. KOŚCIUSZKI 3 
+90-418 LODZ, Polonia 
+27.06.2027 
+27.06.2026 
+110. 
+003-05/1176-2024 
+ 
+Baterii cu monocomandă pentru 
+instalaţii sanitare – 
+laveo/kuchinox 
+KUCHINOX SP Z O.O.
+AL. KOŚCIUSZKI 3 
+90-418 LODZ, Polonia 
+27.06.2027 
+27.06.2026 
+111. 
+003-05/1183-2024 
+ 
+Țevi preizolate din pexa pentru 
+instalatii de incalzire 
+Radius Kelit Infrastructure 
+GesmbH – AUSTRIA 
+27.06.2027
+27.06.2026 
+112. 
+004-01/019-2022 
+ 
+Betoane de ciment  tip C 16/20 si 
+C 25/30 cu material granular din 
+sticla sort 0-4 mm 
+SC ABKO SRL 
+25.05.2025 
+25.05.2025 
+113. 
+Prelungire aviz tehnic 
+004-01/018-2022 
+Betoane de ciment cu material 
+reciclat din componente 
+electronice  utilizate pentru 
+elemente prefabricate 
+SC TEKKA PREFABRICATE SRL 
+12.04.2025 
+12.04.2025 
+114. 
+004-07/1795-2024 
+Procedeu de stabilizare in situ a 
+balastului cu lianti hidraulici 
+SC TECNOSCAVI SRL 
+23.02.2027
+23.02.2026
+
+## Pagina 18
+
+Ministerul Dezvoltării, Lucrărilor Publice și Administrației 
+115. 
+004-07/1796-2024 
+ 
+Procedeu de stabilizare a 
+pamanturilor in situ cu lianti 
+hidraulici si/sau var 
+SC TECNOSCAVI SRL 
+23.02.2027 
+23.02.2026 
+116. 
+004-07/1809-2024 
+ 
+Procedeu de stabilizare ,,in situ” a 
+pamanturilor  si balasturilor cu 
+lianti hidraulici 
+S.C. GROUP D.C.M. S.R.L. 
+23.02.2027 
+23.02.2026 
+117. 
+004-07/1837-2024 
+BETON CONCASAT 
+ECOGREEN CONSTRUCT SRL 
+23.02.2027
+23.02.2026 
+118. 
+004-07/1838-2024 
+ 
+Fibre de celuloza pentru realizarea 
+mixturilor asfaltice stabilizate - 
+HiperCell 
+INSTANBULTEKNIK TURCIA 
+23.02.2027 
+23.02.2026 
+119. 
+004-07/1841-2024 
+ 
+Aditiv ADETEN RED-30 destinat 
+reducerii temperaturii de 
+preparare si compactare a 
+mixturilor asfaltice 
+POLL CHIMIC SRL 
+23.02.2027 
+23.02.2026 
+120. 
+004-07/1842-2024 
+modifica agrement 
+004-07/1740-2022 
+Procedeu de stabilizare a 
+pământurilor necoezive și a 
+sorturilor de agregate cu ciment 
+CEM II/A-M(S-LL) 32,5R 
+HEIDELBERG MATERIALS 
+ROMÂNIA S.A 
+23.02.2027 
+23.02.2026 
+121. 
+004-07/1843-2024 
+modifica agrement 
+004-07/1739-2022 
+Procedeu de stabilizare a 
+pământurilor necoezive și a 
+sorturilor de agregate cu ciment 
+CEM II/A-M(S-LL) 42,5R 
+HEIDELBERG MATERIALS 
+ROMÂNIA S.A 
+23.02.2027 
+23.02.2026 
+122. 
+004-07/1844-2024 
+Echipamente speciale de 
+semnalizare 
+VESTA INVESTMENTS SRL 
+23.02.2027
+23.02.2026 
+123. 
+004-07/1845-2024 
+Separatoare de sens tip VESTA 
+VESTA INVESTMENTS SRL 
+23.02.2027
+23.02.2026 
+124. 
+004-07/1846-2024 
+Vopsea acrilică bicomponenta 
+pentru marcaje rutiere-2K 
+SC CHIMTITAN SRL 
+27.03.2027
+27.03.2026 
+125. 
+004-07/1848-2024 
+Vopsele bicomponente pe bază de 
+masa plastica aplicate la rece 
+pentru marcaje rutiere -
+BASCOPLAST UNIVERSAL 14 2C 
+BASLER LACKE AG ELVETIA 
+21.06.2027 
+21.06.2026
+
+## Pagina 19
+
+Ministerul Dezvoltării, Lucrărilor Publice și Administrației 
+COLDPLASTIC, BASCOPLAST FINE 
+BA10, BASCOLIN 1:1 3C KSP, 
+BASCOLIN MP 12 2C COLD PLASTIC 
+SPRAY 
+126. 
+004-07/1849-2024 
+Procedeu de stabilizare  a 
+pamanturilor cu lianti hidraulici 
+executat „in situ” sau in statie 
+mobila 
+ALEXCOR TRADING SRL 
+27.03.2027 
+27.03.2026 
+127. 
+004-07/1853-2024 
+ 
+Parapete New Jersey din 
+polietilena pentru delimitarea 
+lucrarilor, separarea sensurilor si a 
+zonelor de circulatie 
+TEKCNOPLAST SRL ITALIA 
+26.04.2027 
+26.04.2026 
+128. 
+004-07/1854-2024 
+Vopsea acrilică  seria 422 pentru 
+marcaje rutiere 
+CHIMTITAN SRL BUCUREŞTI 
+24.05.2027
+24.05.2026 
+129. 
+004-07/1856-2024 
+POLYGEN NANO - Aditiv 
+regenerator pentru mixtura 
+asfaltica stocabila preparata la 
+rece cu asfalt  frezat 
+POLYCYKLE ROAD PLASTIC & 
+RECYCLING SRL ITALIA 
+24.05.2027 
+24.05.2026 
+130. 
+004-07/1857-2024 
+Vopsea acrilica pe bază de solvent 
+pentru marcaje rutiere -
+CONSTANCE 
+SIGNATEKMA BOYA VE 
+SINYALIZASYON SANAYI VE 
+TICARET A.S. TURCIA 
+24.05.2027 
+24.05.2026 
+131. 
+Prelungire aviz tehnic 
+004-07/1712-2022 
+ANTROCEL-G, fibre celulozice 
+bitumate 
+UAB ”ANTROCELAS” 
+14.04.2025
+14.04.2025 
+132. 
+Prelungire aviz tehnic 
+004-07/1737-2022 
+Procedeu in situ pentru realizarea 
+hidroizolatiei cu ISOFLEX PU 500 
+pe baza de rasini poliuretanice 
+ISOMAT ROMANIA SRL 
+14.04.2025 
+14.04.2025 
+133. 
+Prelungire aviz tehnic 
+004-07/1742-2022 
+Procedeu de reciclare a straturilor 
+rutiere cu lianti hidraulici rutieri 
+sau ciment 
+SC SAT REABILITARE RECICLARE 
+SRL 
+14.04.2025 
+14.04.2025 
+134. 
+Prelungire aviz tehnic 
+004-07/1744-2022 
+Procedeu de stabilizare a 
+sistemului rutier prin reciclare la 
+rece 
+SC SYLC CON TRANS SRL 
+14.04.2025 
+14.04.2025 
+135. 
+Prelungire aviz tehnic 
+Mixturi asfaltice colorate
+SC R.S. ACTIV SRL
+14.04.2025
+
+## Pagina 20
+
+Ministerul Dezvoltării, Lucrărilor Publice și Administrației 
+004-07/1745-2022 
+14.04.2025
+136. 
+Prelungire aviz tehnic 
+004-07/1746-2022 
+Vopsea de marcaj rutier pe bază 
+de solvenți organici tip EMEX 
+ROUTE 
+SC ROMTEHNOCHIM SRL 
+14.04.2025 
+14.04.2025 
+137. 
+Prelungire aviz tehnic 
+004-07/1750-2022 
+„POLYFLUX VE - Aditiv fluxant 
+pentru mixturi asfaltice stocabile”
+POLYCYKLE ROAD PLASTIC & 
+RECYCLING SRL 
+26.05.2025
+26.05.2025 
+138. 
+Prelungire aviz tehnic 
+004-07/1754-2022 
+„Polimer modificator pentru 
+mixturi asfaltice- PB25” 
+POLYCYKLE ROAD PLASTIC & 
+RECYCLING SRL 
+26.05.2025
+26.05.2025 
+139. 
+Prelungire aviz tehnic 
+004-07/1756-2022 
+Elemente modulare prefabricate 
+din beton C 35/45 pentru sensuri 
+giratorii- CB ROUNDABOUT 
+DETABLOC RO SRL BUCURESTI 
+26.05.2025 
+26.05.2025 
+140. 
+Prelungire aviz tehnic 
+004-07/1749-2022 
+„Aditivi pentru bitumuri rutiere-
+ITERLENE IN/400 -L GREEN, 
+ITERLENE IN/400 -R GREEN, 
+ITERLENE IN/400- S  GREEN, 
+ITERLENE IN/400 -TK GREEN” 
+ITERCHIMICA SPA ITALIA 
+26.05.2025 
+26.05.2025 
+141. 
+Prelungire aviz tehnic 
+004-07/1787-2022 
+Plasa metalica si stâlpi pentru 
+împrejmuiri autostrazi, drumuri, 
+parcuri si aeroporturi 
+SC CARASCO IMPEX SRL 
+14.04.2025 
+14.04.2025 
+142. 
+001SB-02/1158-2024 
+Modifică/extinde 
+001SB-02/1151-2023 
+Panouri metalice de gard 
+WETTERBEST S.A. 
+06.03.2027 
+06.03.2026 
+143. 
+001SB-02/1159-2024 
+Stâlpi din material plastic reciclat
+MF PLAST SERV S.R.L. 
+27.03.2027
+27.03.2026 
+144. 
+001SB-02/1161-2024 
+ 
+PEREŢI DE COMPARTIMENTARE 
+PANORAMA 
+MAARS HOLDING B.V. 
+29.05.2027
+29.05.2026 
+145. 
+001SB-03/1031-2024 
+PRODUS HIDROIZOLANT BOSTIK 
+WATER SEAL 
+BOSTIK UK Limited,
+United Kingdom 
+06.03.2027
+06.03.2026 
+146. 
+001SB-03/1032-2024 
+Amorse bituminoase BŰSSCHER & 
+HOFFMANN 
+BŰSSCHER &
+HOFFMANN GmbH, Austria 
+27.03.2027
+27.03.2026 
+147. 
+001SB-03/1035-2024 
+TABLĂ CUTATA H12 ȘI ACESORII 
+BRAVO INTERNAŢIONAL RO  
+S.R.L, România 
+29.04.2027
+29.04.2026
+
+## Pagina 21
+
+Ministerul Dezvoltării, Lucrărilor Publice și Administrației 
+148. 
+001SB-03/1037-2024 
+ 
+PARAPET DIN PANOURI 
+FONOABSORBANTE 
+LAVITEX PROD S.R.L. 
+29.05.2027
+29.05.2026 
+149. 
+001SB-04/1707-2024/ 
+ 
+PRODUSE PENTRU PROTECŢIA ȘI 
+DECORAREA SUPRAFEȚELOR DIN 
+METAL ȘI LEMN 
+KÖBER S.R.L. 
+06.03.2027 
+06.03.2026 
+150. 
+001SB-04/1708-2024 
+ 
+PRODUSE DE PROTECȚIE 
+ANTICOROZIVĂ PENTRU 
+INTERIORUL ȘI EXTERIORUL 
+CONDUCTELOR DIN OȚEL – AMEDIN, 
+AMEDEX ȘI AMESIL 
+ACADA PRODUCTION AND 
+CONSULTING S.R.L. 
+06.03.2027 
+06.03.2026 
+151. 
+001SB-04/1709-2024 
+extindere AT 
+AMORSE PENTRU PREGĂTIREA 
+SUPORTURILOR MINERALE – 
+AMORSĂ PENTRU TENCUIELI G8104, 
+AMORSĂ DE ZIDĂRIE G8109, 
+AMORSĂ DE PERETE ZERTIFIKAT 
+G8140, AMORSĂ DE ZIDĂRIE G8108
+KÖBER S.R.L. 
+06.03.2027 
+06.03.2026 
+152. 
+001SB-04/1710-2024 
+PRODUS PENTRU ETANȘAREA 
+ROSTURILOR PLACAJELOR DIN 
+PIATRĂ NATURALĂ SAU CERAMICE: 
+PRIMUS CHIT ROSTURI PIATRĂ 
+CHR20 
+PATRU MAINI CARPATIA S.R.L. 
+06.03.2027 
+06.03.2026 
+153. 
+001SB-04/1711-2024 
+ 
+DISPERSII APOASE – VOPSELE 
+LAVABILE DE INTERIOR ȘI 
+GRUNDURI 
+AZUR S.A. 
+06.03.2027 
+06.03.2026 
+154. 
+001SB-04/1712-2024 
+AMORSĂ PENTRU PREGĂTIREA 
+SUPORTURILOR MINERALE PRIMUS 
+AMORSĂ UNIVERSALĂ GRD05 
+PATRU MAINI CARPATIA S.R.L. 
+06.03.2027 
+06.03.2026 
+155. 
+001SB-04/1713-2024 
+Pavele din cauciuc 
+SMART RUBBER INDUSTRIES 
+S.R.L., ROMANIA 
+06.03.2027
+06.03.2026 
+156. 
+001SB-04/1714-2024 
+Produse pentru protecția 
+suprafețelor metalice - 
+HAMMERITE, Spray 
+ICI PAINTS AKZO NOBEL - Marea 
+Britanie 
+06.03.2027 
+06.03.2026
+
+## Pagina 22
+
+Ministerul Dezvoltării, Lucrărilor Publice și Administrației 
+157. 
+001SB-04/1715-2024 
+Profile pentru protecția la șoc a 
+pereților, PROTEK 
+RUIAN FAR EAST INTERNATIONAL 
+TRADE CO. LTD. 
+06.03.2027
+06.03.2026 
+158. 
+001SB-04/1716-2024 
+PRODUSE POLIURETANICE DE 
+PROTECŢIE ANTICOROZIVĂ A 
+SUPRAFEȚELOR METALICE 
+SWARCO VICAS S.R.L. 
+06.03.2027 
+06.03.2026 
+159. 
+001SB-04/1717-2024 
+VOPSELE ÎN DISPERSIE APOASĂ 
+PENTRU INTERIOR – FENOMASTIC 
+MAT ANTIBAKTERIYEL ȘI 
+FENOMASTIC IPEK MAT 
+ANTIBAKTERIYEL 
+JOTUN BOYA SANAYI VE TICARET 
+A.S, Turcia 
+27.03.2027 
+27.03.2026 
+160. 
+001SB-04/1718-2024 
+PRODUSE PENTRU PROTECȚIA 
+LEMNULUI LUXENS 
+Unicell International Sp. z o.o., 
+Polonia 
+27.03.2027
+27.03.2026 
+161. 
+001SB-02/1162-2024 
+ 
+Balustradă de protecție din sticlă 
+cu fixare în profil de aluminiu 
+continuu 
+AKPA Aluminyum San ve Tic AS, 
+Turcia 
+29.05.2027 
+29.05.2026 
+162. 
+001SB-03/1038-2024 
+extinde AT 001SB-
+03/1012-2023 
+MEMBRANĂ HIDROIZOLATOARE 
+HIBRIDĂ WATERSTOP 
+BOSTIK GmbH, GERMANIA 
+29.05.2027 
+29.05.2026 
+163. 
+001SB-04/1725-2024 
+ 
+PRODUSE ALCHIDICE PENTRU 
+PROTECŢIA ȘI FINISAREA 
+SUPRAFEȚELOR 
+AZUR S.A. 
+29.05.2027 
+29.05.2026 
+164. 
+001SB-04/1726-2024 
+ 
+EMAILURI ALCHIDICE PENTRU 
+PROTECŢIA ȘI FINISAREA 
+SUPRAFEȚELOR 
+AZUR S.A. 
+29.05.2027 
+29.05.2026 
+165. 
+001SB-04/1727-2024 
+ 
+Glaf din PVC laminat tip Panel 
+Land 
+Panel Land S.R.L. 
+29.05.2027
+29.05.2026 
+166. 
+001SB-04/1728-2024 
+ 
+PRODUSE PENTRU PREGĂTIREA 
+SUPORTURILOR MINERALE – CHIT 
+DE CUȚIT STUC C4000, AMORSĂ 
+BETON CONTACT G8103, AMORSĂ 
+ALBĂ G8105 
+KÖBER S.R.L. 
+29.05.2027 
+29.05.2026 
+167. 
+001SB-04/1729-2024 
+ 
+Profile ornamentale - GENESIS 
+GENESIS GLOBAL SYSTEMS 
+LIMITED 
+19.06.2027
+19.06.2026
+
+## Pagina 23
+
+Ministerul Dezvoltării, Lucrărilor Publice și Administrației 
+168. 
+001SB-04/1730-2024 
+ 
+Profile ornamentale - PROLUX 
+SIPROFIN SRL 
+19.06.2027
+19.06.2026 
+169. 
+001SB-04/1731-2024 
+ 
+PRODUS ÎN DISPERSIE APOASĂ -
+VOPSEA EFECT MAGIC DECO-IZY 
+V8770 
+KÖBER SRL 
+19.06.2027 
+19.06.2026 
+170. 
+001SB-04/1732-2024 
+ 
+Adezivi PU PROFESSIONAL BOSTIK
+BOSTIK ROMÂNIA SRL 
+19.06.2027
+19.06.2026 
+171. 
+001SB-05/918-2023 
+ROBINETE DIN PP-R CU OBTURATOR
+SFERIC PENTRU INSTALAŢII DE APĂ
+APSIDE PROJECT 
+MANAGEMENT&CONSULTANCY 
+SRL 
+02.02.2027 
+02.02.2026 
+172. 
+001SB-05/921-2023 
+FITINGURI ȘI ARMĂTURI DIN PP-R 
+PENTRU INSTALAŢII DE APĂ 
+APSIDE PROJECT 
+MANAGEMENT&CONSULTANCY 
+SRL 
+02.02.2027 
+02.02.2026 
+173. 
+001SB-05/922-2024 
+Stații de epurare a apelor uzate 
+ASTEC ROMÂNIA S.R.L. 
+28.02.2027
+28.02.2026 
+174. 
+001SB-05/923-2024 
+Echipament electric de 
+semnalizare avarii pentru conducte 
+preizolate ISOPLUS 
+ISOPLUS Austria 
+28.03.2027 
+28.03.2026 
+175. 
+001SB-05/924-2024 
+ 
+Grupuri de pompare pentru 
+alimentare cu apă 
+Tricomserv S.A. Sf. Gheorghe 
+28.03.2027
+28.03.2026 
+176. 
+001SB-05/925-2024 
+Vane de reținere pentru instalații 
+de apă 
+QINGDAO EVK INDUSTRIAL China
+28.03.2027
+28.03.2026 
+177. 
+001SB-05/926-2024 
+ 
+Rezervoare din PEID pentru 
+instalații de apă 
+EURO EM SRL Piatra Neamț 
+28.03.2027
+28.03.2026 
+178. 
+001SB-05/927-2024 
+ 
+Vane din fontă cu sertar pentru 
+instalații de apă 
+METALSKA INDUSTRIJA VARAŽDIN
+D.D Croația 
+28.03.2027
+28.03.2026 
+179. 
+001SB-05/928-2024 
+ 
+Vane fluture pentru instalații de 
+apă 
+METALSKA INDUSTRIJA VARAŽDIN
+D.D Croația 
+28.03.2027
+28.03.2026 
+180. 
+001SB-05/930-2024 
+ 
+Rezervoare din PE și PP pentru 
+stocare lichide 
+TOTAL MIHOC PROD S.R.L. 
+28.03.2027 
+28.03.2026
+
+## Pagina 24
+
+Ministerul Dezvoltării, Lucrărilor Publice și Administrației 
+181. 
+001SB-05/935-2024 
+FILTRE PENTRU INSTALAȚII DE 
+APĂ 
+METALSKA INDUSTRIJA 
+VARAŽDIN D.D., Croația 
+23.05.2027 
+23.05.2026 
+182. 
+001SB-05/936-2024 
+ 
+Robinete cu obturator sferic și 
+filtre Y, din alamă, pentru 
+instalații de apă 
+YUHUAN SUNSHI HVAC 
+EQUIPMENT Co. Ltd., China 
+27.06.2027 
+27.06.2026 
+183. 
+001SB-05/937-2024 
+ 
+Robinete din alamă pentru 
+instalații de apă 
+YUHUAN SUNSHI HVAC 
+EQUIPMENT Co. Ltd., China 
+27.06.2027 
+27.06.2026 
+184. 
+001SB-05/938-2024 
+ 
+Echipamente de filtrare a apelor 
+pluviale - AST 
+ASTEC ROMÂNIA SRL, Măgurele
+27.06.2027 
+27.06.2026 
+185. 
+001SB-05/939-2024 
+ 
+Țevi din polietilenă reticulată PE-
+Xa pentru instalații de încălzire 
+BUS NELCOR SRL România 
+27.06.2027 
+27.06.2026 
+186. 
+001SB-05/940-2024 
+ 
+Stații de epurare a apelor uzate NEYSER ENDUSTRI INS. VE MAK. 
+SAN. Ltd. ȘTI, Turcia 
+27.06.2027 
+27.06.2026 
+187. 
+001SB-05/941-2024 
+ 
+Racorduri flexibile și extensibile 
+din oțel inoxidabil gofrat, pentru 
+alimentare cu gaze naturale 
+FANSKI GROUP INC, China 
+27.06.2027 
+27.06.2026 
+188. 
+Prelungire aviz tehnic 
+001SB-05/858-2022 
+ȚEVI ȘI FITINGURI DIN 
+POLIPROPILENĂ PP-MD, PENTRU 
+INSTALAȚII DE CANALIZARE, TIP 
+KG 2000 
+OSTENDORF-OSMA S.R.O., 
+REPUBLICA CEHĂ 
+21.06.2025 
+21.06.2025 
+189. 
+001SB-07/050-2023 
+Vopsea pentru marcaj rutier pe 
+bază de apă- EMEX WT-Urban 
+ROMTECHNOCHIM SRL 
+22.01.2027
+22.01.2026 
+190. 
+001SB-07/051-2023 
+iDOP PHL– agent de adezivitate 
+IPT CHEM LLC, Ucraina 
+22.01.2027
+22.01.2026 
+191. 
+001SB-07/052-2023 
+iFiber C și  iFiber CPW– fibre de 
+celuloză pentru fabricarea 
+mixturilor 
+IPT PRODUCTION LLC, Ucraina 
+22.01.2027 
+22.01.2026 
+192. 
+001SB-07/056-2024 
+ 
+Mixtură stocabilă la rece cu bitum 
+fluxat tip GeigerColdMix 
+GEIGER BRASOV S.R.L. 
+23.02.2027 
+23.02.2026
+
+## Pagina 25
+
+Ministerul Dezvoltării, Lucrărilor Publice și Administrației 
+193. 
+001SB-07/057-2024 
+ 
+Procedeu de execuție lucrări de 
+stabilizare și reciclare "in situ" și în 
+stație mobilă 
+ARTERA BLUE S.R.L. 
+23.02.2027 
+23.02.2026 
+194. 
+001SB-07/058-2024 
+Procedeu de execuție tratamente 
+bituminoase 
+ARTERA BLUE S.R.L. 
+27.03.2027
+27.03.2026 
+195. 
+001SB-07/060-2024 
+ 
+Ancoră cu toroane DYWIDAG 
+Dywidag Sp. z o.o., Polonia 
+26.04.2027
+26.04.2026 
+196. 
+001SB-07/062-2024 
+Procedeu de execuție balast 
+stabilizat ”in situ” și în stația 
+mobilă 
+CONI SRL 
+21.06.2027 
+21.06.2026 
+197. 
+021-03/057-2024 
+ 
+Spumă poliuretanică adezivă 
+pentru polistiren tip AKFIX 960/ 
+960P, TERMOFIX POLIBOND 
+AKKIM EUROPE SRL Ploiești, jud. 
+Prahova 
+29.05.2027 
+29.05.2026 
+198. 
+021-03/058-2024 
+ 
+Spumă poliuretanică flexibilă tip 
+AKFIX 805 / 805P, 3XL, 877, 807 / 
+807P, 870P, 882, 850P Mega, 812, 
+812P, THERMCOAT, BONDIT 
+AKKIM EUROPE SRL Ploiești, jud. 
+Prahova 
+29.05.2027 
+29.05.2026 
+199. 
+Prelungire aviz tehnic 
+001ST-01/151-2022 
+DISTANŢIERI PENTRU BETON 
+ARMAT TIP UTH ŞI AARON 
+J. Häuslschmid GmbH
+Mayerhofen 2, 84529, 
+Tittmoning, Germania 
+29.07.2025 
+29.07.2025 
+200. 
+Prelungire aviz tehnic 
+001ST-01/152-2022 
+IMBINAREA PRIN PROCEDEE 
+MECANICE A BARELOR DE OTEL 
+BETON CU SISTEME LENTON 
+ERICO EUROPE B.V., Olanda
+Jules Verneweg 5015 BG Tilburg,
+Olanda 
+ 
+29.07.2025 
+29.07.2025 
+201. 
+Prelungire aviz tehnic 
+001ST-03/043-2022 
+UŞI METALICE DE INTERIOR 
+REZISTENTE LA FOC LOCHER 
+E 60/120 EI2 60/120 
+LOCHER SRL, Loc. Grosso 47, 
+39058 Sarentino 
+Italia 
+23.06.2025 
+23.06.2025 
+202. 
+Prelungire aviz tehnic 
+001SB-01/452-2022 
+Procedeul de zidării termoizolante 
+realizate cu blocuri ceramice 
+Cemacon umplute cu vată 
+bazaltică 
+CEMACON S.A. 
+22.02.2025 
+22.02.2025
+
+## Pagina 26
+
+Ministerul Dezvoltării, Lucrărilor Publice și Administrației 
+203. 
+Prelungire aviz tehnic 
+001SB-01/457-2022 
+Procedeu pentru consolidarea 
+elementelor de construcții cu 
+lamele MEGAPLATE și țesături 
+MEGAWRAP 
+ISOMAT S.A., Grecia 
+29.07.2025 
+29.07.2025 
+204. 
+Prelungire aviz tehnic 
+001SB-03/983-2022 
+Dibluri universale pentru fixarea 
+termoizolaţiilor, tip FiXone 8 
+TAL TEDOM S.R.L. 
+23.06.2025
+23.06.2025 
+205. 
+Prelungire aviz tehnic 
+001SB-03/984-2022 
+Procedeu de montare a 
+accesoriilor pentru acoperiș tip 
+TONDACH 
+TONDACH ROMÂNIA S.R.L. parte 
+a grupului WIENERBERGER 
+23.06.2025 
+23.06.2025 
+206. 
+Prelungire aviz tehnic 
+001SB-03/986-2022 
+Produse hidroizolante AQUAMAT-F 
+si ISOMAT SL-17 
+ISOMAT S.A., Grecia 
+29.07.2025
+29.07.2025 
+207. 
+Prelungire aviz tehnic 
+001SB-03 /990-2022 
+Benzi de etanșare ISOMAT 
+ISOMAT S.A., Grecia 
+29.07.2025
+29.07.2025 
+208. 
+Prelungire aviz tehnic 
+001SB-03/991-2022 
+Produse bituminoase ISOMAT 
+ISOMAT S.A., Grecia 
+29.07.2025
+29.07.2025 
+209. 
+Prelungire aviz tehnic 
+001SB-03/992-2022 
+Spume poliuretanice ISOMAT 
+ISOMAT S.A., Grecia 
+29.07.2025
+29.07.2025 
+210. 
+Prelungire aviz tehnic 
+001SB-03/993-2022 
+Produse ISOMAT pe bază de rășini 
+polimerice 
+ISOMAT S.A., Grecia 
+29.07.2025
+29.07.2025 
+211. 
+Prelungire aviz tehnic 
+001SB-04/1585-2022 
+Produse pentru montarea 
+elementelor decorative Decoflair și 
+Nöel-Marquet 
+NMC S.A., Belgia 
+29.07.2025 
+29.07.2025 
+212. 
+Prelungire aviz tehnic 
+001SB-04/1586-2022 
+Produse ISOMAT pentru pregătirea 
+diferitelor tipuri de suprafețe 
+ISOMAT S.A., Grecia 
+29.07.2025
+29.07.2025 
+213. 
+Prelungire aviz tehnic 
+001SB-04/1587-2022 
+Produse ISOMAT pentru protecția 
+suprafețelor 
+ISOMAT S.A., Grecia 
+29.07.2025
+29.07.2025 
+214. 
+Prelungire aviz tehnic 
+001SB-04/1590-2022 
+Adezivi polimerici ISOMAT 
+ISOMAT S.A., Grecia 
+29.07.2025
+29.07.2025 
+215. 
+Prelungire aviz tehnic 
+001SB-04/1592-2022 
+Adezivi ADRO pentru utilizare la 
+interior 
+NMC STIL DISTRIBUTION S.R.L., 
+România 
+29.07.2025
+29.07.2025 
+216. 
+Prelungire aviz tehnic 
+001SB-03/976-2022 
+Procedeu de izolare termică cu 
+polistiren extrudat-KÖBER 
+KÖBER S.R.L. 
+12.04.2025
+12.04.2025
+
+## Pagina 27
+
+Ministerul Dezvoltării, Lucrărilor Publice și Administrației 
+217. 
+Prelungire aviz tehnic 
+001SB-02/978-2022 
+PROCEDEU PENTRU REALIZAREA 
+ACOPERIȘURILOR CU TABLĂ TIP 
+BRAVO CLASSIC 
+BRAVO EUROPA S.R.L. 
+25.05.2025 
+25.05.2025 
+218. 
+Prelungire aviz tehnic 
+001SB-03/981-2022 
+Procedeu de îmbinare a foliei de 
+polietilenă de înaltă densitate prin 
+sudură termică de contact 
+Tracon S.R.L., Romania 
+25.05.2025 
+25.05.2025 
+219. 
+Prelungire aviz tehnic 
+001SB-03/987-2022 
+Tablă plană WTB, Mini rulouri WTB 
+şi Profil Faltz WTB 
+WETTERBEST SA 
+29.07.2025
+29.07.2025 
+220. 
+Prelungire aviz tehnic 
+001SB-03/982-2022 
+ 
+Procedeu de îmbinare a foliei de 
+polietilenă de înaltă densitate prin 
+sudură cu adaos de material extrus
+Tracon S.R.L., Romania 
+25.05.2025 
+25.05.2025 
+221. 
+Prelungire aviz tehnic 
+001SB-02/1134-2022 
+Set de produse pentru colectarea 
+apelor pluviale cu dimensiunile 125 
+mm și 150 mm 
+BRAVO EUROPA SRL 
+22.02.2025 
+22.02.2025 
+222. 
+Prelungire aviz tehnic 
+001SB-02/1135-2022 
+PEREȚI MODULARI DE 
+COMPARTIMENTARE OMIFA 
+OMIFA IMPEX S.R.L. 
+12.04.2025
+12.04.2025 
+223. 
+Prelungire aviz tehnic 
+001SB-02/1139-2022 
+Şipcă metalică tip WTB 
+semirotundă şi Şipcă metalică tip 
+WTB dreaptă 
+WETTERBEST SA 
+29.07.2025 
+29.07.2025 
+224. 
+Prelungire aviz tehnic 
+001SC-01/303-2022 
+ELEMENTE PREFABRICATE DIN 
+BETON SIMPLU ȘI ARMAT PENTRU 
+CĂMINE DE VIZITARE DN 1500 mm, 
+DN 2000 mm 
+SC RECON PREFABRICATE SRL 
+ 
+25.05.2025 
+25.05.2025 
+225. 
+Prelungire aviz tehnic 
+001SC-01/307-2022 
+ 
+CONECTOR DIN DIBLU DE PLASTIC 
+ȘI ȘURUB DIN METAL PENTRU 
+FIXĂRI ÎN BETON ȘI CĂRĂMIDĂ 
+BENOX B. KASZUBOWSKI SP.J., 
+Polonia 
+31.08.2025 
+31.08.2025 
+226. 
+Prelungire aviz tehnic 
+001SC-02/664-2022 
+UȘI DE INTERIOR ECO EURO DOORS 
+CU STRUCTURA MDF/CHERESTEA 
+SC ECO EURO DOORS SRL 
+25.05.2025
+25.05.2025 
+227. 
+Prelungire aviz tehnic 
+001SC-04/844-2022 
+PRODUSE PENTRU FINISARE –
+SENTOSA 
+SC SENTOSA IMPEX SRL 
+25.05.2025
+25.05.2025 
+228. 
+Prelungire aviz tehnic 
+001SC-04/845-2022 
+ 
+PROCEDEU DE REALIZARE A 
+PARDOSELILOR EXTERIOARE 
+DRENANTE PE BAZĂ DE PIATRĂ 
+SC INDFLOOR GROUP SRL, 
+Romania 
+ 
+23.06.2025 
+23.06.2025
+
+## Pagina 28
+
+Ministerul Dezvoltării, Lucrărilor Publice și Administrației 
+229. 
+Prelungire aviz tehnic 
+001SC-04/885-2023 
+ 
+ADEZIVI ȘI MASE DE ȘPACLU 
+PENTRU SISTEME TERMOIZOLANTE–
+WERK 
+WERK BAUSTOFF SRL Baia Mare
+29.07.2025 
+29.07.2025 
+230. 
+Prelungire aviz tehnic 
+001SI-05/131-2022 
+SISTEM DE COLECTARE APE 
+PLUVIALE 
+OLINT COM S.R.L., Rădăuți. Jud. 
+Suceava 
+23.02.2025
+23.02.2025 
+231. 
+Prelungire aviz tehnic 
+001SC-05/037-2022 
+ 
+TUBURI ŞI FITINGURI DIN 
+POLIPROPILENĂ CU NERVURI PLINE 
+tip Ultra Rib 2 PENTRU INSTALAŢII 
+DE CANALIZARE 
+ANGER SYSTEMTECHNIK GmbH, 
+Germania 
+ 
+24.05.2025 
+24.05.2025 
+232. 
+001SI-03/118-2024 
+ 
+Produse din foi metalice de oţel 
+pentru placări interioare şi 
+exterioare  în construcţii 
+MTC CONSTRUCT SRL, Bucureşti
+06.03.2027 
+06.03.2026 
+233. 
+001SI-03/120-2024 
+ 
+Şipci metalice pentru împrejmuiri
+ŢIGLĂ TONMIR SRL, Jud. Iaşi 
+06.03.2027
+06.03.2026 
+234. 
+001SC-01/328-2024 
+ 
+OȚEL BETON LAMINAT LA CALD TIP 
+B500B ȘI B500C 
+O.A.M. Ózdi Acélművek Kft. 
+UNGARIA 
+06.03.2027
+06.03.2026 
+235. 
+001SC-01/329-2024 
+ 
+Sârme pentru beton precomprimat
+CB Trafilati Acciai S.p.A. con 
+Socio Unico Italia 
+06.03.2027
+06.03.2026 
+236. 
+001SC-01/330-2024 
+ 
+ELEMENTE DE FIXARE FISCHER 
+FISCHERWERKE GmbH & Co. KG, 
+Germania 
+19.06.2027
+19.06.2026 
+237. 
+001SC-01/331-2024 
+ 
+CĂMINE DE VIZITARE DIN BETON 
+ARMAT, PENTRU VANE 
+SC TRIXERA CONSTRUCT DFD SRL
+19.06.2027
+19.06.2026 
+238. 
+001SC-02/678-2024 
+UȘI DE INTERIOR CULISANTE DE 
+SPITAL, ERMETICE ȘI SEMIERMETICE 
+- TORMED 
+S.C. KADRA TECH SRL Cluj 
+Napoca 
+17.01.2027 
+17.01.2026 
+239. 
+001SC-02/679-2024 
+ 
+Uşi de interior cu structură din 
+lemn/MDF/HDF sau alte derivate 
+din lemn, pregătite pentru vopsire 
+şi/sau vopsite 
+SC TABULA SRL, Harghita 
+06.03.2027 
+06.03.2026 
+240. 
+001SC-03/415-2024 
+AMORSĂ ȘI MASĂ DE LIPIT 
+BITUMINOASE TIP BAUDER 
+Paul Bauder GmbH&Co., 
+Germania 
+27.03.2027
+27.03.2026 
+241. 
+001SC-03/419-2024 
+ 
+FIMIZOL PRIMER – AMORSĂ PE BAZĂ 
+DE BITUM ȘI SOLVENT ORGANIC 
+FABRIKA IZOLACIONIH 
+MATERIJALA d.o.o., Serbia 
+19.06.2027
+19.06.2026
+
+## Pagina 29
+
+Ministerul Dezvoltării, Lucrărilor Publice și Administrației 
+242. 
+001SC-03/421-2024 
+ 
+COFRAJE TERMOSTRUCTURALE 
+PENTRU CONSTRUCȚIA CASELOR 
+PASIVE-ISOL BRICK 
+IMPRESA GREEN HOUSE S.R.L., 
+România 
+19.06.2027 
+19.06.2026 
+243. 
+001SC-04/895-2024 
+ 
+Plase din fibră de sticlă 
+SC THERMOPAN SRL, Cluj-
+Napoca 
+06.03.2027
+06.03.2026 
+244. 
+001SC-04/896-2024 
+ 
+PLACĂ DE CONSTRUCȚIE DIN 
+MATERIALE PLASTICE ȘI MATERIALE 
+DE AMBALARE DIN POLIETILENĂ ȘI 
+TETRAPAK – PANOU ECO 
+FEPLO doo, Serbia 
+06.03.2027 
+06.03.2026 
+245. 
+001SC-04/897-2024 
+PRODUSE ÎN DISPERSIE APOASĂ 
+BASIK 
+DRUCKFARBEN ROMÂNIA SRL 
+27.03.2027
+27.03.2026 
+246. 
+001SC-04/898-2024 
+ADEZIV ȘI MASE DE ȘPACLU PENTRU 
+SISTEME 
+TERMOIZOLANTE -BEGA 
+BEGA MINERALE INDUSTRIALE 
+S.A., Romania 
+27.03.2027 
+27.03.2026 
+247. 
+001SC-04/900-2024 
+ 
+MEMBRANE DIN ȚESĂTURĂ PES 
+ACOPERITĂ CU PVC PENTRU 
+REALIZAREA ACOPERIRILOR 
+ARHITECTURALE ŞI ÎNCHIDEREA 
+CONSTRUCŢIILOR UŞOARE 
+Mehler Texnologies GmbH, 
+Germania 
+19.06.2027 
+19.06.2026 
+248. 
+001SC-04/902-2024 
+ 
+PLACĂ DE OXID DE MAGNEZIU 
+,,MAGNECO PREMIUM” CU GROSIMI 
+DE 8, 10, 12 mm 
+LLC RESEARCH AND PRODUCTION
+ENTERPRISE UKRMAGNEZIT, 
+Ucraina 
+19.06.2027 
+19.06.2026 
+249. 
+001SC-04/903-2024 
+ 
+TABLĂ CUTATĂ ZINCATĂ SAU 
+TABLĂ CUTATĂ ZINCATĂ 
+ACOPERITĂ CU VOPSEA PE BAZĂ DE 
+POLIESTER ORGANIC tip T12/828 și 
+T14/833 
+CIPCOS MAR COMPLEX S.R.L., 
+România 
+19.06.2027 
+19.06.2026 
+250. 
+001SC-04/904-2024 
+ 
+ȘIPCĂ METALICĂ tip OMEGA 
+CIPCOS MAR COMPLEX S.R.L., 
+România 
+19.06.2027
+19.06.2026 
+251. 
+001SC-07/073-2024 
+MARCAJ RUTIER BICOMPONENT, 
+PENTRU SUPRAFEŢE BITUMINOASE 
+SAU BETON R-TECH CZRoad 40111
+SC RAMIS TECH SRL, România 
+21.06.2027 
+21.06.2026
+
+## Pagina 30
+
+Ministerul Dezvoltării, Lucrărilor Publice și Administrației 
+252. 
+Prelungire aviz tehnic 
+002-03/543-2022 
+Adezivi pentru constructii si 
+amenajari tip BOSTIK PUREFIX 
+BOSTIK S.A
+Franta 
+22.02.2025
+22.02.2025 
+253. 
+Prelungire aviz tehnic 
+001SB-04/1562-2022 
+PRODUSE ALCHIDICE PENTRU 
+PROTECŢIA ȘI FINISAREA 
+SUPRAFEȚELOR DIN OȚEL ȘI LEMN
+AZUR SA 
+22.02.2025 
+22.02.2025 
+254. 
+Prelungire aviz tehnic 
+001SB-04/1569-2022 
+AMORSE ȘI ADEZIVI PE BAZĂ DE 
+BITUM 
+SOPREMA SAS, Franța 
+12.04.2025
+12.04.2025 
+255. 
+Prelungire aviz tehnic 
+001SB-04/1570-2022 
+PRODUSE DE PROTECŢIE ȘI 
+FINISARE PENTRU SUPRAFEȚE DIN 
+LEMN 
+KÖBER S.R.L. 
+12.04.2025 
+12.04.2025 
+256. 
+Prelungire aviz tehnic 
+001SB-04/1571-2022 
+VOPSELE ÎN DISPERSIE APOASĂ: 
+Zertifikat Latex Satin V8120, 
+Zertifikat Latex Mat V8120M, 
+Zertifikat Ultramat V8130M, 
+Zertifikat cu microsfere ceramice 
+lucios V8420 
+KÖBER S.R.L. 
+12.04.2025 
+12.04.2025 
+257. 
+Prelungire aviz tehnic 
+001SB-04/1572-2022 
+Vopsele în dispersie apoasă tip 
+ISOMAT 
+ISOMAT ROMANIA S.R.L. 
+12.04.2025
+12.04.2025 
+258. 
+Prelungire aviz tehnic 
+001SB-04/1573-2022 
+Produse pentru îmbunătățirea 
+calității mortarelor tip ISOMAT 
+ISOMAT ROMANIA S.R.L. 
+12.04.2025
+12.04.2025 
+259. 
+Prelungire aviz tehnic 
+001SB-04/1574-2022 
+VOPSELE PULBERE PENTRU 
+PROTECȚIA ANTICOROZIVĂ A 
+SUPRAFEȚELOR METALICE – E6200L,
+E6200TEX ȘI E6800L 
+KÖBER S.R.L. 
+25.05.2025 
+25.05.2025 
+260. 
+Prelungire aviz tehnic 
+001SB-04/1582-2022 
+ 
+PRODUSE DE PROTECŢIE 
+ANTICOROZIVĂ A SUPRAFEȚELOR 
+DIN OȚEL:  ZINCAMID G3202-1, 
+EPOMID SERIA G3200 ȘI EPOMID 
+E3200 
+KÖBER SRL 
+23.06.2025 
+23.06.2025 
+261. 
+Prelungire aviz tehnic 
+001SB-04/1584-2022 
+PRODUSE DE PROTECŢIE ȘI 
+FINISARE A SUPRAFEȚELOR DIN 
+OȚEL 
+FABRYO CORPORATION SRL 
+29.07.2025 
+29.07.2025
+
+## Pagina 31
+
+Ministerul Dezvoltării, Lucrărilor Publice și Administrației 
+262. 
+Prelungire aviz tehnic 
+001SB-04/1588-2022 
+Produse predozate cu priză rapidă 
+AQUAFIX și SCREED-SX 
+ISOMAT SA, Grecia 
+29.07.2025
+29.07.2025 
+263. 
+Prelungire aviz tehnic 
+001SB-04/1597-2022 
+PRODUSE DE EXTERIOR ÎN 
+DISPERSIE APOASĂ – AMORSĂ 
+SILICON TIEFRUND G7101 ȘI 
+VOPSEA ZERTIFIKAT PLUS 
+SILICONIC V7110 
+KÖBER SRL 
+31.08.2025 
+31.08.2025 
+264. 
+Prelungire aviz tehnic 
+001SB-04/1604-2022 
+PRODUSE DE PROTECŢIE ȘI 
+FINISARE PENTRU SUPRAFEȚE DIN 
+LEMN: CHIT DE CUȚIT C53101, 
+GRUND G53101, LAC ECOLAC 
+L8301W, LAC IG5100 ȘI LAC YACHT 
+PROFESIONAL L5306 
+KÖBER SRL 
+31.08.2025 
+31.08.2025 
+265. 
+Prelungire aviz tehnic 
+001SB-04/1605-2022 
+LACURI PENTRU PARDOSELI DIN 
+LEMN: SUPERPALUX seria 
+5003/CORAMET TOP, PALUX seria 
+6324/CORAMET TOP 2K și 
+ECOPALUX seria 8520 
+AZUR SA 
+21.09.2025 
+21.09.2025 
+266. 
+Prelungire aviz tehnic 
+001SB-04/1608-2022 
+PRODUSE EPOXIDICE DE PROTECŢIE 
+ANTICOROZIVĂ: HEMPADUR 15553 
+ȘI HEMPADUR MASTIC 45880 
+HEMPEL PAINTS Sp z.o.o., 
+Polonia, parte a grupului 
+Hempel A/S Danemarca 
+21.09.2025 
+21.09.2025 
+267. 
+Prelungire aviz tehnic 
+001SB-07/027-2022 
+VOPSEA PENTRU MARCAJ 
+SWARCOMARK SV 200 
+SWARCO VICAS SRL 
+24.02.2025
+24.02.2025 
+268. 
+Prelungire aviz tehnic 
+001SB-07/028-2022 
+VOPSEA PENTRU MARCAJ 
+LIMBOROUTE 2-C K80 
+SWARCO LIMBURGER 
+LACKFABRIK GmbH 
+28.07.2025
+28.07.2025 
+269. 
+021-02-070-2024 
+Balustrade din sticlă cu profil 
+continuu din aluminiu 
+ALCO PLAST EURO GROUP SRL, 
+București 
+17.01.2027
+17.01.2026 
+270. 
+021-02/071-2024 
+Set de produse utilizat în 
+termoizolația la exterior a soclului 
+clădirilor 
+PALEX CONSTRUCȚII INSTALAȚII 
+SRL, București 
+17.01.2027 
+17.01.2026 
+271. 
+021-02/072-2024 
+Balustrade din sticlă cu suporți din 
+aluminiu 
+SOIMUL S.R.L., Constanța, jud. 
+Constanța 
+27.03.2027
+27.03.2026
+
+## Pagina 32
+
+Ministerul Dezvoltării, Lucrărilor Publice și Administrației 
+272. 
+021-02/073-2024 
+Balustrade din sticlă cu suporti din 
+aluminiu 
+ZACK COM IMPEX  
+S.R.L.Constanta, Eforie Nord 
+27.03.2027
+27.03.2026 
+273. 
+021-02/074-2024 
+Balustrade din aluminiu si sticla 
+sistem LOTUS M500 
+LOTUS GLASS & CONSTRUCT 
+S.R.L.  Bucuresti 
+27.03.2027
+27.03.2026 
+274. 
+021-02/075-2024 
+Parasolar – sistem de umbrire 
+fațade 
+SMART & FAST CONSTRUCT SRL 
+Constanța 
+27.03.2027
+27.03.2026 
+275. 
+021-02/076-2024 
+Fațade ventilate placate cu plăci 
+ceramice și teracotă tip AGROB 
+BUCHTAL 
+SMART EST PROIECT SRL 
+Focșani, jud. Vrancea 
+27.03.2027 
+27.03.2026 
+276. 
+021-02/077-2024 
+Fațade ventilate placate cu plăci 
+ceramice și teracotă tip AGROB 
+BUCHTAL 
+SMART EST PROIECT SRL 
+Focșani, jud. Vrancea 
+ 
+27.03.2027 
+27.03.2026 
+277. 
+021-02/082-2024 
+ 
+Sistem balustradă din sticlă Abra 
+Premium M100 
+ 
+ABRA BNG RETAIL SRL, Popești 
+Leordeni, jud. Ilfov 
+29.05.2027 
+29.05.2026 
+278. 
+021-02/084-2024 
+ 
+Procedeu utilizat în termoizolația 
+la exterior a soclului clădirilor 
+EVOLOR SRL,
+sat Buleta, com. Mihăești, jud. 
+Vâlcea 
+29.05.2027 
+29.05.2026 
+279. 
+021-02/085-2024 
+ 
+Balustradă cu sticlă de securitate
+WINTEC SRL București 
+29.05.2027
+29.05.2026 
+280. 
+021-02/086-2024 
+ 
+Balustradă cu sticlă de securitate
+VI-FI SRL Pitești, jud. Argeș 
+29.05.2027
+29.05.2026 
+281. 
+021-02/087-2024 
+ 
+Sistem balustradă din sticlă Abra 
+Premium M400 
+ABRA BNG RETAIL SRL, Popești 
+Leordeni, jud. Ilfov 
+29.05.2027
+29.05.2026 
+282. 
+021-02/088-2024 
+ 
+Sistem balustradă din sticlă Abra 
+Premium M500 
+ABRA BNG RETAIL SRL, Popești 
+Leordeni, jud. Ilfov 
+29.05.2027
+29.05.2026 
+283. 
+021-02/089-2024 
+ 
+Procedeu de realizare a fațadelor 
+ventilate placate cu plăci ceramice 
+tip BALDOCER BLANCO 
+SMART EST PROIECT SRL 
+Focșani, jud. Vrancea 
+29.05.2027 
+29.05.2026 
+284. 
+021-02/090-2024 
+ 
+Procedeu utilizat în termoizolația 
+la exterior a soclului clădirilor 
+ADEPLAST SRL Sediul central: 
+Corlătești, com Berceni, jud. 
+Prahova, Puncte de lucru: 
+19.06.2027 
+19.06.2026
+
+## Pagina 33
+
+Ministerul Dezvoltării, Lucrărilor Publice și Administrației 
+Oradea, Jud. Bihor Cordun, Jud. 
+Neamț Ișalnița, Jud. Dolj 
+285. 
+021-02/091-2024 
+ 
+Procedeu utilizat în termoizolația 
+la exterior a soclului clădirilor 
+SC ROMCO SYSTEM SRL, 
+București 
+19.06.2027 
+19.06.2026 
+286. 
+021-02/092-2024 
+ 
+Procedeu utilizat în termoizolația 
+la exterior a soclului clădirilor 
+CONCELEX SRL, București 
+19.06.2027
+19.06.2026 
+287. 
+021-02/093-2024 
+ 
+Procedeu utilizat în termoizolația 
+la exterior a soclului clădirilor 
+ART TERMOPLUS SRL, Popești 
+Leordeni, jud. Ilfov 
+19.06.2027
+19.06.2026 
+288. 
+021-02/094-2024 
+ 
+Procedeu utilizat în termoizolația 
+la exterior a soclului clădirilor 
+TERRA GAZ CONSTRUCT SRL, 
+Otopeni, jud. Ilfov 
+19.06.2027
+19.06.2026 
+289. 
+021-02/095-2024 
+Panouri termoizolante SIPROM 
+PASSIVE BUILDINGS LIMITED SRL 
+Galați, jud. Galați 
+19.06.2027
+19.06.2026 
+290. 
+021-03/016-2022 
+Produs lichid pentru ignifugarea 
+elementelor de construcții din 
+lemn - Produs de ignifugare 
+antiseptic IGNIS AP 
+SC APET EXPERT CONSTRUCT 
+SRL București, Punct de lucru: 
+Com. Gheraseni, jud .Buzau 
+12.04.2025 
+12.04.2025 
+291. 
+021-03/050-2024 
+Produse pentru protecția lemnului 
+SLATISOL 
+SC ANA-CRIS SRL Slatina 
+17.01.2027
+17.01.2026 
+292. 
+021-03/051-2024 
+Set de produse utilizat în 
+termohidroizolația teraselor 
+clădirilor 
+PALEX CONSTRUCȚII INSTALAȚII 
+SRL, București 
+17.01.2027 
+17.01.2026 
+293. 
+021-03/052-2024 
+ 
+Produse pe bază de emulsie 
+acrilică pentru hidroizolații sub 
+formă lichidă - DYO 
+DYO Boya Fabrikaları Sanayi ve 
+Ticaret A.Ş, AOSB Mahallesi 
+10003 SOK. NO: 2/8, Çiğli/ 
+Izmir, Turcia 
+06.03.2027 
+06.03.2026 
+294. 
+021-03/061-2024 
+Procedeu utilizat în 
+termohidroizolația teraselor 
+clădirilor 
+ADEPLAST SRL
+Sediul central: Corlătești, com 
+Berceni, jud. Prahova, 
+Puncte de lucru: Oradea, Jud. 
+Bihor 
+Cordun, Jud. Neamț 
+Ișalnița, Jud. Dolj 
+19.06.2027 
+19.06.2026
+
+## Pagina 34
+
+Ministerul Dezvoltării, Lucrărilor Publice și Administrației 
+295. 
+021-03/062-2024 
+ 
+Procedeu utilizat în 
+termohidroizolația teraselor 
+clădirilor 
+SC ROMCO SYSTEM SRL, 
+București 
+19.06.2027 
+19.06.2026 
+296. 
+021-03/063-2024 
+ 
+Procedeu utilizat în 
+termohidroizolația teraselor 
+clădirilor 
+CONCELEX SRL, București 
+19.06.2027
+19.06.2026 
+ 
+297. 
+021-03/064-2024 
+ 
+Procedeu utilizat în 
+termohidroizolația teraselor 
+clădirilor 
+CONSTRUCT BETA Zalău, jud. 
+Sălaj 
+19.06.2027
+19.06.2026 
+ 
+298. 
+021-03/065-2024 
+ 
+Procedeu utilizat în 
+termohidroizolația teraselor 
+clădirilor 
+ART TERMOPLUS SRL, Popești 
+Leordeni, jud. Ilfov 
+19.06.2027 
+19.06.2026 
+299. 
+021-04/122-2024 
+Extinde AT 
+021-04/064-2023 
+Cod categorie 21 
+Amorse pentru pregătirea 
+suporturilor minerale: Beton 
+Contact – Amorsă pentru tencuială 
+var-ciment, F70 – Amorsă 
+universală, F99 – Amorsă pentru 
+tencuieli decorative, Beton 
+Contact Etalon – amorsă pentru 
+adezivi, mortare și tencuieli 
+SELENA EUROMGA SRL, sat 
+Clinceni, com. Clinceni, jud. 
+Ilfov 
+29.05.2027 
+29.05.2026 
+300. 
+021-04/123-2024 
+Adezivi pentru lipirea și 
+armareapanourilor termoizolante –
+DEKOMAX, DEKOFLEX 
+FIROS SA București, B-dul 
+Timișoara nr.100, Sector 6 
+19.06.2027 
+19.06.2026 
+301. 
+021-04/124-2024 
+Produse lichide pentru pregătirea 
+suporturilor minerale: DEKO G8300 
+GRUND PENTRU TENCUIELI, 
+VINAROM GRUND 
+S.C. POLICOLOR S.A.Bd. 
+Timișoara, nr. 98, sector 6, 
+Bucureşti 
+19.06.2027 
+19.06.2026 
+302. 
+021-04/125-2024 
+Vopsele în dispersie apoasă: DEKO 
+V8068 vopsea cu silicat de 
+exterior, SPOR hipoalergenic cu 
+ioni de argint/SPOR hipoalergenic, 
+DEKO V8059 vopsea superlavabilă, 
+DEKO V8067 vopsea ultralavabilă 
+S.C. POLICOLOR S.A.Bd. 
+Timișoara, nr. 98, sector 6, 
+Bucureşti 
+19.06.2027 
+19.06.2026
+
+## Pagina 35
+
+Ministerul Dezvoltării, Lucrărilor Publice și Administrației 
+cu silicon interior/exterior, SPOR 
+bază de nuanțare, SPOR ARTCOLOR 
+READY MIX interior, SPOR 
+ARTCOLOR READY MIX 
+interior/exterior, SPOR 
+Antimucegai/SPOR Antimucegai 
+pentru baie și bucătărie/SPOR baie 
+și bucătărie vopsea lavabilă de 
+interior 
+303. 
+021-04/126-2024 
+Vopsele în dispersie apoasă: SPIRIT 
+bază de nuanțare albă 
+mată/satinată, SPIRIT bază de 
+nuanțare transparentă 
+mată/satinată, SPIRIT alb 
+impecabil mat/satin, SPIRIT 
+EFFECT MODENA, SPIRIT EFFECT 
+SIENA, SPIRIT EFFECT VERONA, 
+SPIRIT primer 
+ORGACHIM JSCBd. Treti Mart 21, 
+Ruse, Bulgaria 
+19.06.2027 
+19.06.2026 
+304. 
+021-04/128-2024 
+Adezivi și masă de șpaclu pentru 
+montarea și nivelarea plăcilor 
+termoizolante din polistiren și vată 
+minerală SikaWall-1055 Thermo, 
+SikaWall-1055 Forte 
+SC SIKA ROMANIA SRL Brașov, 
+jud. Brașov 
+Punct de lucru: SC ADEPLAST SRL
+19.06.2027 
+19.06.2026 
+305. 
+021-04/129-2024 
+Amorsă pentru pregătirea 
+suporturilor interioare 
+BETONKONTAKT și 
+GRUNDIERMITTEL 
+FIROS SA București, B-dul 
+Timișoara nr.100 Sector 6 
+19.06.2027 
+19.06.2026 
+306. 
+021-04/099-2024 
+Modifică AT 
+021-04/090-2023 
+Adeziv și masă de șpaclu pentru 
+montarea și nivelarea plăcilor 
+TERMOIZOLANTE: X-THERMO 
+adeziv lipire și armare 
+DAW BENȚA ROMANIA SRL, 
+Sâncraiu de Mureș, jud. Mureș 
+17.01.2027 
+17.01.2026 
+307. 
+021-04/100-2024 
+ 
+Emailuri și grunduri pentru 
+finisarea și protecția suporturilor 
+ORGACHIM JSC
+Ruse, Bulgaria 
+06.03.2027
+06.03.2026
+
+## Pagina 36
+
+Ministerul Dezvoltării, Lucrărilor Publice și Administrației 
+metalice: Email Poliuretanic UR-
+11, E5001 Email Alchidic, Vopsea 
+Alchidică Satin, G3500 Grund 
+epoxidic, P513 Grund alchidic, PF-
+02 Grund alchidic 
+308. 
+021-04/101-2024 
+Plase din fibre de sticlă ADEPLAST SC ADEPLAST SRL, sat Corlătești,
+com. Berceni, jud. Ilfov 
+17.01.2027
+17.01.2026 
+309. 
+021-04/101-2024 
+Plase din fibre de sticlă ADEPLAST SC ADEPLAST SRL, sat Corlătești,
+com. Berceni, jud. Ilfov 
+17.01.2027
+17.01.2026 
+310. 
+021-04/102-2024 
+Adeziv pentru polistiren – WAROLL 
+POLISTIFIX STRONG 
+SC ADEPLAST SRL, sat Corlătești,
+com. Berceni, jud. Ilfov 
+17.01.2027
+17.01.2026 
+311. 
+021-04/103-2024 
+Adezivi și masă de șpaclu pentru 
+sisteme termoizolante - ADEPLAST
+SC ADEPLAST SRL, sat Corlătești,
+com. Berceni, jud. Ilfov 
+17.01.2027
+17.01.2026 
+312. 
+021-04/104-2024 
+Adezivi pentru polistiren și masă 
+de șpaclu - ADEPLAST 
+SC ADEPLAST SRL, sat Corlătești,
+com. Berceni, jud. Ilfov 
+17.01.2027
+17.01.2026 
+313. 
+021-04/105-2024 
+Adezivi pentru polistiren 
+TERMOFIX: adeziv pentru polistiren 
+TERMOFIX EcoBond, Adeziv și masă 
+de șpaclu pentru polistiren 
+TERMOFIX 
+SC ADEPLAST SRL sat. Corlătești,
+com. Berceni, jud. Prahova 
+06.03.2027 
+06.03.2026 
+314. 
+021-04/106-2024 
+Adezivi pentru polistiren 
+SC ADEPLAST SRL sat. Corlătești,
+com. Berceni, jud. Prahova 
+06.03.2027
+06.03.2026 
+315. 
+021-04/107-2024 
+Adezivi și masă de șpaclu pentru 
+polistiren 
+SC ADEPLAST SRL sat. Corlătești,
+com. Berceni, jud. Prahova 
+06.03.2027
+06.03.2026 
+316. 
+021-04/108-2024 
+Adezivi și masă de șpaclu pentru 
+plăci termoizolante 
+MULTIBAT ExtraAdeziv Extra Therm
+SC ADEPLAST SRL sat. Corlătești,
+com. Berceni, jud. Prahova 
+06.03.2027 
+06.03.2026 
+317. 
+021-04/109-2024 
+Emailuri și grunduri pentru 
+finisarea și protecția suporturilor 
+metalice și minerale: V3102 
+Vopsea epoxidică, V4101 Vopsea 
+poliuretanică,  V5101 vopsea 1K cu 
+uscare rapidă, E4310 email acrilo-
+ORGACHIM JSC 
+Bd. Treti Mart 21, Ruse, Bulgaria
+06.03.2027 
+06.03.2026
+
+## Pagina 37
+
+Ministerul Dezvoltării, Lucrărilor Publice și Administrației 
+poliuretanic, E9107 email clor-
+cauciuc, Email industrial cu uscare 
+rapidă 
+318. 
+021-04/110-2024 
+Vopsele lavabile pentru suprafețe 
+interioare - DYO 
+ 
+DYO Boya Fabrikaları Sanayi ve 
+Ticaret A.Ş, AOSB Mahallesi 
+10003 SOK. NO: 2/8, Çiğli/ 
+Izmir, Turcia 
+06.03.2027 
+06.03.2026 
+319. 
+021-04/111-2024 
+Produse pentru protecția și 
+finisarea elementelor de 
+construcții din lemn - DYO 
+DYO Boya Fabrikaları Sanayi ve 
+Ticaret A.Ş, AOSB Mahallesi 
+10003 SOK. NO: 2/8, Çiğli/ 
+Izmir, Turcia 
+06.03.2027 
+06.03.2026 
+320. 
+021-04/112-2024 
+Produse predozate pentru 
+pregătirea suporturilor minerale - 
+gleturi DYO 
+ 
+DYO Boya Fabrikaları Sanayi ve 
+Ticaret A.Ş, AOSB Mahallesi 
+10003 SOK. NO: 2/8, Çiğli/ 
+Izmir, Turcia 
+06.03.2027 
+06.03.2026 
+321. 
+021-04/115-2024 
+Adeziv polistiren pentru lipire și 
+șpăcluire 
+SC ADEPLAST SRL Sediul central: 
+sat. Corlătești, com. Berceni, 
+jud. Prahova 
+27.03.2027 
+27.03.2026 
+322. 
+021-04/116-2024 
+Plase din fibră de sticlă - TERRA 
+TERRA IMPEX SRL Oraș 
+Vulcănești, str. Korolenko nr.6 
+Rep. Moldova 
+27.03.2027 
+27.03.2026 
+323. 
+021-04/117-2024 
+Plase din fibra de sticlă -
+TERMOFIX 
+DJOFRA-M SRL Chișinău, 
+Republica Moldova 
+27.03.2027
+27.03.2026 
+324. 
+Prelungire aviz tehnic 
+021-01/002-2022 
+Ancore chimice – WPO FIX® 
+Metsan Endüstriyel Yapıştırıcılar 
+Ticaret Anonim Şirketi Birlik 
+Organize Sanayi Turcia 
+12.04.2025 
+12.04.2025 
+325. 
+Prelungire aviz tehnic 
+021-02/022-2022 
+Set de produse utilizat în 
+termoizolația intrărilor și 
+intradosul planșeului peste 
+subsolul clădirilor 
+ADEPLAST SRL Corlătești, com 
+Berceni, jud. Prahova 
+12.04.2025 
+12.04.2025 
+326. 
+Prelungire aviz tehnic 
+021-02/023-2022 
+Set de produse utilizat în 
+termoizolația la exterior a soclului 
+clădirilor 
+AUSTROTHERM COM SRL 
+Bucureşti 
+12.04.2025 
+12.04.2025
+
+## Pagina 38
+
+Ministerul Dezvoltării, Lucrărilor Publice și Administrației 
+327. 
+Prelungire aviz tehnic 
+021-02/024-2022 
+Panouri vitrate și/sau pline 
+prevăzute cu uși pentru 
+compartimentări interioare 
+INFINITY DIVISION București 
+12.04.2025 
+12.04.2025 
+328. 
+Prelungire aviz tehnic 
+021-02/030-2022 
+Fațade ventilate ROMCO SYSTEMS ROMCO SYSTEMS SRL București
+23.06.2025
+23.06.2025 
+329. 
+Prelungire aviz tehnic 
+021-02/031-2024 
+Set de produse utilizat în 
+termoizolația intrărilor și 
+intradosul planșeului peste 
+subsolul clădirilor 
+ROMCO SYSTEMS SRL București
+23.06.2025 
+23.06.2025 
+330. 
+021-02/056-2024 
+Procedeu utilizat în 
+termohidroizolația teraselor 
+clădirilor 
+ROM SERVICE CONSTRUCT SRL 
+București 
+29.04.2027 
+29.04.2026 
+331. 
+Prelungire aviz tehnic 
+021-04/041-2022 
+Plase din fibre de sticlă FGM 
+DJOFRA-M SRL Chișinău, 
+Republica Moldova 
+23.06.2025
+23.06.2025 
+332. 
+Prelungire aviz tehnic 
+021-04/027-2022 
+Benzi din fibre de sticlă FGM 
+DJOFRA-M SRL Chișinău, 
+Republica Moldova 
+23.06.2025
+23.06.2025 
+333. 
+Prelungire aviz tehnic 
+021-04/025-2022 
+Grund pentru amorsarea 
+suprafețelor interioare și 
+exterioare ale clădirilor - APT 
+Beton Kontakt 
+DEKOBEL BOYA INȘAAT YAPI 
+SAN. VE TIC. LTD. ȘTl 
+Akyazi/SAKARYA, Turcia 
+23.06.2025 
+23.06.2025 
+334. 
+Prelungire aviz tehnic 
+021-04/024-2022 
+Adezivi masă de șpaclu și lipire 
+PROTERM/PROTERM PREMIUM 
+ADEPLAST SRL
+sat Corlătești, com. Berceni, 
+jud. Prahova 
+23.06.2025 
+23.06.2025 
+335. 
+Prelungire aviz tehnic 
+021-02/028-2022 
+Panouri structurale izolante pe 
+bază de lemn – MAXX COMSERV 
+MAXX COMSERV, Roznov, jud. 
+Neamț 
+23.06.2025
+23.06.2025 
+336. 
+Prelungire aviz tehnic 
+021-03/018-2022 
+Impregnant ignifug pentru lemn 
+F4 Tytan Professional 
+SELENA SA Polonia 
+29.07.2025
+29.07.2025 
+337. 
+Prelungire aviz tehnic 
+021-03/019-2022 
+Produs ignifug și insectofungicid 
+IGNICON® 
+® LAVIMAR CONSULT SRL, 
+Voluntari, jud. Ilfov 
+29.07.2025
+29.07.2025 
+338. 
+Prelungire aviz tehnic 
+021-03/020-2022 
+Produs de ignifugare IGNIFIL 1.98
+ALCO PROIECT SRL, Sat Osoi, 
+com. Comarna, jud. Iași 
+29.07.2025
+29.07.2025 
+339. 
+Prelungire aviz tehnic 
+021-04/028-2022 
+Produse pentru pregătirea 
+suporturilor POLISAN 
+Polisan Kansai Boya San. ve Tic 
+A.Ș. Turcia 
+29.07.2025
+29.07.2025
+
+## Pagina 39
+
+Ministerul Dezvoltării, Lucrărilor Publice și Administrației 
+340. 
+Prelungire aviz tehnic 
+021-04/029-2022 
+Produse de protecție a 
+elementelor de construcții 
+POLISAN 
+Polisan Kansai Boya San. ve Tic 
+A.Ș. Turcia 
+29.07.2025 
+29.07.2025 
+341. 
+Prelungire aviz tehnic 
+021-04/030-2022 
+Vopsele lavabile de interior 
+ELEGANS 
+Polisan Kansai Boya San. ve Tic 
+A.Ș. Turcia 
+29.07.2025
+29.07.2025 
+342. 
+Prelungire aviz tehnic 
+021-04/031-2022 
+Vopsele lavabile de interior 
+Polisan Kansai Boya San. ve Tic 
+A.Ș. Turcia 
+29.07.2025
+29.07.2025 
+343. 
+Prelungire aviz tehnic 
+021-04/032-2022 
+Vopsea decorativă X1 Anti-Aging 
+Kokusuz Parlak 
+Polisan Kansai Boya San. ve Tic 
+A.Ș. Turcia 
+29.07.2025
+29.07.2025 
+344. 
+Prelungire aviz tehnic 
+021-04/033-2022 
+Vopsele lavabile de exterior 
+Polisan Kansai Boya San. ve Tic 
+A.Ș. Turcia 
+29.07.2025
+29.07.2025 
+345. 
+Prelungire aviz tehnic 
+021-04/034-2022 
+Adezivi pentru sisteme 
+termoizolante BAUCEM CT 14 și 
+BAUCEM CT 17 
+KUPRO 94 LTD, Bulgaria 
+29.07.2025 
+29.07.2025 
+346. 
+Prelungire aviz tehnic 
+021-04/006-2022 
+ 
+Chituri pentru rosturile placajelor 
+ceramice, din mase plastice și 
+piatră naturală: ULTRACOLOR 
+PLUS, KERACOLOR FF, KERACOLOR 
+GG, FUCOLASTIC, KERAPOXY, 
+KERAPOXY SP, KERAPOXY CQ, 
+KERAPOXYIEG, MAPEFOAM, 
+KERAPOXY DESIGN, KERAPOXY 
+EASY DESIGN 
+MAPEI SpA Italia 
+12.04.2025 
+12.04.2025 
+347. 
+Prelungire aviz tehnic 
+021-04/007-2022 
+Produse pentru realizarea stratului 
+de uzură al pardoselilor cu rășini 
+poliuretanice - Mapei 
+MAPEI SpA Italia 
+12.04.2025 
+12.04.2025 
+348. 
+Prelungire aviz tehnic 
+021-04/018-2022 
+Adezivi pentru sisteme 
+termoizolante - KUPRO 
+KUPRO 94 LTD, Gorna 
+Oryachovita, Bulgaria 
+22.02.2025
+22.02.2025 
+349. 
+Prelungire aviz tehnic 
+021-04/020-2022 
+Amorsă pentru pregătirea 
+suporturilor minerale - KUPRO 
+KUPRO 94 LTD, Gorna 
+Oryachovita, Bulgaria 
+22.02.2025
+22.02.2025 
+350. 
+Prelungire aviz tehnic 
+021-04/021-2022 
+Produse pentru pregătirea 
+suporturilor – SikaWall®-01 Primer 
+și Sikagard® 552 AquaPrimer - 
+SIKA ROMANIA SRL Fabrica: sat 
+Corlățesti nr. 164A, jud. 
+Prahova 
+12.04.2025 
+12.04.2025
+
+## Pagina 40
+
+Ministerul Dezvoltării, Lucrărilor Publice și Administrației 
+grunduri de amorsare suprafețe 
+minerale 
+351. 
+002-03/563-2024 
+ADEZIVI DEN BRAVEN DIY 
+BOSTIK BENELUX BV Olanda 
+27.03.2027
+27.03.2026 
+352. 
+002-03/564-2024 
+Produs ignifug de interior pentru 
+protectia lemnului de brad si pal 
+ANTIFLAM O.N. 99 
+ROMCHIM PROTECT S.R.L. 
+19.06.2027 
+19.06.2026 
+353. 
+002-04/1645-2024 
+IMPREGNANT PENTRU PROTECŢIA 
+RIDICATǍ A LEMNULUI 
+LUXENS 
+V33 SA 
+Franta 
+17.01.2027 
+17.01.2026 
+354. 
+002-04/1646-2024 
+LAC CONDIŢII EXTREME, PE BAZǍ
+DE SOLVENT 
+LUXENS 
+V33 SA 
+Franta 
+17.01.2027 
+17.01.2026 
+355. 
+002-04/1647-2024 
+LAC PENTRU PROTECŢIA RIDICATǍ
+A LEMNULUI, PE BAZǍ DE APǍ 
+LUXENS 
+V33 SA 
+Franta 
+17.01.2027 
+17.01.2026 
+356. 
+002-04/1648-2024 
+ADEZIV ŞI MASA DE ŞPACLU PENTRU 
+POLISTIREN 
+MINDO S.A. 
+17.01.2027
+17.01.2026 
+357. 
+002-04/1651-2024 
+Produse pentru protecţie şi 
+decorare 
+CORAL EFFETTO, CORAL PIEDRA, 
+STICKY BETON CONTACT,  STICKY 
+HEAVY METAL 3 ȋn 1 
+EVOLOR S.R.L. 
+06.03.2027 
+06.03.2026 
+358. 
+002-04/1652-2024 
+Amorse pentru creşterea aderenţei 
+şi ȋntǎrirea substratului: 
+ATLAS CERPLAST, ATLAS GRUNTO-
+PLAST, 
+ATLAS ULTRAGRUNT, ATLAS GRUNT
+NKP 
+ATLAS Sp. Z o.o. - Polonia 
+06.03.2027 
+06.03.2026 
+359. 
+002-04/1653-2024 
+ADEZIV PENTRU LIPIRE ŞI ARMARE 
+PLĂCI TERMOIZOLANTE 
+SAINT GOBAIN CONSTRUCTION 
+PRODUCTS ROMANIA S.R.L. 
+06.03.2027
+06.03.2026
+
+## Pagina 41
+
+Ministerul Dezvoltării, Lucrărilor Publice și Administrației 
+DIN VATĂ MINERALĂ    ISOVER 
+PROFI FASSADE FIX 
+360. 
+002-04/1654-2024 
+PANOURI COMPOZITE DIN ALUMINIU
+ETALBOND FR 
+ELVAL COLOUR S.A. - Grecia 
+06.03.2027
+06.03.2026 
+361. 
+002-04/1655-2024 
+Mortar adeziv şi de armare pentru 
+polistiren StrongFIX 
+FIROS S.A. 
+06.03.2027
+06.03.2026 
+362. 
+002-04/1656-2024 
+Grunduri acrilice rugoase pentru 
+tencuieli 
+KRAFT PLASTER PRIMER, 
+KRAFT PLASTER PRIMER SUPER 
+WHITE 
+DRUCKFARBEN ROMANIA S.R.L.
+06.03.2027 
+06.03.2026 
+363. 
+002-04/1657-2024 
+ADEZIV PENTRU LIPIT ŞI ARMAT 
+PLĂCI DIN POLISTIREN EXPANDAT 
+2201 BAUKLEBER 
+CEMIX ROMANIA S.R.L 
+27.03.2027 
+27.03.2026 
+364. 
+002-04/1658-2024 
+ADEZIV PENTRU LIPIT ŞI ARMAT 
+PLĂCI TERMOIZOLANTE 
+2222 STYROKLEBER EXTRA 
+CEMIX ROMANIA S.R.L. 
+27.03.2027 
+27.03.2026 
+365. 
+002-04/1661-2024 
+S.C. LABORATORUL CENTRAL S.A., 
+pentru AMORSǍ CU KAUCIUC GATA 
+DE APLICARE DURAZIV 
+VADOVA  S.R.L. 
+29.04.2027 
+29.04.2026 
+366. 
+002-04/1663-2024 
+ 
+Vopsea bazǎ de colorare pentru 
+exterior şi interior 
+KRAFT BRILLIANT BASE 
+DRUCKFARBEN ROMANIA S.R.L.
+29.05.2027 
+29.05.2026 
+367. 
+002-04/1664-2024 
+ 
+ADEZIV ŞI MASǍ DE ŞPACLU 
+PENTRU POLISTIREN  A-RO FIX 
+FIROS S.A. 
+29.05.2027
+29.05.2026 
+368. 
+002-04/1665-2024 
+ 
+ADEZIV PENTRU POLISTIREN 
+KINGFISHER INTERNATIONAL 
+PRODUCTS B.V. 
+ 
+29.05.2027 
+29.05.2026 
+369. 
+002-04/1666-2024 
+ 
+Vopsea acrilicǎ
+STICKY TEHNIC BETON PROTECT 
+EVOLOR S.R.L. 
+29.05.2027
+29.05.2026 
+370. 
+002-04/1667-2024 
+ 
+ADEZIV PENTRU LIPIT ŞI ARMAT 
+PLĂCI DIN POLISTIREN EXPANDAT 
+CEMIX ROMANIA S.R.L.
+ 
+29.05.2027
+29.05.2026
+
+## Pagina 42
+
+Ministerul Dezvoltării, Lucrărilor Publice și Administrației 
+2205 BAUKLEBER
+ 
+371. 
+002-04/1668-2024 
+ 
+ADEZIV PENTRU LIPIT ŞI ARMAT 
+PLĂCI TERMOIZOLANTE 
+2223 STYROKLEBER EXTRA 
+CEMIX ROMANIA S.R.L. 
+ 
+29.05.2027 
+29.05.2026 
+372. 
+002-04/1670-2024 
+ 
+ADEZIV ŞI MASǍ DE ŞPACLU PENTRU 
+POLISTIREN 
+ROMFIX SF 34 ECO 
+FIROS S.A. 
+19.06.2027 
+19.06.2026 
+373. 
+002-04/1671-2024 
+ 
+ADEZIV ŞI MASǍ DE ŞPACLU PENTRU 
+POLISTIREN, CU FIBRE 
+ROMFIX SF 35 
+FIROS S.A. 
+19.06.2027 
+19.06.2026 
+374. 
+002-04/1672-2024 
+ 
+ADEZIV ŞI MASǍ DE ŞPACLU PENTRU 
+VATǍ MINERALǍ, CU FIBRE 
+ROMFIX SF 36 
+FIROS S.A. 
+19.06.2027 
+19.06.2026 
+375. 
+002-04/1674-2024 
+ 
+ADEZIV PENTRU LIPIT PLĂCI DIN 
+POLISTIREN 
+MINDO PLAST INTEX X1 
+MINDO S.A. 
+19.06.2027 
+19.06.2026 
+376. 
+002-04/1675-2024 
+ 
+ADEZIV ȘI MASĂ DE ȘPACLU PENTRU 
+LIPIT PLĂCI DIN POLISTIREN  T1 
+TERM 
+MINDO S.A. 
+19.06.2027 
+19.06.2026 
+377. 
+Prelungire aviz tehnic 
+002-04/1535-2022 
+Adeziv pentru lipirea plăcilor din 
+polistiren și fixarea plasei de 
+armare   ECO-THERM (NUMBER 1) 
+M35 
+VON MEISTER S.R.L. 
+22.02.2025 
+22.02.2025 
+378. 
+Prelungire aviz tehnic 
+002-04/1537-2022 
+PRODUSE DE FINISAJ DURAZIV 
+DURAZIV COLOR S.R.L. 
+27.01.2025
+27.01.2025 
+379. 
+Prelungire aviz tehnic 
+002-04/1538-2022 
+PRODUSE DE FINISAJ savana ULTRA 
+REZIST 
+FABRYO CORPORATION S.R.L 
+27.01.2025
+27.01.2025 
+380. 
+Prelungire aviz tehnic 
+002-04/1539-2022 
+Produs pentru protecţia lemnului 
+Sadolin Base PlusNG 
+FABRYO CORPORATION S.R.L. 
+27.01.2025
+27.01.2025 
+381. 
+Prelungire aviz tehnic 
+002-04/1540-2022 
+Produs pentru protecţia lemnului 
+Sadolin Anticarii WK CP 
+FABRYO CORPORATION S.R.L. 
+27.01.2025
+27.01.2025
+
+## Pagina 43
+
+Ministerul Dezvoltării, Lucrărilor Publice și Administrației 
+382. 
+Prelungire aviz tehnic 
+002-04/1542-2022 
+Produse de finisaj  CleoMix 
+CLEMANS  S.R.L. 
+27.01.2025
+27.01.2025 
+383. 
+Prelungire aviz tehnic 
+002-04/1543-2022 
+VOPSEA LAVABILĂ, ALBǍ, PENTRU 
+INTERIOR CORAL ANTIMUCEGAI ŞI 
+ANTIBACTERIAN 
+SARCOM S.R.L 
+12.04.2025 
+12.04.2025 
+384. 
+Prelungire aviz tehnic 
+002-04/1544-2022 
+PANOURI COMPOZITE DIN ALUMINIU 
+ETALBOND PE, TETRA, LIGHT, SLIM
+ELVAL COLOUR S.A. - Grecia 
+12.04.2025
+12.04.2025 
+385. 
+Prelungire aviz tehnic 
+002-04/1545-2022 
+ADEZIV PENTRU LIPIT ŞI ARMAT 
+PLĂCI DIN POLISTIREN EXPANDAT 
+BauKLEBER 
+CEMIX HUNGARY Kft 
+12.04.2025 
+12.04.2025 
+386. 
+Prelungire aviz tehnic 
+002-04/1547-2022 
+Adeziv pentru polistiren, lipire şi 
+masǎ de şpaclu  OK FIX 
+PRO ACTIV S.R.L. 
+12.04.2025
+12.04.2025 
+387. 
+Prelungire aviz tehnic 
+002-04/1548-2022 
+Adeziv şi masǎ de şpaclu pentru 
+polistiren şi vatǎ mineralǎ, cu fibre 
+OK FIX 
+PRO ACTIV S.R.L. 
+12.04.2025 
+12.04.2025 
+388. 
+Prelungire aviz tehnic 
+002-04/1549-2022 
+PRODUSE DE FINISAJ PENTRU 
+INTERIOR ŞI EXTERIOR 
+SARCOM S.R.L. 
+12.04.2025
+12.04.2025 
+389. 
+Prelungire Aviz Tehnic 
+002-04/1556-2022 
+VOPSELE LAVABILE PENTRU 
+INTERIOR ŞI EXTERIOR  STICKY 
+SARCOM S.R.L. 
+23.06.2025 
+390. 
+Prelungire Aviz Tehnic 
+002-04/1560-2022 
+EMAIL PE BAZǍ DE APǍ
+CORAL AQUA 
+SARCOM S.R.L. 
+23.06.2025 
+391. 
+Prelungire aviz tehnic 
+002-04/1562-2022 
+Vopsele lavabile pentru exterior  
+ROVIS 
+RAL COLOR S.R.L. 
+29.07.2025
+29.07.2025 
+392. 
+Prelungire aviz tehnic 
+002-04/1563-2022 
+Produse  pentru protecţia şi 
+decorarea suprafeţelor din metal, 
+lemn şi beton   ROVIS 
+RAL COLOR S.R.L. 
+29.07.2025 
+29.07.2025 
+393. 
+Prelungire aviz tehnic 
+002-04/1564-2022 
+AMORSĂ UNIVERSALĂ 
+MULTIFUNCŢIONALĂ CESAL 
+PREMIUM UNI GRUND 
+CESAL S.A. 
+ 
+29.07.2025 
+29.07.2025 
+394. 
+Prelungire aviz tehnic 
+002-04/1565-2022 
+PANOURI COMPOZITE DIN ALUMINIU 
+ETALBOND A2 
+ELVAL COLOUR S.A. 
+29.07.2025
+29.07.2025
+
+## Pagina 44
+
+Ministerul Dezvoltării, Lucrărilor Publice și Administrației 
+395. 
+Prelungire aviz tehnic 
+005-07/338-2022 
+Aditivi sub formă de granule din 
+fibre de celuloză active - 
+ITERFIBRA C/Plus, ITERFIBRA CB, 
+ITERFIBRA CB PLUS 
+ITERCHIMICA S.R.L. 
+24.02.2025 
+24.02.2025 
+396. 
+Prelungire aviz tehnic 
+005-07/348-2022 
+Echipamente de acoperire a 
+rosturilor de dilatație pentru 
+poduri rutiere tip C-JOINT 
+utilizând liantul C-J CONTINETAL 
+COLAS LIMITED, Crawley, West 
+Sussex, RH10 4NF, UK 
+Registered in England 2644726 
+28.07.2025 
+28.07.2025 
+397. 
+Prelungire aviz tehnic 
+005-07/352-2022 
+Dispozitive de acoperire a 
+rosturilor de dilatație a podurilor, 
+pasajelor și viaductelor tip 
+TRANSFLEX și TRANSFLEX 
+ALUMINIUM 
+TRELLEBORG IZARRA 
+S.A.U.,Calle San Vicente 25, 
+Izzara, 01440, Alava, Spania 
+27.09.2025 
+27.09.2025 
+398. 
+Prelungire aviz tehnic 
+016-01/470-2022 
+Oțel beton laminat la cald tip 
+B500C, bare Φ 8... Φ 32 mm 
+SIDERPOTENZA SpA, Italia 
+22.02.2025
+22.02.2025 
+399. 
+Prelungire aviz tehnic 
+016-01/473-2022 
+ 
+Oțel beton laminat la cald tip 
+B500, categoria de ductilitate B și 
+C, colaci Φ8 mm ÷ Φ16 mm 
+OAM ÓZDI ACÉLMÜVEK K.F.T, 
+Ungaria 
+12.04.2025 
+12.04.2025 
+400. 
+Prelungire aviz tehnic 
+016-01/474-2022 
+Procedeu pentru fixarea cuielor și 
+bolțurilor HILTI prin implantare cu 
+aparat electric 
+HILTI AG, Liechtenstein 
+12.04.2025 
+12.04.2025 
+401. 
+Prelungire aviz tehnic 
+016-01/475-2022 
+Șuruburi autoforante HILTI S-MS01Z
+4,0 
+HILTI AG, Liechtenstein 
+12.04.2025
+12.04.2025 
+402. 
+Prelungire aviz tehnic 
+016-01/476-2022 
+Produse pentru consolidarea şi 
+impermeabilizarea terenurilor de 
+fundare - MAPEJET SYSTEM LP, 
+MAPEJET SYSTEM C40, MAPEJET 
+SYSTEM NS 15 
+MAPEI S.p.A., Milano, Italia 
+25.05.2025 
+25.05.2025 
+403. 
+Prelungire aviz tehnic 
+016-01/477-2022 
+ 
+Produse adezive pentru ancorare 
+în construcții tip HILTI HIT MM 
+PLUS 
+HILTI AG, Schaan, Liechtenstein
+25.05.2025 
+25.05.2025
+
+## Pagina 45
+
+Ministerul Dezvoltării, Lucrărilor Publice și Administrației 
+404. 
+Prelungire aviz tehnic 
+016-01/478-2022 
+Oțel beton laminat la cald tip B 
+500, categoria de ductilitate C, 
+bare Φ8…. Φ40mm 
+IZMIR DEMIR ÇELIK SANAYI A.Ș, 
+Izmir, Turcia 
+23.06.2025 
+23.06.2025 
+405. 
+Prelungire aviz tehnic 
+016-01/487-2022 
+Panouri sudate pentru armarea 
+betonului 
+SC TECHNO DOPO TOTAL SRL,  
+Pitesti, jud. Arges 
+23.06.2025
+23.06.2025 
+406. 
+Prelungire aviz tehnic 
+016-01/490-2022 
+Procedee pe bază de fibre de 
+bazalt pentru consolidarea 
+elementelor structurale 
+Producător: MAPEI SpA, Italia 
+21.09.2025 
+21.09.2025 
+407. 
+Prelungire aviz tehnic 
+016-01/495-2022 
+Oțel beton laminat la cald tip B 
+500, categoria de ductilitate C, 
+bare Φ8... Φ32 mm și colaci Φ8... 
+Φ16 mm 
+ALFA ACCIAI S.p.A., Brescia, 
+Italia 
+31.08.2025 
+31.08.2025 
+408. 
+Prelungire aviz tehnic 
+016-01/500-2022 
+Oțel beton laminat la cald tip 
+B500, categoria de 
+SUEZ STEEL COMPANY, Suez, 
+Egypt 
+23.06.2025
+23.06.2025 
+409. 
+Prelungire aviz tehnic 
+016-03/680-2022 
+Membrane pentru realizarea 
+acoperirilor arhitecturale și 
+închiderea construcțiilor ușoare 
+SATTLER PRO-TEX GmbH, 
+Austria 
+25.05.2025 
+25.05.2025 
+410. 
+Prelungire aviz tehnic 
+016-03/681-2022 
+Membrană fonoizolantă 
+autoadezivă viscoelastică  tip 
+BLOCKTEC® 70 FILMAT/ 
+TECSOUND® SY 70 cu strat de 
+protecție împotriva întinderii 
+SOPREMA IBERIA S.L.U., 
+Barcelona, Spania 
+12.04.2025 
+12.04.2025 
+411. 
+Prelungire aviz tehnic 
+016-03/684-2022 
+Procedee «MAPEGUARD» pentru 
+protecția la apă a suprafețelor 
+orizontale și verticale în spații 
+umede 
+MAPEI S.p.A., Milano, Italia 
+25.05.2025 
+25.05.2025 
+412. 
+Prelungire aviz tehnic 
+016-03/688-2022 
+ 
+Produs pe bază de rășini acrilice 
+ISOFLEX-T25, pentru 
+impermeabilizarea la apă a 
+suporturilor minerale și organice 
+ISOMAT ROMANIA S.R.L., 
+Pantelimon, jud. Ilfov 
+23.06.2025 
+23.06.2025 
+413. 
+Prelungire aviz tehnic 
+016-03/689-2022 
+Panouri fonoabsorbante tip RED 
+S.C. ROYAL EXPERT DESIGN 
+S.R.L., București, punct de 
+25.05.2025
+25.05.2025
+
+## Pagina 46
+
+Ministerul Dezvoltării, Lucrărilor Publice și Administrației 
+lucru: Popești-Leordeni, jud. 
+Ilfov 
+414. 
+Prelungire aviz tehnic 
+016-03/690-2022 
+Set de produse şi accesorii 
+METIGLA pentru evacuarea 
+controlată a apelor pluviale de pe 
+acoperişuri 
+Producător: S.C. METIGLA 
+S.R.L., comuna Ceptura, jud. 
+Prahova 
+31.08.2025 
+31.08.2025 
+415. 
+Prelungire aviz tehnic 
+016-03/697-2022 
+FIRE SEALANT 12000C - Material 
+izolant la temperaturi ridicate 
+BOSTIK BENELUX BV,  Olanda 
+23.06.2025
+23.06.2025 
+416. 
+Prelungire aviz tehnic 
+016-03/692-2022 
+Spumă poliuretanică pentru 
+aplicare cu pistolul 
+S.C. BOSTIK ROMÂNIA S.R.L., 
+Buftea, jud. Ilfov 
+29.07.2025 
+29.07.2025 
+417. 
+Prelungire aviz tehnic 
+016-03/693-2022 
+Spumă poliuretanică pentru 
+aplicare manuală 
+S.C. BOSTIK ROMÂNIA S.R.L., 
+Buftea, jud. Ilfov 
+29.07.2025
+29.07.2025 
+418. 
+Prelungire aviz tehnic 
+016-03/694-2022 
+Adeziv poliuretanic pentru 
+polistiren 
+S.C. BOSTIK ROMÂNIA S.R.L., 
+Buftea, jud. Ilfov 
+29.07.2025
+29.07.2025 
+419. 
+Prelungire aviz tehnic 
+016-03/695-2022 
+Spumă poliuretanică de volum 
+S.C. BOSTIK ROMÂNIA S.R.L., 
+Buftea, jud. Ilfov 
+29.07.2025
+29.07.2025 
+420. 
+Prelungire aviz tehnic 
+016-03/696-2022 
+Produs pentru etanșarea rosturilor 
+TIXOPLAST - BITUM RECE 
+BOSTIK BENELUX BV,  Olanda 
+23.06.2025
+23.06.2025 
+421. 
+Prelungire aviz tehnic 
+016-03/697-2022 
+FIRE SEALANT 12000C - Material 
+izolant la temperaturi ridicate 
+BOSTIK BENELUX BV,  Olanda 
+23.06.2025
+23.06.2025 
+422. 
+Prelungire aviz tehnic 
+016-03/698-2022 
+Chit universal de cuțit, tip Bostik
+ 
+BOSTIK BENELUX BV,  Olanda 
+23.06.2025
+23.06.2025 
+423. 
+Prelungire aviz tehnic 
+016-03/699-2022 
+Izolant  pentru etanșarea rosturilor 
+la acoperișuri 
+ 
+BOSTIK BENELUX BV,  Olanda 
+23.06.2025 
+23.06.2025 
+424. 
+Prelungire aviz tehnic 
+016-01/523-2023 
+Oțel beton laminat la cald tip B 
+500, categoria de ductilitate C, 
+bare Φ 6... Φ 40 mm, colaci Φ 6... 
+Φ 16 mm 
+IҪDAȘ ҪELIK ENERJI TERSANE ve 
+ULAȘIM  SANAYI A.Ș, Turcia 
+22.02.2025 
+22.02.2025 
+425. 
+Prelungire aviz tehnic 
+016-01/524-2023 
+ 
+Oțel beton laminat la cald tip B 
+500, categoria de ductilitate C, 
+HABAȘ SINAI ve TIBBI GAZLAR 
+ISTIHSAL ENDÜSTRISI A.Ș., Izmir, 
+Turcia 
+21.09.2025 
+21.09.2025
+
+## Pagina 47
+
+Ministerul Dezvoltării, Lucrărilor Publice și Administrației 
+bare Φ8... Φ32 mm și colaci Φ8...
+Φ16 mm 
+426. 
+016-01/539-2024 
+Procedeu de îmbinare mecanică a 
+barelor din oțel beton B500 cu 
+cuple MATTEL 
+MATTEL SYSTEMS S.R.L., 
+Căteasca, jud. Argeș 
+17.01.2027 
+17.01.2026 
+427. 
+016-01/541-2024 
+Procedeu de fixare în beton sau 
+oțel cu bolțuri tip HILTI X-C...G3 
+MX, X-P...G3 MX, X-S...G3 MX, X-
+M6...G3 P7 
+HILTI AG, Liechtenstein 
+17.01.2027 
+17.01.2026 
+428. 
+016-02/417-2023 
+Panouri cu fețe metalice și miez 
+din spumă poliuretanică – ECOPER 
+și ECOAC 
+TERASTEEL S.A., comuna Șicu-
+Măgheruș, jud. Bistrița-Năsăud
+17.01.2027 
+17.01.2026 
+429. 
+016-02/422-2023 
+Blocuri cu alveole din beton pe 
+bază de ciment și sticlă reciclată 
+granulată 
+S.C. NEW NCR RECICLARE S.R.L., 
+București, punct de lucru: 
+Ploiești, jud. Prahova 
+17.01.2027 
+17.01.2026 
+430. 
+016-03/720-2023 
+Membrane fonoizolante 
+“Tecsound” și membrane 
+fonoizolante autoadezive 
+“Tecsound SY/ S 100ALU 
+SOPREMA IBERIA SLU, Spania 
+17.01.2027 
+17.01.2026 
+431. 
+Prelungire aviz tehnic 
+016-04/2301-2022 
+Produs pentru închiderea rosturilor 
+placajelor din piatră naturală și 
+placajelor ceramice – Baumit 
+Baumacol XL Fuge 
+SC BAUMIT ROMANIA COM SRL, 
+București, punct de lucru: Teiuș,
+jud. Alba 
+31.08.2025 
+31.08.2025 
+432. 
+Prelungire aviz tehnic 
+016-04/2302-2022 
+Folii din polistiren extrudat pentru 
+montarea parchetului 
+S.C. ROMCARBON S.A., Buzău, 
+jud. Buzău 
+23.06.2025
+23.06.2025 
+433. 
+Prelungire aviz tehnic 
+016-04/2307-2022 
+Adezivi pentru îmbrăcăminți de 
+pardoseli din mochetă, PVC, 
+cauciuc și linoleum: CERESIT 
+UK400, CERESIT UK200, CERESIT 
+K198, CERESIT T425 
+Producător: HENKEL 
+MAGYARORSZÁG Kft, Ungaria 
+21.09.2025 
+21.09.2025 
+434. 
+Prelungire aviz tehnic 
+016-04/2309-2022 
+Amorsă pentru pregătirea 
+suporturilor minerale «CERESIT CT 
+7» 
+S.C. HENKEL ROMANIA 
+OPERATIONS S.R.L., Câmpia 
+Turzii, jud. Cluj 
+31.08.2025 
+31.08.2025
+
+## Pagina 48
+
+Ministerul Dezvoltării, Lucrărilor Publice și Administrației 
+435. 
+Prelungire aviz tehnic 
+016-04/2310-2022 
+Lac pentru protecția placajelor 
+ceramice și din piatră naturală – 
+Ceresit CT10 
+HENKEL POLSKA SP.ZOO, Polonia
+31.08.2025 
+31.08.2025 
+436. 
+Prelungire aviz tehnic 
+016-04/2312-2022 
+Produs predozat pe bază de ciment 
+pentru închiderea rosturilor dintre 
+elementele de construcții din 
+beton și zidărie – CERESIT CX 15 
+Producător: HENKEL POLSKA 
+Sp.Zoo, Polonia 
+19.10.2025 
+19.10.2025 
+437. 
+Prelungire aviz tehnic 
+016-04/2318-2022 
+Vopsele acrilice: CAPAMAXX, 
+CAPATREND, INNENFARBE 100 
+DAW BENȚA ROMANIA S.R.L., 
+Sâncraiu de Mureș, jud. Mureș 
+23.06.2025
+23.06.2025 
+438. 
+Prelungire aviz tehnic 
+016-04/2319-2022 
+Vopsele pe bază de apă pentru 
+exterior – JOTASHIELD (TEX 
+FINE/TEX ULTRA/TOPCOAT SILK/ 
+SUPERDURABLE MATT), REAL 
+MATT, TEXO COMPOUND 
+JOTUN BOYA SANAYI VE TICARET 
+A.S., Turcia, punct de lucru: 
+Tekirdag, Turcia 
+23.06.2025 
+23.06.2025 
+439. 
+Prelungire aviz tehnic 
+016-04/2323-2022 
+Adeziv și masă de șpaclu pentru 
+montarea și nivelarea plăcilor 
+termoizolante: ISOMAT AK-T35 
+SC ISOMAT ROMANIA S.R.L., 
+Pantelimon, jud. Ilfov 
+23.06.2025 
+23.06.2025 
+440. 
+Prelungire aviz tehnic 
+016-04/2328-2022 
+Produse pentru protecția 
+suprafețelor minerale absorbante 
+împotriva apei și murdăriei: 
+Nanoflex® AG45, Nanoflex® AG15, 
+Nanoflex® TPM 300, Nanoflex® 
+Infusion 
+Producător: NanoCare 
+Deutschland AG, Germania 
+21.09.2025 
+21.09.2025 
+441. 
+Prelungire aviz tehnic 
+016-04/2333-2022 
+Produs lichid CONCURE pentru 
+încetinirea evaporării apei din 
+betonul turnat 
+INOVECO S.R.L., Voluntari, Jud. 
+Ilfov 
+23.06.2025 
+23.06.2025 
+442. 
+Prelungire aviz tehnic 
+016-04/2339-2022 
+Produse pentru închiderea 
+rosturilor construcțiilor civile și 
+industriale - MAPEI 
+Producător: MAPEI S.p.A., Italia
+21.09.2025 
+21.09.2025 
+443. 
+Prelungire aviz tehnic 
+016-04/2334-2022 
+Adezivi pentru montarea 
+îmbrăcăminților de pardoseli din 
+cauciuc, PVC, linoleum, materiale 
+textile: ADESILEX (G19, G20, LP, 
+MAPEI S.p.A., Italia 
+31.08.2025 
+31.08.2025
+
+## Pagina 49
+
+Ministerul Dezvoltării, Lucrărilor Publice și Administrației 
+VZ, G19 CONDUCTIV), ULTRABOND 
+ECO FIX, ULTRABOND ECO 
+CONTACT 
+444. 
+Prelungire aviz tehnic 
+016-04/2340-2022 
+Amorse MAPEI pentru pregătirea 
+suporturilor minerale, organice și 
+metalice, în construcții civile și 
+industriale 
+MAPEI S.p.A., Italia 
+31.08.2025 
+31.08.2025 
+445. 
+Prelungire aviz tehnic 
+016-04/2341-2022 
+Vopsele lavabile și amorse: Danke! 
+Easy To Color, Danke! Pereții 
+Respiră, Danke! Polar Weiss, 
+Danke! Turbo, Danke! Aplicare 
+Ușoară (Interior), Oskar Pigment 
+Super Concentrat, Danke! Amorsă 
+Perete, Danke! Amorsă Perete 
+Interior/Exterior 
+PPG ROMANIA S.A., București 
+31.08.2025 
+31.08.2025 
+446. 
+Prelungire aviz tehnic 
+016-04/2344-2022 
+Produse pentru finisarea 
+suprafețelor minerale și organice -
+Oskar Aqua Lac, Oskar Aqua 
+Protekt, Oskar Direct pe Beton, 
+Oskar Grund Lemn (pe bază de 
+apă), Danke! Lemn Protect, Oskar 
+Diluant Nitro, Danke! Diluant 
+Universal 
+SC MARCHIM PROD SRL, 
+Slobozia, jud. Ialomița 
+31.08.2025 
+31.08.2025 
+447. 
+Prelungire aviz tehnic 
+016-04/2346-2022 
+Vopsele pentru suprafețe metalice,
+minerale și organice: OSKAR 
+RADIATOR, OSKAR DIRECT PE 
+ACOPERIȘ, OSKAR DIRECT PE 
+RUGINĂ, OSKAR AQUA MATT, 
+OSKAR GRUND LEMN 
+PPG ROMANIA S.A., București 
+31.08.2025 
+31.08.2025 
+448. 
+Prelungire aviz tehnic 
+016-04/2347-2022 
+Email pentru finisarea suprafețelor 
+din lemn, metal și zidărie: TRILAK 
+CLIMATE EXTREME (EMAIL) 
+PPG ROMANIA SA, București 
+31.08.2025 
+31.08.2025
+
+## Pagina 50
+
+Ministerul Dezvoltării, Lucrărilor Publice și Administrației 
+449. 
+Prelungire aviz tehnic 
+016-04/2348-2022 
+Vopsele în dispersie apoasă și 
+amorse pentru pregătirea 
+suporturilor minerale - Trilak 
+Dispersit Brilliant White, Trilak 
+Dispersit Weather Resist, Trilak 
+Dispersit Amorsă Perete, Hera 
+Amorsă Perete 
+PPG ROMANIA SA, București 
+31.08.2025 
+31.08.2025 
+450. 
+Prelungire aviz tehnic 
+016-04/2349-2022 
+Vopsele în dispersie apoasă: 
+Danke! Exterior, Danke! 4 
+Anotimpuri, Fain Interior, Danke! 
+Amorsă Perete, Danke! Amorsă 
+Perete Interior/Exterior, Fain 
+Amorsă Perete 
+PPG ROMANIA S.A., București 
+31.08.2025 
+31.08.2025 
+451. 
+Prelungire aviz tehnic 
+016-04/2350-2022 
+Produse alchidice pentru protecția 
+și finisarea suprafețelor exterioare 
+și interioare: Danke! Parchet, 
+Danke! Yacht, Danke! Piatră 
+ 
+PPG ROMANIA S.A., București 
+31.08.2025 
+31.08.2025 
+452. 
+Prelungire aviz tehnic 
+016-04/2351-2022 
+Produse alchidice pentru protecția 
+și finisarea suprafețelor exterioare 
+și interioare: Oskar Silikon Lazur, 
+Oskar Lac Parchet, Oskar Lac 
+Piatră, Oskar Grund Lemn 
+PPG ROMANIA S.A., București 
+31.08.2025 
+31.08.2025 
+453. 
+Prelungire aviz tehnic 
+016-04/2354-2022 
+Vopsele în dispersie apoasă și 
+amorse pentru pregătirea 
+suprafețelor minerale: Oskar 
+Total, Oskar 1 Strat, Oskar 
+Ceramic Ultra-Lavabil Satin, Oskar 
+Ceramic Ultra-Lavabil Mat, Oskar 
+Baie și Bucătărie Anti-Mucegai și 
+Anti-Bacterian, Oskar Pigment 
+Super Concentrat, Oskar Amorsă 
+Albă, Oskar Amorsă Zero Mucegai
+PPG ROMANIA S.A., București 
+31.08.2025 
+31.08.2025
+
+## Pagina 51
+
+Ministerul Dezvoltării, Lucrărilor Publice și Administrației 
+454. 
+Prelungire aviz tehnic 
+016-04/2356-2022 
+Adezivi pentru montarea 
+îmbrăcăminţilor de pardoseli din 
+LVT, PVC SI LINOLEUM: ADESILEX 
+VS45, ULTRABOND ECO 4LVT WALL,
+ULTRABOND ECO TX1, ULTRABOND 
+ECO VS90 PLUS 
+MAPEI S.p.A., Italia 
+31.08.2025 
+31.08.2025 
+455. 
+Prelungire aviz tehnic 
+016-04/2363-2022 
+Vopsele acrilice și amorsă pentru
+pregătirea suporturilor minerale: 
+NOUA-VOPSEA DE INTERIOR 
+REZISTENTĂ LA MUCEGAI, NOUA-
+VOPSEA LAVABILĂ DE EXTERIOR – 
+CONȚINE ADITIVI SILICONICI, 
+NOUA-VOPSEA BAIE ȘI BUCĂTĂRIE 
+REZISTENTĂ LA MUCEGAI, MAGIC 
+EFECT -SATIN PERLAT-VOPSEA 
+EFECT PERLAT și AMORSĂ 
+REZISTENTĂ LA MUCEGAI PENTRU 
+PERETE 
+SC EXPERT EXTREME PAINTS SRL,
+Voluntari, jud. Ilfov, pct. de 
+lucru: Belciugatele, jud. 
+Călărași 
+31.08.2025 
+31.08.2025 
+456. 
+Prelungire aviz tehnic 
+016-04/2342-2022 
+Vopsele în dispersie apoasă și 
+amorse pentru pregătirea 
+suprafețelor minerale: Oskar 
+Silikon Ultra-Lavabil (Interior 
+Lucios), Oskar Silikon Ultra-Lavabil 
+(Interior Satinat), Oskar Silikon 
+(Exterior), Oskar Siloxane 
+(Exterior), Oskar Amorsă Albă, 
+Oskar Amorsă Zero Mucegai, Oskar 
+Amorsă Stain Block, Oskar Amorsă 
+Ultra Fix 
+PPG ROMANIA S.A., București 
+29.07.2025 
+29.07.2025 
+457. 
+Prelungire aviz tehnic 
+016-04/2343-2022 
+ 
+Vopsele, lacuri și grunduri pentru 
+finisarea suprafețelor din plăci 
+ceramice, materiale plastice, 
+zidărie, metal și lemn - Oskar 
+PPG ROMANIA SA, București 
+29.07.2025 
+29.07.2025
+
+## Pagina 52
+
+Ministerul Dezvoltării, Lucrărilor Publice și Administrației 
+Direct pe Faianță, Oskar Direct pe 
+Melaminat & Plastic, Oskar Aqua 
+Protekt, Oskar 1 Strat (Email), 
+Oskar Grund pentru Lemn, Danke! 
+Grund Anti-Rugină 
+458. 
+Prelungire aviz tehnic 
+016-04/2352-2022 
+Vopsele în dispersie apoasă și 
+amorse pentru pregătirea 
+suprafețelor minerale: Danke! 
+Mattlatex, Danke! Professional 
+Mattlatex, Danke! Anti-Bacterian, 
+Danke! Anti-Mucegai, Danke! 
+Siliconed (Exterior), Danke! 
+Amorsă Perete, Danke! Amorsă 
+Perete Interior/Exterior, Oskar 
+Pigment Super Concentrat 
+PPG ROMANIA S.A., București 
+29.07.2025 
+29.07.2025 
+459. 
+Prelungire aviz tehnic 
+016-04/2354-2022 
+ 
+Vopsele în dispersie apoasă și 
+amorse pentru pregătirea 
+suprafețelor minerale: Oskar 
+Total, Oskar 1 Strat, Oskar 
+Ceramic Ultra-Lavabil Satin, Oskar 
+Ceramic Ultra-Lavabil Mat, Oskar 
+Baie și Bucătărie Anti-Mucegai și 
+Anti-Bacterian, Oskar Pigment 
+Super Concentrat, Oskar Amorsă 
+Albă, Oskar Amorsă Zero Mucegai
+PPG ROMANIA S.A., București 
+31.08.2025 
+31.08.2025 
+460. 
+Prelungire aviz tehnic 
+016-04/2363-2022 
+Vopsele acrilice și amorsă pentru 
+pregătirea suporturilor minerale: 
+NOUA-VOPSEA DE INTERIOR 
+REZISTENTĂ LA MUCEGAI, NOUA-
+VOPSEA LAVABILĂ DE EXTERIOR – 
+CONȚINE ADITIVI SILICONICI, 
+NOUA-VOPSEA BAIE ȘI BUCĂTĂRIE 
+SC EXPERT EXTREME PAINTS SRL,
+Voluntari, jud. Ilfov, pct. de 
+lucru: Belciugatele, jud. 
+Călărași 
+31.08.2025 
+31.08.2025
+
+## Pagina 53
+
+Ministerul Dezvoltării, Lucrărilor Publice și Administrației 
+REZISTENTĂ LA MUCEGAI, MAGIC 
+EFECT -SATIN PERLAT-VOPSEA 
+EFECT PERLAT și AMORSĂ 
+REZISTENTĂ LA MUCEGAI PENTRU 
+PERETE 
+461. 
+Prelungire aviz tehnic 
+016-04/2366-2022 
+Adezivi și mase de șpaclu pentru 
+lipirea și nivelarea plăcilor 
+termoizolante - BAUMIT 
+BAUMIT ROMANIA COM S.R.L., 
+București, punct de lucru: Șag, 
+jud. Timiș 
+21.09.2025 
+21.09.2025 
+462. 
+Prelungire aviz tehnic 
+016-04/2367-2022 
+Vopsele fotocatalitice: NOUA 
+Vopsea lavabilă de interior 
+fotocatalitică, NOUA Vopsea 
+siliconică de exterior fotocatalitică
+SC EXPERT EXTREME PAINTS SRL,
+Voluntari, jud. Ilfov, pct. de 
+lucru: Belciugatele, jud. 
+Călărași 
+21.09.2025 
+21.09.2025 
+463. 
+Prelungire aviz tehnic 
+016-04/2369-2022 
+Vopsele lavabile pentru interior: 
+”Baumit Divina Professionell”, 
+”Baumit Divina Classic”, ”Baumit 
+Divina Eco”, ”Baumit Divina 
+Color”, ”Baumit Divina Start” 
+S.C. BAUMIT ROMANIA COM 
+S.R.L., București, punct de 
+lucru: București, bd. Iuliu Maniu 
+nr. 598, sector 6 
+21.09.2025 
+21.09.2025 
+464. 
+Prelungire aviz tehnic 
+016-04/2469-2023 
+Folii din polistiren extrudat 
+laminat sub formă de plăci pentru 
+montarea parchetului 
+S.C. ROMCARBON S.A., Buzău 
+17.01.2027 
+17.01.2026 
+465. 
+Prelungire aviz tehnic 
+016-04/2466-2023 
+ 
+VOPSELE ACRILICE: CASABELLA 
+VOPSEA LAVABILĂ ANTIMUCEGAI, 
+DEKO V 8058 LATEX MAT, DEKO V 
+8050 VOPSEA LAVABILĂ DE 
+INTERIOR, DEKO V 8045 VOPSEA 
+LAVABILĂ PENTRU INTERIOR, DEKO 
+V 8069 VOPSEA ELASTOMERICĂ 
+PENTRU EXTERIOR, DEKO T8200 
+VOPSEA STRUCTURATĂ MODEL 
+RELIEF, DEKO V 8055 VOPSEA 
+SUPER-MAT AIRLESS 
+POLICOLOR SA, București 
+21.09.2025 
+21.09.2025 
+466. 
+Prelungire aviz tehnic 
+016-04/2343-2022 
+Vopsele, lacuri și grunduri pentru 
+finisarea suprafețelor din plăci 
+PPG ROMANIA SA, București 
+29.07.2025
+29.07.2025
+
+## Pagina 54
+
+Ministerul Dezvoltării, Lucrărilor Publice și Administrației 
+ 
+ceramice, materiale plastice, 
+zidărie, metal și lemn - Oskar 
+Direct pe Faianță, Oskar Direct pe 
+Melaminat & Plastic, Oskar Aqua 
+Protekt, Oskar 1 Strat (Email), 
+Oskar Grund pentru Lemn, Danke! 
+Grund Anti-Rugină 
+467. 
+Prelungire aviz tehnic 
+016-04/2266-2022 
+GRUNDURI ALCHIDICE ”SERIILE
+5007 FZ/ EVRIKA PRO, 5062 
+UZUAL/ IMPACT, 5006 EVRIKA, 
+LAZUR GRUND PROTECŢIE LEMN - S 
+5065/GRUND PROTECŢIE LEMN” 
+S.C AZUR S.A., Timișoara, jud. 
+Timiș 
+23.06.2025 
+23.06.2025 
+468. 
+Prelungire aviz tehnic 
+016-04/2275-2022 
+Amorsă pentru pregătirea 
+suporturilor minerale «DECOFOND 
+DF10» 
+S.C. IDEALMIX S.R.L.,  București
+22.02.2025 
+22.02.2025 
+469. 
+Prelungire aviz tehnic 
+016-04/2276-2022 
+Vopsele pe bază de clorcauciuc: 
+VOPSEA CLORCAUCIUC EMEX, 
+VOPSEA CLORCAUCIUC PENTRU 
+PARDOSELI EMEX 
+S.C. ROMTEHNOCHIM S.R.L., 
+București 
+12.04.2025 
+12.04.2025 
+470. 
+Prelungire aviz tehnic 
+016-04/2277-2022 
+Produse poliuretanice pentru 
+protecția și finisarea elementelor 
+de construcții din beton, metal sau 
+lemn «EMEX» 
+SC ROMTEHNOCHIM S.R.L., 
+București 
+12.04.2025 
+12.04.2025 
+471. 
+Prelungire aviz tehnic 
+016-04/2278-2022 
+Vopsea colorată pentru fațade: 
+BAUMIT EDELPUTZCOLOR 
+SC BAUMIT ROMANIA COM SRL, 
+București 
+12.04.2025
+12.04.2025 
+472. 
+Prelungire aviz tehnic 
+016-04/2279-2022 
+Chituri pentru rosturile placajelor 
+ceramice și din piatră naturală: 
+ULTRACOLOR PLUS, KERACOLOR FF
+MAPEI Polska Sp.z.o.o, Gliwice, 
+Polonia 
+12.04.2025 
+12.04.2025 
+473. 
+Prelungire aviz tehnic 
+016-04/2280-2022 
+Adeziv și masă de șpaclu pentru 
+montarea produselor 
+termoizolante din polistiren și vată 
+minerală: MAPETHERM AR 2 
+MAPEI Polska Sp.z.o.o, Gliwice, 
+Polonia 
+12.04.2025 
+12.04.2025
+
+## Pagina 55
+
+Ministerul Dezvoltării, Lucrărilor Publice și Administrației 
+474. 
+Prelungire aviz tehnic 
+016-04/2281-2022 
+Vopsele lavabile: Alpina TopWeiss, 
+Alpina UniWeiss, AlpinaLatex, 
+Alpina COLORSTYLE, Alpina Optima 
+Color 
+DAW BENȚA ROMANIA S.R.L., 
+Sâncraiu de Mureș, jud. Mureș 
+12.04.2025 
+12.04.2025 
+475. 
+Prelungire aviz tehnic 
+016-04/2282-2022 
+Vopsea pentru suprafețe interioare 
+- ALPINAWEISS DAS ORIGINAL 
+DAW SE, Ober-Ramstadt, 
+Germania 
+12.04.2025
+12.04.2025 
+476. 
+Prelungire aviz tehnic 
+016-04/2283-2022 
+Amorse acrilice pentru pregătirea 
+suporturilor minerale - Caparol 
+Tiefgrund/Alpina Tiefgrund/ 
+Caparol Unigrund, Caparol 
+Grundier Konzentrat/Alpina Grund 
+Concentrat, Caparol 
+WeissGrund/Alpina WeissGrund, 
+Caparol Putzgrund/Caparol 
+ProjektGrund/Alpina Putzgrund, 
+Caparol GrundierFarbe 
+DAW BENȚA ROMÂNIA S.R.L., 
+Sâncraiu de Mureș, jud. Mureș 
+12.04.2025 
+12.04.2025 
+477. 
+Prelungire aviz tehnic 
+017-05/3615-2022 
+Procedeu de fabricatie a 
+distribuitoarelor, colectoarelor si 
+buteliilor de egalizare pentru 
+instalatii termice 
+SC AMTEH INTERNATIONAL SRL 
+13.04.2025 
+13.04.2025 
+478. 
+Prelungire aviz tehnic 
+017-05/3617-2022 
+Camine de inspectie din PP pentru 
+canalizare 
+MAGNAPLAST Sp. z.o.o. -
+Polonia 
+13.04.2025
+13.04.2025 
+479. 
+Prelungire aviz tehnic 
+017-05/3618-2022 
+Camine de inspectie din 
+polipropilena pentru instalatii de 
+canalizare 
+BT NYLOPLAST GmbH - 
+Germania 
+13.04.2025 
+13.04.2025 
+480. 
+Prelungire aviz tehnic 
+017-05/3625-2022 
+Tevi multistrat si fitinguri, tip 
+TECElogo, pentru instalatii de apa
+TECE GmbH - Germania 
+13.04.2025
+13.04.2025 
+481. 
+Prelungire aviz tehnic 
+017-05/3646-2022 
+ 
+Camine de inspectie si racord 
+pentru instalatii de canalizare si 
+drenare 
+VALPLAST INDUSTRIE SRL 
+13.04.2025 
+13.04.2025 
+482. 
+Prelungire aviz tehnic 
+017-05/3647-2022 
+Camine si fitinguri din PVC pentru 
+retele de canalizare si drenare 
+REDI S.p.A. - Italia 
+13.04.2025
+13.04.2025
+
+## Pagina 56
+
+Ministerul Dezvoltării, Lucrărilor Publice și Administrației 
+483. 
+ 
+Prelungire aviz tehnic 
+017-05/3648-2022 
+ 
+Produse din PP pentru bazine 
+modulare de retentie si infiltrare 
+ape meteorice tip GRAF EcoBloc 
+OTTO GRAF GmbH 
+KUNSTSTOFFERZEUGNISSIE - 
+Germania 
+13.04.2025 
+13.04.2025 
+484. 
+Prelungire aviz tehnic 
+017-05/3710-2022 
+Ţevi şi fitinguri din PP-R, marca 
+FORMÜL, pentru instalaţii sanitare 
+și de încălzire 
+FORMÜL PLASTİK VE METAL SAN 
+A.Ş 
+Turcia 
+21.06.2025 
+21.06.2025 
+485. 
+Prelungire aviz tehnic 
+017-05/3672-2022 
+Camine din polietilena echipate cu 
+pompe pentru apa uzata 
+SC GB INSTAPLAN SRL 
+13.04.2025
+13.04.2025 
+486. 
+Prelungire aviz tehnic 
+017-05/3679-2022 
+Fitinguri din PVC-U pentru 
+canalizare si drenare 
+BT NYLOPLAST - Ungaria 
+24.05.2025
+24.05.2025 
+487. 
+Prelungire aviz tehnic 
+017-05/3689-2022 
+Tevi si fitinguri din PP-R 
+pentru instalatii 
+AQUATHERM GmbH -
+Germania 
+21.06.2025
+21.06.2025 
+488. 
+Prelungire aviz tehnic 
+017-05/3712-2022 
+ 
+ECHIPAMENT, TIP INGESCO®, DE 
+PROTECŢIE ÎMPOTRIVA 
+TRĂZNETELOR 
+DENA DESARROLLOS S.L., 
+SPANIA 
+25.11.2024 
+25.11.2024 
+489. 
+Prelungire aviz tehnic 
+017-05/3768-2022 
+TUBURI ŞI FITINGURI DIN RĂŞINI 
+POLIESTERICE ARMATE CU FIBRE 
+DE STICLĂ (PAFSIN-GRP) PENTRU 
+REŢELE DE CANALIZARE 
+MARPLAST SP. 
+Z O.O., POLONIA 
+27.07.2025 
+27.07.2025 
+490. 
+Prelungire aviz tehnic 
+016-05/3873-2022 
+Procedeu de realizare a fitingurilor 
+sudate din segmente de țeavă din 
+PEÎD pentru instalații de apă 
+POLIFIT S.R.L., Sibiu, jud. Sibiu
+13.04.2025 
+13.04.2025 
+491. 
+Prelungire aviz tehnic 
+016-05/3879-2022 
+PROCEDEU TIP VACURAIN DE 
+EVACUARE A APELOR PLUVIALE 
+PRIN SISTEM VACUUMATIC 
+PRODUCĂTOR: DYKA B.V., 
+STEENWIJK, OLANDA 
+27.07.2025 
+27.07.2025 
+492. 
+Prelungire aviz tehnic 
+016-06/569-2022 
+SEIFURI de A.T.M. BODURSAFE tip 
+4-K pentru Automate Bancare KEBA
+BODE-PANZER GmbH, 
+Wiesbaden, Germania 
+13.04.2025
+13.04.2025 
+493. 
+Prelungire aviz tehnic 
+016-06/571-2022 
+SISTEME PENTRU DEPOZITAREA ÎN 
+SIGURANȚĂ A NUMERARULUI 
+ȘI/SAU VALORILOR, MODEL 
+KONSMETAL, TIP SL+ 
+PRODUCĂTOR: SZG 
+KONSMETAL SP.Z.O.O. 
+POLONIA 
+27.07.2025 
+27.07.2025
+
+## Pagina 57
+
+Ministerul Dezvoltării, Lucrărilor Publice și Administrației 
+494. 
+Prelungire aviz tehnic 
+016-06/572-2022 
+Seifuri model bodurlight l-b, tip 
+cc 2060 fa/ra, cc 2550 și cc 4060 
+fa/ra, pentru automate bancare 
+(atm) 
+Producător: BODE-PANZER 
+GmbH, Germania 
+27.07.2025 
+27.07.2025 
+495. 
+Prelungire aviz tehnic 
+016-06/573-2022 
+Seifuri model cen l4, tip pc 280n 
+fa (aw6050fl), pc 285 ra ttw 
+(aw6550) și cc 2550, pentru 
+automate bancare (atm) 
+Producător: Diebold Nixdorf 
+Systems GmbH, Germania 
+27.07.2025 
+27.07.2025 
+496. 
+Prelungire aviz tehnic 
+016-06/574-2022 
+CASIERIE REZISTENTĂ LA 
+ACȚIUNEA ARMELOR DE FOC, TIP 
+BSG-FB3 
+PRODUCĂTOR: S.C. 
+CONSTRUCT BSG S.R.L., BAIA 
+MARE, JUD. MARAMUREȘ 
+27.07.2025 
+27.07.2025 
+497. 
+Prelungire aviz tehnic 
+016-06/575-2022 
+PANOU METALIC ETANȘ CU DOUĂ 
+UȘI P.M.E.2 TIP SETUM PENTRU 
+ADĂPOSTURI DE PROTECȚIE CIVILĂ
+PRODUCĂTOR: S.C. SETUM 
+S.A. BUCUREȘTI 
+27.07.2025 
+27.07.2025 
+498. 
+016-06/590-2024 
+Extinde AT 016-06/579-
+2023 
+Panouri antiglonț PS3 și PS3-BR2
+Producător: S.C. FOLIE-MINA 
+S.R.L., Iași, jud. Iași 
+27.06.2027 
+27.06.2026 
+499. 
+015-04/278-2024 
+Produse pentru realizarea 
+săpăturilor mecanizate cu TBM 
+(Tunnel Boring Machine) 
+EGECRETE Yapi Kimyasallari A.Ș. 
+Turcia 
+27.03.2027 
+27.03.2026 
+500. 
+Prelungire aviz tehnic 
+015-07/229-2022 
+Produse pentru reparația        
+rapidă a drumurilor –          
+RRD Standard și RRD Special 
+SC Z&Z PIRO SRL – Miercurea 
+Ciuc 
+24.02.2025 
+24.02.2025 
+501. 
+015-07/246-2024 
+Lianti hidraulici: Viacalco D, 
+Viacalco S,  Viacalco F. 
+CARMEUSE HOLDING SRL 
+29.08.2027
+29.08.2026 
+502. 
+016-01/536-2024 
+Oțel beton laminat la cald tip 
+B500, categoria de ductilitate C, 
+bare Φ 12... Φ 32 mm, colaci Φ 
+8... Φ 16 mm 
+TOSYALI WIRE ROD and REBAR 
+PRODUCTION C.O, Turcia 
+27.03.2027 
+27.03.2026 
+503. 
+016-01/544-2024 
+(Extinde AT 016-01/522-
+2023) 
+Oțel beton laminat la cald tip B 
+500, categoria de ductilitate C, 
+bare Φ 8... Φ 40 mm 
+ҪOLAKOĞLU METALURJI A.Ș., 
+Kocaeli, Turcia 
+06.03.2027 
+06.03.2026
+
+## Pagina 58
+
+Ministerul Dezvoltării, Lucrărilor Publice și Administrației 
+504. 
+016-01/545-2024 
+ 
+Oțel beton laminat la cald tip 
+B500, categoria de ductilitate C, 
+bare Φ8 mm ... Φ40 mm 
+ALGERIAN QATARI STEEL (AQS), 
+Algeria 
+27.03.2027 
+27.03.2026 
+505. 
+016-01/546-2024 
+(Modifică AT 016-01/537-
+2023) 
+Oțel beton laminat la cald tip 
+B500, categoria de ductilitate C, 
+bare Φ 8... Φ40 mm, colaci Φ 8 ... 
+Φ 16 mm 
+KROMAN ҪELIK SANAYII A.Ș., 
+Kocaeli, Turcia 
+06.03.2027 
+06.03.2026 
+506. 
+016-01/547-2024 
+Oțel beton laminat la cald tip B 
+500, categoria de ductilitate C, 
+bare Φ8... Φ32 mm 
+LIBYAN IRON & STEEL COMPANY, 
+Misurata, Libya 
+29.05.2027 
+29.05.2026 
+507. 
+016-01/548-2024 
+Cod categorie: 16 
+(Extinde AT 016-01/462-
+2021) 
+Oțel beton laminat la cald tip B 
+500 C, bare de la Φ10... Φ32 mm
+AL EZZ DEKHEILA STEEL 
+COMPANY, Alexandria, Egipt 
+29.05.2027 
+29.05.2026 
+508. 
+016-03/723-2024 
+Spumă poliuretanică flexibilă 
+S.C. BOSTIK ROMÂNIA S.R.L., 
+Buftea, jud. Ilfov 
+29.07.2027
+29.07.2026 
+509. 
+016-03/724-2024 
+Produse pentru închiderea 
+rosturilor construcțiilor civile și 
+industriale - HYDROFOIL, 
+REARGUARD, WATAFOIL 
+PROFIS L.T.D, Schimatari, 
+Grecia 
+29.05.2027 
+29.05.2026 
+510. 
+016-02/420-2024 
+Blocuri de zidărie cu goluri 
+verticale din beton cu conținut de 
+material granular reciclat pentru 
+pereți nestructurali 
+DELTA BILLETS SISTEM S.R.L., 
+Drobeta Turnu Severin, jud. 
+Mehedinți, punct de lucru: sat 
+Şimian, jud. Mehedinţi 
+06.03.2027 
+06.03.2026 
+511. 
+016-02/421-2024 
+PEREȚI VITRAȚI DE 
+COMPARTIMENTARE - MARCA 
+OfficeArt Partition 
+ART FM OFFICE CONCEPT S.R.L., 
+București 
+06.03.2027 
+06.03.2026 
+512. 
+016-02/423-2024 
+Procedeu LRHus pentru fixarea 
+panourilor decorative ale fațadelor 
+ventilate pe structură din profile 
+de aluminiu 
+S.C. LRH UNIQUE SUPPLIES 
+S.R.L., Curtici, jud. Arad 
+27.03.2027 
+27.03.2026
+
+## Pagina 59
+
+Ministerul Dezvoltării, Lucrărilor Publice și Administrației 
+513. 
+016-02/425-2024 
+Procedeu tip ”ETEM” de realizare 
+a structurilor pentru fațade 
+ventilate 
+COSMOS ALUMINIUM A.E. 
+ALUMINIUM INDUSTRY, Grecia 
+29.07.2027 
+29.07.2026 
+514. 
+016-04/2470-2024 
+(Modifică  AT 016-
+04/2360-2022) 
+Emailuri acrilice: SPOR AQUA 
+EMAIL PE BAZĂ DE APĂ/DEKO 
+E5082 EMAIL PE BAZĂ DE APĂ, 
+SPOR ECO AQUA EMAIL PE BAZĂ DE 
+APĂ 
+POLICOLOR SA,  București 
+17.01.2027 
+17.01.2026 
+515. 
+016-04/2460-2024 
+Pavele din beton cu conținut de 
+material granular reciclat 
+DELTA BILLETS SISTEM S.R.L., 
+Drobeta Turnu Severin, jud. 
+Mehedinți, punct de lucru: sat 
+Şimian, jud. Mehedinţi 
+06.03.2027 
+06.03.2026 
+516. 
+016-04/2461-2024 
+Lacuri și grunduri pentru protecția 
+și decorarea elementelor de 
+construcții din lemn și materiale 
+minerale: Parcodur, Casabella Lac 
+pentru lemn, Spor Villa Aqua 
+Parchet, Spor Villa Ultra Aqua, 
+Spor Villa Aqua Terase/Deko 
+L8052, Spor Lac protector 3 în 
+1/Deko L5040, Proxilin Grund 
+pentru lemn cu triplă 
+protecție/Deko G5047, Spor Lac 
+piatră și cărămidă/Deko L6500, 
+Vinarom grund pe bază de ulei de 
+in, Ulei de in fiert și sicativat 
+ORGACHIM JSC, Ruse, Bulgaria 
+06.03.2027 
+06.03.2026 
+517. 
+016-04/2462-2024 
+ 
+Emailuri alchidice: DEKO E 5072, 
+DEKO E 5074, ARGINPOL/DEKO E 
+5061 ARGINPOL/PROTECTA EMAIL 
+TERMOREZISTENT, PROTECTA 3 ÎN 
+1 EMAIL/ DEKO PROTECȚIA 
+COMPLETĂ 3 IN 1, PROTECTA ALL 
+METALS 
+ORGACHIM JSC, Ruse, Bulgaria 
+06.03.2027 
+06.03.2026
+
+## Pagina 60
+
+Ministerul Dezvoltării, Lucrărilor Publice și Administrației 
+518. 
+016-04/2467-2024 
+Pavele din beton pe bază de 
+ciment și sticlă reciclată granulată
+S.C. NEW NCR RECICLARE S.R.L., 
+București, punct de lucru: 
+Ploiești, jud. Prahova 
+17.01.2027 
+17.01.2026 
+519. 
+016-04/2471-2024 
+Adezivi și mase de șpaclu pentru 
+montarea și nivelarea plăcilor 
+termoizolante din polistiren 
+expandat, polistiren extrudat și 
+vată minerală:  SikaWall-1010 
+Basic, SikaWall-1030 Essential, 
+SikaWall-1045 Pro 
+SIKA ROMANIA S.R.L., Brașov, 
+jud. Brașov, punct de lucru: 
+fabrica 1643 Ișalnița, jud. Dolj
+06.03.2027 
+06.03.2026 
+520. 
+016-04/2472-2024 
+Adezivi și mase de șpaclu pentru 
+montarea și nivelarea plăcilor 
+termoizolante din polistiren 
+expandat, polistiren extrudat și 
+vată minerală:  SikaWall-1010 
+Basic, SikaWall-1030 Essential, 
+SikaWall-1045 Pro 
+SIKA ROMANIA S.R.L., Brașov, 
+jud. Brașov, punct de lucru: 
+fabrica 1642 Cordun, jud. Neamț
+06.03.2027 
+06.03.2026 
+521. 
+016-04/2473-2024 
+Adezivi și mase de șpaclu pentru 
+montarea și nivelarea plăcilor 
+termoizolante din polistiren 
+expandat, polistiren extrudat și 
+vată minerală: SikaWall-1010 
+Basic, SikaWall-1030 Essential, 
+SikaWall-1045 Pro 
+SIKA ROMANIA S.R.L., Brașov, 
+jud. Brașov, punct de lucru: 
+fabrica 1641 Oradea, jud. Bihor
+06.03.2027 
+06.03.2026 
+522. 
+016-04/2474-2024 
+ 
+Adezivi și mase de șpaclu pentru 
+montarea și nivelarea plăcilor 
+termoizolante din polistiren 
+expandat, polistiren extrudat și 
+vată minerală: SikaWall-1010 
+Basic, SikaWall-1030 Essential, 
+SikaWall-1045 Pro 
+SIKA ROMANIA S.R.L., Brașov, 
+jud. Brașov, punct de lucru: 
+fabrica 1640 Corlătești, jud. 
+Prahova 
+06.03.2027 
+06.03.2026
+
+## Pagina 61
+
+Ministerul Dezvoltării, Lucrărilor Publice și Administrației 
+523. 
+016-04/2475-2024 
+Lac acrilic pentru suprafețe din 
+lemn interioare și exterioare – 
+OSKAR WOOD AQUA 
+SC MARCHIM PROD SRL, 
+Slobozia, jud. Ialomița 
+06.03.2027 
+06.03.2026 
+524. 
+016-04/2476-2024 
+Lac alchidic pentru suprafețe din 
+lemn interioare și exterioare – 
+OSKAR WOOD EXTREME 
+PPG ROMANIA S.A., București 
+06.03.2027 
+06.03.2026 
+525. 
+016-04/2477-2024 
+Vopsele pentru finisarea 
+suprafețelor interioare și 
+exterioare ale clădirilor: ”Oskar”, 
+”Danke!”, ”Hera” 
+PPG ROMANIA S.A., București 
+29.05.2027 
+29.05.2026 
+526. 
+016-04/2478-2024 
+Produse pentru pregătirea 
+suporturilor minerale sau metalice:
+MAPEDECK PRIMER 200, PRIMER PU 
+FAST, PRIMER EP100W, PRIMER W-
+AS N, MAPEFLOOR CPU+/PRIMER 
+MAPEI S.p.A., Milano, Italia 
+27.03.2027 
+27.03.2026 
+527. 
+016-04/2479-2024 
+ 
+Vopsele lavabile: Decomix Smart, 
+Decomix WeissLatex, Decomix 
+Color Impression, Decomix Color 
+Expression 
+DAW BENȚA ROMANIA S.R.L., 
+Sâncraiu de Mureș, jud. Mureș 
+27.03.2027 
+27.03.2026 
+528. 
+016-04/2480-2024 
+Vopsele lavabile: 
+SEIDENLATEX/CAPAMIX 
+SEIDENLATEX, FUNGITEX-W 
+DAW SE, Germania 
+27.03.2027 
+27.03.2026 
+529. 
+016-04/2481-2024 
+Vopsele lavabile: CAPAROL LATEX 
+HYGIENE, CAPAROL FUNGISTOP –W 
+/ALPINA BAD UND KÜCHEN 
+SPEZIALFARBEN, CAPALATEX, 
+CAPAMIX SEIDENLATEX 
+DAW BENȚA ROMANIA S.R.L., 
+Sâncraiu de Mureș, jud. Mureș 
+27.03.2027 
+27.03.2026 
+530. 
+016-04/2482-2024 
+Vopsele acrilice și siliconice –
+COLOREX PAINTS 
+SC COLOREX PAINTS S.R.L., 
+Lețcani, jud. Iași 
+27.03.2027
+27.03.2026 
+531. 
+016-04/2487-2024 
+ 
+Produs pe bază de rășini sintetice 
+pentru hidroizolarea pereților și 
+pardoselilor – NOUA 
+HIDROIZOLAȚIE 
+EXPERT EXTREME PAINTS S.R.L., 
+Voluntari, jud. Ilfov, punct de 
+lucru: Belciugatele, jud. 
+Călărași 
+29.05.2027 
+29.05.2026
+
+## Pagina 62
+
+Ministerul Dezvoltării, Lucrărilor Publice și Administrației 
+MONOCOMPONENTĂ INTERIOR ȘI 
+EXTERIOR 
+532. 
+016-04/2494-2024 
+ 
+Email alchidic pentru suprafețe din 
+lemn, metal și zidărie – Danke! 
+Email Super Mat 
+PPG ROMANIA S.A., București 
+29.05.2027 
+29.05.2026 
+533. 
+016-05/3906-2024 
+Echipament de protecție împotriva 
+trăsnetului, nVent ERICO® SYSTEM 
+1000 
+ERICO EUROPE B.V., Țările de 
+Jos 
+28.03.2027 
+28.03.2026 
+534. 
+016-06/586-2024 
+Seif de A.T.M. tip Format Rubin 
+RCD-200 
+ 
+Producător: FORMAT Tresorbau 
+GmbH&Co. KG, Hessisch 
+Lichtenau Germania 
+28.02.2027 
+28.02.2026 
+535. 
+Prelungire aviz tehnic 
+016-07/333-2022 
+Vopsele pentru marcare rutieră: 
+DEKO PROFESSIONAL CITY, DEKO 
+PROFESSIONAL NORMAL 
+ORGACHIM JSC, Bulgaria 
+27.09.2025 
+27.09.2025 
+536. 
+016-07/365-2023 
+Ancore autoforante DIORIT 
+SDA/IBO R32-250; R32-280; R32-
+320; R32-360; R32-400; R38-420; 
+R38-500; R38-550; R51-630; R51-
+800 
+DIORIT D.O.O. SARAJEVO, Bosnia 
+și Herțegovina 
+22.01.2027 
+22.01.2026 
+537. 
+016-07/366-2023 
+Echipamente cu o singură 
+deschidere pentru acoperirea 
+rosturilor  de dilatație AR-EX HS 
+ARSAN KAUҪUK PLASTIK MAKINE 
+SANAYII VE TIC A.Ș, Turcia 
+22.01.2027 
+22.01.2026 
+538. 
+016-05/3909-2024 
+Gamă de stații de epurare peste 50 
+locuitori echivalenți 
+S.C. TELCOMEST S.R.L., com. 
+Tudor Vladimirescu, jud. Arad 
+28.03.2027
+28.03.2026 
+539. 
+016-07/367-2023 
+Echipamente modulare pentru 
+acoperirea rosturilor  de dilatație 
+AR-EX HMD 
+ARSAN KAUҪUK PLASTIK MAKINE 
+SANAYII VE TIC A.Ș, Turcia 
+22.01.2027 
+22.01.2026 
+540. 
+016-07/369-2024 
+Dispozitive pentru acoperirea 
+rosturilor de dilatație ISOSISM 
+SFX_Plus 
+FREYSSINET PRODUCTS 
+COMPANY ITALIA S.p.A, 
+Montebello della Battaglia, 
+Italia 
+23.02.2027 
+23.02.2026 
+541. 
+Prelungire aviz tehnic 
+016-06/567-2022 
+Modul de casierie antiglonț tip 
+GSCB 1/GSCB 2 
+S.C. SALAMANDRA MODUL AG 
+S.R.L., București 
+23.02.2025
+23.02.2025
+
+## Pagina 63
+
+Ministerul Dezvoltării, Lucrărilor Publice și Administrației 
+542. 
+Prelungire aviz tehnic 
+016-06/568-2022 
+SEIF tip KZ, model: 150, 250, 350, 
+450, 550, 650, 750 și 850 
+S.C. SALAMANDRA MODUL AG 
+S.R.L., București 
+23.02.2025
+23.02.2025 
+543. 
+Prelungire aviz tehnic 
+016-07/319-2022 
+Vopsea pentru marcaje rutiere pe 
+bază de solvent tip QUARTZ FV 
+5009-3 
+ 
+S.C. METALBAC & FARBE S.A., 
+Măgura, jud. Bacău 
+14.04.2025 
+14.04.2025 
+544. 
+Prelungire aviz tehnic 
+016-07/320-2022 
+Produse pentru marcaje rutiere 
+aplicate la rece tip FARBEPLAST 
+S.C. METALBAC & FARBE S.A., 
+Măgura, jud. Bacău 
+14.04.2025
+14.04.2025 
+545. 
+Prelungire aviz tehnic 
+016-07/321-2022 
+„Procedeu de reciclare la rece “in 
+situ” a structurilor rutiere cu 
+echipamentul mobil Wirtgen WR 
+2000” 
+DIMEX 2000 COMPANY S.R.L., 
+Rebrișoara, jud. Bistrița-Năsăud
+14.04.2025 
+14.04.2025 
+546. 
+Prelungire aviz tehnic 
+016-07/322-2022 
+„Set de produse din oțel zincat 
+pentru împrejmuiri la autostrăzi 
+tip SAGA” 
+ANPING COUNTY XINGZHI METAL 
+WIREMESH  PRODUCTS Co, Ltd , 
+China 
+14.04.2025 
+14.04.2025 
+547. 
+Prelungire aviz tehnic 
+016-07/325-2022 
+Produse celulozice pentru mixturi 
+asfaltice: INNOCELL F3000, 
+INNOCELL FG3000 
+RUTHMANN-CIUR a.s., Republica 
+Cehă 
+14.04.2025 
+14.04.2025 
+548. 
+Prelungire aviz tehnic 
+016-07/326-2022 
+Echipament de acoperire a 
+rosturilor de dilatație la poduri tip 
+SILENT-JOINT® SJ 500,  SILENT-
+JOINT® SJ 700, SILENT-JOINT® SJ 
+900 
+S.C. DITO GROUP S.R.L., 
+Oradea, jud. Bihor 
+30.08.2025 
+30.08.2025 
+549. 
+Prelungire aviz tehnic 
+016-07/328-2022 
+Echipamente de semnalizare, 
+dirijare și delimitare a zonelor 
+căilor rutiere cu lucrări, obstacole 
+sau cu restricții de circulație 
+S.C. GIROD SEMNALIZARE 
+RUTIERĂ  S.R.L., Ghiroda, 
+județul Timiș 
+30.08.2025 
+30.08.2025 
+550. 
+Prelungire aviz tehnic 
+016-07/329-2022 
+Elemente de dirijare, separare sau 
+restricționare a traficului rutier și 
+pietonal 
+S.C. GIROD SEMNALIZARE 
+RUTIERĂ  S.R.L., Ghiroda, 
+județul Timiș 
+30.08.2025 
+30.08.2025 
+551. 
+Prelungire aviz tehnic 
+017-03/412-2021 
+Usi metalice rezistente la foc “EI2-
+C” tip MCR 
+ASSA ABLOY MERCOR DOORS SP. 
+Z.O.O POLONIA 
+22.02.2025
+22.02.2025
+
+## Pagina 64
+
+Ministerul Dezvoltării, Lucrărilor Publice și Administrației 
+552. 
+Prelungire aviz tehnic 
+017-03/413-2021 
+Usi din lemn rezistente la foc si 
+etanse la fum tip DANA 
+JELD-WEN TÜREN GmbH -
+Austria 
+22.02.2025
+22.02.2025 
+553. 
+Prelungire aviz tehnic 
+017-03/414-2022 
+Usi din lemn rezistente la foc (EI2-
+C, E-C) tip MARTINEZ MINGUELA 
+MARCOS MARTINEZ MINGUELA SA 
+- SPANIA 
+12.04.2025
+12.04.2025 
+554. 
+Prelungire aviz tehnic 
+017-03/417-2021 
+Protectii la foc pentru treceri de 
+cabluri, tevi si conducte tip 
+PROMAT 
+ETEX BUILDING PERFORMANCE 
+SA 
+22.02.2025 
+22.02.2025 
+555. 
+Prelungire aviz tehnic 
+017-03/416-2022 
+Vopsea termospumanta ABC STEEL 
+PROTECTION PAINT 1 pentru 
+protectia la foc a structurilor 
+metalice 
+PROMAT SPA Italia 
+12.04.2025 
+12.04.2025 
+556. 
+Prelungire aviz tehnic 
+017-03/419-2022 
+Usi metalice rezistent ela foc EI2-C 
+tip DOMOFERM 
+DOMOFERM GmbH&Co. KG -
+Austria 
+25.05.2025
+25.05.2025 
+557. 
+Prelungire aviz tehnic 
+017-03/422-2022 
+Bariere rezistente la foc tip 
+TENMAT pentru cavitati ventilate
+TENMAT LIMITED - MAREA 
+BRITANIE 
+12.04.2025
+12.04.2025 
+558. 
+Prelungire aviz ethnic 
+017-03/423-2022 
+Bariere rezistente la foc tip HILTI 
+pentru cavitati ventilate 
+HILTI AG - LIECHTENSTEIN 
+12.04.2025
+12.04.2025 
+559. 
+Prelungire aviz tehnic 
+017-03/426-2022 
+Surub autoforant tip R-OTR pentru 
+fixarea panourilor sandwich 
+termoizolatoare pe structuri din 
+beton 
+RAWLPLUG SA  - POLONIA 
+22.02.2025 
+22.02.2025 
+560. 
+Prelungire aviz tehnic 
+017-03/425-2022 
+Procedee tip PROMAT de realizare 
+a canalelor de ventilatie si 
+desfumare rezistente la foc 
+ETEX BUILDING PERFORMANCE 
+SA 
+25.05.2025 
+25.05.2025 
+561. 
+Prelungire aviz tehnic 
+017-03/435-2022 
+Usi din lemn rezistente la foc (EI-
+C), tip SCHOERGHUBER 
+SCHOERGHUBER SPEZIALTUREN 
+GmbH&Co - GERMANIA 
+21.09.2025
+21.09.2025 
+562. 
+Prelungire aviz tehnic 
+017-03/437-2022 
+Dibluri din plastic tip PLASTEX 
+S.C. PLASTEX INDUSTRY S.R.L. 
+25.05.2025
+25.05.2025 
+563. 
+Prelungire aviz tehnic 
+017-03/438-2022 
+Coliere din benzi laminate 
+intumescente tip PS si PS25 
+destinate protectiei la foc a 
+trecerilor de conducte, tevi si 
+cabluri 
+MERCOR DUNAMENTI Zrt - 
+Ungaria 
+29.07.2025 
+29.07.2025
+
+## Pagina 65
+
+Ministerul Dezvoltării, Lucrărilor Publice și Administrației 
+564. 
+Prelungire aviz tehnic 
+017-03/439-2022 
+Procedeu de realizare a peretilor 
+de compartimentare si inchiderilor 
+termoizolatoare si rezistent ela foc 
+tip ThermaSteel 
+ThermaSteel Inc. - USA 
+19.10.2025 
+19.10.2025 
+565. 
+Prelungire aviz tehnic 
+017-03/428-2022 
+Usi din lemn rezistente la foc (EI2-
+C, E-C) tip GRAUTHOFF 
+GRAUTHOFF TURENGRUPPE 
+GmbH - GERMANIA 
+29.07.2025
+29.07.2025 
+566. 
+Prelungire aviz tehnic 
+017-03/427-2022 
+Bariere rezistente la foc tip 
+SIDERISE RH, RV pentru ptotectia 
+fatadelor ventilate 
+SIDERISE GROUP FORGE 
+INDUSTRIAL ESTATE – MAREA 
+BRITANIE 
+25.05.2025 
+25.05.2025 
+567. 
+Prelungire aviz tehnic 
+017-03/428-2022 
+Usi din lemn rezistente la foc (EI2-
+C, E-C) tip GRAUTHOFF 
+GRAUTHOFF TURENGRUPPE 
+GmbH - GERMANIA 
+29.07.2025
+29.07.2025 
+568. 
+Prelungire aviz tehnic 
+017-03/430-2022 
+Pereti vitrati rezistenti la foc „E”, 
+„EW” si „EI” JANSEN 
+SC ALUSYSTEM SRL 
+23.06.2025
+23.06.2025 
+569. 
+Prelungire aviz tehnic 
+017-03/431-2022 
+Usi metalice rezistente la foc (EI-
+C, EW-C, E-C) si etanse la fum (C-
+Sa, C-Sm) tip JANSEN 
+SC ALUSYSTEM SRL 
+23.06.2025 
+23.06.2025 
+570. 
+Prelungire aviz tehnic 
+017-03/440-2022 
+Bariere rezistente la foc tip 
+SIDERISE pentru protectia peretilor 
+cortina 
+SIDERISE GROUP FORGE 
+INDUSTRIAL ESTATE – MAREA 
+BRITANIE 
+31.08.2025 
+31.08.2025 
+571. 
+Prelungire aviz tehnic 
+017-03/441-2022 
+Protectii la foc pentru treceri de 
+cabluri, tevi si conducte tip SVT 
+SVT Brandschutz 
+Vertriesbsgesellschaft GmbH - 
+Germania 
+31.08.2025 
+31.08.2025 
+572. 
+Prelungire aviz tehnic 
+017-03/442-2022 
+Usi din lemn rezistente la foc EI si 
+izolatoare fonic tip PORTA 
+PORTA KMI POLAND SP. Z O.O 
+SP.K - POLONIA 
+23.11.2025
+23.11.2025 
+573. 
+Prelungire aviz tehnic 
+017-03/443-2022 
+Vopsele termospumante 
+RENITHERM pentru protectia la foc 
+a structurilor metalice 
+AUDAX-Keck GmbH - Germania
+19.10.2025 
+19.10.2025 
+574. 
+Prelungire aviz tehnic 
+017-03/444-2022 
+Protectii la foc pentru rosturi de 
+imbinare tip PROMAT 
+ETEX BUILDING PERFORMANCE 
+GmbH - AUSTRIA 
+23.11.2025
+23.11.2025 
+575. 
+Prelungire aviz tehnic 
+017-03/445-2022 
+Produs de ignifugare lemn „Magma 
+FIRESTOP SBP10” 
+MAGMA INDUSRIES - OLANDA 
+19.10.2025
+19.10.2025 
+576. 
+Prelungire aviz tehnic 
+017-03/448-2022 
+Procedeu de protectie la foc cu set 
+tip DANFOSS SEM-SAFE 
+DANFOSS SEMCO A/S -
+Danemarca 
+23.11.2025
+23.11.2025
+
+## Pagina 66
+
+Ministerul Dezvoltării, Lucrărilor Publice și Administrației 
+577. 
+Prelungire aviz tehnic 
+017-03-449-2022 
+Protectii la foc tip SVT destinate 
+cablurilor electrice cu invelis 
+combustibil 
+SVT BRANDSCHUTZ 
+VERTRIEBSGESELLSCHAFT mbH -
+GERMANIA 
+12.04.2025 
+12.04.2025 
+578. 
+017-03/509-2023 
+Procedee ISOVER pentru protectia 
+la foc a acoperisurilor din tabla 
+cutata cu profil trapezoidal 
+Saint-Gobain Construction 
+Products Romania S.R. 
+17.01.2027 
+17.01.2026 
+579. 
+017-03/512-2023 
+Lacuri ignifuge „Polylack Wood” 
+MERCOR DUNAMENTI Zrt -
+UNGARIA 
+17.01.2027
+17.01.2026 
+580. 
+017-03/513-2023 
+Cabluri rezistente la foc pentru 
+semnalizare incendiu FE180 
+GUANGDONG SIMPACT 
+TECHNOLOGY CORP - CHINA 
+17.01.2027
+17.01.2026 
+581. 
+017-03/515-2023 
+Usi si ferestre din aluminiu 
+rezistente la foc (EI 2-C5, EW-C5, 
+E- C5) si etanse la fun Sa/S200 
+SCHÜCO 
+BALEAR IMPORT EXPORT SRL 
+17.01.2027 
+17.01.2026 
+582. 
+017-03/526-2024 
+ 
+Procedee de realizare a peretilor 
+rezistenti la foc cu placi din gips 
+carton usoare 
+Saint-Gobain Construction 
+Products Romania s.r.l 
+19.06.2027 
+19.06.2026 
+583. 
+017-03/527-2024 
+ 
+Procedee RIGIPS de realizare a 
+plafoanelor rezistente la foc 
+Saint-Gobain Construction 
+Products Romania s.r.l 
+19.06.2026
+19.06.2027 
+584. 
+017-03/528-2024 
+ 
+Procedee de realizare a 
+plafoanelor suspendate rezistente 
+la foc cu placi din gips carton 
+usoare 
+Saint-Gobain Construction 
+Products Romania s.r.l 
+19.06.2027 
+19.06.2026 
+585. 
+017-03-517-2023 
+ 
+PERETI VITRATI REZISTENTI LA FOC 
+„E”, „EW” SI „EI” JANSEN 
+INDUSTRIAL CONEX VMC SRL 
+06.03.2027
+06.03.2026 
+586. 
+017-03-518-2023 
+ 
+Uşi metalice JANSEN rezistente la 
+foc și etanșe la fum (EI, Sa, S200–
+C; EW, Sa, S200–C; E, Sa, S200-C)
+INDUSTRIAL CONEX VMC SRL 
+06.03.2027 
+06.03.2026 
+587. 
+017-03-519-2024 
+Usi metalice rezistene la foc „EI-
+C” NOVOFERM SCHIEVANO 
+NOVOFERM SCHIEVANO SRL -
+ITALIA 
+27.03.2027
+27.03.2026 
+588. 
+017-05/4025-2023 
+Capace din material compozit 
+SHANDONG LURUN PLASTIC 
+INDUSTRY CO LTD - CHINA 
+28.02.2027
+28.02.2026
+
+## Pagina 67
+
+Ministerul Dezvoltării, Lucrărilor Publice și Administrației 
+589. 
+017-05/4034-2023 
+Procedeu de fabricatie a 
+conductelor de aer cu sectiune 
+rectangulara si a pieselor speciale
+A&C VENTO SRL 
+28.02.2027 
+28.02.2026 
+590. 
+017-05/4038-2023 
+Procedeu de fabricatie a 
+conductelor de aer cu sectiune 
+rectangulara si a pieselor de 
+racordare 
+KLIM PROD COM SRL 
+28.02.2027 
+28.02.2026 
+591. 
+017-05/4039-2023 
+Procedeu de fabricatie a 
+conductelor de aer cu sectiune 
+circulara si a pieselor de racordare
+KLIM PROD COM SRL 
+28.02.2027 
+28.02.2026 
+592. 
+017-05/4041-2024 
+Robinete si fitinguri din alama 
+pentru instalatii de apa 
+KAYALAR PRES DÖKÜM SAN. VE 
+TȊC. LTD. ŞTȊ - TURCIA 
+28.02.2027
+28.02.2026 
+593. 
+017-05/4042-2024 
+ROBINETE SI FITINGURI PENTRU 
+INSTALATII DE GAZE NATURALE 
+KAYALAR PRES DÖKÜM SAN. VE 
+TȊC. LTD. ŞTȊ - TURCIA 
+23.05.2026
+23.05.2027 
+594. 
+017-05/4043-2024 
+Robinete pentru corpuri de 
+incalzire 
+KAYALAR PRES DÖKÜM SAN. VE 
+TȊC. LTD. ŞTȊ - TURCIA 
+28.02.2027
+28.02.2026 
+595. 
+017-05/4045-2024 
+Procedeu de realizare a 
+conductelor cu sectiune 
+rectangulara pentru ventilatii si a 
+pieselor de racordare 
+RITECH INTERNATIONAL IMPEX 
+SRL 
+28.03.2027 
+28.03.2026 
+596. 
+017-05/4046-2024 
+Procedeu de realizare a 
+conductelor cu sectiune circulara 
+pentru ventilatii si a pieselor de 
+racordare 
+RITECH INTERNATIONAL IMPEX 
+SRL 
+28.03.2027 
+27.03.2026 
+597. 
+017-05/4052-2024 
+Echipament de filtroventilatie –
+IFV2-750LI 
+SC LUCENTE INDUSTRIE SRL 
+28.03.2027
+28.03.2026 
+598. 
+017-05/4053-2024 
+Elemente de fixare si sustinere 
+pentru instalatii 
+THALE Sp. zo.o Sp.k. - Polonia 
+28.02.2027
+28.02.2026 
+599. 
+017-05/4054-2024 
+Ţevi  din PE-RT pentru instalaţii de 
+încălzire 
+SC MAGNUM HEATING S.R.L. 
+București 
+28.02.2027
+28.02.2026 
+600. 
+017-05-4055-2024 
+Ţevi din PEÎD pentru reţele de apă 
+şi canalizare 
+GOLDPLST SA Bistriţa,judeţ 
+Bistriţa-Năsăud 
+28.03.2027
+28.03.2026
+
+## Pagina 68
+
+Ministerul Dezvoltării, Lucrărilor Publice și Administrației 
+601. 
+017-05/4057-2024 
+Baterii cu monocomanda 
+KINGFISHER INTERNATIONAL 
+PRODUCTS B.V. – TARILE DE JOS 
+(LOTA DUBAI) 
+28.03.2027 
+28.03.2026 
+602. 
+017-05/4058-2024 
+Baterii amestecatoare cu 
+termostat si accesorii 
+KINGFISHER INTERNATIONAL 
+PRODUCTS B.V. – TARILE DE JOS 
+(LOTA DUBAI) 
+28.03.2027 
+28.03.2026 
+603. 
+017-05/4060-2024 
+Echipament de pompare pentru 
+alimentare cu apa potabila 
+SIA DYNAMIC SRL 
+28.03.2027
+28.03.2026 
+604. 
+017-05/4062-2024 
+Țevi din PEÎD, cu strat protector 
+exfoliabil din PP, pentru instalații 
+de apă 
+SC PCI PIPES SYSTEMS S.R.L., 
+jud. Vâlcea 
+28.02.2027 
+28.02.2026 
+605. 
+017-05/4063-2024 
+Țevi multistrat din PVC-U, pentru 
+instalaţii de canalizare 
+SC PCI PIPES SYSTEMS S.R.L., 
+jud. Vâlcea 
+28.02.2027
+28.02.2026 
+606. 
+017-05/4065-2024 
+Țevi din PEÎD, pentru sisteme de 
+alimentare cu gaze naturale 
+SC PCI PIPES SYSTEMS S.R.L., 
+jud. Vâlcea 
+28.02.2027
+28.02.2026 
+607. 
+017-05/4066-2024 
+ 
+Ţevi din PVC-U compact, pentru 
+instalaţii de canalizare 
+SC PCI PIPES SYSTEMS S.R.L., 
+jud. Vâlcea 
+28.02.2027 
+28.02.2026 
+608. 
+017-05/4070-2024 
+Camin echipat cu sisteme de 
+pompare in montaj uscat 
+SC HIDRONIC SRL 
+28.02.2027
+28.02.2026 
+609. 
+017-05/4071-2024 
+Camin echipat cu sisteme de 
+pompare in montaj imersat 
+SC HIDRONIC SRL 
+28.02.2027
+28.02.2026 
+610. 
+017-05/4072-2024 
+Filtre si module de filtrare a apei
+SC VALROM INDUSTRIE SRL
+28.03.2027
+28.03.2026 
+611. 
+017-05/4073-2024 
+Echipament aquaPur pentru 
+filtrarea si stocarea apei potabile
+SC VALROM INDUSTRIE SRL
+28.03.2027
+28.03.2026 
+612. 
+017-05/4074-2024 
+Tevi si camine din PEHD pentru 
+utilizarea in sisteme ecologice de 
+depozitare a deseurilor 
+VALROM INDUSTRIE SRL 
+28.03.2027 
+28.03.2026 
+613. 
+017-05/4075-2024 
+Fitinguri din PPSU si din alama 
+pentru instalatii de alimentare cu 
+apa si de incalzire 
+VALROM INDUSTRIE SRL 
+28.02.2027 
+28.02.2026
+
+## Pagina 69
+
+Ministerul Dezvoltării, Lucrărilor Publice și Administrației 
+614. 
+017-05/4076-2024 
+Tevi si fitinguri din PEID pentru 
+sisteme de alimentare cu gaze 
+naturale 
+VALROM INDUSTRIE SRL 
+27.06.2027
+27.06.2026 
+ 
+615. 
+017-05/4077-2024 
+Rezervoare metalice pentru 
+acumularea lichidelor 
+HIDROSERV ECOTRAT GRUP SRL –
+Punct de lucru, Tunari, judeţ 
+Ilfov 
+28.03.2027 
+28.03.2026 
+616. 
+017-05/4078-2023 
+ 
+Echipamente de protecţie 
+împotriva trăznetelor, 
+PARATON@IR® şi ELLIPS 
+LIGHTING PROTECTION SYSTEMS 
+FRANCE – Groupe CEMASO SAS, 
+Franţa 
+28.03.2027 
+28.03.2026 
+617. 
+017-05/4083-2024 
+Sifoane pentru instalatii interioare 
+de canalizare 
+VALROM INDUSTRIE SRL 
+28.03.2027
+28.03.2026 
+618. 
+017-05/4080-2024 
+Racorduri flexibile cu fitinguri 
+pentru instalatii de sprinklere 
+TYCO BUILDING SERVICES 
+PRODUCTS B.V. – The 
+Netherlands 
+27.06.2027 
+27.06.2026 
+619. 
+017-05/4081-2024 
+TEVI SI FITINGURI DIN PP-R 
+PENTRU INSTALAȚII DE APĂ 
+SANICA ISI SANAYI A.Ş., 
+TURCIA 
+23.05.2027
+23.05.2026 
+620. 
+017-05/4094-2024 
+PRODUSE TYCO PENTRU SISTEME 
+DE PROTECTIE LA FOC 
+TYCO BUILDING SERVICE 
+PRODUCTS B.V. - OLANDA 
+23.05.2027
+23.05.2026 
+621. 
+017-05/4091-2024 
+Fitinguri din fonta maleabila 
+pentru instalatii de apa 
+JIANZHI TECHNOLOGY S.R.L., 
+Prahova 
+28.03.2027
+28.03.2026 
+622. 
+017-05/4092-2024 
+Fitinguri din fonta maleabila 
+pentru instalatii de gaze naturale
+JIANZHI TECHNOLOGY S.R.L. 
+Prahova 
+28.03.2027
+28.03.2026 
+623. 
+017-05/4094-2024 
+PRODUSE TYCO PENTRU SISTEME 
+DE PROTECTIE LA FOC 
+TYCO BUILDING SERVICE 
+PRODUCTS B.V. - OLANDA 
+23.05.2027
+23.05.2026 
+624. 
+017-05/4095-2024 
+PRODUSE GRINELL G-FIRE 
+PENTRU SISTEME DE PROTECTIE 
+LA FOC 
+TYCO BUILDING SERVICE 
+PRODUCTS B.V. - OLANDA 
+23.05.2027 
+23.05.2026 
+625. 
+017-05/4098-2024 
+Tevi din PE-Xb pentru instalatii 
+sanitare si de incalzire 
+SC VALROM INDUSTRIE SRL
+27.06.2027
+27.06.2026 
+626. 
+017-05/4079-2024 
+Fitinguri din alama pentru 
+instalatii de alimentare cu apa si 
+de incalzire 
+JESDY SMART TECH (ZHEJIANG) 
+Co. Ltd. - China 
+28.02.2027 
+28.02.2026
+
+## Pagina 70
+
+Ministerul Dezvoltării, Lucrărilor Publice și Administrației 
+627. 
+017-05/4099-2024 
+Fitinguri din PP pentru 
+alimentarea cu apa 
+IRRITEC  S.p.a. - ITALIA 
+27.06.2027
+27.06.2026 
+ 
+628. 
+017-05/4100-2024 
+Camine VALROM din polietilena 
+echipate cu instalatie pentru 
+apometre 
+SC VALROM INDUSTRIE SRL
+27.06.2027 
+27.06.2026 
+629. 
+017-05/4101-2024 
+Camine VALROM din PEID pentru 
+vizitare si inspectie 
+SC VALROM INDUSTRIE SRL
+27.06.2027
+27.06.2026 
+ 
+630. 
+017-05/4108-2024 
+Rezervoare de acumulare 
+PUFFER 
+SC BRICOSAN BT 2008 SRL 
+27.06.2027
+27.06.2026 
+631. 
+017-05/4109-2024 
+INSTALAŢIE MECANICĂ DE 
+REGLARE PREGĂTITĂ PENTRU 
+MĂSURARE PENTRU DEBITE DE 
+GAZE NATURALE DE PÂNĂ LA 
+10.000 NM3/H 
+AEROTEH SA, BUCUREŞTI 
+ROMÂNIA 
+23.05.2027 
+23.05.2026 
+632. 
+017-05/4111-2024 
+Ţevi din PE-RT pentru instalaţii 
+de încălzire 
+S.C. TE-MA ROMÂNIA S.R.L., 
+București 
+27.06.2027
+27.06.2026 
+633. 
+017-05/4112-2024 
+Țevi din polietilenă reticulată 
+(PE-Xb) pentru instalații de de 
+încălzire 
+S.C. TE-MA ROMÂNIA S.R.L., 
+București 
+27.06.2027 
+27.06.2026 
+634. 
+017-05/4114-2024 
+CAMINE DIN POLIETILENA PENTRU 
+APOMETRE 
+SC VALROM INDUSTRIE SRL
+23.05.2026
+23.04.2027 
+635. 
+017-05/4115-2024 
+Baterii cu monocomanda si 
+accesorii - GoodHome 
+KINGFISHER INTERNATIONAL 
+PRODUCTS B.V. – TARILE DE 
+JOS 
+27.06.2027 
+27.06.2026 
+636. 
+017-05/4116-2024 
+Echipamente pentru filtrarea apei 
+cu pat granulat 
+AQUA SYSTEM PLUS S.A. 
+27.06.2027
+27.06.2026 
+637. 
+017-05/4117-2024 
+CĂMINE PREFABRICATE DIN 
+BETON 
+SC. DUMAR CONSTRUCT 
+PREFABRICATE  SRL., 
+MĂGURELE, ILFOV 
+23.05.2027 
+23.05.2026 
+638. 
+017-05/4118-2024 
+ȚEVI DIN PEÎD PENTRU INSTALAŢII 
+DE APĂ 
+AQUA-TECH LTD, BULGARIA 
+23.05.2027
+23.05.2026
+
+## Pagina 71
+
+Ministerul Dezvoltării, Lucrărilor Publice și Administrației 
+639. 
+017-05/4129-2024 
+Tuburi si coloane filtrante din 
+PVC-U pentru puturi forate de 
+apa 
+VALPLAST INDUSTRIE SRL 
+27.06.2027 
+27.06.2026 
+640. 
+017-05/4130-2024 
+Tevi din PVC-U compact pentru 
+instalatii de canalizare 
+VALPLAST INDUSTRIE SRL 
+27.06.2027
+27.06.2026 
+641. 
+017-05/4131-2024 
+Tevi și fitinguri fonoabsorbante 
+din PVC-U - ,,4SILENCE”, 
+„4SILENCE HZ” si ,,ROMSTAL 
+AQUALINE FONO” pentru 
+instalații interioare de canalizare
+VALPLAST INDUSTRIE SRL 
+27.06.2027 
+27.06.2026 
+ 
+642. 
+Prelungire aviz tehnic 
+017-05/3626-2022 
+Procedeu de realizare a 
+conductelor cu sectiune 
+rectangulara si a pieselor speciale 
+aferente din tabla galvanizata 
+pentru instalatiile de ventilare 
+SC GLOBAL MAT INSTALL 
+23.02.2025 
+23.02.2025 
+643. 
+Prelungire aviz tehnic 
+017-05/3666-2022 
+Tevi STF24 din PE100 pentru retele 
+de transport apa rece sub presiune
+VALROM INDUSTRIE SRL 
+24.05.2025
+24.05.2025 
+644. 
+Prelungire aviz tehnic 
+017-05/3685-2022 
+Kit-uri de evacuare si accesorii 
+pentru instalatii sanitare 
+KINGFISHER 
+INTERNATIONAL 
+PRODUCTS B.V. - OLANDA 
+21.05.2025 
+21.05.2025 
+645. 
+Prelungire aviz tehnic 
+017-05/3686-2022 
+Kit-uri de evacuare si accesorii 
+pentru instalatii sanitare 
+SC WIRQUIN ROMANIA SA 
+21.05.2025
+21.05.2025 
+646. 
+Prelungire aviz tehnic 
+017-05/3687-2022 
+Kit-uri si accesorii pentru 
+rezervoare de wc 
+SC WIRQUIN ROMANIA SA 
+21.05.2025
+21.05.2025 
+647. 
+Prelungire aviz tehnic 
+017-05/3706-2022 
+Armaturi si fitinguri BIANCHI din 
+alama, pentru instalatii de apa si 
+incalzire 
+BIANCHI F.LLI S.p.A. - ITALIA 
+21.06.2025 
+21.06.2025 
+648. 
+Prelungire aviz tehnic 
+017-05/3754-2022 
+Țevi din peid pentru sisteme de 
+alimentare cu gaze naturale 
+TERAPLAST SA, judeţ 
+Bistriţa-Năsăud 
+23.09.2025
+23.09.2025 
+649. 
+Prelungire aviz tehnic 
+017-05/3755-2022 
+Cămine din polietilenă pentru
+preluarea apelor meteorice, cu 
+depozit și sifon 
+TERAPLAST SA, judeţ 
+Bistriţa-Năsăud 
+23.09.2025 
+23.09.2025
+
+## Pagina 72
+
+Ministerul Dezvoltării, Lucrărilor Publice și Administrației 
+650. 
+Prelungire aviz tehnic 
+017-05/3770-2022 
+Țevi şi fitinguri din pvc 100 
+pentru instalaţii de canalizare 
+şi drenare 
+TERAPLAST SA, judeţ 
+Bistriţa-Năsăud 
+23.09.2025 
+23.09.2025 
+651. 
+Prelungire aviz tehnic 
+017-05/3588-2022 
+Statii tip SCT pentru tratarea si 
+potabilizarea apei 
+AQUA SYSTEM PLUS SA 
+23.02.2025
+23.02.2025 
+652. 
+Prelungire aviz tehnic 
+017-05/3575-2022 
+Cuplaje din oţel pentru îmbinarea 
+conductelor 
+DOMEX Sp. Z o.o.,
+Polonia 
+24.05.2025
+24.05.2025 
+653. 
+Prelungire aviz tehnic 
+017-05/3576-2022 
+Camin echipat cu statie de 
+pompare pentru ape uzate si/sau 
+pluviale 
+WILO Romania SRL 
+23.02.2025 
+23.02.2025 
+654. 
+Prelungire aviz tehnic 
+017-05/3577-2022 
+Camin echipat cu sistem de 
+pompare cu separare de solide 
+WILO Romania SRL 
+23.02.2025
+23.02.2025 
+655. 
+Prelungire aviz tehnic 
+017-05/3593-2022 
+Rezervoare metalice pentru 
+stocarea lichidelor 
+SC GENMOD SERV SRL 
+26.01.2025
+26.01.2025 
+656. 
+Prelungire aviz tehnic 
+017-05/3599-2022 
+Elemente de prindere si sustinere 
+pentru instalatii 
+CIXI COBON TOOL CO. LTD. -
+CHINA 
+23.02.2025
+23.02.2025 
+657. 
+Prelungire aviz tehnic 
+017-05/3600-2022 
+Capace şi grătare cu rame din 
+fontă ductilă, materiale compozite 
+sau mixte, echipate cu dispozitive 
+antifurt 
+SC COMAROM TRADE IMPEX SRL –
+Punct de lucru 
+Bucureşti, România 
+13.04.2025 
+13.04.2025 
+658. 
+Prelungire aviz tehnic 
+017-05/3606-2022 
+Camin echipat cu pompe 
+submersibile 
+SIA DYNAMIC SOLUTION SRL 
+23.02.2025
+23.02.2025 
+659. 
+Prelungire aviz tehnic 
+017-05/3614-2022 
+Tuburi şi fitinguri cu secţiune 
+necirculară, din răşini poliesterice 
+nesaturate, armate cu fibre de 
+sticlă şi inserţie de nisip 
+Amiblu Poland 
+Sp.z o.o. Gdańsk, Polonia 
+23.02.2025 
+23.02.2025 
+660. 
+Prelungire aviz tehnic 
+017-05/3630-2022 
+Firide metalice pentru posturile de 
+reglare-masurare din sistemele de 
+alimentare cu gaze naturale 
+SC VIVA COM SRL, 
+Târgu Mureş 
+23.02.2025 
+23.02.2025 
+661. 
+Prelungire aviz tehnic 
+017-05/3637-2022 
+Nipluri electroizolante pentru 
+sistemele de alimentare cu gaze 
+naturale 
+SC AEROTEH SA, România 
+24.05.2025 
+24.05.2025
+
+## Pagina 73
+
+Ministerul Dezvoltării, Lucrărilor Publice și Administrației 
+662. 
+Prelungire aviz tehnic 
+017-05/3667-2022 
+Procedeu de fabricaţie a 
+conductelor de aer cu secțiune 
+rectangulară și a pieselor speciale 
+pentru instalaţiile  de ventilare și 
+climatizare 
+SC AIVA DUCT DIRECT 
+SRL,Cernica, jud. Ilfov 
+24.05.2025 
+24.05.2025 
+663. 
+Prelungire aviz tehnic 
+017-05/3668-2022 
+Procedeu de fabricaţie a 
+conductelor de aer, tip SPIRO şi a 
+pieselor speciale, pentru 
+instalaţiile de ventilare și 
+climatizare 
+SC AIVA DUCT DIRECT 
+SRL,Cernica, jud. Ilfov 
+24.05.2025 
+24.05.2025 
+664. 
+Prelungire aviz tehnic 
+017-05/3681-2022 
+Ţevi din polietilenă reticulată (PE-
+Xa), marca INNOPEX, pentru 
+instalaţii sanitare și de încălzire 
+SC INNOTUBE SRL, Odorheiu 
+Secuiesc, Harghita 
+24.05.2025 
+24.05.2025 
+665. 
+Prelungire aviz tehnic 
+003-05/989-2022 
+COLIERE HILTI DIN OTEL ZINCAT SI 
+OTEL INOXIDABIL PENTRU 
+CONDUCTE 
+HILTI AKTIENGESELLSCHAFT, 
+LIECHTENSTEIN 
+24.05.2025 
+24.05.2025 
+666. 
+Prelungire aviz tehnic 
+003-05/964-2022 
+Echipament de protecţie împotriva 
+trăsnetului - eurostar 6-es 
+TBASOLUTIONS SRL 
+27.07.2025
+27.07.2025 
+667. 
+Prelungire aviz tehnic 
+003-05/990-2022 
+SUPAPĂ DE CONTROL ȘI 
+SEMNALIZARE CU PREACȚIONARE -
+769 N 
+VICTAULIC POLSKA SP.ZO.O.
+STR. NIEPODLEGLOŚCI 8, 66-
+530 DREZDENKO 
+PROV.GORZOW 
+WIELKOPOLSKIE - POLONIA 
+27.07.2025 
+27.07.2025 
+668. 
+Prelungire aviz tehnic 
+018–05/233-2022 
+Procedeu de realizare a  
+conductelor  si pieselor  speciale 
+cu sectiune  rectangulară  din 
+tablă                       
+de oţel zincată  pentru instalații 
+de ventilare 
+S.C. ACVILA VENTILATION 
+SYSTEMS  S.R.L., Com. Cernica, 
+Jud. Ilfov. 
+13.04.2025 
+13.04.2025 
+669. 
+Prelungire aviz tehnic 
+018–05/234-2022 
+Procedeu  de realizare  a 
+conductelor  tip SPIRO si a pieselor 
+speciale aferente 
+pentru instalații de ventilare 
+S.C. ACVILA VENTILATION 
+SYSTEMS  S.R.L., Com. Cernica, 
+Jud. Ilfov. 
+13.04.2025 
+13.04.2025
+
+## Pagina 74
+
+Ministerul Dezvoltării, Lucrărilor Publice și Administrației 
+670. 
+021-05/042-2024 
+Stație de epurare ape uzate cu 
+modul biorotor cu capacitate 
+100÷5000 L.E 
+TEHNIMARKET S.R.L. Str. 
+Arcadie Septilici, nr 1C, Bacău 
+28.03.2027 
+28.03.2026 
+671. 
+021-05/048-2023 
+Piese de trecere 
+POLIETILENĂ/METAL şi capete de 
+branşament fără anod de protecţie
+EUROMILLING RS SRL Bistrița 
+Năsăud 
+02.02.2027 
+02.02.2026 
+672. 
+021-05/056-2023 
+Piese de trecere 
+POLIETILENĂ/METAL şi capete de 
+branşament fără anod de protecţie
+EUROVIP SRL Baia Mare 
+02.02.2027 
+02.02.2026 
+673. 
+021-05/061-2023 
+Cămine decantoare echipate cu 
+coș/grătar pentru apa uzată 
+Thetys Pumps SRL-Punct de 
+lucru- Bucuresti 
+28.03.2027
+28.03.2026 
+674. 
+021-05/062-2023 
+Cămine echipate cu sisteme de 
+pompare pentru apă uzată 
+Thetys Pumps SRL-Punct de 
+lucru- Bucuresti 
+02.02.2027
+02.02.2026 
+675. 
+021-05/063-2023 
+Fitinguri din oţel inoxidabil cu 
+îmbinare prin sertizare pentru 
+instalaţii de apă 
+Aalberts Integrated Piping 
+System B.V. 
+Olanda 
+02.02.2027 
+02.02.2026 
+676. 
+021-05/065-2023 
+Racorduri de trecere 
+POLIETILENĂ/METAL şi capete de 
+branşament fără anod de protecţie
+DEDAL COM SRL 
+jud. Maramureş 
+02.02.2027 
+02.02.2026 
+677. 
+021-05/066-2024 
+Fitinguri sudabile din PE pentru 
+instalații de gaze naturale 
+NUPI INDUSTRIE ITALIANE Spa 
+Italia 
+28.03.2027
+28.03.2026 
+678. 
+021-05/067-2023 
+Conducte şi fitinguri preizolate 
+pentru reţele de termoficare, 
+încălzire şi apă caldă de consum 
+IZOTEROM PSU SRL 
+Baia Mare 
+02.02.2027 
+02.02.2026 
+679. 
+021-05/068-2023 
+Robinete și vane cu sertar pentru 
+instalatii de apă 
+FUCOLI-SOMEPAL FUNDICAO DE 
+FERRO SA Portugalia 
+02.02.2027
+02.02.2026 
+680. 
+021-05/069-2023 
+Vane fluture pentru instalatii de 
+apă 
+FUCOLI-SOMEPAL FUNDICAO DE 
+FERRO SA Portugalia 
+02.02.2027
+02.02.2026 
+681. 
+021-05/071-2024 
+Țevi din PVC-U compact pentru 
+instalații de canalizare și drenaj 
+SC TehnoWorld, Baia, jud. 
+Suceava 
+28.03.2027
+28.03.2026 
+682. 
+021-05/072-2024 
+Țevi din PVC-U pentru instalații de 
+canalizare și drenaj 
+SC TehnoWorld, Baia, jud. 
+Suceava 
+28.03.2027
+28.03.2026
+
+## Pagina 75
+
+Ministerul Dezvoltării, Lucrărilor Publice și Administrației 
+683. 
+021-05/073-2024 
+Țevi și fitinguri din rășini 
+poliesterice nesaturate armate cu 
+fibră de sticlă și inserție de nisip 
+ESEN PLASTIK Sanayi ve Ticaret 
+A.S. Atatürk Organize Sanayi 
+Bölgesi, Mustafa Kemal Atatürk 
+Bulvari Çiğli/Izmir, Turcia 
+28.03.2027 
+28.03.2026 
+684. 
+021-05/075-2024 
+Distribuitoare/colectoare pentru 
+instalații de încălzire, NeoTer 
+Distribuitoare/colectoare 
+pentru instalații de încălzire, 
+NeoTer 
+27.06.2027 
+27.06.2026 
+685. 
+021-05/076-2024 
+Ţevi din PVC-U pentru
+instalaţii de canalizare 
+interioară 
+TERAPLAST SA Bistriţa-Năsăud 
+28.03.2027 
+28.03.2026 
+686. 
+021-05/077-2024 
+CĂMINE DIN POLIETILENĂ PENTRU 
+APOMETRE 
+TERAPLAST SA
+BISTRIŢA-NĂSĂUD 
+23.05.2026
+23.05.2027 
+687. 
+021-05/078-2024 
+Cămine de inspecție și branșament 
+pentru instalații de canalizare 
+TERAPLAST SA Bistriţa-Năsăud 
+28.03.2027
+28.03.2026 
+688. 
+021-05/079-2024 
+Ţevi multistrat şi fitinguri
+din PVC pentru instalaţii de 
+canalizare şi drenare 
+TERAPLAST SA Bistriţa-Năsăud 
+28.03.2027 
+28.03.2026 
+689. 
+021-05/080-2024 
+Robinete și vane cu sertar pentru 
+instalații de apă 
+ 
+BBK Valve Group Co., Ltd., 
+SuZhou, China, Punct de lucru -
+Fabrica TIANJIN BBK VALVE 
+MANUFACTURE CO., 
+LTD.Yizhuang Village, Beizhakou 
+Town, Jinnan District, Tianjin, 
+China 
+28.02.2027 
+28.02.2026 
+690. 
+021-05/081-2024 
+Robinete și vane fluture pentru 
+instalații de apă 
+BBK Valve Group Co., Ltd., 
+SuZhou, China, 
+Punct de lucru - Fabrica TIANJIN 
+BBK VALVE MANUFACTURE CO., 
+LTD.Yizhuang Village, Beizhakou 
+Town, Jinnan District, Tianjin, 
+China 
+28.02.2027 
+28.02.2026 
+691. 
+021-05/083-2024 
+Robinete și vane cu sertar pentru 
+instalații de apă 
+BBK Valve Group Co., Ltd., 
+SuZhou, China, Punct de lucru -
+28.02.2027
+28.02.2026
+
+## Pagina 76
+
+Ministerul Dezvoltării, Lucrărilor Publice și Administrației 
+Fabrica TIANJIN BBK VALVE 
+MANUFACTURE CO., 
+LTD.Yizhuang Village, Beizhakou 
+Town, Jinnan District, Tianjin, 
+China 
+692. 
+021-05/084-2024 
+Robinete și vane fluture pentru 
+instalații de apă 
+BBK Valve Group Co., Ltd., 
+SuZhou, China,Punct de lucru - 
+Fabrica TIANJIN BBK VALVE 
+MANUFACTURE CO., 
+LTD.Yizhuang Village, Beizhakou 
+Town, Jinnan District, Tianjin, 
+China 
+28.02.2027 
+28.02.2026 
+693. 
+021-05/085-2024 
+Compensatoare de montaj pentru 
+instalații de apă 
+ 
+BBK Valve Group Co., Ltd., 
+SuZhou, China, Punct de lucru -
+Fabrica TIANJIN BBK VALVE 
+MANUFACTURE CO., 
+LTD.Yizhuang Village, Beizhakou 
+Town, Jinnan District, Tianjin, 
+China 
+28.02.2027 
+28.02.2026 
+694. 
+021-05/086-2024 
+Filtre din alamă pentru instalaţii 
+de apă 
+FERRO S.A. Polonia 
+28.03.2027
+28.03.2026 
+695. 
+021-05/087-2024 
+Supape de sens și sorburi din alamă
+pentru instalaţii de apă 
+FERRO S.A. Polonia 
+28.03.2027
+28.03.2026 
+696. 
+021-05/089-2024 
+Cămin de colectare pentru 
+evacuarea apelor uzate prin 
+vacuumare tip Roediger 
+ 
+Roediger Vacuum GmbH Sediul 
+social si central, de vânzări: 
+63450 Hanau, Kinzigheimer Weg 
+104, Germania,  Sediul de 
+fabricație: Roediger Vacuum 
+GmbH, Roediger Manufacturing 
+Location: Auf der Timmhorst 2, 
+21255 Tostedt, Germania 
+28.03.2027 
+28.03.2026
+
+## Pagina 77
+
+Ministerul Dezvoltării, Lucrărilor Publice și Administrației 
+697. 
+021-05/090-2024 
+Stație de vacuum pentru 
+evacuarea apelor uzate tip 
+Roediger 
+ 
+Roediger Vacuum GmbH Sediul 
+social si central, de vânzări: 
+63450 Hanau, Kinzigheimer Weg 
+104, Germania,  Sediul de 
+fabricație: Roediger Vacuum 
+GmbH, Roediger Manufacturing 
+Location: Auf der Timmhorst 2, 
+21255 Tostedt, Germania 
+28.03.2027 
+28.03.2026 
+698. 
+021-05/094-2024 
+Țevi din PE-Xa, fitinguri și 
+accesorii pentru instalații de apă 
+REHAU Industries SE & Co. KG 
+Germania 
+28.03.2027
+28.03.2026 
+699. 
+021-05/097-2024 
+Baterii cu monocomandă pentru 
+instalaţii sanitare 
+KLUDI GmbH  CO-KG 
+Germania 
+27.06.2027
+27.06.2026 
+700. 
+021-05/098-2024 
+Baterii cu dublă comandă pentru 
+instalaţii sanitare 
+KLUDI GmbH  CO-KG 
+Germania 
+27.06.2027
+27.06.2026 
+701. 
+021-05/099-2024 
+Baterii cu termostat sau senzor 
+pentru instalaţii sanitare 
+KLUDI GmbH  CO-KG 
+Germania 
+27.06.2027
+27.06.2026 
+702. 
+021-05/100-2024 
+Grupuri de pompare pentru 
+ridicarea presiunii 
+Thetys Pumps SRL-Punct de 
+lucru- Bucuresti 
+28.03.2027
+28.03.2026 
+703. 
+021-05/103-2024 
+Ţevi şi fitinguri din PEÎD pentru 
+instalații de apă 
+TEHNO WORLD SRL
+Loc. Baia, jud. Suceava 
+27.06.2027
+27.06.2026 
+704. 
+021-05/104-2024 
+Ţevi multistrat din PEÎD pentru 
+instalații de apă 
+TEHNO WORLD SRL
+Loc. Baia, jud. Suceava 
+27.06.2027
+27.06.2026 
+705. 
+021-05/105-2024 
+Cămine de vizitare și plăci de 
+acoperire prefabricate de beton 
+armat 
+NESS PROJECT EUROPE SRL sat 
+Ariceștii Rahtivani, com. 
+Ariceștii Rahtivani, jud. Prahova
+28.03.2027 
+28.03.2026 
+706. 
+021-05/106-2024 
+Răsuflători pentru rețele de 
+distribuție gaze naturale 
+EUROMILLING RS SRL, loc. 
+Unirea,jud.Bistrița Năsăud 
+27.06.2027
+27.06.2026 
+707. 
+021-05/110-2024 
+Teuri de branșament pentru 
+instalații de gaze naturale 
+EUROMILLING RS SRL, loc. 
+Unirea,jud.Bistrița Năsăud 
+27.06.2027
+27.06.2026 
+708. 
+021-05/111-2024 
+CUTII DE PROTECȚIE PENTRU 
+HIDRANȚI ȘI ROBINETE 
+MONTATE 
+ROWATER NET SA 
+BUZĂU 
+23.05.2027 
+23.05.2026
+
+## Pagina 78
+
+Ministerul Dezvoltării, Lucrărilor Publice și Administrației 
+SUBTERAN
+709. 
+021-05/112-2024 
+FITINGURI DIN FONTĂ ȘI DIN OȚEL 
+PENTRU INSTALAȚII DE APĂ 
+ROWATER NET SA
+BUZĂU 
+23.05.2027
+23.05.2026 
+710. 
+021-05/113-2024 
+COLIERE DIN INOX PENTRU 
+REPARAŢII ȘI BRANȘAMENTE 
+ROWATER NET SA
+BUZĂU 
+23.05.2027
+23.05.2026 
+711. 
+021-05/114-2024 
+CORP CU CAPAC DIN FONTĂ 
+PENTRU RĂSUFLĂTORI DE GAZE 
+NATURALE 
+ROWATER NET SA 
+BUZĂU 
+23.05.2027 
+23.05.2026 
+712. 
+021-05/116-2024 
+Țevi multistrat din PVC-U tip TEC 
+pentru instalații de canalizare și 
+drenare 
+FURTUNTEC SRL lo. Tecuci, 
+jud. Galați 
+27.06.2027 
+27.06.2026 
+713. 
+021-05/119-2024 
+Cadre suport și accesorii pentru 
+obiecte sanitare 
+SCHELL GmbH & Co. KG Olpe, 
+Germania 
+27.06.2027
+27.06.2026 
+714. 
+021-05/120-2024 
+Robinete și vane cu sferă pentru 
+reţele de termoficare și încălzire
+VEXVE OY
+Sastamala, Finlanda 
+27.06.2027
+27.06.2026 
+715. 
+021-05/121-2024 
+Vane fluture pentru reţele de 
+termoficare și încălzire 
+VEXVE OY
+Sastamala, Finlanda 
+27.06.2027
+27.06.2026 
+716. 
+021-05/122-2024 
+Ţevi multistrat din PVC, GRIN 
+PIPE pentru canalizare şi drenare
+TERAPLAST sat Sărățel, com. 
+Șieu-Măgheruș, jud. 
+Bistrița Năsăud 
+27.06.2027 
+27.06.2026 
+717. 
+021-05/123-2024 
+Ţevi din PVC compact pentru 
+canalizare şi drenare 
+TERAPLAST sat Sărățel, com. 
+Șieu-Măgheruș, jud. 
+Bistrița Năsăud 
+27.06.2027 
+27.06.2026 
+718. 
+021-05/124-2024 
+Cămine de vizitare și inspecție 
+din polietilenă 
+TERAPLAST sat Sărățel, com. 
+Șieu-Măgheruș, jud. 
+Bistrița Năsăud 
+27.06.2027 
+27.06.2026 
+719. 
+021-05/125-2024 
+Rezervoare din polietilenă 
+pentru apă nepotabilă 
+TERAPLAST sat Sărățel, com. 
+Șieu-Măgheruș, jud. 
+Bistrița Năsăud 
+27.06.2027 
+27.06.2026 
+720. 
+021-05/126-2024 
+Fitinguri din PVC sau pentru 
+rețele de canalizare și drenare 
+BT NYLOPLAST KFT
+Vadna, Kassai nr.35-37, 
+Ungaria 
+27.06.2027 
+27.06.2026
+
+## Pagina 79
+
+Ministerul Dezvoltării, Lucrărilor Publice și Administrației 
+721. 
+018–05/252-2024 
+“ Grile de ventilare”, 
+S.C.  MECHRO AIR DIFFUSION 
+SRL, Oradea, jud. Bihor ; 
+28.03.2027
+28.03.2026 
+722. 
+018–05/253-2024 
+“Robinete cu sertar ( de inchidere 
+și branșament ) pentru rețele și 
+instalații de alimentare cu apă și 
+canalizare” 
+WATO BULGARIA,WATO 
+(europevalves®), South 
+Industrial Zone, 6100 Kazanlak, 
+Bulgaria 
+28.03.2027 
+28.03.2026 
+723. 
+018–05/254-2024 
+“Accesorii montaj pentru rețele și 
+instalații de alimentare cu apă și 
+canalizare” 
+WATO BULGARIA,WATO 
+(europevalves®),South Industrial 
+Zone, 6100 Kazanlak, Bulgaria .
+28.03.2027 
+28.03.2026 
+724. 
+004-06/080-2024 
+extinde AT 004-06/069-
+2023 
+Seif de depunere si protectie -
+clasa l de rezistenta la efractie 
+CSC TRANS METAL SRL 
+loc. Rudeni, jud Ilfov 
+20.07.2027 
+20.07.2026 
+725. 
+004-06/077-2024 
+SEIF SDS-550 (SMART DEPOSIT 
+SAFE 500) PENTRU DEPOZITAREA 
+IN SIGURANTA A VALORILOR 
+MATERIALE,  CLASA  III DE 
+REZISTENTA LA EFRACTIE 
+SUZOHAPP INC. CHINA 
+23.05.2027 
+23.05.2026 
+726. 
+004-06/079-2024 
+SEIF B– BOX PENTRU 
+DEPOZITAREA IN SIGURANTA A 
+VALORILOR MATERIALE,  CLASA  I 
+DE REZISTENTA LA EFRACTIE 
+SUZOHAPP INC. CHINA 
+23.05.2027 
+23.05.2026 
+727. 
+004-06/076-2024 
+SEIF SDS-500 ( SMART DEPOSIT 
+SAFE 500) PENTRU DEPOZITAREA 
+IN SIGURANTA A VALORILOR 
+MATERIALE,  CLASA  I DE 
+REZISTENTA LA EFRACTIE 
+SUZOHAPP INC. CHINA 
+23.05.2027 
+23.05.2026 
+728. 
+018–05/255-2024 
+ROBINETE DE REȚINERE PENTRU 
+REȚELE ȘI INSTALAȚII DE 
+ALIMENTARE CU APĂ ȘI 
+CANALIZARE 
+ 
+WATO BULGARIA,WATO 
+(EUROPEVALVES®), 
+SOUTH INDUSTRIAL ZONE, 
+6100 KAZANLAK, BULGARIA . 
+ 
+23.05.2027 
+23.05.2026 
+729. 
+018–05/258- 2024 
+FILTRE DE IMPURITĂȚI PENTRU 
+REȚELE ȘI INSTALAȚII DE 
+WATO BULGARIA,WATO 
+(EUROPEVALVES®), 
+23.05.2027
+23.05.2026
+
+## Pagina 80
+
+Ministerul Dezvoltării, Lucrărilor Publice și Administrației 
+ALIMENTARE CU APĂ ȘI 
+CANALIZARE 
+ 
+SOUTH INDUSTRIAL ZONE, 
+6100 KAZANLAK, BULGARIA . 
+ 
+730. 
+001ST-05/046-2024 
+Procedeu de realizare al 
+căminelor şi rezervoarelor 
+prefabricate 
+S.C. SW UMWELTTECHNIK 
+ROMÂNIA SRL, loc. Cristeşti, 
+jud. Iaşi 
+27.06.2027 
+27.06.2026 
+731. 
+001ST-05/047-2024 
+Cămine de beton cu diametrul 
+mai mare de 1250 mm 
+S.C. SW UMWELTTECHNIK 
+ROMÂNIA SRL, loc. Cristeşti, 
+jud. Iaşi, 
+27.06.2027 
+27.06.2026 
+732. 
+Prelungire aviz tehnic 
+001ST-05/040-2022 
+Cămine de vizitare și cămine de 
+racord sau de inspecție de beton 
+simplu și beton armat proiectate 
+pentru adâncimi ale radierului 
+mai mari de 2m 
+S.C. ELPRECO S.A. 
+Localitatea Craiova, Strada 
+Calea Severinului, nr.44, jud. 
+Dolj 
+27.07.2025 
+27.07.2025 
+733. 
+Prelungire aviz tehnic 
+001ST-05/041-2022 
+Tuburi de beton armat cu 
+diametru interior mai mare de 
+1750 mm 
+S.C. ELPRECO S.A.
+Localitatea Craiova, Strada 
+Calea Severinului, nr.44, jud. 
+Dolj 
+27.07.2025 
+27.07.2025 
+734. 
+001ST-05/047-2024 
+Cămine de beton cu diametrul 
+mai mare de 1250 mm 
+S.C. SW UMWELTTECHNIK 
+ROMÂNIA SRL 
+Sat Izvoru, Str. Zăvoiului 1, 
+Comuna Vânătorii Mici, jud. 
+Giurgiu 
+27.06.2027 
+27.06.2026 
+ 
+735. 
+018–05/257-2024 
+Registre și clapete de reglaj 
+pentru instalații de ventilare 
+S.C.  MECHRO AIR DIFFUSION 
+SRL 
+Oradea, jud. Bihor 
+27.06.2027 
+27.06.2026 
+736. 
+018–05/259-2024 
+Seturi de fixare pentru țevi 
+(coliere zincate pentru țevi). 
+ZANELLA FORNITURE Italia 
+27.06.2027
+27.06.2026 
+737. 
+18–05/260-2024 
+extinde și modifică 
+AT 018–05/254-2024 
+Accesorii montaj  pentru rețele 
+și instalații de alimentare cu apă 
+și canalizare 
+ 
+WATO BULGARIA,WATO 
+(europevalves®), 
+South Industrial Zone, 6100 
+Kazanlak, Bulgaria 
+ 
+27.06.2027 
+27.06.2026
+
+## Pagina 81
+
+Ministerul Dezvoltării, Lucrărilor Publice și Administrației 
+738. 
+018–05/261-2024 
+extinde și modifică 
+AT 018–05/253-2024 
+Robinete cu sertar (de inchidere 
+și branșament) pentru rețele și 
+instalații de alimentare cu apă și 
+canalizare 
+ 
+WATO BULGARIA,WATO 
+(europevalves®), 
+South Industrial Zone, 6100 
+Kazanlak, Bulgaria 
+ 
+27.06.2027 
+27.06.2026 
+739. 
+Prelungire aviz tehnic 
+018–05/238-2022 
+Procedeu de realizare a 
+conductelor și pieselor speciale 
+cu secțiune rectangulară din 
+tablă de oțel zincată pentru 
+instalații de ventilare. 
+S.C. RADMAR CONSTRUCT 
+SERVMONTAJ S.R.L. 
+Arcești Cot, Pleșoiu, jud. Olt 
+21.06.2025 
+21.06.2025 
+740. 
+001SB-05/942-2024 
+Rezervoare din LLDPE pentru 
+stocarea/înmagazinarea apei 
+MĂGURENI CONSTRUCȚII SRL 
+15.07.2027
+15.07.2026 
+741. 
+001SB-05/943-2024 
+Țevi și fitinguri din PP-R pentru 
+instalații sanitare și de încălzire 
+- GEKKO 
+BUS NELCOR SRL 
+15.07.2027 
+15.07.2026 
+742. 
+001SB-05/944-2024 
+Țevi și fitinguri din PP-R pentru 
+instalații sanitare și de încălzire 
+- UBP 
+BUS NELCOR SRL 
+15.07.2027 
+15.07.2026 
+743. 
+003-05/1149-2024 
+Cămine de beton pentru 
+joncţiune şi tragere cabluri 
+ANDBAS SRL 
+15.07.2027
+15.07.2026 
+744. 
+003-05/1150-2024 
+Cămine de beton cu secţiunea 
+circulară sau rectangulară, cu 
+dn&gt;1250 mm sau ln &gt;1250 mm 
+ANDBAS SRL 
+15.07.2027 
+15.07.2026 
+745. 
+003-05/1154-2024 
+Armături de inchidere pentru 
+instalaţii de apă 
+Saint - Gobain Pam 
+Canalisation 
+21, avenue Camille Cavallier – 
+bp 129, 
+54705 pont-a-Mousson Cedex – 
+Franţa 
+15.07.2027 
+15.07.2026 
+746. 
+003-05/1164-2024 
+Rezervoare din poliester armat 
+cu fibre de sticlă pentru stocarea 
+lichidelor -ecosat 
+S.C. ECOSAT S.R.L. 
+15.07.2027 
+15.07.2026
+
+## Pagina 82
+
+Ministerul Dezvoltării, Lucrărilor Publice și Administrației 
+747. 
+003-05/1167-2024 
+Module de montaj şi susţinere 
+obiecte sanitare 
+Tece Gmbh
+Hollefeldstrasse 57, d-48282, 
+Emsdetten, Germania 
+15.07.2027 
+15.07.2026 
+748. 
+003-05/1168-2024 
+Sifoane de pardoseală 
+Tece Gmbh
+Hollefeldstrasse 57, d-48282, 
+Emsdetten, Germania 
+15.07.2027 
+15.07.2026 
+749. 
+003-05/1169-2024 
+Rigole de duș 
+Tece Gmbh
+Hollefeldstrasse 57, d-48282, 
+Emsdetten, Germania 
+15.07.2027 
+15.07.2026 
+750. 
+003-05/1172-2024 
+Cămine din polietilenă pentru 
+apometre -polyduct 
+Polyduct műanyag- és fémipari 
+nyilvánosan 
+működő részvénytársaság 
+4181 nádudvar, str. kabai nr. 
+62 
+Ungaria 
+15.07.2027 
+15.07.2026 
+751. 
+003-05/1173-2024 
+Cămine din polietilenă pentru 
+instalaţii de canalizare polyduct 
+Polyduct műanyag- és fémipari 
+nyilvánosan 
+működő részvénytársaság 
+4181 nádudvar, str. kabai nr. 
+62 
+Ungaria 
+15.07.2027 
+15.07.2026 
+752. 
+003-05/1185-2024 
+Racorduri flexibile pentru 
+instalații de apă nepotabilă 
+DAEJIN SANUP Co.12, Coreea 
+de Sud 
+15.07.2027
+15.07.2026 
+753. 
+003-05/1186-2024 
+Racord flexibil pentru instalaţii 
+de apă 
+Yuyao City Lubu san fa water 
+warm material  factory-China 
+no.20, shun middle road, 
+water warm 
+city , lubu, yuyao city – China 
+15.07.2027 
+15.07.2026 
+754. 
+003-05/1187-2024 
+Racorduri flexibile si extensibile 
+din otel inox pentru gaze 
+naturale 
+Yuyao City Lubu san fa water 
+warm material  factory-china 
+no.20, shun middle road, 
+water warm city Lubu, yuyao 
+city – China 
+15.07.2027 
+15.07.2026
+
+## Pagina 83
+
+Ministerul Dezvoltării, Lucrărilor Publice și Administrației 
+755. 
+003-05/1190-2024 
+Rezervoare metalice subterane 
+pentru stocarea apei nepotabile 
+S.C. Someta S.A 
+15.07.2027
+15.07.2026 
+756. 
+017-05/4072-2024 
+Filtre si module de filtrare a apei
+S.C. Valrom Industrie S.R.L. 
+15.07.2027
+15.07.2026 
+757. 
+017-05/4073-2024 
+Echipament aquapur pentru 
+filtrarea si stocarea apei potabile
+S.C. Valrom Industrie S.R.L. 
+15.07.2027
+15.07.2026 
+758. 
+017-05/4105-2024 
+Capete de branșament fără anod 
+de protecție și racorduri de 
+trecere pe/metal, pentru 
+sisteme de alimentare cu gaze 
+naturale 
+S.C. Socomizo Construct 
+S.R.L. 
+ 
+15.07.2027 
+15.07.2026 
+759. 
+017-05/4106-2024 
+Piese de trecere si dispozitive de 
+prindere a tevilor din instalatii 
+Aquer Maciej dyba jaroslaw 
+kram  spolka jawna - Polonia 
+15.07.2027
+15.07.2026 
+760. 
+017-05/4107-2024 
+Cutii protectie de suprafata 
+montate ingropat 
+Aquer Maciej dyba jaroslaw 
+kram  spolka jawna - Polonia 
+15.07.2027
+15.07.2026 
+761. 
+017-05/4119-2024 
+Țevi din pe-rt şi fitinguri cu 
+îmbinare prin presare pentru 
+instalaţii 
+Tiemme Raccorderie spa, 
+Italia 
+15.07.2027 
+15.07.2026 
+762. 
+017-05/4120-2024 
+extinde 
+017-05/3952-2023 
+Fitinguri metalice pentru 
+instalaţii 
+Tiemme Raccorderie spa, 
+Italia 
+20.07.2026 
+20.07.2025 
+763. 
+017-05/4121-2024 
+extinde 
+017-05/3953-2023 
+Armături din alamă pentru 
+instalaţii de încălzire şi răcire 
+Tiemme Raccorderie spa, 
+Italia 
+28.11.2026 
+28.11.2025 
+764. 
+017-05/4123-2024 
+extinde 
+017-05/3998-2023 
+Robinete cu obturator sferic, din 
+alamă, pentru instalaţii de apă 
+Tiemme Raccorderie spa, 
+italia 
+27.09.2026 
+27.09.2025 
+765. 
+017-05/4132-2024 
+Țevi din pp-r pentru instalatii de 
+apa 
+S.C. TE-MA România S.R.L, 
+București 
+15.07.2027
+15.07.2026 
+766. 
+017-05/4134-2024 
+Rezervoare de apa din material 
+poliester armat cu fibra de sticla 
+Fiberica llc - Ucraina 
+15.07.2027
+15.07.2026
+
+## Pagina 84
+
+Ministerul Dezvoltării, Lucrărilor Publice și Administrației 
+767. 
+017-05/4135-2024 
+Cămine din poliester armat cu 
+fibra de sticla echipate cu statii 
+de pompare 
+Fiberica llc - Ucraina 
+15.07.2027 
+15.07.2026 
+768. 
+017-05/4138-2024 
+Procedeu de fabricatie a 
+conductelor de aer de ventilatie 
+cu sectiune rectangulara si a 
+pieselor 
+S.C. Climacool S.R.L. 
+15.07.2027 
+15.07.2026 
+769. 
+017-05/4139-2024 
+Procedeu de fabricatie a 
+conductelor de aer de ventilatie 
+cu sectiune circulara si a pieselor 
+speciale de racordare aferente 
+S.C. Climacool S.R.L. 
+15.07.2027 
+15.07.2026 
+770. 
+021-05/117-2024 
+Cămine din oțel inoxidabil 
+echipate cu grup de pompare 
+pentru ape uzate 
+S.C. NEDEIAS GROUP 
+15.07.2027 
+15.07.2026 
+771. 
+021-05/130-2024 
+Capace și grătare cu rame din 
+fontă ductilă 
+UĞUR PAYZA DÖKÜM METAL 
+INŞAAT SAN. VE TIC. A.Ş. 
+Turcia 
+15.07.2027 
+15.07.2026 
+772. 
+021-05/133-2024 
+Capace din materiale compozite 
+pentru cămine de vizitare 
+RECO
+PRODUCTION LTD 
+Bulgaria 
+15.07.2027 
+15.07.2026 
+773. 
+021-05/140-2024 
+Detector automat pentru gaze 
+naturale 
+ShenZhen Jikaida Tehnology 
+Co. LTD China 
+15.07.2027
+15.07.2026 
+774. 
+021-05/141-2024 
+Electroventil pentru gaze 
+naturale 
+Electroventil pentru gaze 
+naturale 
+15.07.2027
+15.07.2026 
+775. 
+018-05/262-2024 
+Tuburi și fitinguri din fontă 
+ductilă  pentru instalații de 
+alimentare cu apă” 
+GUOMING DUCTILE IRON PIPES 
+Co, LTD CHINA 
+15.07.2027 
+15.07.2026 
+776. 
+Prelungire aviz tehnic 
+001SB-05/865-2022 
+Stații de epurare ape uzate, tip 
+cw 
+Digitech srl 
+23.09.2025
+23.09.2025 
+777. 
+Prelungire aviz tehnic 
+001ST-05/036-2022 
+Dispozitive de acoperire și de 
+închidere pentru cămine de 
+vizitare și guri de scurgere în 
+zone carosabile și pietonale 
+Vodaland Industry llc 
+Str. brodivska, nr.44, off. 6, 
+ternopil, 46002 - Ucraina 
+23.09.2025 
+23.09.2025
+
+## Pagina 85
+
+Ministerul Dezvoltării, Lucrărilor Publice și Administrației 
+778. 
+Prelungire aviz tehnic 
+001ST-05/042-2022 
+Rezervoare Citerneo 
+Citerneo, zi la boitardiere, 
+124, rue de la girardiere, bp 
+226, 37402, Amboise Cedex, 
+Franţa 
+23.09.2025 
+23.09.2025 
+779. 
+Prelungire aviz tehnic 
+017-05/3747-2022 
+Cămine din PP pentru racord și 
+inspecție 
+MAGNAPLAST Sp. z o.o., 
+Polonia 
+23.09.2025
+23.09.2025 
+780. 
+Prelungire aviz tehnic 
+017-05/3743-2022 
+Echipamente de supraveghere, 
+monitorizare, comandă şi 
+achiziţie de date pentru reţele 
+de conducte 
+BRANDES GmbH, Germania 
+23.09.2025 
+23.09.2025 
+781. 
+001SB-05/949-2024 
+Racorduri pentru repararea 
+conductelor de gaz sub presiune, 
+cu aplicarea procedeului de 
+intervenție cu ajutorul mașinilor 
+de obturat 
+KLEISS&CO BV Olanda 
+24.10.2027 
+24.10.2026 
+782. 
+001SB-05/950-2024 
+Grile și difuzoare pentru 
+instalații de ventilare și 
+climatizare 
+LINDAB Ventilation AB Suedia 
+24.10.2027 
+24.10.2026 
+783. 
+001SB-05/951-2024 
+Echipamente de 
+măsurare/reglare pentru 
+instalații de ventilare și 
+climatizare 
+LINDAB Ventilation AB Suedia 
+24.10.2027 
+24.10.2026 
+784. 
+001SC-05/047-2022 
+Garnituri de etanșare realizate 
+din materiale non-azbest tip af-
+u, af 153, af 302 
+ETANȘĂRI GRAFEX SRL, 
+Ploiești, România 
+25.11.2025 
+25.11.2025 
+785. 
+003-05/1179-2024 
+Fitinguri din peid pentru 
+instalatii de alimentare cu gaze 
+naturale 
+GEORG FISHER PIPING SYSTEMS 
+Ltd. 
+24.10.2027 
+24.10.2026 
+786. 
+003-05/1182-2024 
+Fitinguri din peid pentru 
+instalatii cu apa 
+GEORG FISCHER PIPING 
+SYSTEMS LTD 
+Ebnatstrasse, nr.111, CH-8201, 
+Schaffhausen  Elveţia 
+24.10.2027 
+24.10.2026
+
+## Pagina 86
+
+Ministerul Dezvoltării, Lucrărilor Publice și Administrației 
+787. 
+003-05/1241-2024 
+Echipament de protecţie 
+împotriva trăsnetului 
+SHIRTEC AG.
+Ignaz Koch  Strasse 10, A-
+1210, Wien, Austria 
+24.10.2027 
+24.10.2026 
+788. 
+003-05/1197-2024 
+Electrofitinguri din peid pentru 
+instalaţii de gaze naturale 
+FUSION GROUP LIMITED
+Chesterfield Trading Estate 
+Chesterfield, S41 9PZ, Marea 
+Britanie 
+24.10.2027 
+24.10.2026 
+789. 
+003-05/1195-2024 
+Capace şi grătare din material 
+compozit pentru cămine 
+Quanzhou Jieqiang Road 
+Facility Co. Ltd – China 
+Tangtou Industrial Area, 
+nr.709, Luoyang District, 
+Quanzhou City 362100, Fujian 
+Province – China 
+24.10.2027 
+24.10.2026 
+790. 
+003-05/1191-2024 
+Vane cu clapetă - kolk 
+APPENDAGEFABRIEK KOLK B.V
+Parelstraat no 5 
+TL HENGELO OV – Olanda 
+24.10.2027 
+24.10.2026 
+791. 
+003-05/1192-2024 
+Fitinguri din fontă ductilă pentru 
+instalaţii de  apă -kolk 
+APPENDAGEFABRIEK KOLK B.V
+Parelstraat no 5 
+TL HENGELO OV – Olanda 
+24.10.2027 
+24.10.2026 
+792. 
+003-05/1193-2024 
+Compensatori de montaj -kolk 
+APPENDAGEFABRIEK KOLK B.V
+Parelstraat no 5 
+TL HENGELO OV – Olanda 
+24.10.2027 
+24.10.2026 
+793. 
+003-05/1194-2024 
+Armături de închidere cu sertar -
+kolk 
+APPENDAGEFABRIEK KOLK B.V
+Parelstraat no 5 
+TL HENGELO OV – Olanda 
+24.10.2027 
+24.10.2026 
+794. 
+003-05/1196-2024 
+Fitinguri injectate din peid 
+pentru imbinare prin 
+termofuziune 
+YILDIZ POLIETILEN IML.ITH.
+SAN.ve TIC.LTD - TURCIA 
+Org.San Bolog.1444. Cad. No:I 
+Ostim, Yenimahall 
+24.10.2027 
+24.10.2026 
+795. 
+003-05/1206-2024 
+Țevi multistrat pe-rt, pentru 
+instalaţii 
+HERZ ARMATUREN GesmbH –
+Austria 
+1230 Wien, Richard Strauss 
+Sstrasse 22-Austria 
+24.10.2027 
+24.10.2026
+
+## Pagina 87
+
+Ministerul Dezvoltării, Lucrărilor Publice și Administrației 
+796. 
+003-05/1207-2024 
+Clapete de sens 
+HERZ ARMATUREN GesmbH –
+Austria 
+1230 Wien, Richard Strauss 
+Sstrasse  22-Austria 
+24.10.2027 
+24.10.2026 
+797. 
+003-05/1215-2024 
+Țevi din polietilenă pe 100 /100 
+- rc, pentru instalatii de apa 
+DERIPLAST GROUP SRL
+Via San Leonardo, 2-
+45010,Villadose (Rovigo) - 
+Italia 
+24.10.2027 
+24.10.2026 
+798. 
+003-05/1227-2024 
+Echipamente de separare a 
+impurităților din apele pluviale, 
+amplasate în canale deschise-
+envia trp/box 
+PURECO Kft
+RÉTKÖZ UTCA 5, BUDAPESTA-
+UNGARIA 
+ 
+24.10.2027 
+24.10.2026 
+799. 
+003-05/1181-2024 
+Supape de protecție/siguran/ă, 
+pentru instalații de alimentare 
+cu gaze naturale 
+Pipelife Austria GmbH & Co 
+KG 
+IZ NO-Sud, Starsse 1, Objekt 
+27; A-2355 Wr.Neudorf, 
+Austria 
+24.10.2027 
+24.10.2026 
+800. 
+003-05/1214-2024 
+Cleme x-ech, x-ekb,  pentru 
+fixare cabluri electrice 
+HILTI AG  -    LIECHTENSTEIN
+Feldkircherstrasse 100, LI- 
+9494, Schaan 
+24.10.2027 
+24.10.2026 
+801. 
+Prelungire aviz tehnic 
+003-05/1009-2022 
+Stații de epurare cu alimentare 
+secvențială -criber sbr- 
+a apelor uzate, cu capacități 
+peste 50 l.e. 
+S.C. CRIBER NET S.R.L. 
+ 
+25. 11. 2025 
+25. 11. 2025 
+802. 
+003-05/1179-2024 
+Fitinguri din peid pentru 
+instalatii de alimentare cu gaze 
+naturale 
+GEORG FISHER PIPING 
+SYSTEMS Ltd. 
+Ebnatstrasse, nr.111, CH-
+8201, Schaffhausen  Elveţia 
+24.10.2027 
+24.10.2026 
+ 
+803. 
+003-05/1231-2024 
+Firide pentru posturi de reglare -
+măsurare 
+S.C. MECELEC PLASTIC 
+COMPOZIT S.R.L 
+24.10.2027
+24.10.2026 
+804. 
+003-05/1208-2024 
+Armături pentru reglare și 
+echilibrare hidraulică 
+HERZ ARMATUREN GesmbH –
+Austria 
+24.10.2027
+24.10.2026
+
+## Pagina 88
+
+Ministerul Dezvoltării, Lucrărilor Publice și Administrației 
+1230 Wien, Richard Strauss 
+Sstrasse  22-Austria 
+805. 
+Prelungire aviz tehnic 
+003-05/1018-2022 
+Elemente de susținere din oțel- 
+hilti- pentru conducte 
+HILTI AG  -    LIECHTENSTEIN
+Feldkircherstrasse 100, LI- 
+9494, Schaan 
+25. 11. 2025 
+25. 11. 2025 
+806. 
+Prelungire aviz tehnic 
+003-05/1023-2022 
+Țevi și fitinguri din pp, pentru 
+instalații de canalizare 
+GEBERIT International AG –
+ELVEŢIA 
+Schachenstrasse 77, CH-8645, 
+Jona 
+26.01.2026 
+26.01.2026 
+807. 
+Prelungire aviz tehnic 
+003-05/1024-2023 
+Țevi și fitinguri din peid, pentru 
+instalații de canalizare 
+GEBERIT International AG –
+ELVEŢIA 
+Schachenstrasse 77, CH-8645, 
+Jona 
+26.01.2026 
+26.01.2026 
+808. 
+Prelungire aviz tehnic 
+003-05/1025-2022 
+Țevi și fitinguri din oțel carbon, 
+pentru instalații 
+GEBERIT International AG –
+ELVEŢIA 
+Schachenstrasse 77, CH-8645, 
+Jona 
+26.01.2026 
+26.01.2026 
+809. 
+Prelungire aviz tehnic 
+003-05/1027-2023 
+Module  de montaj și susținere 
+obiecte sanitare 
+GEBERIT International AG –
+ELVEŢIA 
+Schachenstrasse 77, CH-8645, 
+Jona 
+26.01.2026 
+26.01.2026 
+810. 
+Prelungire aviz tehnic 
+003-05/1028-2023 
+Armături pentru spălare vas 
+pisoar 
+GEBERIT International AG –
+ELVEŢIA 
+Schachenstrasse 77, CH-8645, 
+Jona 
+26.01.2026 
+26.01.2026 
+811. 
+Prelungire aviz tehnic 
+003-05/1030-2023 
+Țevi multistrat și fitinguri, pentru 
+instalații 
+GEBERIT International AG –
+ELVEŢIA 
+Schachenstrasse 77, CH-8645, 
+Jona 
+27.02.2026 
+27.02.2026 
+812. 
+016-06/587-2024 
+Panou metalic etanș cu 1 canat -
+PME2 pentru adăposturi de 
+protecție civilă 
+SMITS INDUSTRY S.R.L., 
+București 
+24.10.2027 
+24.10.2026
+
+## Pagina 89
+
+Ministerul Dezvoltării, Lucrărilor Publice și Administrației 
+813. 
+016-06/588-2024 
+Panou metalic etanș cu 2 canate -
+PME 2K pentru adăposturi de 
+protecție civilă 
+SMITS INDUSTRY S.R.L., 
+București 
+24.10.2027 
+24.10.2026 
+814. 
+016-06/592-2024 
+Ușă metalică cu grilaj, vizetă și 
+vizor, pentru camere de detenție
+ASCONTI VFT S.R.L.,Voluntari, 
+jud. Ilfov, punct 
+delucru:Muntenii de Jos, jud. 
+Vaslui 
+24.10.2027 
+24.10.2026 
+ 
+815. 
+016-06/582-2023 
+Uși și obloane metalice etanșe 
+pentru adăposturi de protecție 
+civilă - U.M.E.0, U.M.E.1, 
+U.M.E.2, O.M.E.0, O.M.E.1 și 
+O.M.E.2 
+S.C. GROUP INDUSTRIAL 
+AURORA S.R.L., București 
+25.11.2025 
+25.11.2025 
+816. 
+Prelungire aviz tehnic 
+016-05/3890-2022 
+Procedeu de execuție a 
+tubulaturii de ventilație cu 
+secțiunea rectangulară și piese 
+specifice 
+OPTIM PROINSTALL S.R.L., 
+București 
+25.11.2025 
+25.11.2025 
+817. 
+Prelungire aviz tehnic 
+016-05/3891-2022 
+Procedeu de execuție a 
+tubulaturii de ventilație cu 
+secțiunea circulară tip SPIRO și 
+piese specifice 
+OPTIM PROINSTALL S.R.L., 
+București 
+25.11.2025 
+25.11.2025 
+818. 
+017-05/4150-2024 
+Procedeu de fabricatie a 
+conductelor de aer cu sectiune 
+rectangulara si a pieselor 
+speciale 
+ 
+TEHNOGRUP EST SRL 
+24.10.2027 
+24.10.2026 
+819. 
+017-05/4151-2024 
+Procedeu de fabricatie a 
+conductelor de aer cu sectiune 
+circulara si a pieselor speciale 
+TEHNOGRUP EST SRL 
+24.10.2027 
+24.10.2026 
+820. 
+017-05/4165-2024 
+Procedeu de fabricare conducte
+de aer circulare şi piese speciale 
+pentru instalaţii  de ventilare 
+PROAER TECHNIK SRL 
+24.10.2027 
+24.10.2026 
+821. 
+017-05/4185-2024 
+Camine si rezervoare din rasini 
+poliesterice nesaturate armate 
+Amiblu România S.R.L. 
+24.10.2027
+24.10.2026
+
+## Pagina 90
+
+Ministerul Dezvoltării, Lucrărilor Publice și Administrației 
+cu fibre de sticla si insertie de 
+nisip 
+822. 
+017-05-4162-2024 
+Echipamente de tratare a apei 
+cu clor gazos 
+AQUA SYSTEM PLUS SA 
+24.10.2027
+24.10.2026 
+823. 
+017-05/4166-2024 
+Procedeu de fabricare conducte 
+de aer rectangulare şi piese 
+speciale pentru instalaţii de 
+ventilare 
+PROAER TECHNIK SRL 
+24.10.2027 
+24.10.2026 
+824. 
+017-05/4167-2024 
+Grile, clapete, plenumuri şi 
+accesorii pentru  instalaţii de 
+ventilare/climatizare 
+PROAER TECHNIK SRL 
+24.10.2027 
+24.10.2026 
+825. 
+017-05/4168-2024 
+Robinete şi vane pentru instalaţii 
+de apă 
+DELTA VALVES SpA, Italia 
+24.10.2027
+24.10.2026 
+826. 
+017-05/4169-2024 
+Ţevi şi fitinguri din răşini 
+poliesterice nesaturate armate 
+cu fibre de sticlă şi inserţie de 
+nisip 
+Amiblu Germany GmbH, 
+Trollenhagen, Germania 
+24.10.2027 
+24.10.2026 
+ 
+827. 
+017-05/4163-2024 
+Echipamente pentru dedurizarea 
+si denitrificarea apei 
+AQUA SYSTEM PLUS SA 
+24.10.2027
+24.10.2026 
+828. 
+017-05/4164-2024 
+Statii de epurare a apelor uzate 
+cu capacitati peste 50 L.E. 
+AQUA SYSTEM PLUS SA 
+24.10.2027
+24.10.2026 
+829. 
+017-05/4170-2024 
+Ţevi şi fitinguri din răşini 
+poliesterice nesaturate armate 
+cu fibre de sticlă şi inserţie de 
+nisip 
+Amiblu Poland 
+Sp.z o.o., Dabrowa Górnicza, 
+Polonia 
+24.10.2027 
+24.10.2026 
+830. 
+017-05/4171-2024 
+Procedeu de fabricaţie a 
+conductelor de aer, cu secțiune 
+rectangulară și a pieselor 
+speciale, pentru instalaţiile  de 
+ventilare și climatizare 
+Isovent Bau S.R.L 
+24.10.2027 
+24.10.2026 
+831. 
+017-05/4183-2024 
+Anemostate, duze şi difuzoare 
+pentru instalaţii de 
+ventilare/climatizare 
+PROAER TECHNIK SRL 
+24.10.2027 
+24.10.2026
+
+## Pagina 91
+
+Ministerul Dezvoltării, Lucrărilor Publice și Administrației 
+832. 
+017-05/4192-2024 
+Fitinguri din PEID pentru 
+instalaţii de apă 
+S.C. All Instal SRL
+ 
+24.10.2027
+24.10.2026 
+833. 
+Prelungire aviz tehnic 
+017-05/3795-2022 
+Racorduri flexibile şi extensibile, 
+din oțel inoxidabil, pentru 
+alimentare cu gaze naturale 
+Taizhou Kingo Gas Technology 
+Co., China 
+25.11.2025 
+25.11.2025 
+834. 
+Prelungire aviz tehnic 
+017-05/3796-2022 
+Fitinguri din alamă pentru 
+instalații de apă 
+Zhejiang Prosper Industrial 
+CO. LTD, China 
+25.11.2025
+25.11.2025 
+835. 
+Prelungire aviz tehnic 
+017-05/3772-2022 
+Conducte si fitinguri preizolate 
+pentru retele de termoficare, 
+incalzire si apa calda de consum 
+SC HIDROTERM SA 
+21.10.2025 
+21.10.2025 
+836. 
+Prelungire aviz tehnic 
+017-05/3775-2022 
+Procedeu de reabilitare 
+interioara a conductelor 
+RTi AUSTRIA GmbH - AUSTRIA 
+21.10.2025
+21.10.2025 
+837. 
+Prelungire aviz tehnic 
+017-05/3779-2022 
+Armături și fitinguri pentru 
+instalații de apa 
+VÁLVULAS ARCO S.L 
+25.11.2025
+25.11.2025 
+838. 
+Prelungire aviz tehnic 
+017-05/3780-2022 
+Armături și accesorii pentru 
+corpuri de încălzire 
+VÁLVULAS ARCO S.L. 
+25.11.2025
+25.11.2025 
+839. 
+Prelungire aviz tehnic 
+017-05/3781-2022 
+Fitinguri cu  îmbinare  prin  
+sertizare,  pentru țevi multistrat 
+VÁLVULAS ARCO S.L. 
+25.11.2025
+25.11.2025 
+840. 
+Prelungire aviz tehnic 
+017-05/3855-2023 
+Flanse libere din otel pentru 
+instalatii de apa si canalizare 
+HEBEI XINYUE HIGH PRESSURE 
+FLANGE AND PIPE FITTING CO 
+LTD - CHINA 
+30.03.2026 
+30.03.2026 
+841. 
+Prelungire aviz tehnic 
+017-05/3823-2023 
+Tevi si fitinguri din PP pentru 
+retele exterioare de canalizare 
+SC VALROM INDUSTRIE SRL
+26.01.2026
+26.01.2026 
+842. 
+Prelungire aviz tehnic 
+017-05/3856-2023 
+Fitinguri de compresiune si piese 
+de bransare pentru imbinarea 
+tevilor din 
+F.I.P. FORMATURA INTEZIONE 
+POLIMERI S.p.A. - ITALIA 
+30.03.2026 
+30.03.2026 
+843. 
+Prelungire aviz tehnic 
+017-05/3858-2023 
+Tevi si fitinguri din PE pentru 
+instalatii de canalizare 
+ 
+SC VALROM INDUSTRIE SRL 
+30.03.2026 
+30.03.2026 
+844. 
+018–05/264-2024 
+“Procedeu de realizare a 
+conductelor și pieselor speciale 
+cu secțiune rectangulară din 
+S.C. ALL4VENTILATION  S.R.L, 
+jud. ILFOV 
+24.10.2027 
+24.10.2026
+
+## Pagina 92
+
+Ministerul Dezvoltării, Lucrărilor Publice și Administrației 
+tabla de oțel zincată    pentru 
+instalații de ventilare” 
+845. 
+021-05/131-2024 
+Ţevi din PE-Xa şi fitinguri din 
+alamă pentru instalaţii de apă 
+ 
+REHAU Industries SE & Co. KG 
+Germania 
+24.10.2027 
+24.10.2026 
+846. 
+021-05/132-2024 
+Ţevi preizolate, fitinguri și 
+accesorii pentru instalații de apă
+REHAU Industries SE & Co. KG
+Germania 
+ 
+24.10.2027 
+24.10.2026 
+847. 
+021-05/153-2024 
+Fitinguri din PP cu etanşare prin 
+compresiune pentru instalaţii de 
+apă 
+NUPI INDUSTRIE ITALIANE 
+S.p.A 
+Italia 
+24.10.2027 
+24.10.2026 
+848. 
+021-05/154-2024 
+ 
+Cămine echipate cu module de
+pompare pentru ape uzate și/sau 
+pluviale 
+S.C. TEHNO WORLD S.R.L. 
+jud. Suceava 
+24.10.2027 
+24.10.2026 
+849. 
+021-05/155-2024 
+Baterii cu monocomandă pentru 
+instalaţii sanitare 
+NOVASERVIS spol s.r.o. Cehia 
+24.10.2027
+24.10.2026 
+850. 
+021-05/156-2024 
+Baterii cu dublă comandă pentru 
+instalaţii sanitare 
+NOVASERVIS spol s.r.o. Cehia 
+24.10.2027
+24.10.2026 
+851. 
+021-05/157-2024 
+Baterii cu termostat pentru 
+instalaţii sanitare 
+NOVASERVIS spol s.r.o. Cehia 
+24.10.2027
+24.10.2026 
+852. 
+021-05/158-2024 
+Distribuitoare/colectoare pentru 
+instalaţii 
+NOVASERVIS spol s.r.o. Cehia 
+24.10.2027
+24.10.2026 
+853. 
+021-05/163-2024 
+Rezervoare confecționate din 
+tablă ondulată pentru apă 
+VIACON ROMÂNIA, jud. Brașov 
+24.10.2027
+24.10.2026 
+854. 
+021-05/165-2024 
+Stații de epurare a apelor uzate 
+menajere, cu tehnologie SBR, cu 
+capacități de peste 50 L.E 
+S.C. NEDEIAS GROUP 
+S.R.L.LOC. jud. 
+Bistrița Năsăud 
+24.10.2027 
+24.10.2026 
+855. 
+021-05/166-2024 
+Piese de etanşare pentru ţevi, 
+cabluri în tuburi de protecţie sau 
+goluri carotate 
+Hauff-Technik GmbH & Co. KG
+Germania 
+24.10.2027 
+24.10.2026 
+856. 
+021-05/169-2024 
+Ţevi şi fitinguri din oţel cu 
+îmbinare prin sertizare pentru 
+instalaţii 
+Aalberts Integrated Piping 
+System B.V Olanda 
+24.10.2027 
+24.10.2026
+
+## Pagina 93
+
+Ministerul Dezvoltării, Lucrărilor Publice și Administrației 
+857. 
+021-05/167-2024 
+Vane fluture pentru instalatii de 
+apă 
+E.S VALVE LLC, China 
+24.10.2027
+24.10.2026 
+858. 
+021-05/168-2024 
+Supape de sens pentru instalatii de 
+apă 
+E.S VALVE LLC, China 
+24.10.2027
+24.10.2026 
+859. 
+021-01/008-2024 
+Produse din oțel pentru 
+consolidarea elementelor de 
+construcții din zidărie și beton: 
+Mapei Steel Bar și Mapewrap SG 
+Fiocco 
+MAPEI SpA 
+Milano, Italia 
+ 
+17.07.2027 
+17.07.2026 
+860. 
+021-03/059-2024 
+Pereți nestructurali rezistenți la 
+foc după criterile de etanșeitate la 
+foc și izolare termică la foc 
+realizați din profile de aluminiu 
+SMART EST PROIECT SRL 
+Focșani 
+17.07.2027 
+17.07.2026 
+861. 
+021-04/119-2024 
+Tub flexibil ″IDROSTOP MULTI″ din 
+policlorură de vinil pentru 
+injectări de impermeabilizare cu 
+rășini sau produse minerale în 
+rosturile construcțiilor 
+MAPEI SpA 
+Milano, Italia 
+ 
+17.07.2027 
+17.07.2026 
+862. 
+021-04/120-2024 
+Procedeu PURTOP PARKING 
+SYSTEM S pentru realizarea 
+pardoselilor parcărilor interioare şi 
+exterioare 
+MAPEI SpA 
+Milano, Italia 
+ 
+17.07.2027 
+17.07.2026 
+863. 
+021-04/127-2024 
+Beton rapid fără malaxare: Baumit 
+FixBeton 
+BAUMIT ROMANIA COM S.R.L.
+București 
+17.07.2027
+17.07.2026 
+864. 
+021-04/130-2024 
+Produse pentru finisaj 
+interior/exterior: grunduri, 
+vopsele, amorse 
+ADEPLAST SRL 
+ 
+17.07.2027 
+17.07.2026 
+865. 
+021-04/131-2024 
+Produse tip AERIA pentru finisaj 
+interior/exterior 
+ADEPLAST SRL
+ 
+17.07.2027
+17.07.2026 
+866. 
+017-03/532-2024 
+Pereti vitrati rezistenti la foc „E”, 
+„EI” si „EW” SCHÜCO 
+SC BALEAR IMPORT EXPORT SRL
+17.07.2027
+17.07.2026
+
+## Pagina 94
+
+Ministerul Dezvoltării, Lucrărilor Publice și Administrației 
+867. 
+016-01/549-2024 
+Oțel beton laminat la cald tip B 
+500, categoria de ductilitate C, 
+bare Φ8 ... Φ40 mm 
+AL EZZ DEKHEILA STEEL 
+COMPANY, Alexandria, Egipt 
+17.07.2027 
+17.07.2026 
+868. 
+016-01/550-2024 
+Extinde AT 016-01/512-
+2023 
+Oțel beton laminat la cald tip B 
+500, categoria de ductilitate C, 
+bare Φ 6...  Φ 40 mm, colaci Φ 
+8... Φ 16 mm 
+KAPTAN DEMIR ҪELIK ENDUSTRI 
+ve TICARET A.Ș., Tekirdağ, 
+Turcia 
+17.07.2027 
+17.07.2026 
+869. 
+016-01/554-2024 
+Oțel beton laminat la cald tip B 
+500, categoria de ductilitate C, 
+bare Φ 8...Φ 40 mm 
+FERRIERA VALSABBIA SpA, 
+Odolo, Italia 
+17.07.2027 
+17.07.2026 
+870. 
+016-04/2497-2024 
+Produse pentru pregătirea 
+suporturilor minerale - Baumit 
+FillPrimer, SanovaPrimer 
+Wopfinger Baustoffindustrie 
+GmbH, Austria 
+17.07.2027 
+17.07.2026 
+871. 
+016-04/2498-2024 
+Produs pentru închiderea 
+rosturilor placajelor din piatră 
+naturală și placajelor ceramice – 
+Baumacol PremiumFuge 
+SC BAUMIT ROMANIA COM SRL. 
+București 
+17.07.2027 
+17.07.2026 
+872. 
+016-04/2505-2024 
+Produse acrilo-siliconice pentru 
+finisaje: MAGIC EFECT-METALIC- 
+Vopsea cu efect metalic, MAGIC 
+EFECT- CRISTAL - Lac sigilant 
+SC EXPERT EXTREME PAINTS 
+SRL, Voluntari, jud. Ilfov, 
+punct de lucru: Belciugatele, 
+jud. Călărași 
+19.06.2027 
+19.06.2026 
+873. 
+016-04/2506-2024 
+Vopsele minerale și organice de 
+interior - MUREXIN 
+MUREXIN GmbH, Austria 
+17.07.2027
+17.07.2026 
+874. 
+016-04/2507-2024 
+Vopsea acrilică 
+Fassadenacrylfarbe RA 50 
+MUREXIN GmbH, Austria 
+17.07.2027
+17.07.2026 
+875. 
+016-04/2509-2024 
+Produse pentru pregătirea 
+suporturilor minerale și organice 
+- MUREXIN 
+MUREXIN GmbH, Austria 
+17.07.2027 
+17.07.2026 
+876. 
+003-02/673-2024 
+TABLĂ PLANĂ ŞI CUTATĂ DIN 
+OŢEL CU ACOPERIRE ZINCATĂ 
+SAU ORGANICĂ, CU GROSIME DE 
+MAXIM 0,4 MM 
+S.C. FIERCTC SIBEL S.R.L 
+17.07.2027 
+17.07.2026
+
+## Pagina 95
+
+Ministerul Dezvoltării, Lucrărilor Publice și Administrației 
+877. 
+003-03/482-2024 
+UȘI ŞI FERESTRE REZISTENTE LA 
+FOC DUPĂ CRITERIILE DE 
+ETANȘEITATE 
+LA  FOC ȘI IZOLARE TERMICĂ LA 
+FOC ȘI CU CARACTERISTICI DE 
+ETANȘARE LA FUM REALIZATE DIN 
+PROFILE DE ALUMINIU 
+ALIPLAST SERIA FR90 
+EURODESIGN SRL 
+ 
+17.07.2027 
+17.07.2026 
+878. 
+003-03/483-2024 
+PEREȚI NESTRUCTURALI 
+REZISTENȚI LA FOC DUPĂ 
+CRITERIILE DE ETANȘEITATE LA 
+FOC ȘI IZOLARE TERMICĂ LA FOC 
+REALIZAȚI DIN PROFILE DE 
+ALUMINIU ALIPLAST SERIA FR90 
+EURODESIGN SRL 
+ 
+17.07.2027 
+17.07.2026 
+879. 
+003-03/496-2024 
+ACCESORII METALICE PENTRU 
+ȊNCHIDERI ŞI ȊNVELITORI 
+S.C. FIERCTC SIBEL S.R.L.
+ 
+17.07.2027
+17.07.2026 
+880. 
+003-04/494-2024 
+ADEZIV ȘI MASĂ DE ȘPACLU CU 
+FIBRE DE ARMARE PENTRU VATĂ 
+BAZALTICĂ - DUF 300 
+S.C. SIPEX COMPANY S.A. 
+ 
+17.07.2027 
+17.07.2026 
+881. 
+001ST-01/155-2024 
+PROCEDEU DE REALIZARE A 
+GRINZILOR COMPUSE MTR®A – 
+MTR®T – MTR®C 
+METAL.RI SRL., Italia 
+ 
+17.07.2027 
+17.07.2026 
+882. 
+001ST-03/047-2024 
+UŞI DE INTERIOR REZISTENTE LA 
+FOC DIERRE TIP „SPLIT“, 1C/2C, E 
+60/120 EI2 60/120 – ITALIA 
+DIERRE S.p.A., Italia 
+ 
+17.07.2027 
+17.07.2026 
+883. 
+001SC-01/332-2024 
+CUPLE TERWA TIP ALIGATOR-ALK 
+PENTRU IMBINAREA MECANICA A 
+BARELOR DE OTEL BETON 
+SC TERWA CONSTRUCTION 
+SYSTEMS SRL, Ghimbav 
+17.07.2027 
+17.07.2026 
+884. 
+001SC-03/420-2024 
+SET TERMOIZOLANT – IZOMINERAL
+CELCO SA Constanța 
+17.07.2027
+17.07.2026 
+885. 
+001SC-01/333-2024 
+TOROANE PENTRU BETON 
+PRECOMPRIMAT – 1860 MPa și 
+1820 MPa 
+CB Trafilati Acciai S.p.A, Italia
+17.07.2027 
+17.07.2026
+
+## Pagina 96
+
+Ministerul Dezvoltării, Lucrărilor Publice și Administrației 
+886. 
+001SC-03/422-2024 
+TERMOIZOLAŢIE DIN FIBRE 
+CELULOZICE Ansonia I-Cell 
+SC SILKA ECO PAPER SRL Cluj-
+Napoca 
+17.07.2027
+17.07.2026 
+887. 
+001SC-04/899-2024 
+SPUME ȘI ADEZIVI POLIURETANICI 
+SENTOSA 
+Selena Industrial Technologies 
+sp. z o.o. 
+19.06.2027
+19.06.2026 
+888. 
+001SC-04/905-2024 
+ADEZIV PENTRU POLISTIREN ȘI 
+ADEZIV PENTRU VATĂ BAZALTICĂ
+MINDO S.A., Braşov 
+17.07.2027
+17.07.2026 
+889. 
+002-03/565-2024 
+BENZI DE IMPERMEABILIZARE 
+WATERSTOP-RX şi XP 
+CETCO POLAND, Cetco 
+Sp.z.o.o. S.K.A, Polonia 
+17.07.2027
+17.07.2026 
+890. 
+002-03/566-2024 
+Adeziv MAMUT FAST BOSTIK 
+BOSTIK BENELUX BV. Olanda 
+17.07.2027
+17.07.2026 
+891. 
+002-03/567-2024 
+Hidroizolaţie cu poliuree 
+EUROPOL 
+EUROPLASTIC S.R.L. 
+17.07.2027
+17.07.2026 
+892. 
+002-04/1673-2024 
+ADEZIV ŞI MASǍ DE ŞPACLU 
+PENTRU VATǍ MINERALǍ, CU 
+FIBRE 
+ROMFIX SF 36 ALB 
+FIROS S.A. 
+17.07.2027 
+17.07.2026 
+893. 
+002-04/1676-2024 
+PLǍCI ŞI PROFILE  DECORATIVE  
+ȘI TERMOIZOLANTE DIN 
+POLISTIREN 
+Feruccio Term Design 
+FERUCCIO DESIGN S.R.L. 
+17.07.2027 
+17.07.2026 
+894. 
+002-04/1677-2024 
+Modifica AT 002-
+04/1626-2023 
+VOPSELURI ŞI AMORSE
+DURAZIV / LUXENS /weberton 
+vivid 
+DURAZIV S.R.L. 
+17.07.2027 
+17.07.2026 
+895. 
+002-04/1678-2024 
+Modifica AT 002-
+04/1555-2022 
+PRODUSE ALCHIDICE PENTRU  
+PROTECȚIA 
+SUPRAFEȚELOR DIN METAL ȘI 
+LEMN 
+STICKY / SPORNIC 
+EVOLOR S.R.L. 
+17.07.2027 
+17.07.2026 
+896. 
+002-04/1679-2024 
+Modifica AT 002-
+04/1612-2023 
+PRODUSE DE FINISAJ 
+BONUSS / SPORNIC 
+EVOLOR S.R.L. 
+17.07.2027 
+17.07.2026
+
+## Pagina 97
+
+Ministerul Dezvoltării, Lucrărilor Publice și Administrației 
+897. 
+002-04/1680-2024 
+Modifica AT 002-
+04/1573-2022 
+AMORSǍ PERETE GATA DE 
+APLICARE - STIKY / PROFI WEISS 
+VOPSEA LAVABILǍ PENTRU 
+INTERIOR - PROFI WEISS / 
+SPORNIC 
+EVOLOR S.R.L. 
+17.07.2027 
+17.07.2026 
+898. 
+002-04/1681-2024 
+Modifica AT 002-
+04/1597-2023 
+Vopsea email pentru lemn, metal 
+şi zidǎrie  EFICIENT / SPORNIC 
+Lac pentru lemn EFICIENT / 
+SPORNIC 
+EVOLOR S.R.L. 
+17.07.2027 
+17.07.2026 
+899. 
+002-04/1682-2024 
+AMORSǍ DE CONTACT PENTRU 
+SUPORTURI MINERALE 
+DURAZIV CONTACT 
+DURAZIV S.R.L. 
+17.07.2027 
+17.07.2026 
+900. 
+002-04/1683-2024 
+ 
+Vopsea lavabilă pentru interior
+KRAFT ASEPSIS 
+DRUCKFARBEN ROMANIA S.R.L.
+17.07.2027
+17.07.2026 
+901. 
+002-04/1684-2024 
+Vopsea lavabilă albă pentru 
+interior şi exterior BAUART 
+Amorsă concentrată pentru 
+interor şi exterior BAUART 
+NANDESZ COMPANY S.R.L 
+17.07.2027 
+17.07.2026 
+902. 
+002-04/1685-2024 
+PANOURI PROFILATE DIN BETON 
+UȘOR PENTRU PLACĂRI PEREȚI ȘI 
+FAȚADE 
+BRUTT BETON PANEL 
+GRISCO CONSTRUCT S.R.L. 
+17.07.2027 
+17.07.2026 
+903. 
+002-04/1686-2024 
+ADEZIVI PENTRU LIPIREA 
+ELEMENTELOR DECORATIVE / 
+FINISAJ LA INTERIOR SI EXTERIOR 
+TIP ROXOLID 
+MEM Bauchemie GmbH a 
+Company of Bostik 
+17.07.2027 
+17.07.2026 
+904. 
+001SB-03/1039-2024 
+Vată termoizolantă Isoflect 
+Wolle 
+ISOFLECT INSULATION SRL 
+17.07.2027
+17.07.2026 
+905. 
+001SB-04/1733-2024 
+ 
+PRODUSE PENTRU PROTECŢIA ȘI 
+DECORAREA SUPRAFEȚELOR DIN 
+OȚEL, LEMN ȘI PIATRĂ 
+KÖBER SRL 
+17.07.2027 
+17.07.2026 
+906. 
+001SB-04/1734-2024 
+BANDĂ DE ETANŞARE ADEALU
+BMI GROUP FRANCE, FRANȚA
+17.07.2027
+
+## Pagina 98
+
+Ministerul Dezvoltării, Lucrărilor Publice și Administrației 
+17.07.2026
+907. 
+001SB-04/1735-2024 
+BENZI BUTILICE MONARFLEX 
+MONARFLEX S.R.O, SLOVACIA 
+17.07.2027
+17.07.2026 
+908. 
+004-01/026-2024 
+Procedeu de execuție a lucrărilor 
+din betoane simple si armate, cu 
+ciment  de tip CEM II/B-M 
+HOLCIM ROMANIA SA 
+17.07.2027 
+17.07.2026 
+909. 
+Prelungire aviz tehnic 
+021-03/021-2022 
+Produs de ignifugare – IGNIPROF 
+4C 
+MC SOLUȚII PROFESIONALE SRL
+21.09.2025
+21.09.2025 
+910. 
+Prelungire aviz tehnic 
+021-03/023-2022 
+Produs de ignifugare –
+FLOROSTING 
+DACORA IMPEX SRL, București
+21.09.2025
+21.09.2025 
+911. 
+Prelungire aviz tehnic 
+021-03/022-2022 
+Produs de ignifugare – PRIMOSAL 
+BURN PROTECTOR WP P4171 
+SC PRIMOSAL SRL, București 
+21.09.2025
+21.09.2025 
+912. 
+Prelungire aviz tehnic 
+021-03/024-2022 
+Produs de ignifugare – FLORO 
+FIRE PROOF 
+DACORA IMPEX SRL, București
+21.09.2025
+21.09.2025 
+913. 
+Prelungire aviz tehnic 
+021-03/025-2022 
+Produse Bituminoase Tytan 
+SELENA S.A, Polonia 
+21.09.2025
+21.09.2025 
+914. 
+Prelungire aviz tehnic 
+021-03/033-2023 
+Produse pentru hidroizolare 
+flexibilă 
+SC SELENA EUROMGA SRL 
+21.09.2025
+21.09.2025 
+915. 
+Prelungire aviz tehnic 
+021-03/036-2023 
+Produse pentru hidroizolare 
+flexibilă 
+SELENA S.A, Polonia 
+21.09.2025
+21.09.2025 
+916. 
+Prelungire aviz tehnic 
+021-04/035-2022 
+Produse pentru pregătirea 
+suporturilor (amorsă și grund 
+BAUCEM) 
+KUPRO 94 LTD, Gorna 
+Oryachovita, Bulgaria 
+21.09.2025 
+21.09.2025 
+917. 
+Prelungire aviz tehnic 
+021-04/036-2022 
+Vopsele lavabile pentru interior 
+și exterior – BAUCEM 
+KUPRO 94 LTD, Gorna 
+Oryachovita, Bulgaria 
+21.09.2025
+21.09.2025 
+918. 
+Prelungire aviz tehnic 
+021-04/040-2022 
+Adezivi pe bază de rășini 
+sintetice Tytan Professional 
+SELENA S.A, Polonia 
+21.09.2025
+21.09.2025 
+919. 
+Prelungire aviz tehnic 
+017-03/454-2022 
+Produs CONLIT 150 
+STEELPROTECT pentru protectia 
+la foc a structurilor metalice 
+ROCKWOOL POLSKA SP.Z.O.O. -
+POLONIA 
+20.01.2025 
+20.01.2025 
+920. 
+Prelungire aviz tehnic 
+017-03/455-2022 
+Protectie la foc CONLIT PLUS a 
+conductelor de ventilatie si 
+desfumare 
+ROCKWOOL POLSKA SP.Z.O.O. -
+POLONIA 
+20.01.2025 
+20.01.2025
+
+## Pagina 99
+
+Ministerul Dezvoltării, Lucrărilor Publice și Administrației 
+921. 
+Prelungire aviz tehnic 
+017-03/451-2022 
+Usi din aluminiu rezistente la foc 
+si etanse la fum EI-C tip ALUFIRE 
+ALUFIRE Sp.z.o.o. - POLONIA 
+23.11.2025
+23.11.2025 
+922. 
+Prelungire aviz tehnic 
+016-01/488-2022 
+Procedeu de consolidare a 
+elementelor structurale din 
+beton, zidărie, lemn și metal cu 
+fibre de carbon sub formă de 
+pânze, lamele, colțare, bare sau 
+șnururi 
+SC SIKA ROMÂNIA S.R.L, Brașov, 
+județul Brașov 
+21.09.2025 
+21.09.2025 
+923. 
+Prelungire aviz tehnic 
+016-01/499-2022 
+Tije autoforante cu canal de 
+injectare TITAN 
+S.C. FRIEDR. ISCHEBECK GmbH, 
+Ennepetal, GERMANIA 
+21.09.2025
+21.09.2025 
+924. 
+Prelungire aviz tehnic 
+016-01/505-2022 
+Adeziv epoxidic bicomponent -
+MC CarboSolid 1280 
+MC- BAUCHEMIE MÜLLER 
+GmbH& Co.KG, Germania 
+23.11.2025
+23.11.2025 
+925. 
+Prelungire aviz tehnic 
+016-02/405-2022 
+Bloc beton autoblocant cu 
+conținut de sticlă reciclată 
+S.C. REMONDIS TULCEA S.R.L.,
+23.11.2025
+23.11.2025 
+926. 
+Prelungire aviz tehnic 
+016-03/702-2022 
+Procedee pentru protecția la apă 
+a elementelor de construcții din 
+beton și zidărie de cărămidă pe 
+bază de produse poliuretanice: 
+”PURINJECT” 
+ADCOS NV, Belgia 
+19.10.2025 
+19.10.2025 
+927. 
+Prelungire aviz tehnic 
+016-03/703-2022 
+Procedeu ″MAPEI″ pentru 
+realizarea hidroizolației 
+acoperișurilor terasă cu 
+membrane bituminoase 
+POLYGLASS S.p.A, Italia 
+23.11.2025 
+23.11.2025 
+928. 
+Prelungire aviz tehnic 
+016-03/704-2022 
+Produs de protecție anticorozivă 
+și impermeabilizare - FLEXCOAT 
+SC ISOMAT ROMANIA SRL 
+23.11.2025
+23.11.2025 
+929. 
+Prelungire aviz tehnic 
+016-04/2362-2022 
+Produs poliuretanic ″Mapecoat 
+PU 20N″ pentru protecția 
+membranelor hidroizolatoare 
+poliureice 
+MAPEI S.p.A, Italia 
+19.10.2025 
+19.10.2025 
+930. 
+Prelungire aviz tehnic 
+016-04/2364-2022 
+Profile cu plasă din fibre de 
+sticlă pentru sisteme 
+termoizolante 
+GI Plast Ltd., Bulgaria 
+19.10.2025 
+19.10.2025
+
+## Pagina 100
+
+Ministerul Dezvoltării, Lucrărilor Publice și Administrației 
+931. 
+Prelungire aviz tehnic 
+016-04/2371-2022 
+Pardoseli supraînălțate –
+QUATTRO W40, QUATTRO ST 
+încapsulate 
+S.C. QUATTRO PAVIMENTE 
+TEHNICE S.R.L 
+23.11.2025 
+23.11.2025 
+932. 
+Prelungire aviz tehnic 
+016-04/2372-2022 
+Profile metalice pentru pardoseli 
+supraînălțate - ″S″ 
+S.C. CARSON EST S.R.L 
+23.11.2025
+23.11.2025 
+933. 
+Prelungire aviz tehnic 
+016-04/2374-2022 
+Emailuri: OSKAR TEMPERATURI 
+ÎNALTE, OSKAR DIRECT PE 
+RADIATOR, OSKAR GLITTER 
+EFFECT, OSKAR METALLIC 
+EFFECT LUCIOS, OSKAR METALLIC 
+EFFECT MAT 
+Cosmos Lac AE, Grecia 
+23.11.2025 
+23.11.2025 
+934. 
+Prelungire aviz tehnic 
+016-04/2376-2022 
+Produs în pastă pentru 
+pregătirea suporturilor minerale 
+interioare: OSKAR BETON EFECT 
+PPG COATINGS NEDERLAND 
+B.V., Olanda 
+19.10.2025 
+19.10.2025 
+935. 
+Prelungire aviz tehnic 
+016-04/2377-2022 
+Produs în pastă pentru 
+pregătirea suporturilor minerale 
+- Oskar Pro Expert Beton 
+PPG ROMANIA SA, București 
+19.10.2025 
+19.10.2025 
+936. 
+Prelungire aviz tehnic 
+016-04/2378-2022 
+Vopsele în dispersie apoasă 
+ʺOskar Superweissʺ 
+PPG ROMANIA SA, București 
+19.10.2025
+19.10.2025 
+937. 
+Prelungire aviz tehnic 
+016-04/2379-2022 
+Vopsele în dispersie apoasă și 
+amorse pentru pregătirea 
+suprafețelor minerale: Oskar 
+Super Culoare (Bază de 
+colorare), Oskar Coloris, Oskar 
+Pigment Super Concentrat, Oskar 
+Amorsă Albă, Oskar Amorsă Zero 
+Mucegai 
+PPG ROMANIA SA, București 
+23.11.2025 
+23.11.2025 
+938. 
+Prelungire aviz tehnic 
+016-04/2380-2022 
+Vopsea acrilică – ʺEMEX AQ BARʺ 
+S.C. ROMTEHNOCHIM S.R.L 
+23.11.2025
+23.11.2025 
+939. 
+Prelungire aviz tehnic 
+016-04/2381-2022 
+Produse pentru etanșarea 
+rosturilor structurilor: PVC-P 
+SIKA® WATERBARS, SIKA WESTEC 
+Waterbars, SIKADUR COMBIFLEX® 
+SIKA AG 
+21.09.2025 
+21.09.2025
+
+## Pagina 101
+
+Ministerul Dezvoltării, Lucrărilor Publice și Administrației 
+SG, SIKA® DILATEC, SIKA SWELL®, 
+SIKA®FUKO, DB3 x 100 
+940. 
+Prelungire aviz tehnic 
+016-04/2382-2022 
+Produse pentru 
+impermeabilizarea elementelor 
+de construcție subterane și 
+supraterane 
+ 
+SIKA AG 
+21.09.2025 
+21.09.2025 
+941. 
+Prelungire aviz tehnic 
+016-04/2383-2022 
+Produse lichide pentru 
+pregătirea suporturilor minerale: 
+DEKO G8520 GRUND 
+CONSTRUCȚII, DEKO GRUND PS-
+112, DEKO G8400 CONTACT 
+GRUND, DEKO G8410 GRUND 
+CONTACT CU NISIP 
+ORGACHIM JSC, Bulgaria 
+23.11.2025 
+23.11.2025 
+942. 
+Prelungire aviz tehnic 
+016-04/2386-2022 
+Adeziv și masă de șpaclu pentru 
+montarea și nivelarea plăcilor 
+termoizolante din polistiren: 
+ETICS-FIX 
+SC ISOMAT ROMANIA SRL 
+23.11.2025 
+23.11.2025 
+943. 
+Prelungire aviz tehnic 
+016-04/2387-2022 
+Adezivi de montaj pentru 
+elemente de construcții – 
+MOMENT FIX WOOD, MOMENT FIX 
+DECOR, MOMENT FIX PVC& ALU, 
+MOMENT FIX MIRRORS&PANELS 
+HENKEL AG&Co. KgaA, 
+Germania 
+23.11.2025 
+23.11.2025 
+944. 
+Prelungire aviz tehnic 
+016-04/2389-2022 
+Produse poliuretanice: PRIMER-
+PU140, PRIMER-PU100, 
+ACCELERATOR-5000 
+ISOMAT SA, Grecia 
+23.11.2025 
+23.11.2025 
+945. 
+Prelungire aviz tehnic 
+016-04/2390-2022 
+Amorse pentru pregătirea 
+suporturilor minerale: MLA-
+PRIMER, ETICS-PRIMER 
+SC ISOMAT ROMANIA SRL 
+23.11.2025 
+23.11.2025 
+946. 
+Prelungire aviz tehnic 
+016-04/2391-2022 
+Vopsele în dispersie apoasă: 
+ISOMAT COLOR NATURE ECO, 
+ISOMAT COLOR PREMIUM MATT 
+SC ISOMAT ROMANIA SRL, 
+Pantelimon 
+23.11.2025 
+23.11.2025
+
+## Pagina 102
+
+Ministerul Dezvoltării, Lucrărilor Publice și Administrației 
+947. 
+Prelungire aviz tehnic 
+016-04/2397-2022 
+Chit de rosturi pentru placaje 
+ceramice și din piatră naturală: 
+PRIMUS MultiColor 
+SOCIETATEA PATRU MÂINI 
+CARPATIA SRL 
+23.11.2025 
+23.11.2025 
+948. 
+Prelungire aviz tehnic 
+016-04/2398-2022 
+Procedeu de combatere a 
+igrasiei zidurilor – FREEZTEQ DPC 
+SYSTEM 
+FREEZTEQ INTERNATIONAL 
+LTD, Marea Britanie 
+23.11.2025 
+23.11.2025 
+949. 
+Prelungire aviz tehnic 
+016-04/2399-2022 
+Vopsele în dispersie apoasă: 
+DEKO CREATIVE EFFECT LAZURĂ, 
+DEKO CREATIVE EFECT TABLĂ DE 
+SCRIS/DEKO CREATIVE EFFECT 
+BLACKBOARD, DEKO CREATIVE 
+EFFECT LAZURĂ PERLATĂ 
+ORGACHIM JSC, Bulgaria 
+23.11.2025 
+23.11.2025 
+950. 
+Prelungire aviz tehnic 
+016-04/2402-2022 
+Produs pentru pregătirea 
+suporturilor minerale: NOUA-
+BETON CONTACT 
+SC EXPERT EXTREME PAINTS 
+SRL 
+23.11.2025 
+23.11.2025 
+951. 
+Prelungire aviz tehnic 
+016-04/2403-2022 
+Vopsele și amorsă în dispersie 
+apoasă: Vopsea lavabilă interior 
+colorată, Vopsea lavabilă 
+interior, Vopsea lavabilă 
+exterior, Vopsea interior, Vopsea 
+baie și bucătărie, Amorsă de 
+Perete 
+S.C. EXPERT EXTREME PAINTS 
+S.R.L 
+23.11.2025 
+23.11.2025 
+952. 
+Prelungire aviz tehnic 
+016-04/2404-2022 
+Vopsele acrilo-stirenice și 
+acrilice: NOUA-VOPSEA 
+INTERIOR, NOUA-VOPSEA 
+LAVABILĂ EXTERIOR, MONT 
+BLANC VOPSEA INTERIOR, MONT 
+BLANC VOPSEA EXTERIOR, MAGIC 
+EFECT și NOUA Amorsă acrilică 
+EXPERT EXTREME PAINTS S.R.L
+23.11.2025 
+23.11.2025 
+953. 
+Prelungire aviz tehnic 
+016-04/2405-2022 
+Procedeu ″ULTRATOP LOFT″ 
+pentru realizarea finisajelor 
+interioare în clădiri civile 
+MAPEI S.p.A, Italia 
+23.11.2025 
+23.11.2025
+
+## Pagina 103
+
+Ministerul Dezvoltării, Lucrărilor Publice și Administrației 
+954. 
+Prelungire aviz tehnic 
+016-04/2465-2023 
+Emailuri acrilice și alchidice: 
+CASABELLA AQUA Lucios- Email 
+pe bază de apă, CASABELLA 
+EMAIL, SPOR EMAIL, PROTECT 
+PLUS/ PROTECTA EMAIL 2 ÎN 1, 
+VINAROM EMAIL/ VINAROM 
+VOPSEA PENTRU UZ GENERAL 
+ORGACHIM JSC, Bulgaria 
+23.11.2025 
+23.11.2025 
+955. 
+Prelungire aviz tehnic 
+003-01/183-2023 
+OȚEL BETON LAMINAT LA CALD 
+TIP B500B ŞI B500C, BARE DE LA 
+10 MM LA 32 MM 
+DONALAM SRL 
+31.08.2025 
+31.08.2025 
+956. 
+Prelungire aviz tehnic 
+003-02/667-2022 
+ANSAMBLU DE COMPARTIMENTĂRI 
+RELOCABILE MAARS 
+MAARS PARTITIONING SYSTEMS 
+BV 
+ 
+21.09.2025 
+21.09.2025 
+957. 
+Prelungire aviz tehnic 
+003-02/668-2022 
+PEREŢI FONICI, MOBILI, DE 
+COMPARTIMENTARE A SPAŢIILOR 
+DESCHISE 
+ESPERO BV
+SLUISWEGG, 26-28 
+WAALWIJK – OLANDA 
+ 
+19.10.2025 
+19.10.2025 
+958. 
+003-03/484-2024 
+UȘI ȘI FERESTRE TEHNICE 
+REZISTENTE LA FOC DUPĂ 
+CRITERIILE DE ETANȘEITATE LA  
+FOC ȘI IZOLARE TERMICĂ LA FOC 
+ȘI CU CARACTERISTICI DE 
+ETANȘARE LA FUM 
+REALIZATE DIN  PROFILE DE 
+ALUMINIU ALUPROF SERIILE MB-
+60E EI ȘI MB-78EI 
+S.C. Arcade  Doors  S.R.L. 
+31.08.2025 
+31.08.2025 
+959. 
+003-03/485-2024 
+PEREȚI NESTRUCTURALI 
+REZISTENȚI LA FOC DUPĂ 
+CRITERIILE DE ETANȘEITATE LA 
+FOC ȘI IZOLARE TERMICĂ LA FOC 
+REALIZAȚI DIN PROFILE DE 
+S.C. Arcade  Doors  S.R.L. 
+19.10.2025 
+19.10.2025
+
+## Pagina 104
+
+Ministerul Dezvoltării, Lucrărilor Publice și Administrației 
+ALUMINIU ALUPROF SERIILE MB-
+60E EI, MB-78 EI ȘI MB-118 EI 
+960. 
+003-03/491-2024 
+PEREȚI NESTRUCTURALI 
+REZISTENȚI LA FOC DUPĂ 
+CRITERIILE DE ETANȘEITATE LA 
+FOC ȘI IZOLARE TERMICĂ LA FOC 
+REALIZAȚI DIN PROFILE DE 
+ALUMINIU ALUPROF 
+S.C. Inter Max S.R.L. 
+19.10.2025 
+19.10.2025 
+961. 
+Prelungire aviz tehnic 
+003-04/486-2022 
+ADEZIVI ŞI MASE DE ŞPACLU 
+PENTRU SISTEME 
+TERMOIZOLANTE: „CELCO TERM” 
+ȘI „CELCO VATOTHERM” 
+CELCO S.A.
+Sos. Industrială, Nr. 5, 
+Constanţa – România 
+ 
+21.09.2025 
+21.09.2025 
+962. 
+Prelungire aviz tehnic 
+003-04/487-2022 
+INDICATOARE TACTILE DIN OŢEL 
+INOXIDABIL – PIESE DE 
+AVERTIZARE ŞI DIRECŢIONARE 
+PENTRU PERSOANE CU DEFICIENŢE 
+DE VEDERE 
+ROUTE METAL PRODUCTS 
+(Shanghai) Co. Ltd. 
+ 
+21.09.2025 
+21.09.2025 
+963. 
+Prelungire aviz tehnic 
+003-04/488-2022 
+PRODUSE PREDOZATE PENTRU 
+ȘAPE UȘOARE IZO-PAT 
+S.C. PROCEMA PERLIT S.R.L.
+ 
+21.09.2025
+21.09.2025 
+964. 
+Prelungire aviz tehnic 
+001ST-02/092-2022 
+PANOURI IZOLATOARE PENTRU 
+ACOPERIŞURI TIP KS1000 XD (XM) 
+DIN STRAT METALIC, SPUMA 
+RIGIDĂ IPN ŞI MEMBRANĂ 
+IZOLATOARE, PENTRU DISTANŢE 
+MARI ÎNTRE PUNCTELE DE 
+REZEMARE 
+KINGSPAN Sp. Z o.o. (POLONIA)
+Ul. Przemyslowa 20, 27-300 
+LIPSKO, Polonia 
+ 
+31.08.2025 
+31.08.2025 
+965. 
+Prelungire aviz tehnic 
+001SC-02/666-2022 
+PROCEDEE DE REALIZARE A 
+PEREŢILOR, TAVANELOR 
+SUSPENDATE, PLĂCILOR DE 
+PEREŢI, ŞARPANTELOR ŞI 
+PLANŞEELOR CU PLĂCI DIN GIPS 
+ARMATE CU FIBRE DE CELULOZĂ –
+KNAUF VIDIWALL 
+SC KNAUF GIPS SRL, Bucureşti
+31.08.2025 
+31.08.2025
+
+## Pagina 105
+
+Ministerul Dezvoltării, Lucrărilor Publice și Administrației 
+966. 
+Prelungire aviz tehnic 
+002-04/1561-2022 
+VOPSELE LAVABILE
+STAR şi VYPO 
+PAINTSTAR S.R.L. 
+31.08.2025
+31.08.2025 
+967. 
+Prelungire aviz tehnic 
+002-04/1566-2022 
+Mortar adeziv pentru polistiren şi 
+masǎ de şpaclu T100 
+FIROS S.A. 
+31.08.2025
+31.08.2025 
+968. 
+Prelungire aviz tehnic 
+002-04/1567-2022 
+Mortar adeziv şi masǎ de şpaclu 
+pentru termosistem T100 Plus 
+FIROS S.A. 
+31.08.2025
+31.08.2025 
+969. 
+Prelungire aviz tehnic 
+002-04/1568-2022 
+Mortar adeziv şi masǎ de şpaclu 
+pentru termosistem 
+T200 Premium 
+FIROS S.A. 
+31.08.2025 
+31.08.2025 
+970. 
+Prelungire aviz tehnic 
+002-04/1569-2022 
+Mortar adeziv şi masǎ de şpaclu 
+pentru placi de polistiren 
+MEŞTERICǍ UNIVERSAL FIX 
+SIPEX COMPANY S.A. 
+31.08.2025 
+31.08.2025 
+971. 
+Prelungire aviz tehnic 
+001SB-01/451-2022 
+Bolțari utilizând agregate din 
+sticlă reciclată 
+ASISTE TERA SRL 
+31.08.2025
+31.08.2025 
+972. 
+Prelungire aviz tehnic 
+001SB-01/458-2022 
+CASETĂ PENTRU CONTINUITATEA 
+ARMĂTURILOR LA ROSTURI - 
+STABOX® 
+MAX FRANK GmbH&Co.KG, 
+Germania 
+31.08.2025 
+31.08.2025 
+973. 
+Prelungire aviz tehnic 
+001SB-02/1141-2022 
+Pereți modulari de 
+compartimentare ESPERO 
+ 
+WALLRITE SRL 
+21.09.2025 
+21.09.2025 
+974. 
+Prelungire aviz tehnic 
+001SB-03/998-2022 
+Adezivi Bostik PROFESSIONAL
+ 
+BOSTIK ROMANIA SRL, JUDEȚ 
+ILFOV 
+21.09.2025
+21.09.2025 
+975. 
+Prelungire aviz tehnic 
+001SB-03/1001-2022 
+PRODUSE BITUMINOASE SUB 
+FORMĂ LICHIDĂ SAU DE PASTĂ 
+BMI ICOPAL Sp. z o.o., POLONIA
+19.10.2025
+19.10.2025 
+976. 
+Prelungire aviz tehnic 
+001SB-04/1598-2022 
+VOPSELE ÎN DISPERSIE APOASĂ DE 
+INTERIOR ȘI EXTERIOR: FASSADE 
+V8910, KÖBER WEISS V8611HU, 
+EXTRA WEISS V4220 
+KÖBER SRL 
+31.08.2025 
+31.08.2025 
+977. 
+Prelungire aviz tehnic 
+001SB-04/1599-2022 
+VOPSELE NUANȚATE DE INTERIOR 
+ȘI EXTERIOR SERIA V8000 
+KÖBER SRL 
+31.08.2025
+31.08.2025 
+978. 
+Prelungire aviz tehnic 
+001SB-04/1607-2022 
+Adezivi pentru construcții ISOMAT 
+AK-T33 și ISOMAT AK-PARQUET 
+ISOMAT S.A., GRECIA 
+21.09.2025
+21.09.2025
+
+## Pagina 106
+
+Ministerul Dezvoltării, Lucrărilor Publice și Administrației 
+979. 
+Prelungire aviz tehnic 
+001SB-04/1609-2022 
+PRODUSE DE PROTECŢIE 
+ANTICOROZIVĂ A SUPRAFEȚELOR 
+METALICE: GRUND NATIONAL 
+HIGH SOLID AU 590, EMAIL 
+NATIONAL HIGH SOLID AU 590, 
+GRUND NATIONAL HIGH SOLID A 
+530 ȘI EMAIL NATIONAL HIGH 
+SOLID A 530 
+NATIONAL PAINTS FACTORIES 
+COMPANY SA 
+21.09.2025 
+21.09.2025 
+980. 
+021-02/097-2024 
+Procedeu utilizat în termoizolația 
+intrărilor windfangurilor și 
+intradosul planșeului peste subsol
+TERRA GAZ CONSTRUCT SRL 
+18.09.2027 
+18.09.2026 
+981. 
+021-02/098-2024 
+Balustrade din sticlă cu suporți 
+din aluminiu 
+CELINE PROPERTY 
+DEVELOPMENT SRL 
+18.09.2027
+18.09.2026 
+982. 
+021-03/066-2024 
+Procedeu utilizat în termoizolația 
+teraselor clădirilor 
+TERRA GAZ CONSTRUCT SRL 
+18.09.2027
+18.09.2026 
+983. 
+021-03/067-2024 
+Soluție ignifugă de interior pentru 
+lemn SETISTOP-S 
+SETICO SRL Timișoara, jud. 
+Timiș 
+18.09.2027
+18.09.2026 
+984. 
+021-04/132-2024 
+Amorse (grunduri) pentru 
+pregătirea suporturilor minerale
+YA-YA COLOR SRL 
+18.09.2027
+18.09.2026 
+985. 
+021-04/134-2024 
+Produse pentru finisare (pigmenți, 
+glitter) 
+YA-YA COLOR SRL 
+18.09.2027
+18.09.2026 
+986. 
+021-04/135-2024 
+Plase din fibre de sticlă – BICO 
+EXPERT 
+SC BICO INDUSTRIES SA 
+18.09.2027
+18.09.2026 
+987. 
+021-04/136-2024 
+Amorsă pentru pregătirea 
+suporturilor interioare 
+Betoncontact 
+PRO ACTIV SRL 
+18.09.2027 
+18.09.2026 
+988. 
+017-03/531-2024 
+Trape si usi de inspectie/vizitare 
+rezistente la foc FF Systems 
+FF SYSTEMS GmbH - GERMANIA
+18.09.2027
+18.09.2026 
+989. 
+017-03/533-2024 
+Procedeu de protectie la foc pe 
+baza de cortine rezistente la foc 
+tip BACH SUPER FIRE si ansamblu 
+de sprinklere 
+BACH – FIRE PROTECTION LDA -
+PORTUGALIA 
+18.09.2027 
+18.09.2026
+
+## Pagina 107
+
+Ministerul Dezvoltării, Lucrărilor Publice și Administrației 
+990. 
+017-03/534-2024 
+Protectii la foc pentru treceri de 
+cabluri, tevi si conducte - 
+PROMAT 
+PROMAT INTERNATIONAL - 
+BELGIA 
+18.09.2027 
+18.09.2026 
+991. 
+017-03/535-2024 
+Procedee de realizare a 
+imbinarilor liniare rezistente la 
+foc Rigips 
+Saint-Gobain Construction 
+Products Romania s.r.l 
+18.09.2027 
+18.09.2026 
+992. 
+017-03/536-2024 
+Procedee de realizare a 
+ecranelor de protectie 
+rezistente la foc Rigips 
+ 
+Saint-Gobain Construction 
+Products Romania s.r.l 
+18.09.2027 
+18.09.2026 
+993. 
+017-03/544-2024 
+Produs DOSSOLAN 3000 pentru 
+protectia la foc a planseelor din 
+lemn, beton, metal 
+DAUSSAN SAS - FRANTA 
+18.09.2027 
+18.09.2026 
+994. 
+017-03/545-2024 
+Produs DOSSOLAN 3000 pentru 
+protectia la foc a structurilor 
+metalice 
+DAUSSAN SAS - FRANTA 
+18.09.2027 
+18.09.2026 
+995. 
+016-01/553-2024 
+Oțel beton laminat la cald tip 
+B500B și B500C, bare Ø8...Ø 40 
+mm 
+PROMET STEEL JSC, Debelt, 
+Bulgaria 
+18.09.2027 
+18.09.2026 
+996. 
+016-01/555-2024 
+Georețea “GEONET GST 310 UV” 
+pe bază de polietilenă de înaltă 
+densitate pentru protecția 
+taluzurilor împotriva eroziunii 
+INOVECO S.R.L. 
+18.09.2027 
+18.09.2026 
+997. 
+016-01/556-2024 
+Oțel beton laminat la cald tip B 
+500, categoria de  ductilitate C, 
+bare Ø8 ... Ø 32 mm, colaci Ø 8 
+... Ø16 mm 
+Acciaierie di Sicilia SpA 
+(Membră a Grupului  Alfa 
+Acciai), Catania, Italia 
+  18.09.2027 
+18.09.2026 
+998. 
+016-03/726-2024 
+Paste siliconice etanșante: 
+CERESIT CP27 AQUABLOCK, 
+CERESIT CP30 
+HENKEL KgaA, Germania 
+18.09.2027 
+18.09.2026 
+999. 
+016-04/2488-2024 
+Adeziv și masă de șpaclu pentru 
+montarea și nivelarea plăcilor 
+termoizolante din polistiren: 
+SIKA ROMANIA S.R.L., Brașov, 
+jud. Brașov, punct de lucru: 
+18.09.2027 
+18.09.2026
+
+## Pagina 108
+
+Ministerul Dezvoltării, Lucrărilor Publice și Administrației 
+SikaHome Insulate Polystyrene 
+white 
+fabrica 1642 Cordun, jud. 
+Neamț 
+1000.
+016-04/2489-2024 
+Adeziv și masă de șpaclu pentru 
+montarea și nivelarea plăcilor 
+termoizolante din polistiren: 
+SikaHome Insulate Polystyrene 
+white 
+SIKA ROMANIA S.R.L., Brașov, 
+jud. Brașov, punct de lucru: 
+fabrica 1640 Corlătești, jud. 
+Prahova 
+18.09.2027 
+18.09.2026 
+1001.
+016-04/2490-2024 
+Adeziv și masă de șpaclu pentru 
+montarea și nivelarea plăcilor 
+termoizolante din polistiren: 
+SikaHome Insulate Polystyrene 
+white 
+SIKA ROMANIA S.R.L., Brașov, 
+jud. Brașov, punct de lucru: 
+fabrica 1643 Ișalnița, jud. Dolj
+18.09.2027 
+18.09.2026 
+1002.
+016-04/2491-2024 
+Adeziv și masă de șpaclu pentru 
+montarea și nivelarea plăcilor 
+termoizolante din polistiren: 
+SikaHome Insulate Polystyrene 
+white 
+SIKA ROMANIA S.R.L, Brașov, 
+jud. Brașov, punct de lucru: 
+fabrica 1641 Oradea, jud. Bihor
+18.09.2027 
+18.09.2026 
+1003.
+016-04/2495-2024 
+Adeziv în dispersie pentru 
+elemente de construcții din 
+lemn - MOMENT FIX WOOD 
+HENKEL KgaA, Germania 
+18.09.2027 
+18.09.2026 
+1004.
+016-04/2496-2024 
+Adezivi pentru produse din lemn 
+- MOMENT WOOD EXPRESS, 
+MOMENT WOOD WATERPROOF 
+HENKEL MAGYARORSZAG Kft., 
+Ungaria 
+18.09.2027 
+18.09.2026 
+1005.
+016-04/2499-2024 
+Procedeu pentru termoizolarea 
+tavanelor garajelor și 
+subsolurilor clădirilor - Ceresit 
+Ceretherm Multipor Garage 
+HENKEL ROMANIA S.R.L., 
+București 
+18.09.2027 
+18.09.2026 
+1006.
+016-04/2501-2024 
+Amorsă pentru suprafețe 
+minerale absorbante: CERESIT 
+CT 17 
+HENKEL ROMANIA OPERATIONS 
+S.R.L, Câmpia Turzii, jud. Cluj
+18.09.2027 
+18.09.2026 
+1007.
+016-04/2502-2024 
+Adezivi pentru lipirea și 
+nivelarea panourilor 
+termoizolante din vată minerală 
+HENKEL ROMANIA OPERATIONS 
+S.R.L., Câmpia Turzii, jud. Cluj
+18.09.2027 
+18.09.2026
+
+## Pagina 109
+
+Ministerul Dezvoltării, Lucrărilor Publice și Administrației 
+și polistiren - CERESIT CT180, 
+CERESIT CT190, CERESIT 
+THERMOUNIVERSAL, CERESIT CT 
+81, CERESIT CT 82 
+1008.
+016-04/2503-2024 
+Adezivi pentru lipirea și 
+nivelarea panourilor 
+termoizolante din vată minerală 
+și polistiren - CERESIT CT180, 
+CERESIT CT190, CERESIT 
+THERMOUNIVERSAL 
+HENKEL ROMÂNIA OPERATIONS 
+S.R.L., Roznov, jud. Neamț 
+18.09.2027 
+18.09.2026 
+1009.
+016-04/2504-2024 
+Adezivi pentru lipirea și 
+nivelarea panourilor 
+termoizolante din vată minerală 
+și polistiren - CERESIT CT180, 
+CERESIT CT190, CERESIT 
+THERMOUNIVERSAL, CERESIT CT 
+81, CERESIT CT 82, CERESIT 
+CT87 
+HENKEL ROMANIA OPERATIONS 
+S.R.L., Pantelimon, jud. Ilfov 
+18.09.2027 
+18.09.2026 
+1010.
+016-04/2510-2024 
+Adezivi și mase de șpaclu pentru 
+lipirea și nivelarea plăcilor 
+termoizolante – MUREXIN 
+MUREXIN ROMANIA SRL, 
+Chitila, jud. Ilfov 
+18.09.2027 
+18.09.2026 
+1011.
+016-04/2511-2024 
+Adezivi pentru îmbrăcăminți de 
+pardoseli din lemn - MUREXIN 
+MUREXIN GmbH, Austria 
+18.09.2027
+18.09.2026 
+1012.
+016-04/2512-2024 
+Adezivi și mase de șpaclu pentru 
+montarea și nivelarea plăcilor 
+termoizolante: PRIMUS ADETERM 
+ADEZIV POLISTIREN, PRIMUS 
+ADEZIV TERMO OSB 
+SOCIETATEA PATRU MÂINI 
+CARPATIA S.R.L., Ploiești, jud. 
+Prahova 
+18.09.2027 
+18.09.2026 
+1013.
+016-04/2513-2024 
+Adezivi pentru parchet: 
+Ultrabond P913 2K Plus/ 
+Ultrabond P913 2K, Ultrabond 
+ECO P909 2K Plus / Ultrabond  
+MAPEI S.p.A, Italia 
+18.09.2027 
+18.09.2026
+
+## Pagina 110
+
+Ministerul Dezvoltării, Lucrărilor Publice și Administrației 
+ECO P909 2K, Ultrabond S965 1K, 
+Ultrabond  ECO S948 1K 
+1014.
+016-04/2514-2024 
+Produse pentru hidroizolarea 
+flexibilă a suprafețelor minerale: 
+MAPEGUM WPS, MAPEGUM 
+EPX/MAPEGUM EPX T 
+MAPEI S.p.A, Italia 
+18.09.2027 
+18.09.2026 
+1015.
+016-04/2515-2024 
+Produse lichide contra evaporării 
+rapide a apei –Mapecure E, 
+Mapecure S, Mapecure SRA 
+MAPEI S.p.A, Italia 
+18.09.2027 
+18.09.2026 
+1016.
+016-04/2516-2024 
+Procedeu pentru realizarea 
+placajelor pardoselilor fără 
+rosturi elastice, în spații cu 
+suprafețe mari – "Mapetex 
+system" 
+MAPEI S.p.A, Italia 
+18.09.2027 
+18.09.2026 
+1017.
+016-04/2517-2024 
+Amorse pentru pregătirea 
+suporturilor minerale și organice: 
+PRIMER G / MF/  MF EC PLUS / 
+EP / 3296, ECO PRIM T / GRIP / 
+PU 1K / PU 1K TURBO, ECO PRIM 
+GRIP PLUS, ECO PRIM T PLUS 
+MAPEI S.p.A, Italia 
+18.09.2027 
+18.09.2026 
+1018.
+016-04/2518-2024 
+Amorse pentru pregătirea 
+suporturilor minerale: Baumit 
+UniPrimer, Baumit 
+PremiumPrimer, Baumit Grund, 
+Baumit SuperPrimer, Baumit 
+BetonKontakt, Baumit 
+MultiPrimer, Baumit SperrGrund, 
+Baumit EasyPrimer 
+SC BAUMIT ROMANIA COM SRL, 
+București 
+18.09.2027 
+18.09.2026 
+1019.
+016-04/2519-2024 
+PLASE DIN FIBRE DE STICLĂ -
+Baumit DuoTex, Baumit StarTex, 
+Baumit StarTex Grob 
+Valmiera Glass Group, 
+Lituania 
+18.09.2027 
+18.09.2026 
+1020.
+016-04/2520-2024 
+Vopsele în dispersie apoasă: 
+Baumit SilikatColor, Baumit 
+Wopfinger Baustoffindustrie 
+GmbH, Austria 
+18.09.2027
+18.09.2026
+
+## Pagina 111
+
+Ministerul Dezvoltării, Lucrărilor Publice și Administrației 
+SilikonColor, Baumit 
+GranoporColor, Baumit 
+PuraColor, Baumit StarColor, 
+Baumit SanovaColor, Baumit 
+Divina Latex, Baumit KlimaColor 
+1021.
+016-04/2522-2024 
+Vopsele acrilice, silicatice și 
+siliconice - EMEX 
+ROMTEHNOCHIM S.R.L., 
+București 
+18.09.2027
+18.09.2026 
+1022.
+016-04/2532-2024 
+Extinde AT 016-04/2414-
+2023 
+ADEZIVI PENTRU CONSTRUCȚII 
+COMPAKT: Compakt adeziv 
+montaj, Compakt adeziv oglinzi, 
+Compakt adeziv polistiren, 
+Compakt adeziv HIGH TACK, 
+Compakt adeziv montaj 
+polimeric, Compakt adeziv 
+montaj transparent, Compact 
+etanșant adeziv cristal 
+transparent, Compakt etanșant 
+adeziv polimeric, COMPAKT – 
+adeziv poliuretanic universal 
+pistol 750 ml, COMPAKT – adeziv 
+poliuretanic universal aplicare 
+manual 750 ml 
+SELENA FM S.A., Varșovia, 
+Polonia 
+18.09.2027 
+18.09.2026 
+1023.
+004-01/027-2024 
+Beton de ciment preparat cu 
+material ceramic 
+STRABAG SRL-DIRECTIA RB 
+18.09.2027
+18.09.2026 
+1024.
+003-01/194-2024 
+OȚEL BETON LAMINAT LA CALD 
+TIP B500B ŞI B500C, 
+BARE DE LA 8 MM LA 32 MM 
+PJSC ARCELORMITTAL KRYVYI 
+RIH 
+50095 KRYVYI RIH, Ucraina 
+ 
+18.09.2027 
+18.09.2026 
+1025.
+003-01/195-2024 
+OȚEL BETON LAMINAT LA CALD 
+TIP B500B ŞI B500C, 
+COLACI DE LA 8 MM LA 16 MM 
+PJSC ARCELORMITTAL KRYVYI 
+RIH 
+50095 KRYVYI RIH, Ucraina 
+ 
+18.09.2027 
+18.09.2026
+
+## Pagina 112
+
+Ministerul Dezvoltării, Lucrărilor Publice și Administrației 
+1026.
+003-01/198-2024 
+PANOURI SUDATE DIN SÂRMĂ DE 
+OŢEL 
+DESTINATE UTILIZĂRILOR 
+GENERALE 
+S.C. FIERCTC SIBEL S.R.L. 
+ 
+18.09.2027 
+18.09.2026 
+1027.
+003-01/199-2024 
+OȚEL BETON LAMINAT LA CALD 
+TIP B500C, 
+BARE Ø8...Ø32 mm, COLACI 
+Ø8...Ø16 mm 
+ARCELORMITTAL ZENICA, 
+d.o.o. 
+72000 Zenica P.P. 12, Bosnia 
+şi Herţegovina 
+ 
+18.09.2027 
+18.09.2026 
+1028.
+003-01/200-2024 
+OȚEL BETON LAMINAT LA CALD 
+TIP B500B ȘI B500C, 
+BARE DE LA 8 MM LA 32 MM ȘI 
+COLACI DE LA 6 MM LA 12 MM 
+JSC MOLDOVA STEEL WORKS
+5500 RYBNITSA, Republica 
+Moldova 
+ 
+18.09.2027 
+18.09.2026 
+1029.
+001SC-02/681-2024 
+BALUSTRADE FABAL ALUMINIUM 
+SYSTEMS 
+FABAL ALUMINYUM SAN. TIC. 
+A.S., Turcia 
+18.09.2027
+18.09.2026 
+1030.
+001SC-03/418-2024 
+PROCEDEU DE REALIZARE A 
+ACOPERIȘURILOR INDUSTRIALE 
+UȘOARE MULTISTRAT 
+S.C. BAUDER S.R.L., Cluj-
+Napoca, România 
+18.09.2027 
+18.09.2026 
+1031.
+001SC-03/423-2024 
+ÎNVELITORI DIN TABLĂ ȘI 
+ACCESORII - PIEDRA 
+TO PIETRICICA SRL-Galați 
+18.09.2027
+18.09.2026 
+1032.
+001SC-03/424-2024 
+PRODUSE PENTRU COLECTAREA 
+ŞI EVACUAREA APELOR 
+PLUVIALE, SISTEM RHEINZINK 
+RHEINZINK GmbH & Co. KG., 
+Germania 
+18.09.2027 
+18.09.2026 
+1033.
+001SC-04/901-2024 
+PROCEDEE DE REALIZARE A 
+PARDOSELILOR SUPRAÎNĂLȚATE 
+INCOMBUSTIBILE KNAUF, CU GOL 
+TEHNIC 
+SC KNAUF GIPS SRL București 
+18.09.2027 
+18.09.2026 
+1034.
+001SC-04/906-2024 
+PRODUSE ACRILICE PENTRU 
+FINISAJ “HAIM” 
+SC POLICHIM SRL, România 
+18.09.2027
+18.09.2026 
+1035.
+001SC-04/907-2024 
+PLASE DIN FIBRE DE STICLĂ –
+MASTERNET - 90g(i75), 
+125g(E100L), 145g(E113L), 
+160g(E113L) 
+MASTERPLAST YU d.o.o. 
+SERBIA 
+18.09.2027 
+18.09.2026
+
+## Pagina 113
+
+Ministerul Dezvoltării, Lucrărilor Publice și Administrației 
+1036.
+001SC-04/908-2024 
+PROFILE ORNAMENTALE PENTRU 
+CONSTRUCȚII 
+KINGFISHER INTERNATIONAL 
+PRODUCTS B.V., Țările de Jos 
+18.09.2027
+18.09.2026 
+1037.
+002-04/1687-2024 
+Bandă adezivă ranforsată ISOVER 
+DRAFTEX PROFI 
+MDE Converting SRL 
+18.09.2027
+18.09.2026 
+1038.
+002-04/1688-2024 
+VOPSEA LAVABILĂ PENTRU BAIE 
+ȘI BUCĂTĂRIE 
+LUXENS 
+EVOLOR S.R.L. 
+18.09.2027 
+18.09.2026 
+1039.
+002-04/1689-2024 
+GRUND AMORSĂ PENTRU 
+TENCUIALĂ DECORATIVĂ STICKY 
+VOPSEA LAVABILĂ PENTRU 
+EXTERIOR BLANK 
+EVOLOR S.R.L. 
+18.09.2027 
+18.09.2026 
+1040.
+002-04/1690-2024 
+Modifica AT 002-
+04/1594-2023 
+GRUND AMORSǍ PENTRU 
+TENCUIELI DECORATIVE 
+BONUSS / LUXENS / SPORNIC 
+EVOLOR S.R.L. 
+18.09.2027 
+18.09.2026 
+1041.
+002-04/1691-2024 
+Modifica AT 002-
+04/1549-2022 
+VOPSELE ŞI AMORSE PENTRU 
+INTERIOR ŞI EXTERIOR 
+STICKY, CORAL, ETALON 
+EVOLOR S.R.L. 
+18.09.2027 
+18.09.2026 
+1042.
+002-04/1692-2024 
+Vopsea lavabilǎ albǎ pentru 
+interior DALBA 
+Amorsǎ albǎ DALBA 
+HOLCHIM S.R.L. 
+18.09.2027 
+18.09.2026 
+1043.
+002-04/1693-2024 
+Vopsele, amorse şi chit de 
+raparaţii 
+savana, AplaLux, 
+AplaTencoGrund, ROST 
+FABRYO CORPORATION S.R.L. 
+18.09.2027 
+18.09.2026 
+1044.
+002-04/1694-2024 
+Savana ULTRA REZIST vopsea 
+albă interior 
+FABRYO CORPORATION S.R.L.
+ 
+18.09.2027
+18.09.2026 
+1045.
+002-04/1695-2024 
+STICKY GRUND ANTICOROZIV 
+PENTRU METAL, CU USCARE 
+RAPIDĂ 
+EVOLOR S.R.L 
+18.09.2027 
+18.09.2026 
+1046.
+002-04/1696-2024 
+ADEZIVI ȘI MASE DE ȘPACLU 
+PENTRU TERMOSISTEM 
+UNIFIX şi UNIFIX PREMIUM 
+FIROS S.A. 
+18.09.2027 
+18.09.2026
+
+## Pagina 114
+
+Ministerul Dezvoltării, Lucrărilor Publice și Administrației 
+1047.
+001SB-02/1163-2024 
+PROCEDEU ALPROF DE REALIZARE 
+A SISTEMULUI DE FAȚADE 
+VENTILATE DIN PROFILE DE 
+ALUMINIU 
+ALPROF SA 
+18.09.2027 
+18.09.2026 
+1048.
+001SB-02/1164-2024 
+ACCESORII PENTRU ACOPERIȘURI 
+– LINDAB 
+LINDAB PROFIL AB, Suedia 
+18.09.2027
+18.09.2026 
+1049.
+001SB-02/1167-2024 
+BALUSTRADĂ DIN STICLĂ 
+SECURIZATĂ 8.8.3 ȘI 6.6.3 CU 
+PRINDERE ÎN PROFIL CONTINUU 
+DIN ALUMINIU 
+MD TRADE CONCEPT SRL 
+18.09.2027 
+18.09.2026 
+1050.
+001SB-02/1168-2024 
+BALUSTRADĂ DIN STICLĂ 
+SECURIZATĂ 8.8.3 ȘI 6.6.3 CU 
+SUPORȚI DIN ALUMINIU 
+MD TRADE CONCEPT SRL 
+18.09.2027 
+18.09.2026 
+1051.
+001SB-03/1040-2024 
+Saltele nețesute pentru izolații 
+termice tip IZOFELT 
+MINET SA 
+18.09.2027
+18.09.2026 
+1052.
+001SB-03/1041-2024 
+Tablă cutată pentru realizarea 
+învelitorilor: JIS 8-116,5-1165, 
+JIS 10-138-1100,JIS 16,5-137,5-
+1100, JIS 18-135-1080, JIS 18-
+076-988, JIS 35-207-1035, JIS 38-
+250-1000, JI 45-333-1000 
+Joris Ide SRL 
+18.09.2027 
+18.09.2026 
+1053.
+001SB-03/1042-2024 
+Accesorii metalice pentru 
+realizarea învelitorilor 
+Joris Ide SRL 
+18.09.2027
+18.09.2026 
+1054.
+001SB-03/1043-2024 
+Tablă profilată WETTERBEST® şi 
+accesorii metalice pentru 
+realizarea învelitorilor 
+WETTERBEST SA 
+18.09.2027 
+18.09.2026 
+1055.
+001SB-03/1044-2024 
+PRODUSE PENTRU ETANȘAREA 
+ELEMENTELOR DE BETON 
+BeSealed 
+BEKINA BeSealed® NV 
+18.09.2027 
+18.09.2026 
+1056.
+001SB-03/1045-2024 
+TABLĂ CUTATĂ H6 ȘI ACCESORII 
+PENTRU REALIZAREA 
+ÎNVELITORILOR 
+BRAVO INTERNATIONAL RO  
+S.R.L. 
+18.09.2027 
+18.09.2026
+
+## Pagina 115
+
+Ministerul Dezvoltării, Lucrărilor Publice și Administrației 
+1057.
+001SB-03/1046-2024 
+BAUFOLIE-FOLIE PENTRU 
+CONSTRUCȚII 
+PROINTERMED SRL, România 
+18.09.2027
+18.09.2026 
+1058.
+001SB-03/1047-2024 
+Procedeu de montare pentru 
+panouri termoizolante MBK 
+POLISTIBRICK SRL 
+18.09.2027
+18.09.2026 
+1059.
+001SB-04/1736-2024 
+PRODUSE ALCHIDICE DE 
+PROTECŢIE ANTICOROZIVĂ:  
+GRUND GRUNDZIV, VOPSEA 
+KLASS 300 ȘI EMAIL UTIL 
+SWARCO VICAS SRL 
+18.09.2027 
+18.09.2026 
+1060.
+001SB-04/1738-2024 
+Tablă cutată/pre-
+fălțuită/fălțuită WETTERBEST® 
+pentru construcții 
+WETTERBEST SA 
+18.09.2027 
+18.09.2026 
+1061.
+001SB-04/1739-2024 
+Geocontainer tip NOVABAGS 
+NOVATEX SOLUTIONS SRL 
+18.09.2027
+18.09.2026 
+1062.
+001SB-04/1740-2024 
+PRODUSE EPOXIDICE DE FINISARE 
+PENTRU SUPRAFEȚE DIN OȚEL ȘI 
+BETON 
+AZUR SA 
+18.09.2027 
+18.09.2026 
+1063.
+001SB-04/1741-2024 
+PLĂCI ȘI PAVELE DIN CAUCIUC 
+ECO PELLET INVEST SRL, 
+România 
+18.09.2027
+18.09.2026 
+1064.
+001SB-04/1742-2024 
+ADEZIVI POLIMERICI 
+DRAGON POLAND, Spółka z 
+ograniczoną 
+odpowiedzialnością Polonia 
+18.09.2027 
+18.09.2026 
+1065.
+001SB-04/1743-2024 
+ADEZIV POLIURETANIC PENTRU 
+POLISTIREN TIGER 
+BOSTIK ROMANIA SRL, 
+România 
+18.09.2027
+18.09.2026 
+1066.
+001SI-03/122-2024 
+Tablă zincată cutată H12 și H35 
+prevopsită cutată H12 și H35 cu 
+grosimi mai mici de 0,4 mm 
+TRAMIK SRL, Galați 
+18.09.2027 
+18.09.2026 
+1067.
+001SI-03/124-2024 
+Produse din polietilenă 
+expandată pentru montarea 
+parchetului 
+JIFFY PACKAGING S.A., Piatra 
+Neamț 
+18.09.2027 
+18.09.2026 
+1068.
+001SI-03/128-2024 
+Dibluri compozite pentru fixarea 
+termosistemelor 
+ALEXGRUP S.R.L., Republica 
+Moldova 
+18.09.2027
+18.09.2026
+
+## Pagina 116
+
+Ministerul Dezvoltării, Lucrărilor Publice și Administrației 
+1069.
+Prelungire aviz tehnic 
+017-03/450-2022 
+Chit POLYLACK elastic destinat 
+protectiei la foc a rosturilor de 
+dilatare 
+MERCOR DUNAMENTI Zrt. - 
+UNGARIA 
+19.10.2025 
+19.10.2025 
+1070.
+Prelungire aviz tehnic 
+016-01/508-2022 
+Oțel beton laminat la cald tip B 
+500, categoria de ductilitate C, 
+bare Φ8 ... Φ32 mm 
+YEȘILYURT DEMIR ҪELIK 
+ENDÜSTRI VE LIMAN 
+IȘLETMELERI ANONIM ȘIRKETI, 
+Tekekköy/Samsun, Turcia 
+23.11.2025 
+23.11.2025 
+1071.
+Prelungire aviz tehnic 
+016-02/397-2022 
+Panouri compozite din aluminiu 
+tip SARAY, SARAY BOND, SARAY 
+ALUFACE și SARAY ALUBOARD 
+SARAY DӦKÜM VE MADENI 
+AKSAM SANAYI TURIZM A.Ș. 
+Turcia 
+23.11.2025 
+23.11.2025 
+1072.
+Prelungire aviz tehnic 
+016-02/404-2022 
+Copertine fixe din policarbonat -
+GEOM, cod RC002/Rambla (EAN 
+3663602883203), cod 
+RC003/Tiffanio (EAN 
+3663602883210), cod 
+RC004/Ricardi (EAN 
+3663602883227), cod 
+RC005/Rocha (EAN 
+3663602883234) și cod 
+RC006/Rayadito (EAN 
+3663602883241 
+Kingfisher International 
+Products B.V., Amsterdam, 
+Țările de Jos 
+23.11.2025 
+23.11.2025 
+1073.
+Prelungire aviz tehnic 
+001SC-02/668-2022 
+PROCEDEU DE REALIZARE A 
+PEREŢILOR DESPĂRŢITORI CU 
+PLĂCI DE IPSOS- KNAUF 
+SAINT-GOBAIN ISOVER G + H 
+AG. 
+21.09.2025 
+21.09.2025 
+1074.
+Prelungire aviz tehnic 
+002-04/1574-2022 
+IZOLAŢIE ANTICOROZIVĂ 
+EXTERIOARĂ, PE BAZĂ DE 
+POLIETILENĂ APLICATĂ LA CALD,  
+PENTRU CONDUCTE DIN OŢEL 
+ÎNGROPATE 
+IZOLAŢII TIP NIŢĂ S.R.L 
+21.09.2025 
+21.09.2025 
+1075.
+Prelungire aviz tehnic 
+002-04/1680-2024 
+AMORSǍ PERETE GATA DE 
+APLICARE - STIKY / PROFI WEISS 
+EVOLOR S.R.L 
+21.09.2025
+21.09.2025
+
+## Pagina 117
+
+Ministerul Dezvoltării, Lucrărilor Publice și Administrației 
+VOPSEA LAVABILǍ PENTRU 
+INTERIOR - PROFI WEISS / 
+SPORNIC 
+1076.
+Prelungire aviz tehnic 
+001SB-01/463-2022 
+COFRAJE PENTRU ROSTURI ÎN 
+ELEMENTE DE BETON ARMAT - 
+STREMAFORM 
+MAX FRANK PRESSIG GmbH, 
+Germania 
+23.11.2025 
+23.11.2025 
+1077.
+Prelungire aviz tehnic 
+001SB-02/1143-2022 
+PROCEDEU DE REALIZARE A 
+PEREȚILOR CU TABLE CUTATE/ 
+ONDULATE, CASETE SAU LAMELE 
+DE FAȚADĂ PE SUPORT DE RIGLE 
+METALICE – LINDAB 
+LINDAB SRL 
+19.10.2025 
+19.10.2025 
+1078.
+Prelungire aviz tehnic 
+001SB-03/999-2022 
+PRODUS DE IGNIFUGARE A 
+SUPRAFEȚELOR DIN LEMN – BIOS 
+WOOD IGNIFUG 
+BROKER TRADING BUSINESS 
+SRL 
+23.11.2025 
+23.11.2025 
+1079.
+Prelungire aviz tehnic 
+001SB-03/1003-2022 
+Membrane stratificate STARPLAN 
+650 FR (650 g/m2), STARPANAMA 
+900 FR (900 g/m2) pentru 
+acoperirea structurilor modulare 
+SIJIA NEW MATERIAL 
+(SHANGHAI) CO. LTD. 
+19.10.2025 
+19.10.2025 
+1080.
+Prelungire aviz tehnic 
+001SB-03/1004-2022 
+Membrane stratificate STARPLAN 
+650 FR (650 g/m2), STARPANAMA 
+900 FR (900 g/m2) pentru 
+acoperirea structurilor modulare 
+KAYA PLASTIK BRANDA SAN. 
+TIC. A.S. 
+19.10.2025 
+19.10.2025 
+1081.
+Prelungire aviz tehnic 
+001SB-04/1606-2022 
+VOPSEA LAVABILĂ DE INTERIOR 
+ZERTIFIKAT PLUS V8140N 
+KÖBER SRL 
+19.10.2025
+19.10.2025 
+1082.
+Prelungire aviz tehnic 
+001SB-04/1612-2022 
+PROCEDEU DE REALIZARE A 
+FAȚADELOR VENTILATE PRIN 
+PLACARE CU TABLĂ EMAILATĂ 
+VITRIFICATĂ ȘI SERIGRAFIATĂ 
+UTILIZÂND SISTEME DE FIXARE 
+MECANICE 
+THEDA MAR SA 
+23.11.2025 
+23.11.2025 
+1083.
+Prelungire aviz tehnic 
+001SB-04/1628-2022 
+Produse AXTON pentru protecția 
+suprafețelor 
+DRAGON POLAND, Spółka z 
+ograniczoną 
+odpowiedzialnością Polonia 
+23.11.2025 
+23.11.2025
+
+## Pagina 118
+
+Ministerul Dezvoltării, Lucrărilor Publice și Administrației 
+1084.
+Prelungire aviz tehnic 
+001SI-03-116-2022 
+Table cutate H12 cu grosimi mai 
+mici de 0,4 mm 
+METIMA ROOF SRL, Galați 
+20.01.2025
+20.01.2025 
+1085.
+Prelungire aviz tehnic 
+001SI-02-259-2022 
+Uși de exterior și uși de intrare 
+marca BELWOODDOORS 
+BELLESIZDELIE ALC, Belarus 
+19.10.2025
+19.10.2025 
+1086.
+Prelungire aviz tehnic 
+002-04/1559-2022 
+ 
+WEBERPRIM BOND – amorsǎ
+universalǎ concentratǎ 
+RIGIPS PRIME - amorsǎ 
+concentratǎ pentru tencuieli, 
+gleturi şi vopsele lavabile 
+WEBERPRIM KONTAKT PLUS  – 
+amorsǎ de contact 
+RIGIPS KONTAKT – amorsǎ de 
+contact 
+SAINT GOBAIN CONSTRUCTION 
+PRODUCTS ROMANIA S.R.L. 
+Loc de producţie: DURAZIV 
+S.R.L. 
+ 
+21.09.2025 
+21.09.2025 
+1087.
+021-07/012-2024 
+Vopsele pentru marcare rutieră:
+DEKO PROFESSIONAL vopsea 
+bicomponentă pentru marcaj 
+rutier/COLD PLASTIC 98:2, DEKO 
+CITY VELO LANE, DEKO vopsea 
+marcare rutieră COLD SPRAY 2K, 
+COLD PLASTIC – STRUCTURAT, 
+COLD PLASTIC – ROLL PLAST 
+ORGACHIM JSC Ruse, Bulgaria 
+ 
+19.07.2027 
+19.07.2026 
+1088.
+005-07/362-2024 
+Echipament pentru acoperirea 
+rosturilor de dilatație ale 
+podurilor rutiere –   Tip  
+SERVISEAL B pentru deplasări 
+maxime de 20 mm 
+S.C. IZOWEST IMPEX S.R.L. 
+19.07.2027 
+19.07.2026 
+1089.
+005-07/363-2024 
+Aditiv de adezivitate pentru 
+bitumuri rutiere -ITERLENE PE-31 
+F 
+ITERCHIMICA S.P.A. 
+19.07.2027 
+19.07.2026 
+1090.
+005-07/364-2024 
+Peleți cu aditiv funcțional pentru 
+modificarea bitumului și mixturii 
+asfaltice VIA TOP® PLUS FEP 
+ART Chemicals S.R.L. 
+19.07.2027 
+19.07.2026
+
+## Pagina 119
+
+Ministerul Dezvoltării, Lucrărilor Publice și Administrației 
+1091.
+016-07/371-2024 
+Seturi de toroane paralele tip 
+TSR, pentru hobane 
+TENSACCIAI SRL, Milano, Italia 
+19.07.2027
+19.07.2026 
+1092.
+016-07/372-2024 
+Echipamente pentru acoperirea 
+rosturilor de dilatare la poduri, 
+tip UNI BLOCK JOINTS UBJ/UBJ-R
+TENSACCIAI SRL, Milano, Italia 
+19.07.2027 
+19.07.2026 
+1093.
+016-07/373-2024 
+Extinde AT 016-07/365-
+2023 
+Ancore autoforante DIORIT 
+SDA/IBO R32-250; R32-280; R32-
+320; R32-360; R32-400; R38-420; 
+R38-500; R38-550; R38-630; R51-
+630; R51-800; 
+DIORIT D.O.O. SARAJEVO, 
+Odžak, Bosnia și Herțegovina 
+19.07.2027 
+19.07.2026 
+1094.
+016-07/374-2024 
+Echipamente modulare pentru 
+acoperirea rosturilor de dilatare 
+la poduri, cu traverse pivotante 
+MAURER SE, München, 
+Germania 
+19.07.2027 
+19.07.2026 
+1095.
+016-07/375-2024 
+Echipamente modulare pentru 
+acoperirea rosturilor de dilatare 
+la poduri, tip grindă 
+MAURER SE, München, 
+Germania 
+19.07.2027 
+19.07.2026 
+1096.
+016-07/376-2024 
+Echipamente pentru acoperirea 
+rosturilor de dilatare la poduri, 
+cu etanșare simplă 
+MAURER SE, München, 
+Germania 
+19.07.2027 
+19.07.2026 
+1097.
+015-07/247-2024 
+Soilfix 100, Soilfix 200, Soilfix 
+300 
+ROMCIM SA 
+19.07.2027
+19.07.2026 
+1098.
+015-07/248-2024 
+Polimer granular utilizat în 
+prepararea mixturilor asfaltice – 
+RAVASOL PLAST 
+Ravago Chemicals Spain SA 
+19.07.2027 
+19.07.2026 
+1099.
+015-07/249-2024 
+Aditiv lichid pentru 
+îmbunătățirea adezivității 
+bitumului – RAVASOL APS92 
+Ravago Chemicals Spain SA 
+19.07.2027 
+19.07.2026 
+1100.
+004-07/1876-2024 
+Elemente de restrictionare sau 
+separare trafic (parapete si 
+garduri) 
+VESTA INVESTMENT SRL 
+OTOPENI, jud Ilfov 
+19.07.2027 
+19.07.2026 
+1101.
+004-07/1858-2024 
+Emulgator cationic pentru 
+emulsii bituminoase – ATICA 
+ROT1 
+ATICA CHEMICALS SRL 
+Ramnicu Valcea 
+19.07.2027 
+19.07.2026
+
+## Pagina 120
+
+Ministerul Dezvoltării, Lucrărilor Publice și Administrației 
+1102.
+004-07/1875-2024 
+Procedeu FREYSSINET de 
+precomprimare cu cabluri tip C, 
+tip F, tip B, tip X, tip R pentru 
+poduri si constructii civile 
+FREYSSINET 
+INTERNATIONAL&CIE/ 
+FREYROM SA, BUCURESTI 
+19.07.2027 
+19.07.2026 
+1103.
+004-07/1877-2024 
+Module liniare limitatoare de 
+viteză tip VESTA  pentru traficul 
+rutier 
+VESTA INVESTMENT SRL 
+OTOPENI, jud Ilfov 
+19.07.2027 
+19.07.2026 
+1104.
+004-07/1869-2024 
+Produs termoplastic aplicat la 
+cald prin pulverizare pentru 
+marcaje rutiere – SWARCOTHERM 
+HSP 100 
+SWARCO VESTGLAS GmbH 
+GERMANIA 
+19.07.2027 
+19.07.2026 
+1105.
+004-07/1870-2024 
+Masă plastică aplicată la rece  
+prin pulverizare pentru marcaje 
+rutiere – SWARCOPLAST KSP 110 
+SWARCO VICAS SRL 
+TARGOVISTE 
+19.07.2027 
+19.07.2026 
+1106.
+004-07/1871-2024 
+Produs termoplastic aplicat la 
+cald pentru marcaje rutiere 
+SWARCOTHERM HP 62 
+SWARCO VESTGLAS GmbH 
+GERMANIA 
+19.07.2027 
+19.07.2026 
+1107.
+004-07/1872-2024 
+Produs termoplastic preformat  
+EUROTHERM HPX1 pentru 
+marcaje rutiere 
+SWARCO VESTGLAS GmbH 
+GERMANIA 
+19.07.2027 
+19.07.2026 
+1108.
+004-07/1873-2024 
+Produs termoplastic aplicat la 
+cald pentru marcaje rutiere -
+LEAD FREE RED TEX 
+SWARCO HITEX   LIMITED 
+UNITED KINGDOM 
+19.07.2027 
+19.07.2026 
+1109.
+004-07/1868-2024 
+Masa plastica preformata 
+aplicata la cald  pentru marcaje 
+rutiere SWARCO PREFORMED 
+HPX60 
+SWARCO VESTGLAS GmbH 
+GERMANIA 
+19.07.2027 
+19.07.2026 
+1110.
+004-07/1861-2024 
+Procedeu de reciclare la rece a 
+îmbrăcăminţilor rutiere cu lianţi 
+hidraulici rutieri gama 
+DOROPORT TB 
+HOLCIM (ROMANIA) SA  
+Bucuresti 
+19.07.2027 
+19.07.2026
+
+## Pagina 121
+
+Ministerul Dezvoltării, Lucrărilor Publice și Administrației 
+1111.
+004-07/1874-2024 
+Lianti hidraulici rutieri tip 
+DOROSOL  cu tehnologia 
+ECOCycle 
+HOLCIM (ROMANIA) SA  
+Bucuresti 
+19.07.2027 
+19.07.2026 
+1112.
+004-07/1878-2024 
+Mixturi asfaltice colorate 
+ALPHA CONSTRUCT SISTEM SA 
+19.07.2027
+19.07.2026 
+1113. 001SB-07/054-2024 
+Procedeu de utilizare a prafului 
+recuperat din stațiile de 
+producere mixtură asfaltică 
+STRABAG SRL 
+19.07.2027 
+19.07.2026 
+1114.
+001SB-07/063-2024 
+VOPSEA PENTRU MARCAJ 
+SWARCOMARK SV 330 
+SWARCO VICAS SRL 
+19.07.2027
+19.07.2026 
+1115.
+Prelungire aviz tehnic 
+021-07/001-2022 
+Vopsele pentru marcaj rutier -
+POLIROAD 
+Polisan Kansai Boya San. Ve 
+Tic A.Ș. Turcia 
+28.07.2025
+28.07.2025 
+1116.
+Prelungire aviz tehnic 
+005-07/ 344 -2022 
+STABILIZATOR DE SOL T-RRP 
+S.C. ARMONIA CONSTRUCŢII 
+S.R.L. 
+30.08.2025
+30.08.2025 
+1117.
+Prelungire aviz tehnic 
+016-07/338-2022 
+Procedeu de reciclare la rece a 
+îmbrăcăminților rutiere cu lianți 
+hidraulici rutieri 
+S.C. TEHNOSTRADE S.R.L.,  
+Bacău, jud. Bacău 
+27.09.2025 
+27.09.2025 
+1118.
+Prelungire aviz tehnic 
+016-07/339-2022 
+Produs celulozic pentru mixturi 
+asfaltice: INNOCELL FG3000 BIT 
+RUTHMANN-CIUR a.s., 
+Republica Cehă 
+21.11.2025
+21.11.2025 
+1119.
+Prelungire aviz tehnic 
+016-07/341-2022 
+Procedeu pentru realizarea 
+pavajelor din piatră naturală și 
+artificială - ʺMAPESTONEʺ 
+MAPEI S.p.A, Italia 
+21.11.2025 
+21.11.2025 
+1120.
+Prelungire aviz tehnic 
+016-07/342-2022 
+Procedeu de stabilizare prin 
+reciclare la rece „IN SITU” a 
+structurilor rutiere cu 
+echipamentul mobil Wirtgen WR 
+240i 
+S.C. OPR ASFALT S.R.L., 
+Timișoara, jud. Timiș 
+24.10.2025 
+24.10.2025 
+1121.
+Prelungire aviz tehnic 
+015-07/232-2022 
+Polimer utilizat pentru 
+modificarea mixturii asfaltice și 
+a bitumului - ITERPLAST 1810 
+ITERCHIMICA SPA, Italia 
+28.07.2025 
+28.07.2025 
+1122.
+Prelungire aviz tehnic 
+001SC-07/060-2022 
+CORP DE SIFONARE ȘI 
+DECANTARE DIN PVC PENTRU 
+COLECTARE APE PLUVIALE 
+SC DIFERIT SRL, Cluj-Napoca 
+30.08.2025 
+30.08.2025
+
+## Pagina 122
+
+Ministerul Dezvoltării, Lucrărilor Publice și Administrației 
+1123.
+Prelungire aviz tehnic 
+001SC-07/061-2022 
+PROCEDEU DE STABILIZARE / 
+RECICLARE LA RECE “IN SITU” A 
+STRATURILOR RUTIERE CU ADAOS 
+DE LIANȚI HIDRAULICI / 
+BITUMINOȘI / ALTE ADAOSURI 
+SC DIFERIT SRL, Cluj-Napoca 
+30.08.2025 
+30.08.2025 
+1124.
+Prelungire aviz tehnic 
+004-07/1763-2022 
+Vopsea termoplastica pentru 
+marcaje rutiere tip F-2204 -TIP 
+F-2204 
+VESTA INVESTMENT SRL 
+OTOPENI 
+27.09.2025 
+27.09.2025 
+1125.
+Prelungire aviz tehnic 
+004-07/1764-2022 
+Benzi preformate termoplastice 
+tip PREFOVESTA 
+VESTA INVESTMENT SRL 
+OTOPENI 
+27.09.2025
+27.09.2025 
+1126.
+Prelungire aviz tehnic 
+004-07/1765-2022 
+Vopsea termoplastica pentru 
+marcaje rutiere -TERMOVESTA 
+VESTA INVESTMENT SRL 
+OTOPENI 
+27.09.2025
+27.09.2025 
+1127.
+Prelungire aviz tehnic 
+004-07/1766-2022 
+OGLINZI RUTIERE 
+SISAS BG LTD BULGARIA 
+27.09.2025
+27.09.2025 
+1128.
+004-07/1866-2024 
+Plasă metalică și stâlpi pentru 
+împrejmuiri autostrăzi, drumuri, 
+parcuri și aeroporturi 
+PASINI SRL ITALIA 
+20.09.2027 
+20.09.2026 
+1129.
+004-07/1890-2024 
+Dispozitive de siguranta a 
+circulatiei pe drumurile publice 
+ARTEGO SA 
+20.09.2027
+20.09.2026 
+1130.
+004-07/1865-2024 
+Elemente de cauciuc tip ARTEGO 
+pentru realizarea pavajelor 
+ARTEGO SA 
+20.09.2027
+20.09.2026 
+1131.
+004-07/1883-2024 
+Procedeu in situ pentru 
+realizarea hidroizolatiei cu 
+produsul Europol 
+ 
+EUROPLASTIC SRL 
+20.09.2027 
+20.09.2026 
+1132.
+004-07/1864-2024 
+Elemente tactilo-vizuale de 
+atenționare/direcționare pentru 
+persoanele cu deficiențe 
+ZEPLIN TRAFFIC SAFETY 
+SOLUTIONS TURCIA 
+20.09.2027 
+20.09.2026 
+1133.
+004-07/1867-2024 
+Separatoare de sens 
+YUKSELEN METAL KALIP 
+PLASTIK VE MAKINA SANAYI 
+TICARET LIMITED SIRKETI, 
+TURCIA 
+20.09.2027 
+20.09.2026
+
+## Pagina 123
+
+Ministerul Dezvoltării, Lucrărilor Publice și Administrației 
+1134.
+004-07/1889-2024 
+Stalp metalic anti-parcare 
+pentru deliminarea zonelor de 
+trafic pietonal  si interzicerii 
+circulatiei autovehiculelor 
+M STEEL SRL 
+20.09.2027 
+20.09.2026 
+1135.
+004-07/1884-2024 
+Structura CON/SPAN din 
+elemente prefabricate din beton 
+armat pentru construcția de 
+drumuri și poduri 
+ViaCon ROMÂNIA S.R.L. 
+20.09.2027 
+20.09.2026 
+1136.
+004-07/1879-2024 
+Procedeul de execuție stabilizare 
+„in situ” cu Wirtgen tip WR 2000 
+VALDEK IMPEX SRL 
+20.09.2027
+20.09.2026 
+1137.
+004-07/1886-2024 
+Vopsea pe bază de solvent 
+pentru marcaje rutiere-KONTUR 
+KONTUR Sp z.o.o. POLONIA 
+20.09.2027
+20.09.2026 
+1138.
+004-07/1887-2024 
+Vopsea bicomponentă  pe baza 
+de masa plastica aplicată la 
+rece, pentru marcaje rutiere- 
+KONTURPLAST 
+KONTUR Sp z.o.o. POLONIA 
+20.09.2027 
+20.09.2026 
+1139.
+004-07/1874-2024 
+Vopsea termoplastica pentru 
+marcaje rutiere  tip EKVATOR 
+KONTUR Sp z.o.o. POLONIA 
+20.09.2027
+20.09.2026 
+1140.
+004-07/1862-2024 
+Plasa metalica si stâlpi pentru 
+împrejmuiri autostrazi, drumuri, 
+parcuri si aeroporturi 
+CARASCO IMPEX SRL 
+20.09.2027 
+20.09.2026 
+1141.
+001SB-07/064-2024 
+Guri de scurgere pentru poduri 
+ACO MULTITOP HSD 
+ACO SRL 
+20.09.2027
+20.09.2026 
+1142.
+001SB-07/065-2024 
+PROCEDEU DE REALIZARE A 
+HIDROIZOLAŢIEI PENTRU 
+INFRASTRUCTURĂ RUTIERĂ 
+„GENERAL BRIDGE” 
+GENERAL MEMBRANE SA 
+20.09.2027 
+20.09.2026 
+1143.
+001SB-07/066-2024 
+Rosturi de dilatație tip RAN-P 
+FIP MEC SRL Italia 
+20.09.2027
+20.09.2026 
+1144.
+Prelungire aviz tehnic 
+005–07/ 347–2022 
+Dispozitive de acoperire a 
+rosturilor de dilatație a podurilor 
+tip TEC 
+S.C. Neotehnic Macon S. R.L. 
+27.09.2025 
+27.09.2025
+
+## Pagina 124
+
+Ministerul Dezvoltării, Lucrărilor Publice și Administrației 
+1145.
+Prelungire aviz tehnic 
+005–07/ 349–2022 
+Aditivi promotori de adezivitate 
+pentru bitum - ADHEBIT®LA-1245 
+şi ADHEBIT®LA-1243 
+INOVECO S. R.L. 
+27.09.2025 
+27.09.2025 
+1146.
+Prelungire aviz tehnic 
+005–07/ 350–2023 
+Agent modificant polimeric 
+pentru bitumuri, tip 
+ROAD+(bicomponent si premixat)
+S.C. DRUM EXPERT CONSULT 
+S.R.L. și     SC ROADPLUS 
+CONSULTING SRL 
+27.09.2025 
+27.09.2025 
+1147.
+Prelungire aviz tehnic 
+005–07/351–2022 
+Emulgator pentru emulsii 
+bituminoase – 
+PROACTIVE®A-220 
+INOVECO S. R.L. 
+24.10.2025 
+24.10.2025 
+1148.
+Prelungire aviz tehnic 
+005–07/354–2022 
+Solvent pentru emulsii 
+bituminoase - FluxOil D 
+INOVECO S. R.L. 
+24.10.2025
+24.10.2025 
+1149.
+Prelungire aviz tehnic 
+016-07/327-2022 
+Procedeu de execuție, tip 
+”ERSABITT”, a lucrărilor de 
+realizare a rugozității prin 
+canelare / striere și de reparații 
+a suprafețelor, din mixtură 
+asfaltică și beton de ciment, cu 
+mastic bituminos și mortare de 
+reparații pe bază de rășini 
+epoxidice 
+ 
+S.C. DITO GROUP S.R.L., 
+Oradea, jud. Bihor 
+24.10.2025 
+24.10.2025 
+1150.
+Prelungire aviz tehnic 
+016-07/330-2022 
+Echipamente de acoperire a 
+rosturilor de dilatație la poduri 
+tip VS-FLEX 
+SCHREIBER Bruecken 
+Dehntechnik GmbH, 
+Mainhardt, Germania 
+24.10.2025 
+24.10.2025 
+1151.
+Prelungire aviz tehnic 
+004-07/1772-2022 
+Oglinzi rutiere 
+YUKSELEN METAL KALIP 
+PLASTIK VE MAKINA SANAYI  
+TICARET LIMITED SIRKETI, 
+TURCIA 
+27.09.2025 
+27.09.2025 
+1152.
+Prelungire aviz tehnic 
+004-07/1774-2022 
+Module limitatoare de vitezî 
+pentru traficul rutier 
+YUKSELEN METAL KALIP 
+PLASTIK VE MAKINA SANAYI  
+TICARET LIMITED SIRKETI, 
+TURCIA 
+27.09.2025 
+27.09.2025
+
+## Pagina 125
+
+Ministerul Dezvoltării, Lucrărilor Publice și Administrației 
+1153.
+Prelungire aviz tehnic 
+004-07/1773-2022 
+Bariere de restricționare trafic și 
+balize direcționale 
+YUKSELEN METAL KALIP 
+PLASTIK VE MAKINA SANAYI  
+TICARET LIMITED SIRKETI, 
+TURCIA 
+27.09.2025 
+27.09.2025 
+1154.
+Prelungire aviz tehnic 
+004-07/1767-2022 
+Procedeu de stabilizare  in situ a 
+pământurilor 
+S.C. MITHRAS BUILD SRL 
+24.10.2025
+24.10.2025 
+1155.
+Prelungire aviz tehnic 
+004-07/1769-2022 
+Procedeu de stabilizare  in situ a 
+balastului cu lianți hidraulici 
+S.C. MITHRAS BUILD SRL 
+24.10.2025
+24.10.2025 
+1156.
+Prelungire aviz tehnic 
+004-07/1768-2022 
+Procedeu de reciclare a 
+imbracamintilor rutiere cu lianti 
+hidraulici rutieri 
+S.C. MITHRAS BUILD SRL 
+24.10.2025 
+24.10.2025 
+1157.
+004-07/1775-2022 
+Procedeu de reciclare a 
+straturilor rutiere cu  lianti 
+hidraulici rutieri si/sau lianti 
+bituminosi 
+S.C. SAT REABILITARE 
+RECICLARE SRL 
+27.09.2025 
+27.09.2025 
+1158.
+021-03/071-2024 
+Soluție ignifugă de interior -
+TIBSTOP 
+TIBDECSOL CONS S.R.L. 
+Onești, jud. Bacău 
+20.11.2027
+20.11.2026 
+1159.
+021-04/137-2024 
+Adezivi pentru lipirea și armarea 
+panourilor termoizolante – 
+DEKOMAX, DEKOFLEX 
+FIROS S.A. București, Bd. 
+Timișoara nr.100 
+20.11.2027 
+20.11.2026 
+1160.
+017-03/546-2024 
+Usi din lemn rezistente la foc 
+WESTAG 
+WESTAG AG - GERMANIA 
+20.11.2027
+20.11.2026 
+1161.
+017-03/547-2024 
+Vopsele termospumante 
+JOTACHAR pentru protectia la 
+incendii de hidrocarburi 
+JOTUN A/S - NORVEGIA 
+20.11.2027 
+20.11.2026 
+1162.
+016-01/551-2024 
+Procedeu de realizare a grinzilor 
+sudate cu zăbrele din sârmă de 
+oțel 
+S.C. INTERTRANSCOM IMPEX 
+S.R.L. 
+20.11.2027 
+20.11.2026 
+1163.
+016-01/561-2024 
+Procedeu pentru fixarea cuielor 
+și bolțurilor Hilti prin pușcare cu 
+capse și pregăurire 
+HILTI AG, Schaan, 
+Liechtenstein 
+20.11.2027 
+20.11.2026
+
+## Pagina 126
+
+Ministerul Dezvoltării, Lucrărilor Publice și Administrației 
+1164.
+016-01/562-2024 
+Procedeu pentru fixarea în beton 
+sau oțel cu bolțuri Hilti tip X-GN, 
+X-EGN, X-GHP 
+HILTI AG, Schaan, 
+Liechtenstein 
+20.11.2027 
+20.11.2026 
+1165.
+016-01/567-2024 
+Plase sudate tip SIDEFIT-2D 
+pentru armarea betonului 
+SOVEL S.A., Almyros -
+Magnisia, Grecia 
+20.11.2027
+20.11.2026 
+1166.
+016-03/725-2024 
+Uși metalice rezistente la foc și 
+etanșe la fum – ANDREU BARBERÁ
+ANDREU BARBERÁ S.L., 
+Paterna (Valencia), Spania 
+20.11.2027
+20.11.2026 
+1167.
+016-03/726-2024 
+Paste siliconice etanșante: 
+CERESIT CP27 AQUABLOCK, 
+CERESIT CP30 
+HENKEL KgaA, Germania 
+20.11.2027 
+20.11.2026 
+1168.
+016-03/730-2024 
+Sistem de impermeabilizare prin 
+cristalizare a elementelor de 
+construcții - Ceresit CR 90 
+HENKEL ROMANIA OPERATIONS 
+S.R.L 
+20.11.2027 
+20.11.2026 
+1169.
+016-04/2492-2024 
+Vopsele pentru finisare 
+decorativă 
+HIRSCH-POL Sp.Z.o.o., Polonia
+20.11.2027
+20.11.2026 
+1170.
+016-04/2495-2024 
+Adeziv în dispersie pentru 
+elemente de construcții din lemn 
+- MOMENT FIX WOOD 
+HENKEL KgaA, Germania 
+20.11.2027 
+20.11.2026 
+1171.
+016-04/2520-2024 
+Vopsele în dispersie apoasă: 
+Baumit SilikatColor, Baumit 
+SilikonColor, Baumit 
+GranoporColor, Baumit 
+PuraColor, Baumit StarColor, 
+Baumit SanovaColor, Baumit 
+Divina Latex, Baumit KlimaColor 
+Wopfinger Baustoffindustrie 
+GmbH, Austria 
+20.11.2027 
+20.11.2026 
+1172.
+016-04/2525-2024 
+Produs pentru pregătirea 
+suporturilor: ”PL – BOND amorsă 
+de aderență pentru tencuieli” 
+S.C. ISOMAT ROMANIA S.R.L., 
+Pantelimon, jud. Ilfov 
+20.11.2027 
+20.11.2026 
+1173.
+016-04/2529-2024 
+Produse pentru etanșarea 
+rosturilor: Joint Sealing Tape, 
+WATERSTOP 1520 
+ISOMAT S.A., Grecia 
+20.11.2027 
+20.11.2026 
+1174.
+016-04/2531-2024 
+Sistem pe bază de produse 
+poliuretanice pentru pardoseli în 
+ISOMAT SA, Grecia 
+20.11.2027
+20.11.2026
+
+## Pagina 127
+
+Ministerul Dezvoltării, Lucrărilor Publice și Administrației 
+clădiri civile și industriale –
+ISOMAT FLOORING SYSTEM 
+1175.
+016-04/2533-2024 
+Emailuri acrilice: SPOR AQUA 
+EMAIL PE BAZĂ DE APĂ/DEKO 
+E5082 EMAIL PE BAZĂ DE 
+APĂ/LEKO AQUA, SPOR ECO 
+AQUA EMAIL PE BAZĂ DE APĂ 
+POLICOLOR SA, București 
+20.11.2027 
+20.11.2026 
+1176.
+001ST-01/155-2024 
+PROCEDEU DE REALIZARE A 
+GRINZILOR COMPUSE MTR®A – 
+MTR®T – MTR®C 
+METAL.RI SRL., Italia 
+20.11.2027 
+20.11.2026 
+1177.
+001ST-03/047-2024 
+UŞI DE INTERIOR REZISTENTE LA 
+FOC DIERRE TIP „SPLIT“, 1C/2C, 
+E 60/120 EI2 60/120 – ITALIA 
+DIERRE S.p.A., Italia 
+20.11.2027 
+20.11.2026 
+1178.
+001SC-01/337-2024 
+TORON PENTRU BETON 
+PRECOMPRIMAT 
+ÇELIK HALAT VE TL SAN, 
+Turcia 
+20.11.2027
+20.11.2026 
+1179.
+001SC-03/422-2024 
+TERMOIZOLAŢIE DIN FIBRE 
+CELULOZICE Ansonia I-Cell 
+SC SILKA ECO PAPER SRL Cluj-
+Napoca 
+20.11.2027
+20.11.2026 
+1180.
+001SC-03/425-2024 
+SET DE PRODUSE PENTRU 
+REALIZAREA ACOPERIȘURILOR 
+VERZI, TIP BAUDER 
+Paul Bauder GmbH & Co. KG., 
+Germania 
+20.11.2027 
+20.11.2026 
+1181.
+001SC-04/912-2024 
+PRODUSE ALCHIDICE PENTRU 
+FINISARE – SENTOSA 
+S.C. RAL COLOR S.R.L., Ilfov, 
+România 
+20.11.2027
+20.11.2026 
+1182.
+001SB-01/471–2024 
+PROCEDEU DE ÎMBINARE 
+MECANICĂ A BARELOR DIN OȚEL 
+BETON CU UTILIZAREA CUPLELOR 
+MAX FRANK 
+MAX FRANK GmbH & Co. KG, 
+Germania 
+20.11.2027 
+20.11.2026 
+1183.
+001SB-01/472–2024 
+PROCEDEU DE ÎMBINARE 
+MECANICĂ A BARELOR DIN OȚEL 
+BETON CU UTILIZAREA CUPLELOR 
+LINXION PI 
+BARTEC COMPANY, Franța 
+20.11.2027 
+20.11.2026 
+1184.
+001SB-03/1051–2024 
+PRODUSE PENTRU HIDROIZOLAȚII 
+- DAKORIT® 
+SIEVERT BAUSTOFFE GmbH & 
+Co. KG, Germania 
+20.11.2027
+20.11.2026
+
+## Pagina 128
+
+Ministerul Dezvoltării, Lucrărilor Publice și Administrației 
+1185.
+001SB-03/1052-2024 
+PROCEDEU DE IZOLARE TERMICĂ 
+LA EXTERIOR, THERMOTOP 
+SYSTEM 
+TOPANEL PRODUCTION PANELS 
+SA 
+20.11.2027 
+20.11.2026 
+1186.
+001SB-03/1054-2024 
+Diblu din plastic pentru fixarea 
+termoizolațiilor 
+HONEST GENERAL TRADING 
+SRL, România 
+20.11.2027
+20.11.2026 
+1187.
+001SB-03/1055-2024 
+Produse bituminoase sub formă 
+lichidă sau de pastă 
+BOSTIK GmbH, Germania 
+20.11.2027
+20.11.2026 
+1188.
+001SB-03/1055-2024 
+Produse bituminoase sub formă 
+lichidă sau de pastă 
+BOSTIK GmbH, Germania 
+20.11.2027
+20.11.2026 
+1189.
+001SB-04/1754-2024 
+PRODUSE PE BAZĂ DE 
+CLORCAUCIUC PENTRU 
+PROTECȚIA SUPRAFEȚELOR 
+AZUR SA 
+20.11.2027 
+20.11.2026 
+1190.
+001SB-04/1755-2024 
+Panouri compozite din aluminiu-
+NATURALBOND, SIGNBOND 
+ASAŞ ALÜMINYÜM SAN ve TIC. 
+A.Ş. 
+20.11.2027
+20.11.2026 
+1191.
+001SB-04/1758-2024 
+Panouri compozite din aluminiu-
+ARESBOND 
+ALDOM ALÜMINYUM SAN. VE 
+TIC. A.Ş. 
+20.11.2027
+20.11.2026 
+1192.
+001SB-04/1759-2024 
+VOPSEA PENTRU BETON ȘI 
+ASFALT SERIA V 8000B 
+KÖBER SRL 
+20.11.2027
+20.11.2026 
+1193.
+001SB-04/1760-2024 
+Produse de finisaj pentru 
+interior: savana, INNENWEISS, 
+APLA 
+Fabryo Corporation SRL, 
+România 
+20.11.2027 
+20.11.2026 
+1194.
+003-01/201-2024 
+OȚEL BETON LAMINAT LA CALD 
+TIP B500B ŞI B500C, BARE DE LA 
+8 MM LA 40 MM ŞI COLACI DE LA 8 
+MM LA 16 MM 
+DILER IRON&STEEL INC.
+(DILER DEMİR-ÇELİK END.VE 
+TİC.A.Ş.) 
+41455 DILOVASI GEBZE-
+KOCAELI , Turcia 
+20.11.2027 
+20.11.2026 
+1195.
+003-04/496-2024 
+ 
+MOZAIC CERAMIC PENTRU 
+PLACAREA PARDOSELILOR ȘI 
+PEREȚILOR 
+INTERIORI ȘI/SAU EXTERIORI 
+SANEX S.A. CLUJ-NAPOCA
+Str. Beiușului, nr. 1, 
+Cluj-Napoca, jud. Cluj 
+ 
+20.11.2027 
+20.11.2026 
+1196.
+002-04/1706-2024 
+Vopsea lavabilă albă pentru 
+interior 
+INNENWEISS FORTE 
+FABRYO CORPORATION S.R.L. 
+20.11.2027 
+20.11.2026
+
+## Pagina 129
+
+Ministerul Dezvoltării, Lucrărilor Publice și Administrației 
+1197.
+002-04/1707-2024 
+Vopsea lavabilǎ albǎ pentru 
+interior 
+savana  SUPERALBǍ 
+FABRYO CORPORATION S.R.L 
+20.11.2027 
+20.11.2026 
+1198.
+002-04/1708-2024 
+Vopsea lavabilǎ albǎ pentru 
+interior 
+savana  SUPERALBǍ RENOVARE 
+FABRYO CORPORATION S.R.L. 
+20.11.2027 
+20.11.2026 
+1199.
+002-04/1709-2024 
+PRODUSE DE FINISAJ PENTRU 
+INTERIOR ŞI EXTERIOR 
+savana, INNENWEISS, Apla 
+FABRYO CORPORATION S.R.L. 
+20.11.2027 
+20.11.2026 
+1200.
+002-04/1710-2024 
+PRODUSE PENTRU FINISAREA 
+SUPRAFEŢELOR DIN LEMN 
+Sadolin ACTIVE,  Sadolin ACTIVE 
+PLUS 
+FABRYO CORPORATION S.R.L. 
+20.11.2027 
+20.11.2026 
+1201.
+002-04/1711-2024 
+Produs pentru protecţia lemnului 
+Sadolin EXTRA PLUS 3 ȋn 1 
+FABRYO CORPORATION S.R.L. 
+20.11.2027
+20.11.2026 
+1202.
+002-04/1712-2024 
+Adezivi
+RIGIDUR NATURE LINE JOINT 
+ADHESIVE 
+RIGIDUR NATURE LINE FLOOR 
+ADHESIVE 
+Saint-Gobain Rigips GmbH 
+Germania 
+20.11.2027 
+20.11.2026 
+1203.
+002-04/1713-2024 
+Vopsea lavabilǎ pentru baie şi 
+bucǎtǎrie PASSIFLORA 
+Vopsea lavabilǎ pentru exterior 
+cu silicon PASSIFLORA 
+APRIL91 S.R.L. 
+20.11.2027 
+20.11.2026 
+1204.
+004-01/030-2024 
+Extinde AT 
+004-01/022-2023 
+Procedeu de executie a 
+elementelor prefabricate din 
+beton precomprimat cu ciment 
+CEM II A-S 52,5R 
+HOLCIM ROMANIA SA 
+20.11.2027 
+20.11.2026 
+1205.
+004-01/028-2024 
+Extinde AT 
+004-01/023-2023 
+Procedeu de preparare a 
+betonului și de executare a 
+lucrărilor din betoane simple și 
+armate cu Ciment Portland 
+HEIDELBERG MATERIALS 
+ROMÂNIA S.A. 
+20.11.2027 
+20.11.2026
+
+## Pagina 130
+
+Ministerul Dezvoltării, Lucrărilor Publice și Administrației 
+Compozit tip CEM II/B-M         
+(S-LL) 42.5R (saci) 
+1206.
+004-01/029-2024 
+Extinde AT 
+004-01/025-2023 
+Procedeu de preparare a 
+betonului și de executare a 
+lucrărilor din betoane simple și 
+armate cu Ciment Portland 
+Compozit tip CEM II/B-M         
+(S-LL) 42.5R (vrac) 
+HEIDELBERG MATERIALS 
+ROMÂNIA S.A. 
+20.11.2027 
+20.11.2026 
+1207.
+021-03/059-2024 
+Pereți nestructurali rezistenți la 
+foc după criterile de etanșeitate 
+la foc și izolare termică la foc 
+realizați din profile de aluminiu 
+Aluprof seriile MB-60E EI, MB-78 
+EI și MB-118 EI 
+SMART EST PROIECT SRL 
+Focșani 
+04.12.2027 
+04.12.2026 
+1208.
+003-03/482-2024 
+UȘI ŞI FERESTRE REZISTENTE LA 
+FOC DUPĂ CRITERIILE DE 
+ETANȘEITATE 
+LA  FOC ȘI IZOLARE TERMICĂ LA 
+FOC ȘI CU CARACTERISTICI DE 
+ETANȘARE LA FUM REALIZATE DIN 
+PROFILE DE ALUMINIU 
+ALIPLAST SERIA FR90 
+EURODESIGN SRL 
+ 
+04.12.2027 
+04.12.2026 
+1209.
+003-03/483-2024 
+PEREȚI NESTRUCTURALI 
+REZISTENȚI LA FOC DUPĂ 
+CRITERIILE DE ETANȘEITATE LA 
+FOC ȘI IZOLARE TERMICĂ LA FOC 
+REALIZAȚI DIN PROFILE DE 
+ALUMINIU ALIPLAST SERIA FR90 
+EURODESIGN SRL 
+ 
+04.12.2027 
+04.12.2026 
+1210.
+001ST-01/155-2024 
+PROCEDEU DE REALIZARE A 
+GRINZILOR COMPUSE MTR®A – 
+MTR®T – MTR®C 
+METAL.RI SRL., Italia 
+ 
+04.12.2027 
+04.12.2026 
+1211.
+001ST-03/047-2024 
+Pereti vitrati rezistenti la foc 
+„E”, „EI” si „EW” SCHÜCO 
+SC BALEAR IMPORT EXPORT SRL
+04.12.2027
+04.12.2026
+
+## Pagina 131
+
+Ministerul Dezvoltării, Lucrărilor Publice și Administrației 
+1212.
+004-01/026-2024 
+Procedeu de execuție a lucrărilor 
+din betoane simple si armate, cu 
+ciment  de tip CEM II/B-M 
+HOLCIM ROMANIA SA 
+04.12.2027 
+04.12.2026 
+1213.
+017-03/525-2024 
+Procedee RIGIPS de realizare a 
+peretilor rezistenti la foc 
+Saint-Gobain Construction 
+Products Romania s.r.l 
+04.12.2027
+04.12.2026 
+1214.
+017-03/530-2024 
+Procedeu de realizare a 
+parapetului rezistent la foc 
+VIPRO CW FIRE STOP SYSTEM 
+pentru protectia la foc a 
+peretilor cortina 
+PROVENTUSS SOLUTIONS SRL 
+Brasov 
+04.12.2027 
+04.12.2026 
+1215.
+017-03/537-2024 
+Procedee BIFIRE de realizare a 
+peretilor rezistenti la foc 
+BIFIRE - ITALIA 
+04.12.2027
+04.12.2026 
+1216.
+016-01/560-2024 
+Saci geotextili (geocontainere) 
+SORA MT 
+S.C. SORA MT S.R.L. 
+04.12.2027
+04.12.2026 
+1217.
+001SC-02/680-2024 
+PROCEDEE DE REALIZARE A 
+PEREȚILOR CU PLĂCI ȘI 
+ACCESORII – KNAUF 
+SC KNAUF GIPS SRL București 
+04.12.2027 
+04.12.2026 
+1218.
+001SB-02/1165-2024 
+UȘI DE INTERIOR MODEL 
+MEGADOOR 
+MEGA CONSTRUCT METAL SRL
+04.12.2027
+04.12.2026 
+1219.
+001SB-02/1166-2024 
+UȘI METALICE TEHNICE 
+MULTIFUNCȚIONALE 
+MEGA CONSTRUCT METAL SRL
+04.12.2027
+04.12.2026 
+1220.
+001SB-04/1739-2024 
+Geocontainer tip NOVABAGS 
+NOVATEX SOLUTIONS SRL 
+04.12.2027
+04.12.2026 
+1221.
+017-03/529-2024 
+Usi metalice rezistente la foc 
+(EI-C, EW-C, E-C) PENEDER 
+PENEDER BAU-ELEMENTE GmbH 
+- AUSTRIA 
+04.12.2027
+04.12.2026 
+1222.
+017-03/538-2024 
+Procedee BIFIRE de realizare a 
+plafoanelor rezistente la foc 
+Procedee BIFIRE de realizare a 
+plafoanelor rezistente la foc 
+BIFIRE SRL - ITALIA 
+04.12.2027 
+04.12.2026 
+1223.
+001SC-01/335-2024 
+ELEMENTE PREFABRICATE DIN 
+BETON ARMAT PENTRU CĂMINE 
+DE  VIZITARE CU LN &gt; 1250 mm 
+SC RECON PREFABRICATE SRL, 
+România 
+04.12.2027 
+04.12.2026 
+1224.
+001SC-01/336-2024 
+CARCASE PENTRU ARMARE PILOȚI
+SC DAMILA SRL Jud. Vâlcea
+04.12.2027
+
+## Pagina 132
+
+Ministerul Dezvoltării, Lucrărilor Publice și Administrației 
+04.12.2026
+1225.
+001SC-04/911-2024 
+ADEZIVI ȘI MASE DE ȘPACLU 
+PENTRU SISTEME 
+TERMOIZOLANTE–WERK 
+WERK BAUSTOFF SRL Baia 
+Mare, România 
+04.12.2027 
+04.12.2026 
+1226.
+002-04/1698-2024 
+Vopsea de interior KRAFT 
+Comfort INTERIOR 
+DRUCKFARBEN ROMANIA S.R.L.
+04.12.2027
+04.12.2026 
+1227.
+002-04/1699-2024 
+Amorsǎ RÖFIX Putzgrund UNI
+Punte de aderenţǎ RÖFIX 
+Betonkontakt 
+HASIT ROMANIA S.R.L. 
+04.12.2027 
+04.12.2026 
+1228.
+002-04/1704-2024 
+CONVERTOR DE RUGINǍ
+CHIMCONVERT 
+CHIMTITAN S.R.L. 
+04.12.2027
+04.12.2026 
+1229.
+001SB-03/1048-2024 
+PROCEDEU PENTRU TERMO-
+HIDROIZOLAREA ACOPERIȘURILOR 
+THERMOTOP ROOF SYSTEM 
+PROCEDEU PENTRU TERMO-
+HIDROIZOLAREA ACOPERIȘURILOR 
+THERMOTOP ROOF SYSTEM 
+TOPANEL PRODUCTION PANELS 
+SA 
+04.12.2027 
+04.12.2026 
+1230.
+001SB-04/1746-2024 
+Procedeu de realizare a 
+pardoselilor din granule de 
+cauciuc reciclat 
+SC MITPAN RUBBER SRL, 
+România 
+04.12.2027 
+04.12.2026 
+1231.
+001SB-04/1750-2024 
+Procedeu de realizare a 
+pardoselilor cu produse 
+epoxidice 
+SC HISPANO CONSTRUCT SRL, 
+România 
+04.12.2027 
+04.12.2026 
+1232.
+001SB-04/1752-2024 
+Plăci și pavele din granule de 
+cauciuc reciclat 
+SC  COMINDFLEX SRL, România
+04.12.2027
+04.12.2026 
+1233.
+001SB-04/1753-2024 
+Procedeu de realizare a 
+pardoselilor din granule de 
+cauciuc reciclat 
+SC  COMINDFLEX SRL, România
+04.12.2027 
+04.12.2026 
+1234.
+001SI-03/125-2024 
+Produse și accesorii CARETTA 
+pentru colectare și evacuare ape 
+pluviale 
+CARETTA S.R.L., Iași 
+04.12.2027 
+04.12.2026
+
+## Pagina 133
+
+Ministerul Dezvoltării, Lucrărilor Publice și Administrației 
+1235.
+016-04/2526-2024 
+Adeziv și masă de șpaclu pentru 
+lipirea și nivelarea plăcilor din 
+vată minerală: ISOMAT AK-T65 
+ISOMAT ROMANIA SRL 
+04.12.2027 
+04.12.2026 
+1236.
+003-03/471-2024 
+PEREȚI NESTRUCTURALI 
+REZISTENȚI LA FOC DUPĂ 
+CRITERIILE DE ETANȘEITATE LA 
+FOC ȘI IZOLARE TERMICĂ LA FOC 
+REALIZAȚI DIN PROFILE DE 
+ALUMINIU ALUPROF SERIILE MB-
+60E EI, MB-78 EI ȘI MB-118 EI 
+ADF PROD SRL. 
+04.12.2027 
+04.12.2026 
+1237.
+003-03/472-2024 
+UȘI ŞI FERESTRE REZISTENTE LA 
+FOC DUPĂ CRITERIILE DE 
+ETANȘEITATE 
+LA  FOC ȘI IZOLARE TERMICĂ LA 
+FOC ȘI CU CARACTERISTICI DE 
+ETANȘARE LA FUM REALIZATE DIN 
+PROFILE DE ALUMINIU 
+ALUPROF SERIILE MB-60E EI ȘI MB-
+78EI 
+ADF PROD SRL. 
+04.12.2027 
+04.12.2026 
+1238.
+003-03/495-2024 
+UȘI ŞI FERESTRE REZISTENTE LA 
+FOC DUPĂ CRITERIILE DE 
+ETANȘEITATE 
+LA  FOC ȘI IZOLARE TERMICĂ LA 
+FOC ȘI CU CARACTERISTICI DE 
+ETANȘARE LA FUM REALIZATE DIN 
+PROFILE DE ALUMINIU 
+ALUPROF SERIILE UȘI ŞI FERESTRE 
+REZISTENTE LA FOC DUPĂ 
+CRITERIILE DE ETANȘEITATE 
+LA  FOC ȘI IZOLARE TERMICĂ LA 
+FOC ȘI CU CARACTERISTICI DE 
+ETANȘARE LA FUM REALIZATE DIN 
+PROFILE DE ALUMINIU 
+CONSTRUCT PLAST SRL 
+ 
+04.12.2027 
+04.12.2026
+
+## Pagina 134
+
+Ministerul Dezvoltării, Lucrărilor Publice și Administrației 
+ALUPROF SERIILE
+1239.
+003-03/497-2024 
+UȘI ŞI FERESTRE REZISTENTE LA 
+FOC DUPĂ CRITERIILE DE 
+ETANȘEITATE 
+LA  FOC ȘI IZOLARE TERMICĂ LA 
+FOC ȘI CU CARACTERISTICI DE 
+ETANȘARE LA FUM REALIZATE DIN 
+PROFILE DE ALUMINIU 
+ALUPROF SERIILE MB-60E EI ȘI MB-
+78EI 
+CIPSOR CONSTRUCT SRL. 
+ 
+04.12.2027 
+04.12.2026 
+1240.
+003-03/498-2024 
+PEREȚI NESTRUCTURALI 
+REZISTENȚI LA FOC DUPĂ 
+CRITERIILE DE ETANȘEITATE LA 
+FOC ȘI IZOLARE TERMICĂ LA FOC 
+REALIZAȚI DIN PROFILE DE 
+ALUMINIU ALUPROF SERIILE MB-
+60E EI, MB-78 EI ȘI MB-118 EI 
+CIPSOR CONSTRUCT SRL. 
+ 
+04.12.2027 
+04.12.2026 
+1241.
+003-03/499-2024 
+PEREȚI NESTRUCTURALI 
+REZISTENȚI LA FOC DUPĂ 
+CRITERIILE DE ETANȘEITATE LA 
+FOC ȘI IZOLARE TERMICĂ LA FOC 
+REALIZAȚI DIN PROFILE DE 
+ALUMINIU ALUPROF SERIILE MB-
+60E EI, MB-78 EI ȘI MB-118 EI 
+RM FAŢADE S.R.L. 
+ 
+04.12.2027 
+04.12.2026 
+1242.
+003-03/500-2024 
+UȘI ŞI FERESTRE REZISTENTE LA 
+FOC DUPĂ CRITERIILE DE 
+ETANȘEITATE 
+LA  FOC ȘI IZOLARE TERMICĂ LA 
+FOC ȘI CU CARACTERISTICI DE 
+ETANȘARE LA FUM REALIZATE DIN 
+PROFILE DE ALUMINIU 
+ALUPROF SERIILE MB-60E EI ȘI MB-
+78EI 
+RM FAŢADE S.R.L. 
+ 
+04.12.2027 
+04.12.2026
+
+## Pagina 135
+
+Ministerul Dezvoltării, Lucrărilor Publice și Administrației 
+1243.
+003-03/501-2024 
+PEREȚI NESTRUCTURALI 
+REZISTENȚI LA FOC DUPĂ 
+CRITERIILE DE ETANȘEITATE LA 
+FOC ȘI IZOLARE TERMICĂ LA FOC 
+REALIZAȚI DIN PROFILE DE 
+ALUMINIU ALUPROF SERIILE MB-
+60E EI, MB-78 EI ȘI MB-118 EI 
+TERMOPLAST Producător de 
+Tâmplării S.R.L. 
+ 
+04.12.2027 
+04.12.2026 
+1244.
+003-03/502-2024 
+UȘI ŞI FERESTRE REZISTENTE LA 
+FOC DUPĂ CRITERIILE DE 
+ETANȘEITATE 
+LA  FOC ȘI IZOLARE TERMICĂ LA 
+FOC ȘI CU CARACTERISTICI DE 
+ETANȘARE LA FUM REALIZATE DIN 
+PROFILE DE ALUMINIU 
+ALUPROF SERIILE MB-60E EI ȘI MB-
+78EI 
+TERMOPLAST Producător de 
+Tâmplării S.R.L. 
+ 
+04.12.2027 
+04.12.2026 
+1245.
+003-03/503-2024 
+UȘI ŞI FERESTRE REZISTENTE LA 
+FOC DUPĂ CRITERIILE DE 
+ETANȘEITATE 
+LA  FOC ȘI IZOLARE TERMICĂ LA 
+FOC ȘI CU CARACTERISTICI DE 
+ETANȘARE LA FUM REALIZATE DIN 
+PROFILE DE ALUMINIU 
+ALUPROF SERIILE MB-60E EI ȘI MB-
+78EI 
+TERMOPLAST Producător de 
+Tâmplării S.R.L. 
+ 
+04.12.2027 
+04.12.2026 
+1246.
+003-03/504-2024 
+PEREȚI NESTRUCTURALI 
+REZISTENȚI LA FOC DUPĂ 
+CRITERIILE DE ETANȘEITATE LA 
+FOC ȘI IZOLARE TERMICĂ LA FOC 
+REALIZAȚI DIN PROFILE DE 
+ALUMINIU ALUPROF SERIILE MB-
+60E EI, MB-78 EI ȘI MB-118 EI 
+AL PROMT S.R.L. 
+ 
+04.12.2027 
+04.12.2026 
+1247.
+021-02/096-2024 
+Panouri termoizolante
+SIP VLAMADA SRL
+04.12.2027
+
+## Pagina 136
+
+Ministerul Dezvoltării, Lucrărilor Publice și Administrației 
+VLAMADA
+04.12.2026
+1248.
+021-02/099-2024 
+Set de produse pe bază de PIR, 
+utilizat în termoizolația la 
+exterior a peretilor clădirilor 
+SC ROMCO SYSTEM SRL 
+04.12.2027 
+04.12.2026 
+1249.
+021-03/068-2024 
+Uși și ferestre pentru interior 
+rezistente la foc după criteriile 
+de etanșeitate la foc și izolare 
+termică la foc și cu caracteristici 
+de etanșare la fum realizate din 
+profile de aluminiu Aluprof 
+seriile MB-60E EI și MB-78EI 
+SMART EST PROIECT SRL 
+04.12.2027 
+04.12.2026 
+1250.
+021-03/069-2024 
+Uși și ferestre pentru interior 
+rezistente la foc după criteriile 
+de etanșeitate la foc și izolare 
+termică la foc și cu caracteristici 
+de etanșare la fum realizate din 
+profile de aluminiu Aluprof 
+seriile MB-60E EI și MB-78EI 
+ROLLUNDFENSTER ALUPVC SRL
+04.12.2027 
+04.12.2026 
+1251.
+021-03/069-2024 
+Uși și ferestre pentru interior 
+rezistente la foc după criteriile 
+de etanșeitate la foc și izolare 
+termică la foc și cu caracteristici 
+de etanșare la fum realizate din 
+profile de aluminiu Aluprof 
+seriile MB-60E EI și MB-78EI 
+ROLLUNDFENSTER ALUPVC SRL
+04.12.2027 
+04.12.2026 
+1252.
+021-03/070-2024 
+Uși și ferestre pentru interior 
+rezistente la foc după criteriile 
+de etanșeitate la foc și izolare 
+termică la foc și cu caracteristici 
+de etanșare la fum realizate din 
+profile de aluminiu Aluprof 
+seriile MB-60E EI și MB-78EI 
+CIBOCO SRL 
+04.12.2027 
+04.12.2026
+
+## Pagina 137
+
+Ministerul Dezvoltării, Lucrărilor Publice și Administrației 
+1253.
+017-03/546-2024 
+Usi din lemn rezistente la foc 
+WESTAG 
+WESTAG AG - GERMANIA 
+04.12.2027
+04.12.2026 
+1254.
+016-01/551-2024 
+Procedeu de realizare a grinzilor 
+sudate cu zăbrele din sârmă de 
+oțel 
+S.C. INTERTRANSCOM IMPEX 
+S.R.L. 
+04.12.2027 
+04.12.2026 
+1255.
+016-01/561-2024 
+Procedeu pentru fixarea cuielor 
+și bolțurilor Hilti prin pușcare cu 
+capse și pregăurire 
+HILTI AG, Schaan, 
+Liechtenstein 
+04.12.2027 
+04.12.2026 
+1256.
+016-01/562-2024 
+Procedeu pentru fixarea în beton 
+sau oțel cu bolțuri Hilti tip X-GN, 
+X-EGN, X-GHP 
+HILTI AG, Schaan, 
+Liechtenstein 
+04.12.2027 
+04.12.2026 
+1257.
+016-03/725-2024 
+Uși metalice rezistente la foc și 
+etanșe la fum – ANDREU BARBERÁ
+ANDREU BARBERÁ S.L., 
+Paterna (Valencia), Spania 
+04.12.2027
+04.12.2026 
+1258.
+016-03/726-2024 
+Paste siliconice etanșante: 
+CERESIT CP27 AQUABLOCK, 
+CERESIT CP30 
+HENKEL KgaA, Germania 
+04.12.2027 
+04.12.2026 
+1259.
+016-04/2492-2024 
+Vopsele pentru finisare 
+decorativă 
+HIRSCH-POL Sp.Z.o.o., Polonia
+04.12.2027
+04.12.2026 
+1260.
+016-04/2520-2024 
+Vopsele în dispersie apoasă: 
+Baumit SilikatColor, Baumit 
+SilikonColor, Baumit 
+GranoporColor, Baumit 
+PuraColor, Baumit StarColor, 
+Baumit SanovaColor, Baumit 
+Divina Latex, Baumit KlimaColor 
+Wopfinger Baustoffindustrie 
+GmbH, Austria 
+04.12.2027 
+04.12.2026 
+1261.
+016-04/2529-2024 
+Produse pentru etanșarea 
+rosturilor: Joint Sealing Tape, 
+WATERSTOP 1520 
+ISOMAT S.A., Grecia 
+04.12.2027 
+04.12.2026 
+1262.
+001SC-03/422-2024 
+TERMOIZOLAŢIE DIN FIBRE 
+CELULOZICE Ansonia I-Cell 
+SC SILKA ECO PAPER SRL 
+04.12.2027
+04.12.2026 
+1263.
+001SB-01/471–2024 
+PROCEDEU DE ÎMBINARE 
+MECANICĂ A BARELOR DIN OȚEL 
+MAX FRANK GmbH & Co. KG, 
+Germania 
+04.12.2027
+04.12.2026
+
+## Pagina 138
+
+Ministerul Dezvoltării, Lucrărilor Publice și Administrației 
+BETON CU UTILIZAREA CUPLELOR 
+MAX FRANK 
+1264.
+001SB-01/472–2024 
+PROCEDEU DE ÎMBINARE 
+MECANICĂ A BARELOR DIN OȚEL 
+BETON CU UTILIZAREA CUPLELOR 
+LINXION PI 
+BARTEC COMPANY, Franța 
+04.12.2027 
+04.12.2026 
+1265.
+001SB-03/1051–2024 
+PRODUSE PENTRU HIDROIZOLAȚII 
+- DAKORIT® 
+SIEVERT BAUSTOFFE GmbH & 
+Co. KG, Germania 
+04.12.2027
+04.12.2026 
+1266.
+001SB-03/1055-2024 
+Produse bituminoase sub formă 
+lichidă sau de pastă 
+BOSTIK GmbH, Germania 
+04.12.2027
+04.12.2026 
+1267.
+005-07/365-2024 
+Fibre stabilizatoare active 
+VIATOP® - pentru straturile 
+rutiere bituminoase 
+S.C. ART Chemicals S.R.L. 
+22.11.2027 
+22.11.2026 
+1268.
+015-07/234-2022 
+Aditiv pentru îmbunătățirea 
+lucrabilității mixturilor asfaltice 
+la temperaturi joase şi pentru 
+îmbunătăţirea adezivităţii 
+lianţilor bituminoşi, REDISET 
+®LQ-1200 
+Nouryon Surface Chemistry AB 
+- Suedia 
+22.11.2027 
+22.11.2026 
+1269.
+016-07/377-2024 
+Împletitură din sârmă cu ochiuri 
+hexagonale dublu răsucită pentru 
+gabioane 
+S.C. INTERTRANSCOM IMPEX 
+S.R.L. 
+22.11.2027 
+22.11.2026 
+1270.
+016-07/382-2024 
+Set din produse zincate pentru 
+împrejmuiri autostrăzi, drumuri 
+și alte perimetre - PLASTIDRUM 
+3.0 G.A.R. 
+S.C. VIAHAR S.R.L. 
+22.11.2027 
+22.11.2026 
+1271.
+004-07/1892-2024 
+PLASĂ METALICĂ ȘI STÂLPI 
+PENTRU ÎMPREJMUIRI DRUMURI ȘI 
+AUTOSTRAZI, TIP PLASTIDRUM 
+3.0 G.A.R 
+MAIRON SA GALAȚI 
+22.11.2027 
+22.11.2026 
+1272.
+004-07/1897-2024 
+extinde 
+AT 004-07/1785-2022 
+Plasă de sârmă zincată pentru 
+împrejmuiri drumuri, parcuri și  
+alte terenuri 
+B_HALLEN  SRL 
+21.11.2025 
+21.11.2025
+
+## Pagina 139
+
+Ministerul Dezvoltării, Lucrărilor Publice și Administrației 
+1273.
+004-07/1900-2024 
+Echipamente de acoperire a 
+rosturilor de dilatatie tip 
+FREYSSINET  CIPEC WP 
+FREYSSINET INTERNATIONAL & 
+CIE/ FREYROM SA 
+22.11.2027 
+22.11.2026 
+1274.
+004-07/1899-2024 
+Procedeul de obținere pe 
+suprafața drumului (IN-SITU) a 
+agregatelor concasate din balast, 
+pentru executarea straturilor 
+rutiere 
+MITHRAS BUILD SRL 
+22.11.2027 
+22.11.2026 
+1275.
+004-07/1902-2024 
+extinde 
+AT 004-07/1827-2023 
+Material granular obținut        
+din reciclarea  deșeurilor de 
+sticlă 
+TERRA BLUE CONTRACT SRL 
+22.11.2027 
+22.11.2026 
+1276.
+004-07/1901-2024 
+EMULSIE BITUMINOASĂ 
+REGENERANTA-CARGOSFALT 
+ROMIS TL 2004 S.R.L. 
+22.11.2027
+22.11.2026 
+1277.
+004-07/1893-2024 
+Procedeu de stabilizare cu lianti 
+hidraulici a materialelor coezive 
+si necoezive 
+BOGALI TRANS SRL 
+22.11.2027 
+22.11.2026 
+1278.
+016-07/378-2024 
+Dispozitive de acoperire a 
+rosturilor de dilatație - 
+ARCAFLEX 
+S.C. ARCA ALFA S.R.L. 
+25.10.2027 
+25.10.2026 
+1279.
+004-07/1835-2024 
+Procedeu pentru executarea 
+stabilizării solului cu produsul pe 
+bază de enzimă PERMAZYME 11X 
+BTF ENGINEERING SRL 
+CRAIOVA 
+25.10.2027 
+25.10.2026 
+1280.
+004-07/1894-2024 
+Fluxant pentru bitum-ATICA FX 1 
+ATICA CHEMICALS SRL
+ 
+25.10.2027
+25.10.2026 
+1281.
+004-07/1836-2024 
+Produs bază de enzimă pentru 
+stabilizarea drumurilor- 
+PERMAZYME 11X 
+PACIFIC ENZYMES,
+INC.  CALIFORNIA, UNITED 
+STATES 
+25.10.2027 
+25.10.2026 
+1282.
+004-07/1895-2024 
+ 
+PROCEDEU DE RECICLARE LA 
+RECE ʺIN SITUʺ A STRUCTURILOR 
+RUTIERE CU ECHIPAMENTUL 
+MOBIL WIRTGEN 
+VIAROM CONSTRUCT SRL 
+BUCUREȘTI 
+25.10.2027 
+25.10.2026 
+1283.
+004-07/1896-2024 
+PROCEDEU DE STABILIZARE ʺIN 
+SITUʺ A STRUCTURILOR RUTIERE 
+VIAROM CONSTRUCT SRL 
+BUCUREȘTI 
+25.10.2027
+25.10.2026
+
+## Pagina 140
+
+Ministerul Dezvoltării, Lucrărilor Publice și Administrației 
+CU ECHIPAMENTUL MOBIL 
+WIRTGEN 
+1284.
+015-07/250-2024 
+Produs pentru îmbună-tățirea 
+caracteristicilor mixturilor 
+asfaltice - VIAPLAST 120 
+VIAPLAST MARKETING SRL 
+25.10.2027 
+25.10.2026 
+1285.
+001SB-07/067-2024 
+Rosturi de dilatație CANTILEVER, 
+tip GPT și FEC 
+FIP MEC SRL, Italia 
+25.10.2027
+25.10.2026 
+1286.
+Prelungire aviz tehnic 
+016-07/340-2022 
+Sistem de cabluri DYWIDAG DYNA 
+GRIP cu 7 fire galvanizate, 
+cerate și acoperite cu PE 0.62ʺ - 
+1860 N/mm2 pentru poduri 
+suspendate (hobanate) 
+DYWYDAG -SYSTEMS 
+INTERNATIONAL Sp.z.o.o, 
+Polonia 
+21.11.2025 
+21.11.2025 
+1287.
+Prelungire aviz tehnic 
+016-07/343-2022 
+Elemente prefabricate din beton 
+armat pentru insule separare 
+trafic 
+SC ARVA SA 
+21.11.2025 
+21.11.2025 
+1288.
+017-03/524-2024 
+Trape de vizitare si revizie 
+rezistente la foc EI RUG 
+RUG SEMIN GmbH - Germania 
+20.11.2027
+20.11.2026 
+1289.
+017-03/529-2024 
+Usi metalice rezistente la foc 
+(EI-C, EW-C, E-C) PENEDER 
+PENEDER BAU-ELEMENTE 
+GmbH - AUSTRIA 
+20.11.2027
+20.11.2026 
+1290.
+017-03/538-2024 
+Usi metalice rezistente la foc 
+(EI-C, EW-C, E-C) PENEDER 
+PENEDER BAU-ELEMENTE 
+GmbH - AUSTRIA 
+20.11.2027
+20.11.2026 
+1291.
+017-03/538-2024 
+Procedee BIFIRE de realizare a 
+plafoanelor rezistente la foc 
+BIFIRE SRL - ITALIA 
+20.11.2027
+20.11.2026 
+1292.
+001SC-01/334-2024 
+ELEMENTE PREFABRICATE DIN 
+BETON PENTRU CĂMINE DE 
+VIZITARE CU DN / LN PESTE 1250 
+LEIER Hungaria Kft., 
+Janossomorja, Ungaria 
+20.11.2027 
+20.11.2026 
+1293.
+001SC-01/335-2024 
+ELEMENTE PREFABRICATE DIN 
+BETON ARMAT PENTRU CĂMINE 
+DE  VIZITARE CU LN &gt; 1250 mm 
+SC RECON PREFABRICATE SRL, 
+România 
+20.11.2027 
+20.11.2026 
+1294.
+001SC-01/336-2024 
+CARCASE PENTRU ARMARE PILOȚI
+SC DAMILA SRL Jud. Vâlcea 
+20.11.2027
+20.11.2026 
+1295.
+001SC-04/909-2024 
+PLASE DE ARMARE DIN FIBRE DE 
+STICLĂ tip 
+ALPHATERM SRL – Chișinău, 
+Moldova 
+20.11.2027
+20.11.2026
+
+## Pagina 141
+
+Ministerul Dezvoltării, Lucrărilor Publice și Administrației 
+alvatex P80/ P105/ P110/ P115/ 
+P125/ P135/ P145/ P150 
+/P160/165 
+1296.
+001SC-04/910-2024 
+PRODUSE DIN PLĂCI DE GIPS 
+ARMATE CU FIBRE DE CELULOZĂ 
+PENTRU STRAT SUPORT 
+PARDOSELI – KNAUF VIDIFLOOR 
+S.C. KNAUF GIPS SRL – 
+București ROMÂNIA 
+20.11.2027 
+20.11.2026 
+1297.
+001SC-04/911-2024 
+ 
+ADEZIVI ȘI MASE DE ȘPACLU 
+PENTRU SISTEME 
+TERMOIZOLANTE–WERK 
+WERK BAUSTOFF SRL 
+20.11.2027 
+20.11.2026 
+1298.
+002-04/1697-2024 
+Vopsea lavabilǎ pentru exterior 
+KRAFT 4 Seasons 
+DRUCKFARBEN HELLAS S.A. 
+20.11.2027
+20.11.2026 
+1299.
+002-04/1698-2024 
+Vopsea de interior KRAFT 
+Comfort INTERIOR 
+DRUCKFARBEN ROMANIA S.R.L.
+20.11.2027
+20.11.2026 
+1300.
+002-04/1702-2024 
+Modifica AT 
+002-04/1679-2023 
+VOPSELE ŞI AMORSE
+BONUSS , SPORNIC, PROFI AKRYL 
+GRUND 
+EVOLOR S.R.L 
+20.11.2027 
+20.11.2026 
+1301.
+002-04/1703-2024 
+Modifica AT 
+002-04/1607-2023 
+Adezivi minerali pentru lipire şi 
+şpǎcluire ȋn sistemele 
+termoizolatoare cu polistiren 
+expandat şi vatǎ mineralǎ 
+RÖFIX IA 622 MW, RÖFIX IA 622 
+BIANCO, RÖFIX POLYSTAR MW 
+HASIT ROMANIA S.R.L. 
+20.11.2027 
+20.11.2026 
+1302.
+002-04/1704-2024 
+CONVERTOR DE RUGINǍ
+CHIMCONVERT 
+CHIMTITAN S.R.L. 
+20.11.2027
+20.11.2026 
+1303.
+002-04/1705-2024 
+STICKY
+Amorsă bituminoasă pe bază de 
+apă 
+EVOLOR S.R.L 
+20.11.2027 
+20.11.2026 
+1304.
+001SB-01/470–2024 
+DISTANŢIERI DIN BETON ŞI 
+FIBROBETON PENTRU STRUCTURI 
+DE BETON ARMAT 
+MAX FRANK GmbH & Co. KG, 
+Germania 
+20.11.2027 
+20.11.2026
+
+## Pagina 142
+
+Ministerul Dezvoltării, Lucrărilor Publice și Administrației 
+1305.
+001SB-03/1048-2024 
+PROCEDEU PENTRU TERMO-
+HIDROIZOLAREA ACOPERIȘURILOR 
+THERMOTOP ROOF SYSTEM 
+TOPANEL PRODUCTION PANELS 
+SA 
+20.11.2027 
+20.11.2026 
+1306.
+001SB-03/1049-2024 
+TABLĂ CUTATĂ H18 ȘI ACCESORII 
+PENTRU REALIZAREA 
+ÎNVELITORILOR 
+BRAVO INTERNATIONAL RO  
+S.R.L. 
+20.11.2027 
+20.11.2026 
+1307.
+001SB-03/1050-2024 
+Membrană multistrat TUTENT FR 
+pentru acoperirea structurilor 
+modulare 
+HAINING JINDA COATING CO. 
+LTD. 
+20.11.2027 
+20.11.2026 
+1308.
+001SB-04/1744-2024 
+PRODUSE DE PROTECŢIE 
+ANTICOROZIVĂ A SUPRAFEȚELOR 
+METALICE:  ZINCAMID G3202-1, 
+EPOMID seria G3200 ȘI EPOTAR 
+V3203-2B 
+KÖBER SRL 
+20.11.2027 
+20.11.2026 
+1309.
+001SB-04/1745-2024 
+PRODUSE DE PROTECŢIE ȘI 
+FINISARE PENTRU SUPRAFEȚE DIN 
+LEMN ȘI OȚEL - DURAZIV 
+DURAZIV SRL 
+20.11.2027 
+20.11.2026 
+1310.
+001SB-04/1746-2024 
+Procedeu de realizare a
+pardoselilor din granule de 
+cauciuc reciclat 
+SC MITPAN RUBBER SRL, 
+România 
+20.11.2027 
+20.11.2026 
+1311.
+001SB-04/1747-2024 
+Profil PVC tip FLEXVINIL pentru 
+etanșarea rosturilor structurale 
+în construcții 
+SIREG GEOTECH SRL, Italia 
+20.11.2027 
+20.11.2026 
+1312.
+001SB-04/1748-2024 
+LAMELE DECORATIVE 
+LINEA/LINEA SLIM/ACOUSTIC 
+LINE 
+STEGU sp.zo.o.ul, Polonia 
+20.11.2027 
+20.11.2026 
+1313.
+001SB-04/1749-2024 
+PANOURI DECORATIVE MOLLIS® 
+ȘI PUFFIN® 
+STEGU sp.zo.o.ul, Polonia 
+20.11.2027
+20.11.2026 
+1314.
+001SB-04/1750-2024 
+Procedeu de realizare a 
+pardoselilor cu produse 
+epoxidice 
+SC HISPANO CONSTRUCT SRL, 
+România 
+20.11.2027 
+20.11.2026
+
+## Pagina 143
+
+Ministerul Dezvoltării, Lucrărilor Publice și Administrației 
+1315.
+001SB-04/1751-2024 
+PRODUSE DE PROTECŢIE 
+ANTICOROZIVĂ A SUPRAFEȚELOR 
+METALICE:  ZINCAMID G3202-1, 
+EPOMID seria G3200 ȘI EPOTAR 
+V3203-2B 
+KÖBER SRL 
+20.11.2027 
+20.11.2026 
+1316.
+001SB-04/1752-2024 
+Plăci și pavele din granule de 
+cauciuc reciclat 
+SC  COMINDFLEX SRL, România
+20.11.2027
+20.11.2026 
+1317.
+001SB-04/1753-2024 
+Procedeu de realizare a 
+pardoselilor din granule de 
+cauciuc reciclat 
+SC  COMINDFLEX SRL, România
+20.11.2027 
+20.11.2026 
+1318.
+001SI-01/092-2024 
+Scară pentru mansardă/pod 
+CNC LEMNGRUP S.R.L., Onești 
+20.11.2027
+20.11.2026 
+1319.
+001SI-03/125-2024 
+Produse și accesorii CARETTA 
+pentru colectare și evacuare ape 
+pluviale 
+CARETTA S.R.L., Iași 
+20.11.2027 
+20.11.2026 
+1320.
+016-01/557-2024 
+Extinde AT 
+016-01/523-2023 
+Oțel beton laminat la cald tip B 
+500, categoria de ductilitate C, 
+bare Ø6... Ø40 mm, colaci Ø6... 
+Ø16 mm, colaci bobinați  Ø8... 
+Ø16 mm 
+IҪDAȘ ҪELIK ENERJI TERSANE 
+ve ULAȘIM SANAYI A.Ș., 
+Biga/Çanakkale, Turcia 
+20.11.2027 
+20.11.2026 
+1321.
+016-01/563-2024 
+Oțel beton laminat la cald tip B 
+500, categoria de ductilitate C, 
+bare Ø10... Ø32 mm 
+EZZ STEEL CO, Sadat City-Al-
+Monofeya, Egipt 
+20.11.2027 
+20.11.2026 
+1322.
+016-04/2500-2024 
+Chit pentru rosturile placajelor 
+din piatră naturală și din mozaic 
+de sticlă: CERESIT CE 43 GRAND´ 
+ELIT 
+HENKEL POLSKA SP.Z.O.O., 
+Polonia 
+20.11.2027 
+20.11.2026 
+1323.
+016-04/2521-2024 
+Vopsele alchidice: EMEX 
+EXTRACOLOR, EMEX DUAL 
+PROTECT, EMEX GOLD 
+ROMTEHNOCHIM S.R.L., 
+București 
+20.11.2027 
+20.11.2026 
+1324.
+016-04/2524-2024 
+Adeziv și masă de șpaclu pentru 
+montarea și nivelarea plăcilor 
+SOCIETATEA PATRU MÂINI 
+CARPATIA S.R.L. 
+20.11.2027
+20.11.2026
+
+## Pagina 144
+
+Ministerul Dezvoltării, Lucrărilor Publice și Administrației 
+termoizolante: PRIMUS ADETERM 
+ALB ADEZIV TERMOIZOLAȚII 
+1325.
+016-04/2526-2024 
+ 
+Adeziv și masă de șpaclu pentru 
+lipirea și nivelarea plăcilor din 
+vată minerală: ISOMAT AK-T65 
+ISOMAT ROMANIA SRL 
+20.11.2027 
+20.11.2026 
+1326.
+016-04/2528-2024 
+Mastic siliconic pentru etanșarea 
+rosturilor: DOMOSIL- POOL 
+ISOMAT S.A., Grecia 
+20.11.2027
+20.11.2026 
+1327.
+016-04/2530-2024 
+Produse pentru închiderea 
+rosturilor placajelor din piatră 
+naturală sau plăcilor mozaicate 
+din sticlă – MULTIFILL 2-5, 
+MULTIFILL 3-15, MULTIFILL 
+SMALTO 1-8, MULTIFILL MARBLE 
+0-3 
+ISOMAT SA, Grecia 
+20.11.2027 
+20.11.2026 
+1328.
+003-03/471-2024 
+PEREȚI NESTRUCTURALI 
+REZISTENȚI LA FOC DUPĂ 
+CRITERIILE DE ETANȘEITATE LA 
+FOC ȘI IZOLARE TERMICĂ LA FOC 
+REALIZAȚI DIN PROFILE DE 
+ALUMINIU ALUPROF SERIILE MB-
+60E EI, MB-78 EI ȘI MB-118 EI 
+ADF PROD SRL 
+20.11.2027 
+20.11.2026 
+1329.
+003-03/472-2024 
+UȘI ŞI FERESTRE REZISTENTE LA 
+FOC DUPĂ CRITERIILE DE 
+ETANȘEITATE 
+LA  FOC ȘI IZOLARE TERMICĂ LA 
+FOC ȘI CU CARACTERISTICI DE 
+ETANȘARE LA FUM REALIZATE DIN 
+PROFILE DE ALUMINIU 
+ALUPROF SERIILE MB-60E 
+EI ȘI MB-78EI 
+ADF PROD SRL. 
+20.11.2027 
+20.11.2026 
+1330.
+003-03/482-2024 
+UȘI ŞI FERESTRE REZISTENTE LA 
+FOC DUPĂ CRITERIILE DE 
+ETANȘEITATE 
+EURODESIGN SRL 
+ 
+20.11.2027 
+20.11.2026
+
+## Pagina 145
+
+Ministerul Dezvoltării, Lucrărilor Publice și Administrației 
+LA  FOC ȘI IZOLARE TERMICĂ LA 
+FOC ȘI CU CARACTERISTICI DE 
+ETANȘARE LA FUM REALIZATE DIN 
+PROFILE DE ALUMINIU 
+ALIPLAST SERIA FR90 
+1331.
+003-03/483-2024 
+PEREȚI NESTRUCTURALI 
+REZISTENȚI LA FOC DUPĂ 
+CRITERIILE DE ETANȘEITATE LA 
+FOC ȘI IZOLARE TERMICĂ LA FOC 
+REALIZAȚI DIN PROFILE DE 
+ALUMINIU ALIPLAST SERIA FR90 
+EURODESIGN SRL 
+ 
+20.11.2027 
+20.11.2026 
+1332.
+003-03/495-2024 
+UȘI ŞI FERESTRE REZISTENTE LA 
+FOC DUPĂ CRITERIILE DE 
+ETANȘEITATE 
+LA  FOC ȘI IZOLARE TERMICĂ LA 
+FOC ȘI CU CARACTERISTICI DE 
+ETANȘARE LA FUM REALIZATE DIN 
+PROFILE DE ALUMINIU 
+ALUPROF SERIILE MB-60E EI ȘI MB-
+78EI 
+CONSTRUCT PLAST SRL 
+ 
+20.11.2027 
+20.11.2026 
+1333.
+003-03/497-2024 
+UȘI ŞI FERESTRE REZISTENTE LA 
+FOC DUPĂ CRITERIILE DE 
+ETANȘEITATE 
+LA  FOC ȘI IZOLARE TERMICĂ LA 
+FOC ȘI CU CARACTERISTICI DE 
+ETANȘARE LA FUM REALIZATE DIN 
+PROFILE DE ALUMINIU 
+ALUPROF SERIILE MB-60E EI ȘI MB-
+78EI 
+CIPSOR CONSTRUCT SRL. 
+ 
+20.11.2027 
+20.11.2026 
+1334.
+003-03/498-2024 
+PEREȚI NESTRUCTURALI 
+REZISTENȚI LA FOC DUPĂ 
+CRITERIILE DE ETANȘEITATE LA 
+CIPSOR CONSTRUCT SRL 
+20.11.2027 
+20.11.2026
+
+## Pagina 146
+
+Ministerul Dezvoltării, Lucrărilor Publice și Administrației 
+FOC ȘI IZOLARE TERMICĂ LA FOC 
+REALIZAȚI DIN PROFILE DE 
+ALUMINIU ALUPROF SERIILE MB-
+60E EI, MB-78 EI ȘI MB-118 EI 
+1335.
+003-03/499-2024 
+PEREȚI NESTRUCTURALI 
+REZISTENȚI LA FOC DUPĂ 
+CRITERIILE DE ETANȘEITATE LA 
+FOC ȘI IZOLARE TERMICĂ LA FOC 
+REALIZAȚI DIN PROFILE DE 
+ALUMINIU ALUPROF SERIILE MB-
+60E EI, MB-78 EI ȘI MB-118 EI 
+RM FAŢADE S.R.L. 
+20.11.2027 
+20.11.2026 
+1336.
+003-03/500-2024 
+UȘI ŞI FERESTRE REZISTENTE LA 
+FOC DUPĂ CRITERIILE DE 
+ETANȘEITATE 
+LA  FOC ȘI IZOLARE TERMICĂ LA 
+FOC ȘI CU CARACTERISTICI DE 
+ETANȘARE LA FUM REALIZATE DIN 
+PROFILE DE ALUMINIU 
+ALUPROF SERIILE MB-60E EI ȘI MB-
+78EI 
+RM FAŢADE S.R.L. 
+ 
+20.11.2027 
+20.11.2026 
+1337.
+003-03/501-2024 
+PEREȚI NESTRUCTURALI 
+REZISTENȚI LA FOC DUPĂ 
+CRITERIILE DE ETANȘEITATE LA 
+FOC ȘI IZOLARE TERMICĂ LA FOC 
+REALIZAȚI DIN PROFILE DE 
+ALUMINIU ALUPROF SERIILE MB-
+60E EI, MB-78 EI ȘI MB-118 EI 
+TERMOPLAST Producător de 
+Tâmplării S.R.L. 
+ 
+20.11.2027 
+20.11.2026 
+1338.
+003-03/502-2024 
+UȘI ŞI FERESTRE REZISTENTE LA 
+FOC DUPĂ CRITERIILE DE 
+ETANȘEITATE 
+LA  FOC ȘI IZOLARE TERMICĂ LA 
+FOC ȘI CU CARACTERISTICI DE 
+TERMOPLAST Producător de 
+Tâmplării S.R.L. 
+ 
+20.11.2027 
+20.11.2026
+
+## Pagina 147
+
+Ministerul Dezvoltării, Lucrărilor Publice și Administrației 
+ETANȘARE LA FUM REALIZATE DIN 
+PROFILE DE ALUMINIU 
+ALUPROF SERIILE MB-60E EI ȘI MB-
+78EI 
+1339.
+003-03/503-2024 
+UȘI ŞI FERESTRE REZISTENTE LA 
+FOC DUPĂ CRITERIILE DE 
+ETANȘEITATE 
+LA  FOC ȘI IZOLARE TERMICĂ LA 
+FOC ȘI CU CARACTERISTICI DE 
+ETANȘARE LA FUM REALIZATE DIN 
+PROFILE DE ALUMINIU 
+ALUPROF SERIILE MB-60E EI ȘI MB-
+78EI 
+AL PROMT S.R.L. 
+ 
+20.11.2027 
+20.11.2026 
+1340.
+003-03/504-2024 
+PEREȚI NESTRUCTURALI 
+REZISTENȚI LA FOC DUPĂ 
+CRITERIILE DE ETANȘEITATE LA 
+FOC ȘI IZOLARE TERMICĂ LA FOC 
+REALIZAȚI DIN PROFILE DE 
+ALUMINIU ALUPROF SERIILE MB-
+60E EI, MB-78 EI ȘI MB-118 EI 
+AL PROMT S.R.L. 
+20.11.2027 
+20.11.2026 
+1341.
+003-03/505-2024 
+MORTAR „PARAFOC F” PENTRU 
+PROTECŢIA LA FOC A 
+CONDUCTELOR DE AER 
+S.C. PARAFOC PROD S.R.L. 
+20.11.2027 
+20.11.2026 
+1342.
+021-02/096-2024 
+Panouri termoizolante VLAMADA
+SIP VLAMADA SRL 
+20.11.2027
+20.11.2026 
+1343.
+021-02/099-2024 
+Set de produse pe bază de PIR, 
+utilizat în termoizolația la 
+exterior a peretilor clădirilor 
+SC ROMCO SYSTEM SRL 
+20.11.2027 
+20.11.2026 
+1344.
+021-02/101-2024 
+Balustrade din sticla cu profil 
+continuu din aluminiu 
+MARSEBGLASS 
+20.11.2027
+20.11.2026 
+1345.
+021-02/102-2024 
+Balustradă REAL cu geam de 
+securitate 
+REAL GLASS SRL 
+20.11.2027
+20.11.2026
+
+## Pagina 148
+
+Ministerul Dezvoltării, Lucrărilor Publice și Administrației 
+1346.
+021-03/068-2024 
+Uși și ferestre pentru interior 
+rezistente la foc după criteriile de 
+etanșeitate la foc și izolare 
+termică la foc și cu caracteristici 
+de etanșare la fum realizate din 
+profile de aluminiu Aluprof seriile 
+MB-60E EI și MB-78EI 
+SMART EST PROIECT SRL 
+20.11.2027 
+20.11.2026 
+1347.
+021-03/069-2024 
+Uși și ferestre pentru interior 
+rezistente la foc după criteriile 
+de etanșeitate la foc și izolare 
+termică la foc și cu caracteristici 
+de etanșare la fum realizate din 
+profile de aluminiu Aluprof 
+seriile MB-60E EI și MB-78EI 
+ 
+ROLLUNDFENSTER ALUPVC SRL
+20.11.2027 
+20.11.2026 
+1348.
+021-03/070-2024 
+Uși și ferestre pentru interior 
+rezistente la foc după criteriile 
+de etanșeitate la foc și izolare 
+termică la foc și cu caracteristici 
+de etanșare la fum realizate din 
+profile de aluminiu Aluprof 
+seriile MB-60E EI și MB-78EI 
+CIBOCO SRL 
+20.11.2027 
+20.11.2026 
+1349.
+Prelungire aviz tehnic 
+017-03/446-2022 
+Usi metalice rezistente la foc 
+(EI-C, EW-C, E-C) tip PL500 
+DOORSON d.o.o. - SLOVENIA 
+23.11.2025
+23.11.2025 
+1350.
+Prelungire aviz tehnic 
+017-03/447-2022 
+Produs DV-5A de protectie activa 
+la foc 
+TYCO BUILDING SERVICES 
+PRODUCT BV - OLANDA 
+23.11.2025
+23.11.2025 
+1351.
+Prelungire aviz tehnic 
+017-03/463-2022 
+Usi metalice rezistente la foc 
+(EI2-C), NOVOFERM 
+NOVOFERM ALSAL S.A. -
+SPANIA 
+28.02.2026
+28.02.2026 
+1352.
+Prelungire aviz tehnic 
+001SC-03/397-2022 
+SOLUȚII PENTRU IGNIFUGAREA 
+LEMNULUI – LIDER STI-01 ȘI LIDER 
+EXT-01 
+SC ÎNTREPRIDEREA DE 
+PRODUSE CHIMICE SRL 
+23.11.2025 
+23.11.2025 
+1353.
+Prelungire aviz tehnic 
+002-04/1577-2022 
+PRODUSE DE FINISAJ PENTRU 
+INTERIOR ŞI EXTERIOR 
+FABRYO CORPORATION S.R.L. 
+23.11.2025
+23.11.2025
+
+## Pagina 149
+
+Ministerul Dezvoltării, Lucrărilor Publice și Administrației 
+savana, INNENWEISS, Apla
+1354.
+Prelungire aviz tehnic 
+002-03/522-2022 
+Dibluri pentru fixarea 
+termoizolatiei FIXLINE 
+ENID IMPEX S.R.L. 
+23.11.2025
+23.11.2025 
+1355.
+Prelungire aviz tehnic 
+001SB-01/464-2022 
+Distanțiere pentru armătură 
+beton 
+TAL TEDOM SRL 
+23.11.2025
+23.11.2025 
+1356.
+Prelungire aviz tehnic 
+001SB-03/1005-2022 
+Plăci fonoabsorbante din 
+polietilenă expandată-
+STRATOCELL® WHISPER® 
+SEALED AIR SRL 
+23.11.2025 
+23.11.2025 
+1357.
+Prelungire aviz tehnic 
+001SB-03/1006-2022 
+Dibluri pentru fixarea 
+termoizolațiilor, DT-P/DT-V 
+TAL TEDOM SRL 
+23.11.2025
+23.11.2025 
+1358.
+Prelungire aviz tehnic 
+001SB 04/1618-2022 
+Pavele din cauciuc 
+SC PARDOSELI SPORTIVE OTTO 
+SRL, România 
+23.11.2025 
+23.11.2025 
+1359.
+Prelungire aviz tehnic 
+001SB-04/1619-2022 
+PRODUSE EPOXIDICE ȘI 
+POLIURETANICE DE PROTECŢIE 
+ANTICOROZIVĂ A SUPRAFEȚELOR 
+METALICE 
+NATIONAL PAINTS FACTORIES 
+COMPANY SA 
+23.11.2025 
+23.11.2025 
+1360.
+Prelungire aviz tehnic 
+001SB-04/1622-2022 
+Dibluri cu fixare rapidă, DR-TAL 
+TAL TEDOM SRL 
+23.11.2025
+23.11.2025 
+1361.
+Prelungire aviz tehnic 
+001SB-04/1623-2022 
+Produse alchidice de protecţie 
+anticorozivă a suprafețelor de 
+oțel din seria DUROL: GS 5400V, 
+GS 5400HS, ES 5400V, ES 5400HS 
+și ES 5400AUV 
+KÖBER SRL 
+23.11.2025 
+23.11.2025 
+1362.
+Prelungire aviz tehnic 
+001SB-04/1624-2022 
+Produse epoxidice de protecţie 
+anticorozivă a suprafețelor de 
+oțel:  ZINCAMID G3202-1, EPOMIN 
+V3300HSM și EPOMIN V3300HS 
+KÖBER SRL 
+23.11.2025 
+23.11.2025 
+1363.
+Prelungire aviz tehnic 
+001SB-04/1625-2022 
+Pavele din cauciuc reciclat 
+SC MITPAN RUBBER SRL 
+23.11.2025
+23.11.2025 
+1364.
+Prelungire aviz tehnic 
+001ST-03/045-2022 
+Uşi de interior rezistente la foc 
+DIERRE tip “NEW IDRA”, 1C/2C, 
+E60/120 EI2 60/120 - Italia 
+DIERRE S.p.A., Italia 
+ 
+20.01.2026 
+20.01.2026
+
+## Pagina 150
+
+Ministerul Dezvoltării, Lucrărilor Publice și Administrației 
+1365.
+Prelungire aviz tehnic 
+016-02/408-2023 
+Adezivi poliuretanici pentru 
+lipirea blocurilor de zidărie: 
+COMPAKT Adeziv poliuretanic 
+pentru zidărie pistol, COMPAKT 
+Adeziv gel poliuretanic pistol 
+AEROSOL - SERVICE a.s., Cehia
+20.01.2026 
+20.01.2026 
+1366.
+Prelungire aviz tehnic 
+016-03/682-2023 
+Procedeu de protecție la foc 
+pentru canale de aer pe bază de 
+produse din vată minerală 
+bazaltică «PYROROCK» 
+ROCKWOOL HUNGARY KFT, 
+Ungaria 
+20.01.2026 
+20.01.2026 
+1367.
+Prelungire aviz tehnic 
+016-03/706-2022 
+Adezivi poliuretanici pentru 
+polistiren - COMPAKT: COMPAKT 
+Adeziv poliuretanic polistiren, 
+COMPAKT Adeziv gel 
+poliuretanic pistol 
+AEROSOL - SERVICE a.s., Cehia
+23.11.2025 
+23.11.2025 
+1368.
+Prelungire aviz tehnic 
+016-03/707-2022 
+Spume poliuretanice 
+”COMPAKT” pentru aplicare 
+manuală: Compakt spumă 
+poliuretanică 700 ml cu 
+aplicator, Compakt spumă 
+poliuretanică 500 ml cu 
+aplicator, Compakt spumă 
+poliuretanică 300 ml cu 
+aplicator 
+AEROSOL - SERVICE a.s., Cehia
+23.11.2025 
+23.11.2025 
+1369.
+Prelungire aviz tehnic 
+016-03/708-2022 
+Spume poliuretanice: Tempus 
+spumă poliuretanică, Compakt 
+spumă poliuretanică PREMIUM 
+65, Compakt spumă 
+poliuretanică 750 ml pistol, 
+Compakt spumă poliuretanică 
+300 ml cu aplicator, Compakt 
+spumă poliuretanică 500 ml cu 
+aplicator, Compakt spumă 
+poliuretanică 700 ml cu 
+SELENA FM S.A., Polonia 
+23.11.2025 
+23.11.2025
+
+## Pagina 151
+
+Ministerul Dezvoltării, Lucrărilor Publice și Administrației 
+aplicator, Compakt spumă 
+poliuretanică flexibilă pistol all 
+season 
+1370.
+Prelungire aviz tehnic 
+016-03/709-2023 
+Produse de etanșare pentru 
+construcții - Compakt: Compakt 
+Etanșant acoperișuri, Compakt 
+Etanșant cauciuc, Compakt 
+Peliculă cauciucată 
+SELENA FM S.A., Polonia 
+20.01.2026 
+20.01.2026 
+1371.
+Prelungire aviz tehnic 
+016-04/2406-2023 
+Produs pentru pregătirea 
+suporturilor minerale: DECOMIX 
+Grund structurat pentru tencuieli
+SC EXPERT EXTREME PAINTS 
+SRL 
+20.01.2026 
+20.01.2026 
+1372.
+Prelungire aviz tehnic 
+016-04/2407-2023 
+Adezivi și mase de șpaclu pentru 
+montarea plăcilor din vată 
+minerală bazaltică – ROCKWOOL 
+REDArt, ROCKWOOL REDArt 
+BAUMIT ROMANIA COM S.R.L., 
+București 
+20.01.2026 
+20.01.2026 
+1373.
+Prelungire aviz tehnic 
+016-04/2408-2022 
+Vopsele lavabile și amorsă: 
+Ceramic Matt, EasyMatt, 
+RollGrund Rapid 
+S.C. DAW BENȚA ROMANIA 
+S.R.L., 
+20.01.2026 
+20.01.2026 
+1374.
+Prelungire aviz tehnic 
+016-04/2409-2022 
+Produse pentru etanșare: 
+COMPAKT SILICON GASKET, 
+COMPAKT ETANȘANT CUPTOARE 
+SELENA FM S.A., Varșovia, 
+Polonia 
+23.11.2025 
+23.11.2025 
+1375.
+Prelungire aviz tehnic 
+016-04/2417-2023 
+Procedeu pentru termoizolarea 
+tavanelor garajelor și 
+subsolurilor clădirilor - Ceresit 
+Ceretherm Garage 
+HENKEL POLSKA SP Z.O.O., 
+Polonia 
+20.01.2026 
+20.01.2026 
+1376.
+Prelungire aviz tehnic 
+003-04/489-2022 
+PROCEDEU DE REALIZARE A 
+SUPORTULUI MULTISTRAT DE 
+PARDOSELI, 
+CU PAT GRANULAR DIN PERLIT 
+EXPANDAT IZO-PAT 
+S.C. PROCEMA PERLIT S.R.L. 
+ 
+23.11.2025 
+23.11.2025 
+1377.
+Prelungire aviz tehnic 
+021-03/032-2022 
+Uși de interior din aluminiu 
+CIPSOR CONSTRUCT SRL 
+23.11.2025
+23.11.2025
+
+## Pagina 152
+
+Ministerul Dezvoltării, Lucrărilor Publice și Administrației 
+1378.
+Prelungire aviz tehnic 
+021-03/033-2022 
+Balustradă din sticlă și aluminiu 
+COMFORTEX PRODUCTION SRL 
+București 
+23.11.2025
+23.11.2025 
+1379.
+Prelungire aviz tehnic 
+021-03/034-2022 
+Uși de interior HOME Door 
+HOME & OFFICES GLASS 
+DESIGN SRL 
+23.11.2025
+23.11.2025 
+1380.
+Prelungire aviz tehnic 
+021-03/035-2022 
+Panouri vitrate si/sau pline 
+prevăzute cu uși pentru 
+compartimentări interioare – 
+HOME Partitions 
+HOME & OFFICES GLASS 
+DESIGN SRL 
+23.11.2025 
+23.11.2025 
+1381.
+Prelungire aviz tehnic 
+021-03/028-2022 
+Produse de etanșare și 
+hidroizolare TYTAN 
+PROFESSIONAL 
+SELENA S.A, Polonia 
+23.11.2025 
+23.11.2025 
+1382.
+Prelungire aviz tehnic 
+021-03/029-2023 
+Produse pentru parchet și 
+acoperiri sintetice ARTELIT 
+SELENA S.A, Polonia 
+23.11.2025
+23.11.2025 
+1383.
+Prelungire aviz tehnic 
+021-04/042-2023 
+Ornamente arhitecturale in 
+polistiren 
+ANIMA ARTEFCT 
+23.11.2025
+23.11.2025 
+1384.
+Prelungire aviz tehnic 
+021-02/036-2023 
+Uși de interior ROMCO 
+ROMCO SYSTEM SRL București 
+20.01.2025
+20.01.2025 
+1385.
+Prelungire aviz tehnic 
+021-02/037-2023 
+Uși de interior TERRA 
+TERRA GAZ CONSTRUCT SRL 
+20.01.2025
+20.01.2025 
+1386.
+Prelungire aviz tehnic 
+021-02/038-2023 
+Set de produse utilizat la 
+realizarea placării fațadelor 
+clădirilor cu panouri compozite 
+AF CONSULTING SRL 
+20.01.2025 
+20.01.2025 
+1387.
+Prelungire aviz tehnic 
+021-02/039-2023 
+Set de produse utilizat în 
+termoizolația la exterior a 
+soclului clădirilor 
+AF CONSULTING SRL 
+20.01.2025 
+20.01.2025 
+1388.
+Prelungire aviz tehnic 
+021-02/041-2023 
+Panouri vitrate și / sau pline 
+prevăzute cu uși pentru 
+compartimentări interioare 
+REAL GLASS REAL GLASS SRL 
+20.01.2025 
+20.01.2025 
+1389.
+Prelungire aviz tehnic 
+021-02/043-2023 
+Panouri vitrate și / sau pline 
+prevăzute cu uși pentru 
+compartimentări interioare 
+IMPERIAL GLASS SRL 
+20.01.2025 
+20.01.2025 
+1390.
+Prelungire aviz tehnic 
+021-02/044-2023 
+Uși de interior PALEX 
+PALEX CONSTRUCȚII 
+INSTALAȚII SRL 
+28.02.2025
+28.02.2025
+
+## Pagina 153
+
+Ministerul Dezvoltării, Lucrărilor Publice și Administrației 
+1391.
+Prelungire aviz tehnic 
+021-02/053-2024 
+Balustradă din sticlă REAL GLASS 
+REAL GLASS REAL GLASS SRL 
+20.01.2025
+20.01.2025 
+1392.
+Prelungire aviz tehnic 
+021-03/030-2023 
+Set de produse utilizat în 
+termohidroizolația teraselor 
+clădirilor 
+AF CONSULTING SRL 
+20.01.2025 
+20.01.2025 
+1393.
+Prelungire aviz tehnic 
+017-03/466-2022 
+Procedee de realizare a peretilor 
+de compartimentare rezistenti la 
+foc si radiatii Roentgen, cu placi 
+X-RAY Protection 
+Construction Products 
+Romania s.r.l 
+28.02.2025 
+28.02.2025 
+1394.
+Prelungire aviz tehnic 
+016-04/2415-2023 
+Produs predozat pe bază de 
+ciment pentru ancorarea 
+elementelor metalice și din 
+materiale plastice în zidărie – 
+Ceresit CX 5 
+SC HENKEL ROMÂNIA 
+OPERATIONS SRL 
+28.02.2025 
+28.02.2025 
+1395.
+Prelungire aviz tehnic 
+016-04/2416-2023 
+Spumă poliuretanică pentru 
+etanșarea străpungerilor din 
+ziduri: Tangit M3000 
+HENKEL AG&Co. KGaA, 
+Germania 
+28.02.2025 
+28.02.2025 
+1396.
+Prelungire aviz tehnic 
+016-01/514-2023 
+Oțel beton laminat la cald tip B 
+500, categoria de ductilitate C, 
+bare Φ 8... Φ 32 mm 
+INDUSTRIE RIUNITE ODOLESI 
+I.R.O. spa, Odolo, Italia 
+28.02.2025 
+28.02.2025 
+1397.
+Prelungire aviz tehnic 
+016-01/550-2024 
+Oțel beton laminat la cald tip B 
+500, categoria de ductilitate C, 
+bare Φ 6... Φ 40 mm, colaci Φ 
+8... Φ 16 mm 
+KAPTAN DEMIR ҪELIK 
+ENDUSTRI ve TICARET A.Ș., 
+Tekirdağ, Turcia 
+28.02.2025 
+28.02.2025 
+1398.
+Prelungire aviz tehnic 
+001SC-02/669-2022 
+PROCEDEE DE REALIZARE A 
+PEREŢILOR ŞI TAVANELOR CU 
+PLĂCI SUBŢIRI PE BAZĂ DE 
+CIMENT – AQUAPANEL® CEMENT 
+BOARD 
+SC KNAUF GIPS SRL București 
+20.01.2025 
+20.01.2025 
+1399.
+Prelungire aviz tehnic 
+001SB-01/465–2022 
+Procedeu de zidărie Porotherm 
+Profi Dryfix-RO 
+WIENERBERGER S.R.L., 
+23.11.2025
+23.11.2025
+
+## Pagina 154
+
+Ministerul Dezvoltării, Lucrărilor Publice și Administrației 
+1400.
+Prelungire aviz tehnic 
+001SB-03/1009-2022 
+PRODUS DE IGNIFUGARE A 
+SUPRAFEȚELOR DIN LEMN – 
+IG8700-IG 
+KÖBER SRL 
+20.01.2025 
+20.01.2025 
+1401.
+Prelungire aviz tehnic 
+001SB-04/1630-2022 
+PRODUSE DE PROTECŢIE 
+ANTICOROZIVĂ A SUPRAFEȚELOR 
+DE OȚEL: ZINCAMID G3202-1, 
+ZINCAMID G3202-1HS, EPOMID 
+V3200HS ȘI POLIDUR E3900 
+KÖBER SRL 
+20.01.2025 
+20.01.2025 
+1402.
+Prelungire aviz tehnic 
+001SB-04/1631-2022 
+PRODUSE DE PROTECŢIE 
+ANTICOROZIVĂ A SUPRAFEȚELOR 
+DIN OȚEL:  GRUND ETISIL G4101, 
+VOPSEA EPOMID V3200SMIC ȘI 
+EMAIL POLIDUR E3900 
+KÖBER SRL 
+20.01.2025 
+20.01.2025 
+1403.
+Prelungire aviz tehnic 
+001SB-04-1632-2022 
+Panouri compozite „m.look” 
+pentru placări arhitecturale 
+FunderMax GmbH 
+20.01.2025 
+20.01.2025 
+1404.
+Prelungire aviz tehnic 
+001SB-04/1633-2022 
+PRODUSE ALCHIDICE DE 
+PROTECŢIE ANTICOROZIVĂ: 
+PRIMER SERIA G5100-2 ȘI 
+EMAILURI SERIA E8100, E8100L, 
+E8100M 
+KÖBER SRL 
+20.01.2025 
+20.01.2025 
+1405.
+Prelungire aviz tehnic 
+001SB-04/1635-2022 
+PRODUSE PENTRU PROTECȚIA 
+LEMNULUI: VISIR Oljegrunning 
+klar, BENAR UVR, DEMIDEKK 
+Terrasslasyr, DEMIDEKK Ultimate 
+täckfärg, TREBITT Oljebeis, 
+DEMIDEKK Infinity Details 
+JOTUN A/S, Norvegia 
+20.01.2025 
+20.01.2025 
+1406.
+Prelungire aviz tehnic 
+003-01/201-2024 
+OȚEL BETON LAMINAT LA CALD 
+TIP B500B ŞI B500C, BARE DE LA 
+8 MM LA 40 MM ŞI COLACI DE LA 8 
+MM LA 16 MM 
+DILER IRON&STEEL INC.
+(DILER DEMİR-ÇELİK END.VE 
+TİC.A.Ş.) 
+41455 DILOVASI GEBZE-
+KOCAELI, Turcia 
+20.11.2026 
+20.11.2026
+
+## Pagina 155
+
+Ministerul Dezvoltării, Lucrărilor Publice și Administrației 
+1407.
+Prelungire aviz tehnic 
+003-04/496-2024 
+MOZAIC CERAMIC PENTRU 
+PLACAREA PARDOSELILOR ȘI 
+PEREȚILOR 
+INTERIORI ȘI/SAU EXTERIORI 
+SANEX S.A. 
+20.11.2026 
+20.11.2026 
+1408.
+017-05/4096-2024 
+Fitinguri din PEID pentru instalații 
+de alimentare cu apă 
+FOX FITTINGS Sp. Z.o.o. Sp.k -
+Polonia 
+25.04.2027
+25.04.2026 
+1409.
+017-05/4097-2024 
+Fitinguri din PEID pentru instalații 
+de alimentare cu gaze naturale 
+FOX FITTINGS Sp. Z.o.o. Sp.k -
+Polonia 
+25.04.2027
+25.04.2026 
+1410.
+003-05/1126-2024 
+Fitinguri canelate pentru instalaţii
+VIKING SA Zone Industrielle 
+Haneboesch Differdange L 
+4562 - Luxemburg 
+18.09.2027 
+18.09.2026
