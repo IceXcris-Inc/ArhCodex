@@ -34,6 +34,22 @@
       "assets": []
     },
     {
+      "id": "AND-523-2003",
+      "title": "Normativ privind execuţia straturilor bituminoase foarte subţiri la rece.",
+      "category": "Normative",
+      "domain": "Transporturi",
+      "edition": "PDF oficial scanat + OCR local Tesseract ron 200 DPI (34 pagini)",
+      "legal_status": "Reproducere OCR local (Tesseract ron, 200 DPI) din sursă PDF oficială (MDLPA / CNAIR) cu rol consultativ. Verificați modificările ulterioare.",
+      "legal_checked_at": "2026-12-24",
+      "integrity": "complet",
+      "path": "documents/AND-523-2003.md",
+      "sha256": "6eea6afc1c00f16ea5a1d5666a6c44b69224421539baf4a7c237b23e5114f3da",
+      "source_url": "https://www.cnadnr.ro",
+      "redistribution": "approved",
+      "rights_evidence": "Art. 9 lit. b) din Legea 8/1996; reglementare tehnică oficială. Publicare aprobată de proprietar la 23.12.2026 (Admin #49).",
+      "assets": []
+    },
+    {
       "id": "AND-525-2013",
       "title": "Normativ privind prevenirea si combaterea înzapezirii drumurilor publice.",
       "category": "Normative",
@@ -143,6 +159,22 @@
       "source_url": "https://legislatie.just.ro",
       "redistribution": "approved",
       "rights_evidence": "Art. 9 lit. b) din Legea 8/1996; act normativ/reglementare tehnică oficială. Publicare aprobată de proprietar la 23.12.2026 (Admin #49).",
+      "assets": []
+    },
+    {
+      "id": "AND-566-2002",
+      "title": "Normativ pentru execuția mixturilor asfaltice drenante.",
+      "category": "Normative",
+      "domain": "Transporturi",
+      "edition": "PDF oficial scanat + OCR local Tesseract ron 200 DPI (39 pagini)",
+      "legal_status": "Reproducere OCR local (Tesseract ron, 200 DPI) din sursă PDF oficială (MDLPA / CNAIR) cu rol consultativ. Verificați modificările ulterioare.",
+      "legal_checked_at": "2026-12-24",
+      "integrity": "complet",
+      "path": "documents/AND-566-2002.md",
+      "sha256": "2e8f47a325038fe402b11802698ab90742502fab6b90f8945d8944c944ee2c0d",
+      "source_url": "https://www.cnadnr.ro",
+      "redistribution": "approved",
+      "rights_evidence": "Art. 9 lit. b) din Legea 8/1996; reglementare tehnică oficială. Publicare aprobată de proprietar la 23.12.2026 (Admin #49).",
       "assets": []
     },
     {
@@ -1650,6 +1682,22 @@
       "assets": []
     },
     {
+      "id": "GM-010-2000",
+      "title": "Ghid privind metodologia de elaborare şi conţinutul-cadru al planului urbanistic zonal.",
+      "category": "Ghiduri",
+      "domain": "Urbanism",
+      "edition": "PDF oficial scanat + OCR local Tesseract ron 200 DPI (38 pagini)",
+      "legal_status": "Reproducere OCR local (Tesseract ron, 200 DPI) din sursă PDF oficială (MDLPA / CNAIR) cu rol consultativ. Verificați modificările ulterioare.",
+      "legal_checked_at": "2026-12-24",
+      "integrity": "complet",
+      "path": "documents/GM-010-2000.md",
+      "sha256": "25c78ce2c495594a9ad43d86c7dcb1738051dc4ddbdb56cadf85ca27ad6e03a4",
+      "source_url": "https://www.mdlpa.ro",
+      "redistribution": "approved",
+      "rights_evidence": "Art. 9 lit. b) din Legea 8/1996; reglementare tehnică oficială. Publicare aprobată de proprietar la 23.12.2026 (Admin #49).",
+      "assets": []
+    },
+    {
       "id": "GM-017-2003",
       "title": "Ghid privind urmărirea comportării în exploatare a construcţiilor situate în medii agresive.",
       "category": "Ghiduri",
@@ -2413,6 +2461,22 @@
       "path": "documents/GP-108-2004.md",
       "sha256": "69d5166ebd9141d9da169719f396309b3dac115d4028bcf51d3e167ff716d184",
       "source_url": "https://legislatie.just.ro",
+      "redistribution": "approved",
+      "rights_evidence": "Art. 9 lit. b) din Legea 8/1996; reglementare tehnică oficială. Publicare aprobată de proprietar la 23.12.2026 (Admin #49).",
+      "assets": []
+    },
+    {
+      "id": "GP-109-2004",
+      "title": "Ghid privind reabilitarea și modernizarea termică a anvelopei și instalațiilor blocurilor de locuințe cu structură mixtă",
+      "category": "Ghiduri",
+      "domain": "Energie",
+      "edition": "PDF oficial scanat + OCR local Tesseract ron 200 DPI (36 pagini)",
+      "legal_status": "Reproducere OCR local (Tesseract ron, 200 DPI) din sursă PDF oficială (MDLPA / CNAIR) cu rol consultativ. Verificați modificările ulterioare.",
+      "legal_checked_at": "2026-12-24",
+      "integrity": "complet",
+      "path": "documents/GP-109-2004.md",
+      "sha256": "a93f6424a12fae80e18b96da869a31c7da8aa8bba0f0a9f4fd0fa497d8c5c7e4",
+      "source_url": "https://www.mdlpa.ro",
       "redistribution": "approved",
       "rights_evidence": "Art. 9 lit. b) din Legea 8/1996; reglementare tehnică oficială. Publicare aprobată de proprietar la 23.12.2026 (Admin #49).",
       "assets": []
@@ -8934,6 +8998,38 @@
       "assets": []
     },
     {
+      "id": "NP-061-2002",
+      "title": "Normativ pentru proiectarea și executarea sistemelor de iluminat artificial din clădiri",
+      "category": "Normative",
+      "domain": "Iluminat artificial",
+      "edition": "PDF oficial scanat + OCR local Tesseract ron 200 DPI (45 pagini)",
+      "legal_status": "Reproducere OCR local (Tesseract ron, 200 DPI) din sursă PDF oficială (MDLPA / CNAIR) cu rol consultativ. Verificați modificările ulterioare.",
+      "legal_checked_at": "2026-12-24",
+      "integrity": "complet",
+      "path": "documents/NP-061-2002.md",
+      "sha256": "0fc5d6c3305737d463ed8e2ab106a10a4f63f73864510665339cdb7a1c93a90c",
+      "source_url": "https://www.mdlpa.ro",
+      "redistribution": "approved",
+      "rights_evidence": "Art. 9 lit. b) din Legea 8/1996; reglementare tehnică oficială. Publicare aprobată de proprietar la 23.12.2026 (Admin #49).",
+      "assets": []
+    },
+    {
+      "id": "NP-062-2002",
+      "title": "Proiectarea sistemelor de iluminat rutier și pietonal",
+      "category": "Normative",
+      "domain": "Construcții și reglementări tehnice",
+      "edition": "PDF oficial scanat + OCR local Tesseract ron 200 DPI (47 pagini)",
+      "legal_status": "Reproducere OCR local (Tesseract ron, 200 DPI) din sursă PDF oficială (MDLPA / CNAIR) cu rol consultativ. Verificați modificările ulterioare.",
+      "legal_checked_at": "2026-12-24",
+      "integrity": "complet",
+      "path": "documents/NP-062-2002.md",
+      "sha256": "ff1b9a9f95d1d1cd0f465ea4cc5b1ec602cdd1ce3336f0a1b603a0a804df7712",
+      "source_url": "https://www.mdlpa.ro",
+      "redistribution": "approved",
+      "rights_evidence": "Art. 9 lit. b) din Legea 8/1996; reglementare tehnică oficială. Publicare aprobată de proprietar la 23.12.2026 (Admin #49).",
+      "assets": []
+    },
+    {
       "id": "NP-063-2002",
       "title": "Normativ privind criteriile de performanță specifice scărilor și rampelor pentru circulația pietonală în construcții",
       "category": "Normative",
@@ -10966,6 +11062,22 @@
       "assets": []
     },
     {
+      "id": "ORDIN-MLPAT-31-N-1995",
+      "title": "Metodologia de stabilire a categoriei de importanță a construcțiilor (act de aprobare)",
+      "category": "Ordine",
+      "domain": "Calitate",
+      "edition": "PDF oficial scanat + OCR local Tesseract ron 200 DPI (12 pagini)",
+      "legal_status": "Reproducere OCR local (Tesseract ron, 200 DPI) din sursă PDF oficială (MDLPA / CNAIR) cu rol consultativ. Verificați modificările ulterioare.",
+      "legal_checked_at": "2026-12-24",
+      "integrity": "complet",
+      "path": "documents/ORDIN-MLPAT-31-N-1995.md",
+      "sha256": "235ab941d77f307ee9ea084ef514fc54cc465042a6a303656c94af47a2771c8a",
+      "source_url": "https://www.mdlpa.ro",
+      "redistribution": "approved",
+      "rights_evidence": "Art. 9 lit. b) din Legea 8/1996; reglementare tehnică oficială. Publicare aprobată de proprietar la 23.12.2026 (Admin #49).",
+      "assets": []
+    },
+    {
       "id": "ORDIN-MLPAT-31-N-1995-METODOLOGIE",
       "title": "Metodologia de stabilire a categoriei de importanţă a construcţiilor.",
       "category": "Ordine",
@@ -12029,6 +12141,22 @@
       "assets": []
     },
     {
+      "id": "P-15-2000",
+      "title": "Normativ pentru proiectarea aparatelor de reazem la podurile de şosea din beton armat.",
+      "category": "Normative",
+      "domain": "Transporturi",
+      "edition": "PDF oficial scanat + OCR local Tesseract ron 200 DPI (40 pagini)",
+      "legal_status": "Reproducere OCR local (Tesseract ron, 200 DPI) din sursă PDF oficială (MDLPA / CNAIR) cu rol consultativ. Verificați modificările ulterioare.",
+      "legal_checked_at": "2026-12-24",
+      "integrity": "complet",
+      "path": "documents/P-15-2000.md",
+      "sha256": "4f27ce53d150cd8b6613ef3388501ee908d5447a0c43d6db0ff0cf9aff5dab6c",
+      "source_url": "https://www.cnadnr.ro",
+      "redistribution": "approved",
+      "rights_evidence": "Art. 9 lit. b) din Legea 8/1996; reglementare tehnică oficială. Publicare aprobată de proprietar la 23.12.2026 (Admin #49).",
+      "assets": []
+    },
+    {
       "id": "P-54-1980",
       "title": "Instrucţiuni tehnice pentru proiectarea construcţiilor din profile de oţel cu pereţi subţiri formate la rece.",
       "category": "Normative",
@@ -12120,6 +12248,22 @@
       "path": "documents/P-96-2015.md",
       "sha256": "c2ea0b0b80646f74b7f23812789d1284c16004a9bc404e019d3dab788056653d",
       "source_url": "https://legislatie.just.ro",
+      "redistribution": "approved",
+      "rights_evidence": "Art. 9 lit. b) din Legea 8/1996; reglementare tehnică oficială. Publicare aprobată de proprietar la 23.12.2026 (Admin #49).",
+      "assets": []
+    },
+    {
+      "id": "P100-1-2013-COMPLETARE",
+      "title": "Cod de proiectare seismică – Partea I–Prevederi de proiectare pentru clădiri.",
+      "category": "Normative",
+      "domain": "Calcul structuri",
+      "edition": "PDF oficial scanat + OCR local Tesseract ron 200 DPI (9 pagini)",
+      "legal_status": "Reproducere OCR local (Tesseract ron, 200 DPI) din sursă PDF oficială (MDLPA / CNAIR) cu rol consultativ. Verificați modificările ulterioare.",
+      "legal_checked_at": "2026-12-24",
+      "integrity": "complet",
+      "path": "documents/P100-1-2013-COMPLETARE.md",
+      "sha256": "95213e28ad58f060a7ff9b2dd34b74e23a139a9079bc7e99aec0a5e85710be84",
+      "source_url": "https://www.mdlpa.ro",
       "redistribution": "approved",
       "rights_evidence": "Art. 9 lit. b) din Legea 8/1996; reglementare tehnică oficială. Publicare aprobată de proprietar la 23.12.2026 (Admin #49).",
       "assets": []
@@ -12312,6 +12456,22 @@
       "path": "documents/PCC-024-2015.md",
       "sha256": "aa1c40be411fe4216c9f21a928df5edda1328b5c1a9485a887b058a82dd3bed9",
       "source_url": "https://legislatie.just.ro",
+      "redistribution": "approved",
+      "rights_evidence": "Art. 9 lit. b) din Legea 8/1996; reglementare tehnică oficială. Publicare aprobată de proprietar la 23.12.2026 (Admin #49).",
+      "assets": []
+    },
+    {
+      "id": "PD-177-2001",
+      "title": "Normativ pentru dimensionarea structurilor rutiere suple şi semirigide (metoda analitică).",
+      "category": "Normative",
+      "domain": "Transporturi",
+      "edition": "PDF oficial scanat + OCR local Tesseract ron 200 DPI (23 pagini)",
+      "legal_status": "Reproducere OCR local (Tesseract ron, 200 DPI) din sursă PDF oficială (MDLPA / CNAIR) cu rol consultativ. Verificați modificările ulterioare.",
+      "legal_checked_at": "2026-12-24",
+      "integrity": "complet",
+      "path": "documents/PD-177-2001.md",
+      "sha256": "a6dd710e147c53248f8b98899f4d27beddd8218a9506b6dac58719ebd008ea88",
+      "source_url": "https://www.cnadnr.ro",
       "redistribution": "approved",
       "rights_evidence": "Art. 9 lit. b) din Legea 8/1996; reglementare tehnică oficială. Publicare aprobată de proprietar la 23.12.2026 (Admin #49).",
       "assets": []
