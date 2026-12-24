@@ -8,7 +8,7 @@
 - **SHA-256 PDF original:** `9fd46c26ff82d18429c9d1e5f3f623f3a959a0359a20d9b19ecb9237bec3da88`
 
 ---
-## Pagina PDF 1
+## Extras 1
 
 ORDINUL ARHITECȚILOR DIN ROMÂNIA - FILIALA NAȚIONAL
 Sediu: str. Pictor Arthur Verona nr. 19 | 010312 București | România
@@ -68,7 +68,7 @@ T: + 40 (0) 21 317 26 34
 F: + 40 (0) 21 317 26 35
 E: office.oar@gmail.com
 
-## Pagina PDF 2
+## Extras 2
 
 ORDINUL ARHITECȚILOR DIN ROMÂNIA - FILIALA NAȚIONAL
 Sediu: str. Pictor Arthur Verona nr. 19 | 010312 București | România
@@ -136,7 +136,7 @@ operează
 înscrierea pe lista de prezență.
 b) Fiecărui membru i se atribuie un cod unic de sesiune sau alte credențiale
 
-## Pagina PDF 3
+## Extras 3
 
 ORDINUL ARHITECȚILOR DIN ROMÂNIA - FILIALA NAȚIONAL
 Sediu: str. Pictor Arthur Verona nr. 19 | 010312 București | România
@@ -191,7 +191,7 @@ oficială a rezultatelor.
 jurnalului de audit generat de sistemul de vot și va emite o soluție în termen de
 48 de ore de la depunerea contestației.
 
-## Pagina PDF 4
+## Extras 4
 
 ORDINUL ARHITECȚILOR DIN ROMÂNIA - FILIALA NAȚIONAL
 Sediu: str. Pictor Arthur Verona nr. 19 | 010312 București | România
@@ -246,7 +246,7 @@ consiliile teritoriale ale filialelor decid să nu utilizeze aceste platforme vo
 să aplice prevederile tehnice si administrative ale prezentului regulament
 privind selectarea unei platforme, inclusiv votarea în Consiliul Național.
 
-## Pagina PDF 5
+## Extras 5
 
 ORDINUL ARHITECȚILOR DIN ROMÂNIA - FILIALA NAȚIONAL
 Sediu: str. Pictor Arthur Verona nr. 19 | 010312 București | România
@@ -301,7 +301,7 @@ a anonimității rezultatelor votări și a GDPR-ului.
 (3) Operatorul de vot face parte din personalul desemnat de Comisia Electorală care
 operează sistemul în timpul sesiunii de vot și asistă Comisia, conform art. 17 alin.
 
-## Pagina PDF 6
+## Extras 6
 
 ORDINUL ARHITECȚILOR DIN ROMÂNIA - FILIALA NAȚIONAL
 Sediu: str. Pictor Arthur Verona nr. 19 | 010312 București | România

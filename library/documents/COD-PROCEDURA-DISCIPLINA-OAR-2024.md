@@ -8,7 +8,7 @@
 - **SHA-256 PDF original:** `c5726103262461fac3723a394c1df05784c4a94c076e89e6521013060ce31c21`
 
 ---
-## Pagina PDF 1
+## Extras 1
 
 ORDINUL ARHITECȚILOR DIN ROMÂNIA
 Sediu: str. Pictor Arthur Verona nr. 19 | 010312 București | România
@@ -24,8 +24,8 @@ T:  + 40 (0) 21 317 26 34
 F:  + 40 (0) 21 317 26 35
 E:  office@oar.archi
 W: www.oar.archi
-                                  1596
-                          18.12.2023
+1596
+18.12.2023
 
 
 HOTĂRÂREA CONSILIULUI NAȚIONAL
@@ -57,7 +57,7 @@ prezentei hotărâri.
 Presedinte,
 Arh. Ștefan Bâlici
 
-## Pagina PDF 2
+## Extras 2
 
 ORDINUL ARHITECȚILOR DIN ROMÂNIA
 Sediu: str. Pictor Arthur Verona nr. 19 | 010312 București | România
@@ -107,7 +107,7 @@ Art. 3 Competența teritorială
 (1) Sesizarea/plângerea împotriva arhitecților membri OAR se face la comisia teritorială de disciplină din care
 aceștia fac parte.
 
-## Pagina PDF 3
+## Extras 3
 
 ORDINUL ARHITECȚILOR DIN ROMÂNIA
 Sediu: str. Pictor Arthur Verona nr. 19 | 010312 București | România
@@ -155,7 +155,7 @@ k) dacă soțul, o rudă ori un afin al său până la gradul al patrulea inclus
 aceeași pricină;
 l) atunci când există alte elemente care nasc în mod întemeiat îndoieli cu privire la imparțialitatea sa.
 
-## Pagina PDF 4
+## Extras 4
 
 ORDINUL ARHITECȚILOR DIN ROMÂNIA
 Sediu: str. Pictor Arthur Verona nr. 19 | 010312 București | România
@@ -204,7 +204,7 @@ Soluția este definitivă și nu se motivează.
 formulării primei cereri. În caz contrar, noua cerere de strămutare poate fi respinsă ca inadmisibilă chiar de
 către completul care judecă abaterea.
 
-## Pagina PDF 5
+## Extras 5
 
 ORDINUL ARHITECȚILOR DIN ROMÂNIA
 Sediu: str. Pictor Arthur Verona nr. 19 | 010312 București | România
@@ -252,7 +252,7 @@ cazul în care președintele comisiei face parte dintr-un complet, acesta va fi 
 disciplină. Membrii titulari sunt președinți ai completurilor din care fac parte, în condițiile art. 103 și art. 113
 ROF.
 
-## Pagina PDF 6
+## Extras 6
 
 ORDINUL ARHITECȚILOR DIN ROMÂNIA
 Sediu: str. Pictor Arthur Verona nr. 19 | 010312 București | România
@@ -299,7 +299,7 @@ sesizare scrisă.
 (3) Sesizarea/plângerea poate fi formulată împotriva oricărui membru al OAR, indiferent  dacă au sau nu
 drept de semnătură și dacă acesta este activ sau suspendat.
 
-## Pagina PDF 7
+## Extras 7
 
 ORDINUL ARHITECȚILOR DIN ROMÂNIA
 Sediu: str. Pictor Arthur Verona nr. 19 | 010312 București | România
@@ -348,7 +348,7 @@ pentru ședința de judecată. Sesizarea și înscrisurile anexate sesizării, �
 (2) Citația și actele procedurale se consideră legal comunicate prin orice mijloace ce asigură transmiterea
 textului și confirmarea primirii acestuia, inclusiv e-mail însoțit de confirmarea primirii acestuia.
 
-## Pagina PDF 8
+## Extras 8
 
 ORDINUL ARHITECȚILOR DIN ROMÂNIA
 Sediu: str. Pictor Arthur Verona nr. 19 | 010312 București | România
@@ -395,7 +395,7 @@ procedura de citare.
 Art. 16 Asistarea părților
 (1) Dreptul la apărare este garantat.
 
-## Pagina PDF 9
+## Extras 9
 
 ORDINUL ARHITECȚILOR DIN ROMÂNIA
 Sediu: str. Pictor Arthur Verona nr. 19 | 010312 București | România
@@ -443,7 +443,7 @@ corespunzător.
 (3) Ședințele comisiei nu sunt publice.
 Art. 20 Ședințele de audieri
 
-## Pagina PDF 10
+## Extras 10
 
 ORDINUL ARHITECȚILOR DIN ROMÂNIA
 Sediu: str. Pictor Arthur Verona nr. 19 | 010312 București | România
@@ -491,7 +491,7 @@ vreo neregularitate privind identitatea celorlalte părți care participă la vi
 membrilor completului de judecată și al secretarului comisiei.
 (8) Procesul-verbal de ședință urmează a fi semnat numai de către secretar și completul de judecată.
 
-## Pagina PDF 11
+## Extras 11
 
 ORDINUL ARHITECȚILOR DIN ROMÂNIA
 Sediu: str. Pictor Arthur Verona nr. 19 | 010312 București | România
@@ -537,7 +537,7 @@ f) admiterea contestației formulate împotriva hotărârilor pronunțate în fo
 disciplină sau de Comisia Națională de Disciplină;
 g) respingerea contestației
 
-## Pagina PDF 12
+## Extras 12
 
 ORDINUL ARHITECȚILOR DIN ROMÂNIA
 Sediu: str. Pictor Arthur Verona nr. 19 | 010312 București | România
@@ -587,7 +587,7 @@ potrivnice.
 Înscrisurile depuse în original nu vor putea fi retrase decât după ce se vor lăsa copii care vor fi
 certificate pentru conformitate cu originalul de către secretariatul comisiei la care s-a făcut depunerea.
 
-## Pagina PDF 13
+## Extras 13
 
 ORDINUL ARHITECȚILOR DIN ROMÂNIA
 Sediu: str. Pictor Arthur Verona nr. 19 | 010312 București | România
@@ -640,7 +640,7 @@ se ocupă de arhivarea dosarelor;
 j)
 întreprinde orice alte operațiuni necesare soluționării dosarelor comisiei de disciplină.
 
-## Pagina PDF 14
+## Extras 14
 
 ORDINUL ARHITECȚILOR DIN ROMÂNIA
 Sediu: str. Pictor Arthur Verona nr. 19 | 010312 București | România
@@ -693,7 +693,7 @@ a) avertismentul;
 b) votul de blam.
 c) suspendarea pe o perioadă de 6-12 luni a dreptului de semnătură;
 
-## Pagina PDF 15
+## Extras 15
 
 ORDINUL ARHITECȚILOR DIN ROMÂNIA
 Sediu: str. Pictor Arthur Verona nr. 19 | 010312 București | România
@@ -740,7 +740,7 @@ filialei teritoriale și președintelui Ordinului, prin scrisoare recomandată c
 (2) Sancțiunile disciplinare sunt publicate prin canalele de comunicare ale Ordinului cu membrii săi și afișate
 în bazele de ale Ordinului, potrivit art. 96 din ROF.
 
-## Pagina PDF 16
+## Extras 16
 
 ORDINUL ARHITECȚILOR DIN ROMÂNIA
 Sediu: str. Pictor Arthur Verona nr. 19 | 010312 București | România
@@ -786,7 +786,7 @@ Art. 37 – Intrarea în vigoare
 (1) Prezentul Cod intră în vigoare la data aprobării de către Consiliul Național al OAR.
 (2) Noua formă a Codului se aplică numai sesizărilor disciplinare formulate după intrarea sa în vigoare.
 
-## Pagina PDF 17
+## Extras 17
 
 ORDINUL ARHITECȚILOR DIN ROMÂNIA
 Sediu: str. Pictor Arthur Verona nr. 19 | 010312 București | România

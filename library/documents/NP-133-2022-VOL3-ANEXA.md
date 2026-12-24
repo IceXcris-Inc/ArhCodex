@@ -8,7 +8,7 @@
 - **SHA-256 PDF original:** `4094a9c42aae3d924b9c59ecc0d10da6ddbd8b62dd83abeb489c56aa98de03d9`
 
 ---
-## Pagina PDF 1
+## Extras 1
 
 P A R T E A I
 LEGI, DECRETE, HOTĂRÂRI ȘI ALTE ACTE
@@ -25,7 +25,7 @@ apă și canalizare ale localităților, indicativ NP 133-
 armat și beton precomprimat” ....................................
 3–192
 
-## Pagina PDF 2
+## Extras 2
 
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 44 bis/16.I.2023
 2
@@ -94,7 +94,7 @@ București, 5 ianuarie 2023.
 Nr. 19.
 *) Ordinul nr. 19/2023 a fost publicat în Monitorul Oficial al României, Partea I, nr. 44 din 16 ianuarie 2023 și este reprodus și în acest număr bis.
 
-## Pagina PDF 3
+## Extras 3
 
 ANEXĂ
 
@@ -111,7 +111,7 @@ DIN BETON ARMAT ȘI BETON PRECOMPRIMAT
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 44 bis/16.I.2023
 3
 
-## Pagina PDF 4
+## Extras 4
 
 NORMATIV NP 133 – VOLUMUL III
 
@@ -188,7 +188,7 @@ Gruparea efectelor acțiunilor pentru structuri de beton precomprimat
 4
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 44 bis/16.I.2023
 
-## Pagina PDF 5
+## Extras 5
 
 NORMATIV NP 133 – VOLUMUL III
 
@@ -260,7 +260,7 @@ Tencuieli, șape pentru pante
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 44 bis/16.I.2023
 5
 
-## Pagina PDF 6
+## Extras 6
 
 NORMATIV NP 133 – VOLUMUL III
 
@@ -319,7 +319,7 @@ Figura 3.12. Caracteristici geometrice și de încărcare
 6
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 44 bis/16.I.2023
 
-## Pagina PDF 7
+## Extras 7
 
 NORMATIV NP 133 – VOLUMUL III
 
@@ -345,7 +345,7 @@ Figura 4.4. Desfășurata fasciculelor dispuse într-un perete cilindric cu patr
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 44 bis/16.I.2023
 7
 
-## Pagina PDF 8
+## Extras 8
 
 NORMATIV NP 133 – VOLUMUL III
 
@@ -408,7 +408,7 @@ Verificarea și dimensionarea structurilor construcțiilor hidroedilitare
 8
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 44 bis/16.I.2023
 
-## Pagina PDF 9
+## Extras 9
 
 NORMATIV NP 133 – VOLUMUL III
 
@@ -478,7 +478,7 @@ raportul apă/ciment folosit la prepararea betonului
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 44 bis/16.I.2023
 9
 
-## Pagina PDF 10
+## Extras 10
 
 NORMATIV NP 133 – VOLUMUL III
 
@@ -555,7 +555,7 @@ funcție adimensională corespunzătoare presiunilor hidrodinamice convective
 10
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 44 bis/16.I.2023
 
-## Pagina PDF 11
+## Extras 11
 
 NORMATIV NP 133 – VOLUMUL III
 
@@ -637,7 +637,7 @@ axei (y)
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 44 bis/16.I.2023
 11
 
-## Pagina PDF 12
+## Extras 12
 
 NORMATIV NP 133 – VOLUMUL III
 
@@ -706,7 +706,7 @@ cilindrice
 12
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 44 bis/16.I.2023
 
-## Pagina PDF 13
+## Extras 13
 
 NORMATIV NP 133 – VOLUMUL III
 
@@ -799,7 +799,7 @@ p
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 44 bis/16.I.2023
 13
 
-## Pagina PDF 14
+## Extras 14
 
 NORMATIV NP 133 – VOLUMUL III
 
@@ -845,7 +845,7 @@ elementului structural
 VTnesim funcția componentei antisimetrice a câmpului termic
 ( )
 
-    operatorul diferențial al lui Laplace de ordinul 2
+operatorul diferențial al lui Laplace de ordinul 2
 Ü
 unghiul dintre direcția cutremurului și axa (x) în cazul cuvelor de formă paralelipipedică
 Üt
@@ -872,7 +872,7 @@ funcția înălțimii valului produs de acțiunea seismică în cuva paralelipip
 14
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 44 bis/16.I.2023
 
-## Pagina PDF 15
+## Extras 15
 
 NORMATIV NP 133 – VOLUMUL III
 
@@ -914,16 +914,16 @@ efortul unitar de tensionare a fasciculului folosit la precomprimare sau efortul
 crt
 x
 §
-    efortul unitar normal critic pe direcția generatoarei plăcii cilindrice
+efortul unitar normal critic pe direcția generatoarei plăcii cilindrice
 N
 x
 §
-    efortul unitar normal pe direcția generatoarei plăcii cilindrice produs de efortul secțional axial
+efortul unitar normal pe direcția generatoarei plăcii cilindrice produs de efortul secțional axial
 Nx
 M
 x
 §
-    efortul unitar normal pe direcția generatoarei plăcii cilindrice produs de momentul încovoietor
+efortul unitar normal pe direcția generatoarei plăcii cilindrice produs de momentul încovoietor
 Mx
  §z
 efortul unitar pe direcția normalei la planul median al plăcii
@@ -939,7 +939,7 @@ pr
  efortul unitar normal de compresiune produs de precomprimare pe direcția inelară a plăcii curbe
 crt
 §¢
-    efortul unitar normal critic pe direcția inelară a plăcii cilindrice
+efortul unitar normal critic pe direcția inelară a plăcii cilindrice
 N
 §¢
 efortul unitar normal inelar al plăcii cilindrice produs de acțiunea efortului secțional axial N¢
@@ -954,7 +954,7 @@ unghiul de frecare internă a pământului
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 44 bis/16.I.2023
 15
 
-## Pagina PDF 16
+## Extras 16
 
 NORMATIV NP 133 – VOLUMUL III
 
@@ -1033,7 +1033,7 @@ reglementare de resort.
 16
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 44 bis/16.I.2023
 
-## Pagina PDF 17
+## Extras 17
 
 NORMATIV NP 133 – VOLUMUL III
 
@@ -1111,7 +1111,7 @@ continuare în prezentul document normativ NP 123.
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 44 bis/16.I.2023
 17
 
-## Pagina PDF 18
+## Extras 18
 
 NORMATIV NP 133 – VOLUMUL III
 
@@ -1147,7 +1147,7 @@ de construcții, indicativ C 112-86, denumit în continuare în acest document n
 18
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 44 bis/16.I.2023
 
-## Pagina PDF 19
+## Extras 19
 
 NORMATIV NP 133 – VOLUMUL III
 
@@ -1203,7 +1203,7 @@ coeficientul lui Poisson, rezultate din încercări in situ cu placa.
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 44 bis/16.I.2023
 19
 
-## Pagina PDF 20
+## Extras 20
 
 NORMATIV NP 133 – VOLUMUL III
 
@@ -1260,7 +1260,7 @@ Principalele construcții hidroedilitare ce pot avea o structură de formă axia
 20
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 44 bis/16.I.2023
 
-## Pagina PDF 21
+## Extras 21
 
 NORMATIV NP 133 – VOLUMUL III
 
@@ -1318,7 +1318,7 @@ creșterile bruște de grosime și rigiditate.
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 44 bis/16.I.2023
 21
 
-## Pagina PDF 22
+## Extras 22
 
 NORMATIV NP 133 – VOLUMUL III
 
@@ -1374,7 +1374,7 @@ lor.
 22
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 44 bis/16.I.2023
 
-## Pagina PDF 23
+## Extras 23
 
 NORMATIV NP 133 – VOLUMUL III
 
@@ -1495,7 +1495,7 @@ a. nivelul și tipul de solicitare;
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 44 bis/16.I.2023
 23
 
-## Pagina PDF 24
+## Extras 24
 
 NORMATIV NP 133 – VOLUMUL III
 
@@ -1623,7 +1623,7 @@ S1860
 24
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 44 bis/16.I.2023
 
-## Pagina PDF 25
+## Extras 25
 
 NORMATIV NP 133 – VOLUMUL III
 
@@ -1681,7 +1681,7 @@ obține o suprafață lisă.
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 44 bis/16.I.2023
 25
 
-## Pagina PDF 26
+## Extras 26
 
 NORMATIV NP 133 – VOLUMUL III
 
@@ -1705,7 +1705,7 @@ beton.
 26
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 44 bis/16.I.2023
 
-## Pagina PDF 27
+## Extras 27
 
 NORMATIV NP 133 – VOLUMUL III
 
@@ -1763,7 +1763,7 @@ e. forma neadecvată a funcțiilor de interpolare între nodurile  elementelor f
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 44 bis/16.I.2023
 27
 
-## Pagina PDF 28
+## Extras 28
 
 NORMATIV NP 133 – VOLUMUL III
 
@@ -1824,7 +1824,7 @@ ale elementului structural.  .
 28
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 44 bis/16.I.2023
 
-## Pagina PDF 29
+## Extras 29
 
 NORMATIV NP 133 – VOLUMUL III
 
@@ -1893,7 +1893,7 @@ hidrodinamice impulsive și convective pentru formele structurale cilindrice și
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 44 bis/16.I.2023
 29
 
-## Pagina PDF 30
+## Extras 30
 
 NORMATIV NP 133 – VOLUMUL III
 
@@ -2057,7 +2057,7 @@ R
 30
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 44 bis/16.I.2023
 
-## Pagina PDF 31
+## Extras 31
 
 NORMATIV NP 133 – VOLUMUL III
 
@@ -2316,7 +2316,7 @@ cosinusoidal în plan orizontal (1-1).
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 44 bis/16.I.2023
 31
 
-## Pagina PDF 32
+## Extras 32
 
 NORMATIV NP 133 – VOLUMUL III
 
@@ -2576,7 +2576,7 @@ R
 32
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 44 bis/16.I.2023
 
-## Pagina PDF 33
+## Extras 33
 
 NORMATIV NP 133 – VOLUMUL III
 
@@ -3339,7 +3339,7 @@ $
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 44 bis/16.I.2023
 33
 
-## Pagina PDF 34
+## Extras 34
 
 NORMATIV NP 133 – VOLUMUL III
 
@@ -3914,7 +3914,7 @@ unde:
 34
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 44 bis/16.I.2023
 
-## Pagina PDF 35
+## Extras 35
 
 NORMATIV NP 133 – VOLUMUL III
 
@@ -4007,7 +4007,7 @@ impulsivă pe radierul cuvei paralelipipedice.
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 44 bis/16.I.2023
 35
 
-## Pagina PDF 36
+## Extras 36
 
 NORMATIV NP 133 – VOLUMUL III
 
@@ -4267,7 +4267,7 @@ a. pentru rezultanta globală a presiunilor hidrodinamice impulsive Pix avem:
 36
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 44 bis/16.I.2023
 
-## Pagina PDF 37
+## Extras 37
 
 NORMATIV NP 133 – VOLUMUL III
 
@@ -4837,7 +4837,7 @@ O 3
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 44 bis/16.I.2023
 37
 
-## Pagina PDF 38
+## Extras 38
 
 NORMATIV NP 133 – VOLUMUL III
 
@@ -5612,7 +5612,7 @@ O 3
 38
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 44 bis/16.I.2023
 
-## Pagina PDF 39
+## Extras 39
 
 NORMATIV NP 133 – VOLUMUL III
 
@@ -6261,7 +6261,7 @@ O
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 44 bis/16.I.2023
 39
 
-## Pagina PDF 40
+## Extras 40
 
 NORMATIV NP 133 – VOLUMUL III
 
@@ -6635,7 +6635,7 @@ g
 40
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 44 bis/16.I.2023
 
-## Pagina PDF 41
+## Extras 41
 
 NORMATIV NP 133 – VOLUMUL III
 
@@ -6724,7 +6724,7 @@ trapezoidală pe înălțime, ca în figura 3.18. (0)
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 44 bis/16.I.2023
 41
 
-## Pagina PDF 42
+## Extras 42
 
 NORMATIV NP 133 – VOLUMUL III
 
@@ -6806,7 +6806,7 @@ v. variațiile de temperatură.
 42
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 44 bis/16.I.2023
 
-## Pagina PDF 43
+## Extras 43
 
 NORMATIV NP 133 – VOLUMUL III
 
@@ -6875,7 +6875,7 @@ iv. presiunea hidrostatică a apelor subterane;
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 44 bis/16.I.2023
 43
 
-## Pagina PDF 44
+## Extras 44
 
 NORMATIV NP 133 – VOLUMUL III
 
@@ -6954,7 +6954,7 @@ efect defavorabil asupra siguranței;
 44
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 44 bis/16.I.2023
 
-## Pagina PDF 45
+## Extras 45
 
 NORMATIV NP 133 – VOLUMUL III
 
@@ -7012,7 +7012,7 @@ mediană. În consecință, grosimea plăcii nu se modifică și atunci deforma�
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 44 bis/16.I.2023
 45
 
-## Pagina PDF 46
+## Extras 46
 
 NORMATIV NP 133 – VOLUMUL III
 
@@ -7092,7 +7092,7 @@ O
 46
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 44 bis/16.I.2023
 
-## Pagina PDF 47
+## Extras 47
 
 NORMATIV NP 133 – VOLUMUL III
 
@@ -7308,7 +7308,7 @@ O
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 44 bis/16.I.2023
 47
 
-## Pagina PDF 48
+## Extras 48
 
 NORMATIV NP 133 – VOLUMUL III
 
@@ -7464,7 +7464,7 @@ g. îngroșătoare de nămol cu pereți exteriori de formă cilindrică, cu radi
 48
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 44 bis/16.I.2023
 
-## Pagina PDF 49
+## Extras 49
 
 NORMATIV NP 133 – VOLUMUL III
 
@@ -7509,7 +7509,7 @@ componentele deplasărilor arătate în figurile 3.9 și 3.10.
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 44 bis/16.I.2023
 49
 
-## Pagina PDF 50
+## Extras 50
 
 NORMATIV NP 133 – VOLUMUL III
 
@@ -7622,7 +7622,7 @@ Figura 3.11. Componentele deformației unui punct din suprafața mediană.
 50
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 44 bis/16.I.2023
 
-## Pagina PDF 51
+## Extras 51
 
 NORMATIV NP 133 – VOLUMUL III
 
@@ -8070,7 +8070,7 @@ O
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 44 bis/16.I.2023
 51
 
-## Pagina PDF 52
+## Extras 52
 
 NORMATIV NP 133 – VOLUMUL III
 
@@ -8174,7 +8174,7 @@ următoarele cazuri de încărcare și rezemare:
 52
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 44 bis/16.I.2023
 
-## Pagina PDF 53
+## Extras 53
 
 NORMATIV NP 133 – VOLUMUL III
 
@@ -8345,7 +8345,7 @@ Figura 3.13. Eforturi secționale pozitive și deformații w(r) pozitive după d
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 44 bis/16.I.2023
 53
 
-## Pagina PDF 54
+## Extras 54
 
 NORMATIV NP 133 – VOLUMUL III
 
@@ -8634,7 +8634,7 @@ VT0(Ü) variația de temperatură neuniformă pe grosimea plăcii.
 54
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 44 bis/16.I.2023
 
-## Pagina PDF 55
+## Extras 55
 
 NORMATIV NP 133 – VOLUMUL III
 
@@ -9133,7 +9133,7 @@ kei
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 44 bis/16.I.2023
 55
 
-## Pagina PDF 56
+## Extras 56
 
 NORMATIV NP 133 – VOLUMUL III
 
@@ -9616,7 +9616,7 @@ adimensională .£/2 pentru următoarele cazuri:
 56
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 44 bis/16.I.2023
 
-## Pagina PDF 57
+## Extras 57
 
 NORMATIV NP 133 – VOLUMUL III
 
@@ -9702,7 +9702,7 @@ Fie un inel circular de formă oarecare, acționat axial-simetric, ca în figura
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 44 bis/16.I.2023
 57
 
-## Pagina PDF 58
+## Extras 58
 
 NORMATIV NP 133 – VOLUMUL III
 
@@ -9867,7 +9867,7 @@ momentul încovoietor corespunzător punctului B;
 58
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 44 bis/16.I.2023
 
-## Pagina PDF 59
+## Extras 59
 
 NORMATIV NP 133 – VOLUMUL III
 
@@ -10053,7 +10053,7 @@ aria secțiunii transversale a inelului;
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 44 bis/16.I.2023
 59
 
-## Pagina PDF 60
+## Extras 60
 
 NORMATIV NP 133 – VOLUMUL III
 
@@ -10123,7 +10123,7 @@ de calcul;
 60
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 44 bis/16.I.2023
 
-## Pagina PDF 61
+## Extras 61
 
 NORMATIV NP 133 – VOLUMUL III
 
@@ -10250,15 +10250,15 @@ Figura 3.18. Sistem de bază.
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 44 bis/16.I.2023
 61
 
-## Pagina PDF 62
+## Extras 62
 
 NORMATIV NP 133 – VOLUMUL III
 
 
-       CAPITOLUL 3
+CAPITOLUL 3
 STRUCTURI HIDROEDILITARE
 
-      Analiza răspunsului structurilor din beton
+Analiza răspunsului structurilor din beton
 
 
 59
@@ -10531,7 +10531,7 @@ V
 62
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 44 bis/16.I.2023
 
-## Pagina PDF 63
+## Extras 63
 
 NORMATIV NP 133 – VOLUMUL III
 
@@ -10582,7 +10582,7 @@ simetrice.  .
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 44 bis/16.I.2023
 63
 
-## Pagina PDF 64
+## Extras 64
 
 NORMATIV NP 133 – VOLUMUL III
 
@@ -10657,7 +10657,7 @@ NHmax nivelul maxim al apelor subterane în amplasament.
 64
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 44 bis/16.I.2023
 
-## Pagina PDF 65
+## Extras 65
 
 NORMATIV NP 133 – VOLUMUL III
 
@@ -10703,7 +10703,7 @@ d. Ff – rezultanta globală a forțelor de frecare radier – teren de fundare
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 44 bis/16.I.2023
 65
 
-## Pagina PDF 66
+## Extras 66
 
 NORMATIV NP 133 – VOLUMUL III
 
@@ -10768,7 +10768,7 @@ presiunea minimă pe teren în gruparea seismică;
 66
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 44 bis/16.I.2023
 
-## Pagina PDF 67
+## Extras 67
 
 NORMATIV NP 133 – VOLUMUL III
 
@@ -10832,7 +10832,7 @@ b h f
 ef
 x
 Q
-    forța tăietoare efectivă în placa curbă cilindrică;
+forța tăietoare efectivă în placa curbă cilindrică;
 b
 lungimea unitară;
 h
@@ -10844,7 +10844,7 @@ rezistența de calcul la întindere;
 crt
 x
 §
-    efortul unitar normal critic pe direcția generatoarei plăcii curbe cilindrice;
+efortul unitar normal critic pe direcția generatoarei plăcii curbe cilindrice;
 N
 x
 §
@@ -10857,7 +10857,7 @@ x
 acțiunea momentului încovoietor Mx;
 crt
 §¢
-    efortul unitar normal critic pe direcția inelară a plăcii curbe;
+efortul unitar normal critic pe direcția inelară a plăcii curbe;
 N
 §¢    efortul unitar normal pe direcția inelară a plăcii curbe cilindrice produs de acțiunea
 efortului  secțional axial N¢;
@@ -10914,7 +10914,7 @@ este raza suprafeței mediane a plăcii curbe cilindrice.
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 44 bis/16.I.2023
 67
 
-## Pagina PDF 68
+## Extras 68
 
 NORMATIV NP 133 – VOLUMUL III
 
@@ -10985,7 +10985,7 @@ Vi ≥ 10.000 m3 sau pentru rezervoare de fermentare anaerobă a nămolurilor de
 68
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 44 bis/16.I.2023
 
-## Pagina PDF 69
+## Extras 69
 
 NORMATIV NP 133 – VOLUMUL III
 
@@ -11077,7 +11077,7 @@ etc., ținând cont de prevederile SR EN 1992-1-1.
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 44 bis/16.I.2023
 69
 
-## Pagina PDF 70
+## Extras 70
 
 NORMATIV NP 133 – VOLUMUL III
 
@@ -11096,7 +11096,7 @@ ancorajelor.
 70
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 44 bis/16.I.2023
 
-## Pagina PDF 71
+## Extras 71
 
 NORMATIV NP 133 – VOLUMUL III
 
@@ -11153,7 +11153,7 @@ tehnologia de executare a acestora. În cazurile construcțiilor fundate pe tere
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 44 bis/16.I.2023
 71
 
-## Pagina PDF 72
+## Extras 72
 
 NORMATIV NP 133 – VOLUMUL III
 
@@ -11207,7 +11207,7 @@ prescrise prin proiect, conform prevederilor normativului NE 012/1.
 72
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 44 bis/16.I.2023
 
-## Pagina PDF 73
+## Extras 73
 
 NORMATIV NP 133 – VOLUMUL III
 
@@ -11275,7 +11275,7 @@ traverseze rostul.
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 44 bis/16.I.2023
 73
 
-## Pagina PDF 74
+## Extras 74
 
 NORMATIV NP 133 – VOLUMUL III
 
@@ -11344,7 +11344,7 @@ verticalitate să se înscrie în limitele precizate din tabelul 5.2.
 74
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 44 bis/16.I.2023
 
-## Pagina PDF 75
+## Extras 75
 
 NORMATIV NP 133 – VOLUMUL III
 
@@ -11396,7 +11396,7 @@ polizare etc.). De asemenea, se va încheia proces-verbal de lucrări ascunse. (
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 44 bis/16.I.2023
 75
 
-## Pagina PDF 76
+## Extras 76
 
 NORMATIV NP 133 – VOLUMUL III
 
@@ -11448,7 +11448,7 @@ etanșeității pereților făcându-se prin golire succesivă;
 76
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 44 bis/16.I.2023
 
-## Pagina PDF 77
+## Extras 77
 
 NORMATIV NP 133 – VOLUMUL III
 
@@ -11476,7 +11476,7 @@ beneficiarului și analizează planul proiectat și planul executat.  (0)
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 44 bis/16.I.2023
 77
 
-## Pagina PDF 78
+## Extras 78
 
 NORMATIV NP 133 – VOLUMUL III
 
@@ -11530,7 +11530,7 @@ a. oricăror semne de umezire a terenurilor de fundație a construcției și tut
 78
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 44 bis/16.I.2023
 
-## Pagina PDF 79
+## Extras 79
 
 NORMATIV NP 133 – VOLUMUL III
 
@@ -11548,7 +11548,7 @@ comportarea construcției urmărită.
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 44 bis/16.I.2023
 79
 
-## Pagina PDF 80
+## Extras 80
 
 NORMATIV NP 133 – VOLUMUL III
 
@@ -11566,7 +11566,7 @@ acestora în structuri de formă cilindrică și paralelipipedică
 80
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 44 bis/16.I.2023
 
-## Pagina PDF 81
+## Extras 81
 
 NORMATIV NP 133 – VOLUMUL III
 
@@ -11799,7 +11799,7 @@ n
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 44 bis/16.I.2023
 81
 
-## Pagina PDF 82
+## Extras 82
 
 NORMATIV NP 133 – VOLUMUL III
 
@@ -11887,7 +11887,7 @@ Hf/Ri
 82
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 44 bis/16.I.2023
 
-## Pagina PDF 83
+## Extras 83
 
 NORMATIV NP 133 – VOLUMUL III
 
@@ -11976,7 +11976,7 @@ Hf/Ri
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 44 bis/16.I.2023
 83
 
-## Pagina PDF 84
+## Extras 84
 
 NORMATIV NP 133 – VOLUMUL III
 
@@ -12112,7 +12112,7 @@ Hf/Ri F5(Hf/Ri, ón) ë1(Hf/Ri, ón)
 84
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 44 bis/16.I.2023
 
-## Pagina PDF 85
+## Extras 85
 
 NORMATIV NP 133 – VOLUMUL III
 
@@ -12436,7 +12436,7 @@ n
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 44 bis/16.I.2023
 85
 
-## Pagina PDF 86
+## Extras 86
 
 NORMATIV NP 133 – VOLUMUL III
 
@@ -12544,7 +12544,7 @@ Hf/Ri
 86
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 44 bis/16.I.2023
 
-## Pagina PDF 87
+## Extras 87
 
 NORMATIV NP 133 – VOLUMUL III
 
@@ -12690,7 +12690,7 @@ Hf/Ri
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 44 bis/16.I.2023
 87
 
-## Pagina PDF 88
+## Extras 88
 
 NORMATIV NP 133 – VOLUMUL III
 
@@ -12826,7 +12826,7 @@ Hf/Ri cF6(Hf/Ri, ón) cë2(Hf/Ri, ón)
 88
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 44 bis/16.I.2023
 
-## Pagina PDF 89
+## Extras 89
 
 NORMATIV NP 133 – VOLUMUL III
 
@@ -12972,7 +12972,7 @@ Hf/Ri
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 44 bis/16.I.2023
 89
 
-## Pagina PDF 90
+## Extras 90
 
 NORMATIV NP 133 – VOLUMUL III
 
@@ -12996,7 +12996,7 @@ x
 y
 Hf
 1
-    Øz=z/Hf
+Øz=z/Hf
 pi
 P2(Øz,lx/Hf)
 Hf
@@ -13005,7 +13005,7 @@ rd,cl(Øx,lx/Hf)
 1
 1
 z
-    Øz=z/Hf
+Øz=z/Hf
 pc
 P2(Øz,lx/Hf,lx,Tc)
 pc
@@ -13199,7 +13199,7 @@ O
 90
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 44 bis/16.I.2023
 
-## Pagina PDF 91
+## Extras 91
 
 NORMATIV NP 133 – VOLUMUL III
 
@@ -13293,7 +13293,7 @@ lx/Hf
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 44 bis/16.I.2023
 91
 
-## Pagina PDF 92
+## Extras 92
 
 NORMATIV NP 133 – VOLUMUL III
 
@@ -13361,7 +13361,7 @@ lx/Hf
 92
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 44 bis/16.I.2023
 
-## Pagina PDF 93
+## Extras 93
 
 NORMATIV NP 133 – VOLUMUL III
 
@@ -13455,7 +13455,7 @@ lx/Hf
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 44 bis/16.I.2023
 93
 
-## Pagina PDF 94
+## Extras 94
 
 NORMATIV NP 133 – VOLUMUL III
 
@@ -13523,7 +13523,7 @@ lx/Hf
 94
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 44 bis/16.I.2023
 
-## Pagina PDF 95
+## Extras 95
 
 NORMATIV NP 133 – VOLUMUL III
 
@@ -13752,7 +13752,7 @@ O
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 44 bis/16.I.2023
 95
 
-## Pagina PDF 96
+## Extras 96
 
 NORMATIV NP 133 – VOLUMUL III
 
@@ -13846,7 +13846,7 @@ ly/Hf
 96
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 44 bis/16.I.2023
 
-## Pagina PDF 97
+## Extras 97
 
 NORMATIV NP 133 – VOLUMUL III
 
@@ -13914,7 +13914,7 @@ ly/Hf
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 44 bis/16.I.2023
 97
 
-## Pagina PDF 98
+## Extras 98
 
 NORMATIV NP 133 – VOLUMUL III
 
@@ -14008,7 +14008,7 @@ ly/Hf
 98
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 44 bis/16.I.2023
 
-## Pagina PDF 99
+## Extras 99
 
 NORMATIV NP 133 – VOLUMUL III
 
@@ -14076,7 +14076,7 @@ ly/Hf
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 44 bis/16.I.2023
 99
 
-## Pagina PDF 100
+## Extras 100
 
 NORMATIV NP 133 – VOLUMUL III
 
@@ -14356,7 +14356,7 @@ $
 100
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 44 bis/16.I.2023
 
-## Pagina PDF 101
+## Extras 101
 
 NORMATIV NP 133 – VOLUMUL III
 
@@ -14759,7 +14759,7 @@ $
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 44 bis/16.I.2023
 101
 
-## Pagina PDF 102
+## Extras 102
 
 NORMATIV NP 133 – VOLUMUL III
 
@@ -15012,7 +15012,7 @@ ly /Hf
 102
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 44 bis/16.I.2023
 
-## Pagina PDF 103
+## Extras 103
 
 NORMATIV NP 133 – VOLUMUL III
 
@@ -15234,7 +15234,7 @@ ly/Hf
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 44 bis/16.I.2023
 103
 
-## Pagina PDF 104
+## Extras 104
 
 NORMATIV NP 133 – VOLUMUL III
 
@@ -15252,7 +15252,7 @@ curbe cilindrice
 104
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 44 bis/16.I.2023
 
-## Pagina PDF 105
+## Extras 105
 
 NORMATIV NP 133 – VOLUMUL III
 
@@ -15428,7 +15428,7 @@ O
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 44 bis/16.I.2023
 105
 
-## Pagina PDF 106
+## Extras 106
 
 NORMATIV NP 133 – VOLUMUL III
 
@@ -15536,7 +15536,7 @@ Tabel B1.1. Valorile funcției cN¢=(Ø, ó)
 106
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 44 bis/16.I.2023
 
-## Pagina PDF 107
+## Extras 107
 
 NORMATIV NP 133 – VOLUMUL III
 
@@ -15612,7 +15612,7 @@ Tabel B1.2. Valorile funcției cMx=(Ø, ó)
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 44 bis/16.I.2023
 107
 
-## Pagina PDF 108
+## Extras 108
 
 NORMATIV NP 133 – VOLUMUL III
 
@@ -15688,7 +15688,7 @@ Tabel B1.3. Valorile funcției cQx1(Ø, ó)
 108
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 44 bis/16.I.2023
 
-## Pagina PDF 109
+## Extras 109
 
 NORMATIV NP 133 – VOLUMUL III
 
@@ -15796,7 +15796,7 @@ Tabel B1.4. Valorile funcției cN¢&gt;(Ø, ó)
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 44 bis/16.I.2023
 109
 
-## Pagina PDF 110
+## Extras 110
 
 NORMATIV NP 133 – VOLUMUL III
 
@@ -15865,7 +15865,7 @@ Tabel B1.5. Valorile funcției cMx2(Ø, ó)
 110
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 44 bis/16.I.2023
 
-## Pagina PDF 111
+## Extras 111
 
 NORMATIV NP 133 – VOLUMUL III
 
@@ -15934,7 +15934,7 @@ Tabel B1.6. Valorile funcției cQx2(Ø, ó)
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 44 bis/16.I.2023
 111
 
-## Pagina PDF 112
+## Extras 112
 
 NORMATIV NP 133 – VOLUMUL III
 
@@ -16126,7 +16126,7 @@ O
 112
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 44 bis/16.I.2023
 
-## Pagina PDF 113
+## Extras 113
 
 NORMATIV NP 133 – VOLUMUL III
 
@@ -16422,7 +16422,7 @@ Tabel B2.1. Valorile funcției cN¢?(Ø, ó)
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 44 bis/16.I.2023
 113
 
-## Pagina PDF 114
+## Extras 114
 
 NORMATIV NP 133 – VOLUMUL III
 
@@ -16498,7 +16498,7 @@ Tabel B2.2. Valorile funcției cMx3(Ø, ó)
 114
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 44 bis/16.I.2023
 
-## Pagina PDF 115
+## Extras 115
 
 NORMATIV NP 133 – VOLUMUL III
 
@@ -16567,7 +16567,7 @@ Tabel B2.3. Valorile funcției cQx3(Ø, ó)
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 44 bis/16.I.2023
 115
 
-## Pagina PDF 116
+## Extras 116
 
 NORMATIV NP 133 – VOLUMUL III
 
@@ -16643,7 +16643,7 @@ Tabel B2.4. Valorile funcției cN¢@(Ø, ó)
 116
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 44 bis/16.I.2023
 
-## Pagina PDF 117
+## Extras 117
 
 NORMATIV NP 133 – VOLUMUL III
 
@@ -16719,7 +16719,7 @@ Tabel B2.5. Valorile funcției cMx4(Ø, ó)
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 44 bis/16.I.2023
 117
 
-## Pagina PDF 118
+## Extras 118
 
 NORMATIV NP 133 – VOLUMUL III
 
@@ -16788,7 +16788,7 @@ Tabel B2.6. Valorile funcției cQx4(Ø, ó)
 118
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 44 bis/16.I.2023
 
-## Pagina PDF 119
+## Extras 119
 
 NORMATIV NP 133 – VOLUMUL III
 
@@ -17046,7 +17046,7 @@ V
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 44 bis/16.I.2023
 119
 
-## Pagina PDF 120
+## Extras 120
 
 NORMATIV NP 133 – VOLUMUL III
 
@@ -17213,7 +17213,7 @@ Tabel B3.1. Valorile funcției cN¢A(Ø, ó)
 120
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 44 bis/16.I.2023
 
-## Pagina PDF 121
+## Extras 121
 
 NORMATIV NP 133 – VOLUMUL III
 
@@ -17289,7 +17289,7 @@ Tabel B3.2. Valorile funcției cMx5(Ø, ó)
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 44 bis/16.I.2023
 121
 
-## Pagina PDF 122
+## Extras 122
 
 NORMATIV NP 133 – VOLUMUL III
 
@@ -17396,7 +17396,7 @@ Tabel B3.3. Valorile funcției cQxA(Ø, ó)
 122
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 44 bis/16.I.2023
 
-## Pagina PDF 123
+## Extras 123
 
 NORMATIV NP 133 – VOLUMUL III
 
@@ -17471,7 +17471,7 @@ Tabel B3.4. Valorile funcției cN¢B(Ø, ó)
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 44 bis/16.I.2023
 123
 
-## Pagina PDF 124
+## Extras 124
 
 NORMATIV NP 133 – VOLUMUL III
 
@@ -17539,7 +17539,7 @@ Tabel B3.5. Valorile funcției cMx6(Ø, ó)
 124
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 44 bis/16.I.2023
 
-## Pagina PDF 125
+## Extras 125
 
 NORMATIV NP 133 – VOLUMUL III
 
@@ -17611,7 +17611,7 @@ Tabel B3.6. Valorile funcției cQx6(Ø, ó)
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 44 bis/16.I.2023
 125
 
-## Pagina PDF 126
+## Extras 126
 
 NORMATIV NP 133 – VOLUMUL III
 
@@ -17857,7 +17857,7 @@ O
 126
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 44 bis/16.I.2023
 
-## Pagina PDF 127
+## Extras 127
 
 NORMATIV NP 133 – VOLUMUL III
 
@@ -18033,7 +18033,7 @@ Tabel B4.1. Valorile funcției cwC(Ø, ó)
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 44 bis/16.I.2023
 127
 
-## Pagina PDF 128
+## Extras 128
 
 NORMATIV NP 133 – VOLUMUL III
 
@@ -18107,7 +18107,7 @@ Tabel B4.2. Valorile funcției cé7(Ø, ó)
 128
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 44 bis/16.I.2023
 
-## Pagina PDF 129
+## Extras 129
 
 NORMATIV NP 133 – VOLUMUL III
 
@@ -18214,7 +18214,7 @@ Tabel B4.3. Valorile funcției cMxC(Ø, ó)
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 44 bis/16.I.2023
 129
 
-## Pagina PDF 130
+## Extras 130
 
 NORMATIV NP 133 – VOLUMUL III
 
@@ -18282,7 +18282,7 @@ Tabel B4.4. Valorile funcției cQx7(Ø, ó)
 130
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 44 bis/16.I.2023
 
-## Pagina PDF 131
+## Extras 131
 
 NORMATIV NP 133 – VOLUMUL III
 
@@ -18350,7 +18350,7 @@ Tabel B4.5. Valorile funcției cw8(Ø, ó)
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 44 bis/16.I.2023
 131
 
-## Pagina PDF 132
+## Extras 132
 
 NORMATIV NP 133 – VOLUMUL III
 
@@ -18426,7 +18426,7 @@ Tabel B4.6. Valorile funcției cé8(Ø, ó)
 132
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 44 bis/16.I.2023
 
-## Pagina PDF 133
+## Extras 133
 
 NORMATIV NP 133 – VOLUMUL III
 
@@ -18501,7 +18501,7 @@ Tabel B4.7. Valorile funcției cMx8(Ø, ó)
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 44 bis/16.I.2023
 133
 
-## Pagina PDF 134
+## Extras 134
 
 NORMATIV NP 133 – VOLUMUL III
 
@@ -18577,13 +18577,13 @@ Tabel B4.8. Valorile funcției cQx8(Ø, ó)
 134
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 44 bis/16.I.2023
 
-## Pagina PDF 135
+## Extras 135
 
 NORMATIV NP 133 – VOLUMUL III
 
 ANEXA C
 STRUCTURI HIDROEDILITARE
-                                                         Stări de eforturi și de deformații
+Stări de eforturi și de deformații
 
 
 132
@@ -18597,13 +18597,13 @@ presiunilor de contact structură - teren de fundare
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 44 bis/16.I.2023
 135
 
-## Pagina PDF 136
+## Extras 136
 
 NORMATIV NP 133 – VOLUMUL III
 
 ANEXA C
 STRUCTURI HIDROEDILITARE
-                                                         Stări de eforturi și de deformații
+Stări de eforturi și de deformații
 
 
 133
@@ -18835,13 +18835,13 @@ O
 136
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 44 bis/16.I.2023
 
-## Pagina PDF 137
+## Extras 137
 
 NORMATIV NP 133 – VOLUMUL III
 
 ANEXA C
 STRUCTURI HIDROEDILITARE
-                                                         Stări de eforturi și de deformații
+Stări de eforturi și de deformații
 
 
 134
@@ -18918,13 +18918,13 @@ Tabel C.1. Valorile funcției cw9(£, ó)
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 44 bis/16.I.2023
 137
 
-## Pagina PDF 138
+## Extras 138
 
 NORMATIV NP 133 – VOLUMUL III
 
 ANEXA C
 STRUCTURI HIDROEDILITARE
-                                                         Stări de eforturi și de deformații
+Stări de eforturi și de deformații
 
 
 135
@@ -19007,13 +19007,13 @@ Tabel C.2. Valorile funcției cé9(£, ó)
 138
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 44 bis/16.I.2023
 
-## Pagina PDF 139
+## Extras 139
 
 NORMATIV NP 133 – VOLUMUL III
 
 ANEXA C
 STRUCTURI HIDROEDILITARE
-                                                         Stări de eforturi și de deformații
+Stări de eforturi și de deformații
 
 
 136
@@ -19090,13 +19090,13 @@ Tabel C.3. Valorile funcției cMr9(£, ó)
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 44 bis/16.I.2023
 139
 
-## Pagina PDF 140
+## Extras 140
 
 NORMATIV NP 133 – VOLUMUL III
 
 ANEXA C
 STRUCTURI HIDROEDILITARE
-                                                         Stări de eforturi și de deformații
+Stări de eforturi și de deformații
 
 
 137
@@ -19173,13 +19173,13 @@ Tabel C.4. Valorile funcției cM¢9(£, ó)
 140
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 44 bis/16.I.2023
 
-## Pagina PDF 141
+## Extras 141
 
 NORMATIV NP 133 – VOLUMUL III
 
 ANEXA C
 STRUCTURI HIDROEDILITARE
-                                                         Stări de eforturi și de deformații
+Stări de eforturi și de deformații
 
 
 138
@@ -19262,13 +19262,13 @@ Tabel C.5. Valorile funcției cQr9(£, ó)
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 44 bis/16.I.2023
 141
 
-## Pagina PDF 142
+## Extras 142
 
 NORMATIV NP 133 – VOLUMUL III
 
 ANEXA C
 STRUCTURI HIDROEDILITARE
-                                                         Stări de eforturi și de deformații
+Stări de eforturi și de deformații
 
 
 139
@@ -19540,13 +19540,13 @@ Tabel C.6. Valorile funcției cw10(£, ó)
 142
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 44 bis/16.I.2023
 
-## Pagina PDF 143
+## Extras 143
 
 NORMATIV NP 133 – VOLUMUL III
 
 ANEXA C
 STRUCTURI HIDROEDILITARE
-                                                         Stări de eforturi și de deformații
+Stări de eforturi și de deformații
 
 
 140
@@ -19629,13 +19629,13 @@ Tabel C.7. Valorile funcției cé=6(£, ó)
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 44 bis/16.I.2023
 143
 
-## Pagina PDF 144
+## Extras 144
 
 NORMATIV NP 133 – VOLUMUL III
 
 ANEXA C
 STRUCTURI HIDROEDILITARE
-                                                         Stări de eforturi și de deformații
+Stări de eforturi și de deformații
 
 
 141
@@ -19712,13 +19712,13 @@ Tabel C.8. Valorile funcției cMr10(£, ó)
 144
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 44 bis/16.I.2023
 
-## Pagina PDF 145
+## Extras 145
 
 NORMATIV NP 133 – VOLUMUL III
 
 ANEXA C
 STRUCTURI HIDROEDILITARE
-                                                         Stări de eforturi și de deformații
+Stări de eforturi și de deformații
 
 
 142
@@ -19795,13 +19795,13 @@ Tabel C.9. Valorile funcției cM¢=6(£, ó)
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 44 bis/16.I.2023
 145
 
-## Pagina PDF 146
+## Extras 146
 
 NORMATIV NP 133 – VOLUMUL III
 
 ANEXA C
 STRUCTURI HIDROEDILITARE
-                                                         Stări de eforturi și de deformații
+Stări de eforturi și de deformații
 
 
 143
@@ -19884,13 +19884,13 @@ Tabel C.10. Valorile funcției cQr10(£, ó)
 146
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 44 bis/16.I.2023
 
-## Pagina PDF 147
+## Extras 147
 
 NORMATIV NP 133 – VOLUMUL III
 
 ANEXA C
 STRUCTURI HIDROEDILITARE
-                                                         Stări de eforturi și de deformații
+Stări de eforturi și de deformații
 
 
 144
@@ -19973,13 +19973,13 @@ Tabel C.11. Valorile funcției cw11(£, ó)
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 44 bis/16.I.2023
 147
 
-## Pagina PDF 148
+## Extras 148
 
 NORMATIV NP 133 – VOLUMUL III
 
 ANEXA C
 STRUCTURI HIDROEDILITARE
-                                                         Stări de eforturi și de deformații
+Stări de eforturi și de deformații
 
 
 145
@@ -20062,13 +20062,13 @@ Tabel C.12. Valorile funcției cé==(£, ó)
 148
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 44 bis/16.I.2023
 
-## Pagina PDF 149
+## Extras 149
 
 NORMATIV NP 133 – VOLUMUL III
 
 ANEXA C
 STRUCTURI HIDROEDILITARE
-                                                         Stări de eforturi și de deformații
+Stări de eforturi și de deformații
 
 
 146
@@ -20147,13 +20147,13 @@ Tabel C.13. Valorile funcției cMr11(£, ó)
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 44 bis/16.I.2023
 149
 
-## Pagina PDF 150
+## Extras 150
 
 NORMATIV NP 133 – VOLUMUL III
 
 ANEXA C
 STRUCTURI HIDROEDILITARE
-                                                         Stări de eforturi și de deformații
+Stări de eforturi și de deformații
 
 
 147
@@ -20232,13 +20232,13 @@ Tabel C.14. Valorile funcției cM¢==(£, ó)
 150
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 44 bis/16.I.2023
 
-## Pagina PDF 151
+## Extras 151
 
 NORMATIV NP 133 – VOLUMUL III
 
 ANEXA C
 STRUCTURI HIDROEDILITARE
-                                                         Stări de eforturi și de deformații
+Stări de eforturi și de deformații
 
 
 148
@@ -20321,7 +20321,7 @@ Tabel C.15. Valorile funcției cQr11(£, ó)
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 44 bis/16.I.2023
 151
 
-## Pagina PDF 152
+## Extras 152
 
 NORMATIV NP 133 – VOLUMUL III
 
@@ -20340,7 +20340,7 @@ cilindrice simplu rezemate pe conturul inferior
 152
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 44 bis/16.I.2023
 
-## Pagina PDF 153
+## Extras 153
 
 NORMATIV NP 133 – VOLUMUL III
 
@@ -20694,7 +20694,7 @@ E h
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 44 bis/16.I.2023
 153
 
-## Pagina PDF 154
+## Extras 154
 
 NORMATIV NP 133 – VOLUMUL III
 
@@ -20877,7 +20877,7 @@ l
 154
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 44 bis/16.I.2023
 
-## Pagina PDF 155
+## Extras 155
 
 NORMATIV NP 133 – VOLUMUL III
 
@@ -20896,7 +20896,7 @@ din acțiunea unor presiuni antisimetrice cu variație liniară pe
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 44 bis/16.I.2023
 155
 
-## Pagina PDF 156
+## Extras 156
 
 NORMATIV NP 133 – VOLUMUL III
 
@@ -21443,7 +21443,7 @@ p
 156
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 44 bis/16.I.2023
 
-## Pagina PDF 157
+## Extras 157
 
 NORMATIV NP 133 – VOLUMUL III
 
@@ -21462,7 +21462,7 @@ variații de temperatură uniforme pe grosimea plăcii T0
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 44 bis/16.I.2023
 157
 
-## Pagina PDF 158
+## Extras 158
 
 NORMATIV NP 133 – VOLUMUL III
 
@@ -21737,7 +21737,7 @@ a
 158
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 44 bis/16.I.2023
 
-## Pagina PDF 159
+## Extras 159
 
 NORMATIV NP 133 – VOLUMUL III
 
@@ -22325,7 +22325,7 @@ c
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 44 bis/16.I.2023
 159
 
-## Pagina PDF 160
+## Extras 160
 
 NORMATIV NP 133 – VOLUMUL III
 
@@ -22772,7 +22772,7 @@ D
 160
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 44 bis/16.I.2023
 
-## Pagina PDF 161
+## Extras 161
 
 NORMATIV NP 133 – VOLUMUL III
 
@@ -22925,7 +22925,7 @@ D
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 44 bis/16.I.2023
 161
 
-## Pagina PDF 162
+## Extras 162
 
 NORMATIV NP 133 – VOLUMUL III
 
@@ -22944,7 +22944,7 @@ diverse condiții de rezemare
 162
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 44 bis/16.I.2023
 
-## Pagina PDF 163
+## Extras 163
 
 NORMATIV NP 133 – VOLUMUL III
 
@@ -23216,7 +23216,7 @@ p a k
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 44 bis/16.I.2023
 163
 
-## Pagina PDF 164
+## Extras 164
 
 NORMATIV NP 133 – VOLUMUL III
 
@@ -23375,7 +23375,7 @@ ké
 164
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 44 bis/16.I.2023
 
-## Pagina PDF 165
+## Extras 165
 
 NORMATIV NP 133 – VOLUMUL III
 
@@ -23410,7 +23410,7 @@ STRUCTURI HIDROEDILITARE                                           Stări de efo
 ) ln
 64 (1
 )
-      2 (1
+2 (1
 3
 )
 (3
@@ -23632,7 +23632,7 @@ ln
 )
 64 (1
 )
-      2 (1
+2 (1
 )
 4 (1
 ) ln
@@ -23957,7 +23957,7 @@ a
 )
 64 (1
 )
-     2 (1
+2 (1
 )
 1
 16 (1
@@ -24562,7 +24562,7 @@ kQ
 )
 64 (1
 )
-     2 (1
+2 (1
 3
 )
 1
@@ -25091,7 +25091,7 @@ p a k
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 44 bis/16.I.2023
 165
 
-## Pagina PDF 166
+## Extras 166
 
 NORMATIV NP 133 – VOLUMUL III
 
@@ -25363,7 +25363,7 @@ Tabel G3.2. Valorile coeficienților ké
 166
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 44 bis/16.I.2023
 
-## Pagina PDF 167
+## Extras 167
 
 NORMATIV NP 133 – VOLUMUL III
 
@@ -25635,7 +25635,7 @@ Tabel G3.4. Valorile coeficienților k¢
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 44 bis/16.I.2023
 167
 
-## Pagina PDF 168
+## Extras 168
 
 NORMATIV NP 133 – VOLUMUL III
 
@@ -25787,7 +25787,7 @@ Tabel G3.5. Valorile coeficienților kQ
 168
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 44 bis/16.I.2023
 
-## Pagina PDF 169
+## Extras 169
 
 NORMATIV NP 133 – VOLUMUL III
 
@@ -25954,7 +25954,7 @@ h
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 44 bis/16.I.2023
 169
 
-## Pagina PDF 170
+## Extras 170
 
 NORMATIV NP 133 – VOLUMUL III
 
@@ -26209,7 +26209,7 @@ p a k
 170
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 44 bis/16.I.2023
 
-## Pagina PDF 171
+## Extras 171
 
 NORMATIV NP 133 – VOLUMUL III
 
@@ -26626,12 +26626,12 @@ k
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 44 bis/16.I.2023
 171
 
-## Pagina PDF 172
+## Extras 172
 
 NORMATIV NP 133 – VOLUMUL III
 
 
-    ANEXA G
+ANEXA G
 STRUCTURI HIDROEDILITARE
 
   Stări de eforturi și de deformații în plăci plane circulare
@@ -26929,12 +26929,12 @@ a
 172
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 44 bis/16.I.2023
 
-## Pagina PDF 173
+## Extras 173
 
 NORMATIV NP 133 – VOLUMUL III
 
 
-    ANEXA G
+ANEXA G
 STRUCTURI HIDROEDILITARE
 
   Stări de eforturi și de deformații în plăci plane circulare
@@ -27232,12 +27232,12 @@ a
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 44 bis/16.I.2023
 173
 
-## Pagina PDF 174
+## Extras 174
 
 NORMATIV NP 133 – VOLUMUL III
 
 
-    ANEXA G
+ANEXA G
 STRUCTURI HIDROEDILITARE
 
   Stări de eforturi și de deformații în plăci plane circulare
@@ -27535,12 +27535,12 @@ a
 174
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 44 bis/16.I.2023
 
-## Pagina PDF 175
+## Extras 175
 
 NORMATIV NP 133 – VOLUMUL III
 
 
-    ANEXA G
+ANEXA G
 STRUCTURI HIDROEDILITARE
 
   Stări de eforturi și de deformații în plăci plane circulare
@@ -27838,12 +27838,12 @@ a
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 44 bis/16.I.2023
 175
 
-## Pagina PDF 176
+## Extras 176
 
 NORMATIV NP 133 – VOLUMUL III
 
 
-    ANEXA G
+ANEXA G
 STRUCTURI HIDROEDILITARE
 
   Stări de eforturi și de deformații în plăci plane circulare
@@ -28142,7 +28142,7 @@ a
 176
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 44 bis/16.I.2023
 
-## Pagina PDF 177
+## Extras 177
 
 NORMATIV NP 133 – VOLUMUL III
 
@@ -28753,12 +28753,12 @@ O
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 44 bis/16.I.2023
 177
 
-## Pagina PDF 178
+## Extras 178
 
 NORMATIV NP 133 – VOLUMUL III
 
 
-    ANEXA G
+ANEXA G
 STRUCTURI HIDROEDILITARE
 
   Stări de eforturi și de deformații în plăci plane circulare
@@ -29056,12 +29056,12 @@ a
 178
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 44 bis/16.I.2023
 
-## Pagina PDF 179
+## Extras 179
 
 NORMATIV NP 133 – VOLUMUL III
 
 
-    ANEXA G
+ANEXA G
 STRUCTURI HIDROEDILITARE
 
   Stări de eforturi și de deformații în plăci plane circulare
@@ -29359,12 +29359,12 @@ a
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 44 bis/16.I.2023
 179
 
-## Pagina PDF 180
+## Extras 180
 
 NORMATIV NP 133 – VOLUMUL III
 
 
-    ANEXA G
+ANEXA G
 STRUCTURI HIDROEDILITARE
 
   Stări de eforturi și de deformații în plăci plane circulare
@@ -29662,12 +29662,12 @@ a
 180
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 44 bis/16.I.2023
 
-## Pagina PDF 181
+## Extras 181
 
 NORMATIV NP 133 – VOLUMUL III
 
 
-    ANEXA G
+ANEXA G
 STRUCTURI HIDROEDILITARE
 
   Stări de eforturi și de deformații în plăci plane circulare
@@ -29965,12 +29965,12 @@ a
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 44 bis/16.I.2023
 181
 
-## Pagina PDF 182
+## Extras 182
 
 NORMATIV NP 133 – VOLUMUL III
 
 
-    ANEXA G
+ANEXA G
 STRUCTURI HIDROEDILITARE
 
   Stări de eforturi și de deformații în plăci plane circulare
@@ -30268,7 +30268,7 @@ a
 182
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 44 bis/16.I.2023
 
-## Pagina PDF 183
+## Extras 183
 
 NORMATIV NP 133 – VOLUMUL III
 
@@ -30457,12 +30457,12 @@ O
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 44 bis/16.I.2023
 183
 
-## Pagina PDF 184
+## Extras 184
 
 NORMATIV NP 133 – VOLUMUL III
 
 
-    ANEXA G
+ANEXA G
 STRUCTURI HIDROEDILITARE
 
   Stări de eforturi și de deformații în plăci plane circulare
@@ -30760,12 +30760,12 @@ a
 184
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 44 bis/16.I.2023
 
-## Pagina PDF 185
+## Extras 185
 
 NORMATIV NP 133 – VOLUMUL III
 
 
-    ANEXA G
+ANEXA G
 STRUCTURI HIDROEDILITARE
 
   Stări de eforturi și de deformații în plăci plane circulare
@@ -31063,12 +31063,12 @@ a
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 44 bis/16.I.2023
 185
 
-## Pagina PDF 186
+## Extras 186
 
 NORMATIV NP 133 – VOLUMUL III
 
 
-    ANEXA G
+ANEXA G
 STRUCTURI HIDROEDILITARE
 
   Stări de eforturi și de deformații în plăci plane circulare
@@ -31366,12 +31366,12 @@ a
 186
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 44 bis/16.I.2023
 
-## Pagina PDF 187
+## Extras 187
 
 NORMATIV NP 133 – VOLUMUL III
 
 
-    ANEXA G
+ANEXA G
 STRUCTURI HIDROEDILITARE
 
   Stări de eforturi și de deformații în plăci plane circulare
@@ -31668,7 +31668,7 @@ a
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 44 bis/16.I.2023
 187
 
-## Pagina PDF 188
+## Extras 188
 
 NORMATIV NP 133 – VOLUMUL III
 
@@ -31858,12 +31858,12 @@ Q
 188
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 44 bis/16.I.2023
 
-## Pagina PDF 189
+## Extras 189
 
 NORMATIV NP 133 – VOLUMUL III
 
 
-    ANEXA G
+ANEXA G
 STRUCTURI HIDROEDILITARE
 
   Stări de eforturi și de deformații în plăci plane circulare
@@ -32161,12 +32161,12 @@ a
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 44 bis/16.I.2023
 189
 
-## Pagina PDF 190
+## Extras 190
 
 NORMATIV NP 133 – VOLUMUL III
 
 
-    ANEXA G
+ANEXA G
 STRUCTURI HIDROEDILITARE
 
   Stări de eforturi și de deformații în plăci plane circulare
@@ -32464,12 +32464,12 @@ a
 190
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 44 bis/16.I.2023
 
-## Pagina PDF 191
+## Extras 191
 
 NORMATIV NP 133 – VOLUMUL III
 
 
-    ANEXA G
+ANEXA G
 STRUCTURI HIDROEDILITARE
 
   Stări de eforturi și de deformații în plăci plane circulare
@@ -32767,12 +32767,12 @@ a
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 44 bis/16.I.2023
 191
 
-## Pagina PDF 192
+## Extras 192
 
 NORMATIV NP 133 – VOLUMUL III
 
 
-    ANEXA G
+ANEXA G
 STRUCTURI HIDROEDILITARE
 
   Stări de eforturi și de deformații în plăci plane circulare
@@ -33070,11 +33070,11 @@ a
 192
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 44 bis/16.I.2023
 
-## Pagina PDF 193
+## Extras 193
 
 (Pagină fără text nativ)
 
-## Pagina PDF 194
+## Extras 194
 
 „Monitorul Oficial” R.A., Str. Parcului nr. 65, sectorul 1, București; 012329
 C.I.F. RO427282, IBAN: RO55RNCB0082006711100001 BCR

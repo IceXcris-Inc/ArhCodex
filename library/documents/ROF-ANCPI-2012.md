@@ -8,7 +8,7 @@
 - **SHA-256 PDF original:** `55bd6ce832068ab4dcd98a7b35ee4e80d7a40dfc4e5075c5d746c35b758dd52f`
 
 ---
-## Pagina PDF 1
+## Extras 1
 
 1
 
@@ -57,7 +57,7 @@ instituțiile subordonate se stabilește prin ordin al directorului general.
    (2) Atribuțiile și structura compartimentelor funcționale din organigrama
 Agenției Naționale se stabilesc prin ordin al directorului general.
 
-## Pagina PDF 2
+## Extras 2
 
 2
    Art. 6. -   (1) Finanțarea activității Agenției Naționale este asigurată din
@@ -107,7 +107,7 @@ sancțiunile prevăzute de legislația în vigoare, potrivit competenței.
    (4) În realizarea funcției de reprezentare, Agenția Națională are următoarele
 atribuții:
 
-## Pagina PDF 3
+## Extras 3
 
 3
    a) asigură, în numele statului român, reprezentarea pe plan intern și
@@ -156,7 +156,7 @@ din domeniile cadastrului, geodeziei și cartografiei pe teritoriul României;
    k) asigură formarea profesională continuă și pregătirea personalului prin
 intermediul Centrului de Pregătire Profesională al Agenției Naționale, instituție
 
-## Pagina PDF 4
+## Extras 4
 
 4
 fără personalitate juridică, prin Institutul Notarial Român sau prin alte entități
@@ -213,7 +213,7 @@ domeniilor de activitate ale Agenției Naționale la nivelul județelor.
 judecătorești funcționează cel puțin un birou de cadastru și publicitate
 imobiliară sau, după caz, un birou de relații cu publicul, ca unități fără
 
-## Pagina PDF 5
+## Extras 5
 
 5
 personalitate juridică. Modul de organizare, numărul, precum și arondarea
@@ -263,7 +263,7 @@ voturi întrunite și opiniile separate. Procesul-verbal de ședință se redact
 de către secretar și se semnează de către membrii consiliului de administrație
 și de către secretar.
 
-## Pagina PDF 6
+## Extras 6
 
 6
    (8) În exercitarea atribuțiilor, consiliul de administrație adoptă hotărâri care
@@ -312,7 +312,7 @@ prevăzut la art. 3 alin. (14) și (15) din Lege, raport ce se înaintează mini
 dezvoltării, lucrărilor publice și administrației, spre aprobare, urmând a se
 publica ulterior pe site-ul Agenției Naționale;
 
-## Pagina PDF 7
+## Extras 7
 
 7
    i) analizează și avizează raportul financiar privind veniturile și cheltuielile din
@@ -362,7 +362,7 @@ administrației, și îndeplinește următoarele atribuții:
 regulamentul de organizare și funcționare ale instituțiilor subordonate, în
 condițiile legii;
 
-## Pagina PDF 8
+## Extras 8
 
 8
    b) aprobă, prin ordin, statele de funcții ale Agenției Naționale și ale
@@ -411,7 +411,7 @@ concurs a postului, în condițiile legii.
    (3) Atribuțiile și responsabilitățile directorilor generali adjuncți se stabilesc
 prin ordin al directorului general, precum și prin fișa postului.
 
-## Pagina PDF 9
+## Extras 9
 
 9
    (4) În realizarea atribuțiilor sale, directorul general poate delega atribuțiile
@@ -455,12 +455,12 @@ privind dotarea cu mijloace de transport și consumul de carburanți pentru
 Agenția Națională de Cadastru și Publicitate Imobiliară și instituțiile sale
 subordonate, în vederea desfășurării activităților specifice
 
-    Dotarea cu mijloace de transport a Agenției Naționale de Cadastru și
+Dotarea cu mijloace de transport a Agenției Naționale de Cadastru și
 Publicitate Imobiliară (Agenția Națională) și a instituțiilor sale subordonate,
 precum și costurile aferente consumului lunar de carburanți pentru acestea
 sunt următoarele:
 
-## Pagina PDF 10
+## Extras 10
 
 10
    a) Agenția Națională și instituțiile subordonate au în dotare un parc auto

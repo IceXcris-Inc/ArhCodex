@@ -8,7 +8,7 @@
 - **SHA-256 PDF original:** `046db48105ba0a337dcc4f39ce8b5a648ce70dfeb1b61587d7451720c3ca4268`
 
 ---
-## Pagina PDF 1
+## Extras 1
 
 ANCPI/Str. Splaiul Independenței, Nr. 202 A, Etaj 1, Sector 6, Cod poștal 060022, București, ROMÂNIA                             Certificat SR EN ISO 9001:2008
 Telefon: (+4021) 317 73 39; Fax: (+4021) 316 52 24; e-mail: office@ancpi.ro; www.ancpi.ro                                      Nr. 27921/09/R
@@ -66,7 +66,7 @@ să scaneze documentele în format .pdf, la o rezoluție de maxim 300 dpi
 pentru cele care conțin doar text, respectiv o rezoluție de maxim 600 dpi
 pentru scan-uri ale planurilor și ale altor documente similare;
 
-## Pagina PDF 2
+## Extras 2
 
 ANCPI/Str. Splaiul Independenței, Nr. 202 A, Etaj 1, Sector 6, Cod poștal 060022, București, ROMÂNIA                             Certificat SR EN ISO 9001:2008
 Telefon: (+4021) 317 73 39; Fax: (+4021) 316 52 24; e-mail: office@ancpi.ro; www.ancpi.ro                                      Nr. 27921/09/R

@@ -8,7 +8,7 @@
 - **SHA-256 PDF original:** `7c2124183139b832b2230193b459115ebf1d090713226b93ee10dd444d9e114c`
 
 ---
-## Pagina PDF 1
+## Extras 1
 
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 964/8.X.2021
 
@@ -56,7 +56,7 @@ secretar de stat
 București, 1 octombrie 2021.
 Nr. 1.419.
 
-## Pagina PDF 2
+## Extras 2
 
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 964/8.X.2021
 

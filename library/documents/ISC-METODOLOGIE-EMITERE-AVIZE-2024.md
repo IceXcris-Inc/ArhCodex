@@ -8,7 +8,7 @@
 - **SHA-256 PDF original:** `ad2ecf18390e3a354fe718e316f850f5962f370a5041dd72a8c309c38165c46a`
 
 ---
-## Pagina PDF 1
+## Extras 1
 
 1
 
@@ -56,7 +56,7 @@ Domeniul de aplicare
    a) documentațiilor tehnico-economice aferente obiectivelor de investiții noi
 care se finanțează, potrivit legii, din fonduri publice sau din credite externe,
 
-## Pagina PDF 2
+## Extras 2
 
 2
 contractate ori garantate de stat, ai căror indicatori tehnico-economici se aprobă
@@ -104,7 +104,7 @@ regionale și locuinței nr. 839/2009, cu modificările și completările ulteri
 Stat în Construcții - I.S.C., aprobată cu modificări prin Legea nr. 707/2001, cu
 modificările și completările ulterioare;
 
-## Pagina PDF 3
+## Extras 3
 
 3
    i) Hotărârea Guvernului nr. 1.072/2003 privind avizarea de către Inspectoratul
@@ -155,7 +155,7 @@ Construcții al Municipiului București;
 CAPITOLUL VII
 Cerințe de înregistrare și trasabilitate a documentelor
 
-## Pagina PDF 4
+## Extras 4
 
 4
    Art. 8. -   (1) În vederea emiterii avizului tehnic de către I.S.C.,
@@ -218,7 +218,7 @@ I.S.C. - aparat central sau a I.J.C./I.C.M.B., după caz, personalului cu atribu
 CAPITOLUL VIII
 Etapele procesului de avizare tehnică
 
-## Pagina PDF 5
+## Extras 5
 
 5
    Art. 10. -   (1) Documentația tehnico-economică depusă, în condițiile
@@ -267,7 +267,7 @@ realizate pe parcursul unor sesiuni calendaristice, stabilite de ordonatorul
 principal de credite, se va face în intervalul de timp stabilit pentru aceste sesiuni
 și se va depune cel mai târziu cu 5 zile înainte de închiderea acestora.
 
-## Pagina PDF 6
+## Extras 6
 
 6
    Art. 14. -   (1) Pentru obiectivele de investiții care se finanțează din fonduri
@@ -315,7 +315,7 @@ efectuează analizând următoarele documente și date:
    A. Tema de proiectare
    B. Nota conceptuală
 
-## Pagina PDF 7
+## Extras 7
 
 7
    C. Pentru documentația tehnico-economică întocmită la faza de proiectare
@@ -333,7 +333,7 @@ obiectivului de investiții și scenariile/opțiunile tehnico-economice identifi
 propuse spre analiză.
    3. Scenariile/Opțiunile tehnico-economice propuse pentru realizarea
 obiectivului de investiții
-    Pentru fiecare scenariu/opțiune tehnico-economic(ă) se va urmări dacă
+Pentru fiecare scenariu/opțiune tehnico-economic(ă) se va urmări dacă
 cuprinde aspecte legate de:
    3.1. particularități ale amplasamentului:
    a) descrierea amplasamentului (localizare - intravilan/extravilan, suprafața
@@ -364,7 +364,7 @@ convențională și nivelul maxim al apelor freatice;
    (iv) date geotehnice obținute din: planuri cu amplasamentul forajelor, fișe
 complexe cu rezultatele determinărilor de laborator, analiza apei subterane,
 
-## Pagina PDF 8
+## Extras 8
 
 8
 raportul geotehnic cu recomandările pentru fundare și consolidări, hărți de
@@ -413,7 +413,7 @@ ce rezultă din indicatorii tehnico-economici propuși;
 exprimată în lei, cu TVA și, respectiv, fără TVA, din care construcții-montaj (C
 + M), în conformitate cu devizul general;
 
-## Pagina PDF 9
+## Extras 9
 
 9
    b) indicatori minimali, respectiv indicatori de performanță - elemente
@@ -444,7 +444,7 @@ Imobiliară;
    6.6. avize, acorduri și studii specifice, după caz, în funcție de specificul
 obiectivului de investiții și care pot condiționa soluțiile tehnice.
    II. Piese desenate
-    În funcție de categoria și clasa de importanță ale obiectivului de investiții,
+În funcție de categoria și clasa de importanță ale obiectivului de investiții,
 piesele desenate se vor prezenta la scări relevante în raport cu caracteristicile
 acestuia, cuprinzând:
    1. plan de amplasare în zonă;
@@ -462,7 +462,7 @@ D.A.L.I.:
    1.2. beneficiarul investiției;
    1.3. elaboratorul documentației de avizare a lucrărilor de intervenție.
 
-## Pagina PDF 10
+## Extras 10
 
 10
    2. Situația existentă și necesitatea realizării lucrărilor de intervenții:
@@ -511,7 +511,7 @@ tehnologice, tasări diferențiate, cele rezultate din lipsa de întreținere a
 construcției, concepția structurală inițială greșită sau alte cauze identificate prin
 expertiza tehnică;
 
-## Pagina PDF 11
+## Extras 11
 
 11
    3.5. starea tehnică, inclusiv sistemul structural și analiza diagnostic, din
@@ -563,7 +563,7 @@ inclusiv de schimbări climatice ce pot afecta investiția;
 sau situri arheologice pe amplasament sau în zona imediat învecinată;
 existența condiționărilor specifice în cazul existenței unor zone protejate;
 
-## Pagina PDF 12
+## Extras 12
 
 12
    e) caracteristicile tehnice și parametrii specifici investiției rezultate în urma
@@ -612,14 +612,14 @@ tehnice, precum:
 ridicată pentru creșterea performanței energetice;
    b) studiu de trafic și studiu de circulație, după caz;
 
-## Pagina PDF 13
+## Extras 13
 
 13
    c) raport de diagnostic arheologic, în cazul intervențiilor în situri arheologice;
    d) studiu istoric, în cazul monumentelor istorice;
    e) studii de specialitate necesare în funcție de specificul investiției.
    II. Piese desenate
-    În funcție de categoria și clasa de importanță ale obiectivului de investiții,
+În funcție de categoria și clasa de importanță ale obiectivului de investiții,
 piesele desenate se vor prezenta la scări relevante în raport cu caracteristicile
 acestuia, cuprinzând:
    1. construcția existentă:
@@ -643,24 +643,24 @@ la metodologie
 
 - Model - CERERE
 
-    Investitorul/Beneficiarul investiției . . . . . . . . . .
-    Telefon/E-mail . . . . . . . . . .
-    Adresa nr. . . . . . . . . . ./data . . . . . . . . . .
+Investitorul/Beneficiarul investiției . . . . . . . . . .
+Telefon/E-mail . . . . . . . . . .
+Adresa nr. . . . . . . . . . ./data . . . . . . . . . .
 
 Domnule/Doamnă inspector general,
 Domnule/Doamnă inspector-șef județean/inspector-șef al I.C.M.B.1)
 
-    Subsemnatul,.........., în calitate de investitor/beneficiar al investiției, prin
+Subsemnatul,.........., în calitate de investitor/beneficiar al investiției, prin
 prezenta solicit eliberarea avizului tehnic conform Hotărârii Guvernului nr.
 1.072/2003 privind avizarea de către Inspectoratul de Stat în Construcții a
 documentațiilor tehnico-economice pentru obiectivele de investiții finanțate din
 fonduri publice, cu modificările ulterioare, pentru obiectivul de investiții..........,
 amplasament.........., faza studiu de fezabilitate/documentație de avizare a
 lucrărilor de intervenții, Proiect nr.........../data.........., întocmit de..........
-    Obiectivul de investiție urmează să fie finanțat prin2) . . . . . . . . . .
-    La prezenta cerere anexez următoarele documente*:
+Obiectivul de investiție urmează să fie finanțat prin2) . . . . . . . . . .
+La prezenta cerere anexez următoarele documente*:
 
-## Pagina PDF 14
+## Extras 14
 
 14
    - actul privind aprobarea investiției/actul privind însușirea documentației
@@ -684,10 +684,10 @@ completările ulterioare;
 domeniul Af;
    - auditul energetic, după caz;
    - alte studii de specialitate, după caz.
-    Domnului/Doamnei inspector general
-    Domnului/Doamnei inspector-șef județean/inspector-șef al I.C.M.B. . . . . . . .
+Domnului/Doamnei inspector general
+Domnului/Doamnei inspector-șef județean/inspector-șef al I.C.M.B. . . . . . . .
 . . .3)
-    Prin semnarea prezentei cereri declar că sunt de acord ca Inspectoratul de
+Prin semnarea prezentei cereri declar că sunt de acord ca Inspectoratul de
 Stat în Construcții - I.S.C. să prelucreze datele mele cu caracter personal
 destinate îndeplinirii atribuțiilor legale privind activitatea de emitere a avizului
 tehnic.
@@ -698,7 +698,7 @@ Solicitant,
 . . . . . . . . . .
 (nume, prenume, ștampilă, semnătură)
 
-    Am luat la cunoștință că îmi pot exercita toate drepturile prevăzute de
+Am luat la cunoștință că îmi pot exercita toate drepturile prevăzute de
 Regulamentul nr. 679/2016 privind protecția persoanelor fizice în ceea ce
 privește prelucrarea datelor cu caracter personal și privind libera circulație a
 acestor date și de abrogare a Directivei 95/46/CE (Regulamentul general
@@ -716,7 +716,7 @@ obiectivul de investiție.
 declar pe propria răspundere că documentele furnizate prin prezenta sunt reale
 și în conformitate cu originalul.
 
-## Pagina PDF 15
+## Extras 15
 
 15
 
@@ -726,7 +726,7 @@ la metodologie
 - Model de aviz tehnic/aviz tehnic pentru modificarea soluției tehnice -
 - ANTET I.S.C./I.J.C./I.C.M.B.1) -
 
-    . . . . . . . . . .2)
+. . . . . . . . . .2)
 
 Referitor:
 documentația
@@ -754,16 +754,16 @@ nr.........../data.........., în vederea avizării conform Hotărârii Guvernul
 1.072/2003 privind avizarea de către Inspectoratul de Stat în Construcții a
 documentațiilor tehnico-economice pentru obiectivele de investiții finanțate din
 fonduri publice, cu modificările ulterioare.
-    Obiectivul de investiție urmează să fie finanțat prin . . . . . . . . . .4)
-    În urma analizării documentației menționate, Inspectoratul de Stat în
+Obiectivul de investiție urmează să fie finanțat prin . . . . . . . . . .4)
+În urma analizării documentației menționate, Inspectoratul de Stat în
 Construcții - I.S.C./Inspectoratul Județean în Construcții . . . . . . . . . .1) /I.C.M.B.
 emite
 
 AVIZ TEHNIC/AVIZ TEHNIC PENTRU MODIFICAREA SOLUȚIEI TEHNICE .
 . . . . . . . . .5)
 
-    pentru obiectivul de investiție . . . . . . . . . . .
-    Principalele lucrări și caracteristici tehnice:
+pentru obiectivul de investiție . . . . . . . . . . .
+Principalele lucrări și caracteristici tehnice:
    - . . . . . . . . . .
    - . . . . . . . . . .
 
@@ -781,7 +781,7 @@ lucrărilor publice și administrației nr. 4.093/2024 (metodologie).
    4) Se va nominaliza sursa de finanțare/programul în care urmează să fie inclus
 obiectivul de investiție.
 
-## Pagina PDF 16
+## Extras 16
 
 16
    5) Pentru avizele tehnice modificate în condițiile art. 16 din metodologie:

@@ -9,7 +9,7 @@
 - **Note QA conversie:** Notă CMap PDF sursă: tabelele din pag. 2-3 prezintă glife cu codare deplasată în sursa MO (ex. 'ALCċTUIRI'); text extras fidel.
 
 ---
-## Pagina PDF 1
+## Extras 1
 
 MINISTERUL DEZVOLTĂRII, LUCRĂRILOR PUBLICE ȘI ADMINISTRAȚIEI
 O R D I N
@@ -72,7 +72,7 @@ panoului din diblu chiar și atunci când se elimină această rozetă supliment
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 920/27.IX.2021
 6
 
-## Pagina PDF 2
+## Extras 2
 
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 920/27.IX.2021
 7
@@ -120,14 +120,14 @@ Termosistem
 compact
 (ETICS)
 T5
-      Se determinČ pentru plČcile utilizate ca termosistem ETICS în
+Se determinČ pentru plČcile utilizate ca termosistem ETICS în
 conformitate cu SR EN 13162
 CS(10/y)10
 TR7,5
 
 -
 -
-             Se determinČ pentru plČcile termoizolante în conformitate
+Se determinČ pentru plČcile termoizolante în conformitate
  cu  SR EN 13162
 -
 
@@ -224,7 +224,7 @@ CP5
 4. În anexa nr. 1, tabelul 1.3 se modifică și va avea următorul cuprins:
 „TABELUL 1.3*)
 
-## Pagina PDF 3
+## Extras 3
 
 A2
 Termoizolaĩie

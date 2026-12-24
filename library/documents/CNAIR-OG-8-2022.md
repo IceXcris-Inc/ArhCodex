@@ -9,7 +9,7 @@
 - **Note QA conversie:** Proveniență PDF oficial cu marcaj/export terț detectat: indaco, lege5 (necesită verificare juridică la publicare).
 
 ---
-## Pagina PDF 1
+## Extras 1
 
 Guvernul României
 Ordonanța nr. 8/2022 privind interoperabilitatea sistemelor de tarifare
@@ -58,7 +58,7 @@ Tipărit de Raluca Palii la 17.09.2026.
 Document Lege5 - Copyright © 2026 Indaco Systems.
 1/15
 
-## Pagina PDF 2
+## Extras 2
 
 e) Serviciul european de taxare rutieră electronică - serviciul de tarifare rutieră pus de către un furnizor SETRE
 la dispoziția unui utilizator SETRE în temeiul unui contract unic în cadrul unuia sau mai multor domenii SETRE;
@@ -109,7 +109,7 @@ Tipărit de Raluca Palii la 17.09.2026.
 Document Lege5 - Copyright © 2026 Indaco Systems.
 2/15
 
-## Pagina PDF 3
+## Extras 3
 
 public sau pe o structură precum un pod, un tunel ori o trecătoare de munte sau cu un bac sau feribot;
 ț) neplata tarifului rutier - fapta ce constă în neîndeplinirea de către un utilizator al căii rutiere a obligației de
@@ -161,7 +161,7 @@ Tipărit de Raluca Palii la 17.09.2026.
 Document Lege5 - Copyright © 2026 Indaco Systems.
 3/15
 
-## Pagina PDF 4
+## Extras 4
 
 comunicații mobile, pot fi puse la dispoziție, pentru autoturisme și vehicule cu masa totală maximă admisă mai
 mică sau egală cu 3,5 tone, numai până la data de 31 decembrie 2027.
@@ -213,7 +213,7 @@ Tipărit de Raluca Palii la 17.09.2026.
 Document Lege5 - Copyright © 2026 Indaco Systems.
 4/15
 
-## Pagina PDF 5
+## Extras 5
 
 tarifului rutier;
 k) în cazul în care se suspectează neplata unui tarif rutier, la solicitarea entității care îl percepe, să furnizeze
@@ -265,7 +265,7 @@ Tipărit de Raluca Palii la 17.09.2026.
 Document Lege5 - Copyright © 2026 Indaco Systems.
 5/15
 
-## Pagina PDF 6
+## Extras 6
 
 Regulamentul de punere în aplicare (UE) 2020/204;
 c) în cazul în care un nou sistem de tarifare rutieră electronică este creat, să publice declarația privind domeniul
@@ -317,7 +317,7 @@ Tipărit de Raluca Palii la 17.09.2026.
 Document Lege5 - Copyright © 2026 Indaco Systems.
 6/15
 
-## Pagina PDF 7
+## Extras 7
 
 (3) În domeniile SETRE cu un furnizor de servicii principal, metodologia de calcul al remunerațiilor furnizorilor
 SETRE urmează aceeași structură ca în cazul remunerației unor servicii comparabile furnizate de furnizorul de
@@ -372,7 +372,7 @@ Tipărit de Raluca Palii la 17.09.2026.
 Document Lege5 - Copyright © 2026 Indaco Systems.
 7/15
 
-## Pagina PDF 8
+## Extras 8
 
 a) să verifice dacă entitățile care percep tarifele rutiere impun furnizorilor SETRE condiții contractuale
 nediscriminatorii;
@@ -427,7 +427,7 @@ Tipărit de Raluca Palii la 17.09.2026.
 Document Lege5 - Copyright © 2026 Indaco Systems.
 8/15
 
-## Pagina PDF 9
+## Extras 9
 
 SETRE, dacă acestea poartă marcajul CE sau sunt însoțite de o declarație de conformitate cu specificațiile sau
 o declarație privind caracterul adecvat pentru utilizare, sau ambele, nu poate fi interzisă, restricționată sau
@@ -480,7 +480,7 @@ Tipărit de Raluca Palii la 17.09.2026.
 Document Lege5 - Copyright © 2026 Indaco Systems.
 9/15
 
-## Pagina PDF 10
+## Extras 10
 
 Ministerul Transporturilor și Infrastructurii retrage aprobarea acordată și informează imediat Comisia Europeană
 și celelalte state membre ale Uniunii Europene cu privire la aceasta.
@@ -533,7 +533,7 @@ Tipărit de Raluca Palii la 17.09.2026.
 Document Lege5 - Copyright © 2026 Indaco Systems.
 10/15
 
-## Pagina PDF 11
+## Extras 11
 
 Afacerilor Interne, denumită în continuare DRPCIV, în calitate de punct național de contact în România,
 exclusiv în scopul identificării unui vehicul, precum și a deținătorului acestuia, pentru care a fost stabilită neplata
@@ -585,7 +585,7 @@ Tipărit de Raluca Palii la 17.09.2026.
 Document Lege5 - Copyright © 2026 Indaco Systems.
 11/15
 
-## Pagina PDF 12
+## Extras 12
 
 termenului de stocare, datele sunt șterse automat, prin proceduri ireversibile.
 (1) Ministerul Transporturilor și Infrastructurii întocmește și transmite Comisiei Europene, până la data
@@ -641,7 +641,7 @@ Tipărit de Raluca Palii la 17.09.2026.
 Document Lege5 - Copyright © 2026 Indaco Systems.
 12/15
 
-## Pagina PDF 13
+## Extras 13
 
 Guvernului nr. 39/2007, aprobată cu modificări și completări prin Legea nr. 157/2009, și al Hotărârii Guvernului
 nr. 766/2014.
@@ -701,7 +701,7 @@ Tipărit de Raluca Palii la 17.09.2026.
 Document Lege5 - Copyright © 2026 Indaco Systems.
 13/15
 
-## Pagina PDF 14
+## Extras 14
 
 Marca
 O
@@ -780,7 +780,7 @@ Tipărit de Raluca Palii la 17.09.2026.
 Document Lege5 - Copyright © 2026 Indaco Systems.
 14/15
 
-## Pagina PDF 15
+## Extras 15
 
 societatea respectivă
 Date privind utilizatorul vehiculului

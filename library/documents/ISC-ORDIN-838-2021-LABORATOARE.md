@@ -8,7 +8,7 @@
 - **SHA-256 PDF original:** `fdfaa34848c473fd7533cf3e930766fb1bba26ce6243c263ea6b231a3c53f216`
 
 ---
-## Pagina PDF 1
+## Extras 1
 
 P A R T E A I
 LEGI, DECRETE, HOTĂRÂRI ȘI ALTE ACTE
@@ -27,7 +27,7 @@ Procedurii privind evaluarea laboratoarelor de analiză
 autorizării....................................................................
 3–59
 
-## Pagina PDF 2
+## Extras 2
 
 ACTE ALE ORGANELOR DE SPECIALITATE
 ALE ADMINISTRAȚIEI PUBLICE CENTRALE
@@ -79,7 +79,7 @@ Nr. 838.
 2
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 707 bis/16.VII.2021
 
-## Pagina PDF 3
+## Extras 3
 
 ANEXĂ
 
@@ -119,7 +119,7 @@ exploatare a acestora.
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 707 bis/16.VII.2021
 3
 
-## Pagina PDF 4
+## Extras 4
 
 Art. 4.
 Sunt exceptate de la prevederile prezentei proceduri laboratoarele de încercări
@@ -159,7 +159,7 @@ recunoscute oficial competența tehnică a laboratoarelor de a efectua analize �
 4
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 707 bis/16.VII.2021
 
-## Pagina PDF 5
+## Extras 5
 
 încercări specifice activității de construcții și competența legală de a emite, în
 condițiile legii, documente pentru atestarea calității lucrărilor de construcții;
@@ -199,7 +199,7 @@ pe pagina de internet a acestuia, respectiv www.isc.gov.ro.
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 707 bis/16.VII.2021
 5
 
-## Pagina PDF 6
+## Extras 6
 
 CAPITOLUL IV
 Cerințe generale de competență în vederea autorizării laboratoarelor
@@ -239,7 +239,7 @@ economic în care funcționează, trebuie să fie astfel stabilite încât să n
 6
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 707 bis/16.VII.2021
 
-## Pagina PDF 7
+## Extras 7
 
 exercitarea de presiuni financiare sau de orice natură care să influențeze
 imparțialitatea, integritatea și credibilitatea activității laboratorului;
@@ -277,7 +277,7 @@ profesională necesară îndeplinirii atribuțiilor postului pe care îl deține
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 707 bis/16.VII.2021
 7
 
-## Pagina PDF 8
+## Extras 8
 
 și să aplice politica și procedurile sistemului de management al calității aferente
 activității lor.
@@ -316,7 +316,7 @@ specificațiile tehnice înainte de punerea în funcțiune și/sau la repunerea 
 8
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 707 bis/16.VII.2021
 
-## Pagina PDF 9
+## Extras 9
 
 că sunt etalonate/verificate metrologic, după caz, toate echipamentele care au efect
 asupra validității rezultatelor.
@@ -360,7 +360,7 @@ documentate.
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 707 bis/16.VII.2021
 9
 
-## Pagina PDF 10
+## Extras 10
 
 (5) Produse și servicii furnizate din exterior
 5.1. Laboratorul trebuie să aibă o procedură pentru:
@@ -403,7 +403,7 @@ trebuie să păstreze înregistrările acestor verificări.
 10
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 707 bis/16.VII.2021
 
-## Pagina PDF 11
+## Extras 11
 
 2.4. Laboratorul trebuie să se asigure că pentru toate activitățile de laborator,
 abaterile de la metode trebuie să fie documentate, justificate tehnic, autorizate și
@@ -443,7 +443,7 @@ verificarea datelor și rezultatelor, precum și să se asigure că amendamentel
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 707 bis/16.VII.2021
 11
 
-## Pagina PDF 12
+## Extras 12
 
 5.2. Laboratorul trebuie să asigure trasabilitatea probelor de la intrare până la ieșirea
 din laborator.
@@ -480,7 +480,7 @@ se va asigura că rapoartele includ și informațiile prevăzute de standard pri
 12
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 707 bis/16.VII.2021
 
-## Pagina PDF 13
+## Extras 13
 
 raportarea eșantionării, în cazul în care acestea sunt necesare pentru interpretarea
 rezultatelor.
@@ -518,7 +518,7 @@ asupra rezultatelor anterioare;
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 707 bis/16.VII.2021
 13
 
-## Pagina PDF 14
+## Extras 14
 
 (10) Controlul datelor și managementul informațiilor
 10.1. Laboratorul trebuie să aibă acces la datele și informațiile necesare pentru a
@@ -557,7 +557,7 @@ implementate la toate nivelurile organizației laboratorului;
 14
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 707 bis/16.VII.2021
 
-## Pagina PDF 15
+## Extras 15
 
 - întreg personalul implicat în activitățile de laborator trebuie să aibă acces la părțile
 din documentația sistemului de management și la informațiile conexe care sunt
@@ -594,7 +594,7 @@ prevenite sau reduse impacturile nedorite și potențialele eșecuri și se real
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 707 bis/16.VII.2021
 15
 
-## Pagina PDF 16
+## Extras 16
 
 - laboratorul trebuie să planifice acțiunile pentru tratarea riscurilor și oportunităților
 și modul în care integrează și implementează aceste acțiuni în sistemul de
@@ -633,7 +633,7 @@ neconformităților, a cauzei (cauzelor) care au determinat apariția lor, acți
 16
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 707 bis/16.VII.2021
 
-## Pagina PDF 17
+## Extras 17
 
 2.7. Auditurile interne
 - laboratorul trebuie să efectueze audituri interne la intervale planificate pentru a
@@ -673,7 +673,7 @@ asigurarea resurselor cerute precum și orice nevoie de schimbare.
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 707 bis/16.VII.2021
 17
 
-## Pagina PDF 18
+## Extras 18
 
 (3) Sistemul de management în opțiunea B tratează următoarele:
 -  în această opțiune, laboratoarele pot stabili și menține un sistem de management
@@ -712,7 +712,7 @@ la autorizare prevăzute la Capitolul IV și în Anexele nr. 6, 8 și 9 la proce
 18
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 707 bis/16.VII.2021
 
-## Pagina PDF 19
+## Extras 19
 
 Art. 14.
 O persoană poate îndeplini funcția de șef laborator în construcții dacă îndeplinește
@@ -750,7 +750,7 @@ prevăzut în Anexa nr. 2 la procedură, prin serviciul poștal, electronic sau 
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 707 bis/16.VII.2021
 19
 
-## Pagina PDF 20
+## Extras 20
 
 intermediul P.C.U. electronic. Cererea va fi însoțită de un dosar, care trebuie să
 conțină următoarele documente:
@@ -788,7 +788,7 @@ solicitate în conformitate cu prevederile prezentei proceduri, I.S.C., prin sec
 20
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 707 bis/16.VII.2021
 
-## Pagina PDF 21
+## Extras 21
 
 comisiei de autorizare, solicită în scris operatorului economic titular al laboratorului
 completări /clarificări, în termen de 10 zile lucrătoare de la depunerea acestuia.
@@ -829,7 +829,7 @@ comisia de autorizare constată că nu sunt îndeplinite criteriile de autorizar
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 707 bis/16.VII.2021
 21
 
-## Pagina PDF 22
+## Extras 22
 
 cerințele de competență ale personalului, în baza constatărilor din procesul verbal de
 evaluare încheiat și transmis de inspectorul evaluator, I.S.C. comunică în scris
@@ -865,7 +865,7 @@ laboratoarelor de analize și încercări în activitatea de construcții autori
 22
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 707 bis/16.VII.2021
 
-## Pagina PDF 23
+## Extras 23
 
 CAPITOLUL VIII
 Inspecții de supraveghere
@@ -902,7 +902,7 @@ anularea autorizației.
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 707 bis/16.VII.2021
 23
 
-## Pagina PDF 24
+## Extras 24
 
 CAPITOLUL IX
 Extinderea profilurilor și încercărilor autorizate
@@ -941,7 +941,7 @@ i) dovada achitării tarifului de analizare dosar.
 24
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 707 bis/16.VII.2021
 
-## Pagina PDF 25
+## Extras 25
 
 (2) Procesul de autorizare a profilurilor și încercărilor solicitate pentru extinderea
 autorizației va parcurge aceleași etape ca și  în cazul procesului de autorizare.
@@ -979,7 +979,7 @@ h) decizia de numire a șefului de laborator și, acolo unde este cazul, a speci
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 707 bis/16.VII.2021
 25
 
-## Pagina PDF 26
+## Extras 26
 
 i) documente care atestă îndeplinirea cerințelor de studii minime, specializare și
 experiență profesională în activitatea de laborator prevăzute în Anexa nr. 6 la
@@ -1017,7 +1017,7 @@ nedistructive / electrice;
 26
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 707 bis/16.VII.2021
 
-## Pagina PDF 27
+## Extras 27
 
 -    documente care atestă îndeplinirea cerințelor de studii și experiență profesională
 prevăzute în Anexa nr. 6 la procedură;
@@ -1062,7 +1062,7 @@ notificat I.S.C. în termen de maxim 10 zile de la apariția acestora.
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 707 bis/16.VII.2021
 27
 
-## Pagina PDF 28
+## Extras 28
 
 CAPITOLUL XI
 Sancțiuni
@@ -1102,7 +1102,7 @@ condus la suspendarea autorizației, laboratorul va notifica I.J.C.
 28
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 707 bis/16.VII.2021
 
-## Pagina PDF 29
+## Extras 29
 
 (3) Inspectorul evaluator va efectua, o inspecție pentru evaluarea modului de
 eliminare a neconformităților și în funcție de constatări, va dispune menținerea sau
@@ -1140,7 +1140,7 @@ de 50 lei pentru fiecare încercare solicitată.
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 707 bis/16.VII.2021
 29
 
-## Pagina PDF 30
+## Extras 30
 
 (3) Tariful de emitere a unei autorizații noi ca urmare a solicitării de
 autorizare/modificare autorizație este în valoare de 150 lei.
@@ -1180,7 +1180,7 @@ laboratoarelor, precum și desfințarea sau întreruperea activității laborato
 30
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 707 bis/16.VII.2021
 
-## Pagina PDF 31
+## Extras 31
 
 Art. 39.
 Profilurile și încercările pentru care a fost autorizat laboratorul sunt cuprinse în
@@ -1215,7 +1215,7 @@ Anexele nr. 1-11 fac parte integrantă din prezenta procedură.
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 707 bis/16.VII.2021
 31
 
-## Pagina PDF 32
+## Extras 32
 
 1
 
@@ -1282,7 +1282,7 @@ Finisaje
 32
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 707 bis/16.VII.2021
 
-## Pagina PDF 33
+## Extras 33
 
 2
 17
@@ -1359,7 +1359,7 @@ Lucrări de telecomunicații
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 707 bis/16.VII.2021
 33
 
-## Pagina PDF 34
+## Extras 34
 
 3
 40
@@ -1414,7 +1414,7 @@ Zidărie și pereți
 34
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 707 bis/16.VII.2021
 
-## Pagina PDF 35
+## Extras 35
 
 1
 
@@ -1469,7 +1469,7 @@ prevederile acestor reglementări pe toată perioada de valabilitate a
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 707 bis/16.VII.2021
 35
 
-## Pagina PDF 36
+## Extras 36
 
 2
 autorizației, în caz contrar suntem de acord cu suspendarea sau retragerea
@@ -1497,7 +1497,7 @@ Data
 36
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 707 bis/16.VII.2021
 
-## Pagina PDF 37
+## Extras 37
 
 1
 
@@ -1508,10 +1508,10 @@ la procedură
 FIȘA DE IDENTIFICARE LABORATOR
 
 
-    Date generale:
+Date generale:
 
 1. Date privind operatorul economic titular al laboratorului
-     (operator cu personalitate juridică)
+(operator cu personalitate juridică)
 
 1.1. Denumirea ..............................................................................................
 1.2. Adresa (conform O.N.R.C.) .....................................................................
@@ -1539,12 +1539,12 @@ Data
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 707 bis/16.VII.2021
 37
 
-## Pagina PDF 38
+## Extras 38
 
 ANEXA Nr. 4
 la procedură
-    Societatea .................................................
-    Laboratorul ...................................................
+Societatea .................................................
+Laboratorul ...................................................
 LISTA
 profilurilor și încercărilor pentru care se solicită autorizarea/extinderea
 
@@ -1566,21 +1566,21 @@ pentru efectuarea
 de normele tehnice
 
 
-    Conducătorul unității (nume prenume / semnătura)                               Șeful de laborator (nume prenume / semnătura)
+Conducătorul unității (nume prenume / semnătura)                               Șeful de laborator (nume prenume / semnătura)
 ……………………………………………………………….
 ……………………………………………………………
 
-                 Data
+Data
 ……………………………………
 38
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 707 bis/16.VII.2021
 
-## Pagina PDF 39
+## Extras 39
 
 1
 ANEXA Nr. 5
 la procedură
-    Societatea ......................................
+Societatea ......................................
 CHESTIONAR
 de informare și autoevaluare
 
@@ -1616,7 +1616,7 @@ pentru personalul autorizat se completează inclusiv numărul de autorizație.)
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 707 bis/16.VII.2021
 39
 
-## Pagina PDF 40
+## Extras 40
 
 2
 sarcinile, responsabilitățile, nivelurile de decizie și de competență
@@ -1652,7 +1652,7 @@ conforme cu cerințele organizației
 40
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 707 bis/16.VII.2021
 
-## Pagina PDF 41
+## Extras 41
 
 3
 18. Este stabilită modalitatea de interfață cu clientul privind: modul de comunicare, transmiterea
@@ -1690,7 +1690,7 @@ eșantioanelor
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 707 bis/16.VII.2021
 41
 
-## Pagina PDF 42
+## Extras 42
 
 4
 31. Aveți un sistem de recepționare, înregistrare, etichetare, depozitare (înainte și după încercare)
@@ -1731,11 +1731,11 @@ Conducătorul unității,
 L.S.
 
 
-    Data .........................
+Data .........................
 42
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 707 bis/16.VII.2021
 
-## Pagina PDF 43
+## Extras 43
 
 1
 ANEXA Nr. 6
@@ -1798,7 +1798,7 @@ Curs de instruire în domeniu
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 707 bis/16.VII.2021
 43
 
-## Pagina PDF 44
+## Extras 44
 
 ANEXA Nr. 7
 la procedură
@@ -1817,7 +1817,7 @@ Număr de înregistrare de la S.C.
 Evaluare în vederea:
 Autorizării
 
-       Extinderii
+Extinderii
 
 Menținerii
 autorizării
@@ -1883,7 +1883,7 @@ laboratoarelor de încercări și etalonări.
 44
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 707 bis/16.VII.2021
 
-## Pagina PDF 45
+## Extras 45
 
 ►Regulamentul
 privind
@@ -1944,7 +1944,7 @@ acest lucru
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 707 bis/16.VII.2021
 45
 
-## Pagina PDF 46
+## Extras 46
 
 7.2.3.
 Laboratorul
@@ -2015,7 +2015,7 @@ de competență
 46
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 707 bis/16.VII.2021
 
-## Pagina PDF 47
+## Extras 47
 
 11.2.8. Decizia de numire a șefului de laborator. Decizia nr.
 ………/……………………...
@@ -2088,7 +2088,7 @@ metrologic, după caz
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 707 bis/16.VII.2021
 47
 
-## Pagina PDF 48
+## Extras 48
 
 11.4.6. Laboratorul are stabilit un program de etalonare
 
@@ -2161,7 +2161,7 @@ toate activitățile de laborator
 48
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 707 bis/16.VII.2021
 
-## Pagina PDF 49
+## Extras 49
 
 13.2.4. Laboratorul deține înregistrări cu privire la faptul că procedurile și
 documentația suport (instrucțiuni, standarde, manuale etc.) sunt permanent
@@ -2223,7 +2223,7 @@ compararea rezultatelor altor laboratoare
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 707 bis/16.VII.2021
 49
 
-## Pagina PDF 50
+## Extras 50
 
 13.7.3. Cu excepția cazului în care laboratorul are motive întemeiate pentru
 minimizarea informațiilor furnizate, rapoartele de încercări emise cuprind cel
@@ -2285,7 +2285,7 @@ neautorizat (e)
 50
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 707 bis/16.VII.2021
 
-## Pagina PDF 51
+## Extras 51
 
 14. Observații la pct. 13
 
@@ -2350,7 +2350,7 @@ sistemului de management prin:
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 707 bis/16.VII.2021
 51
 
-## Pagina PDF 52
+## Extras 52
 
 15.2.3. Acțiuni pentru tratarea riscurilor și oportunităților
 15.2.3.1  Laboratorul are identificate riscurile și oportunitățile legate de toate
@@ -2415,7 +2415,7 @@ intervale planificate
 52
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 707 bis/16.VII.2021
 
-## Pagina PDF 53
+## Extras 53
 
 15.2.8.2.Elementele de intrare la analiza de management cuprind:
 - îndeplirea obiectivelor stabilite;
@@ -2481,7 +2481,7 @@ proces verbal d evaluare
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 707 bis/16.VII.2021
 53
 
-## Pagina PDF 54
+## Extras 54
 
 SEMNĂTURI
 Din partea I.S.C.
@@ -2500,7 +2500,7 @@ Semnatura.................
 54
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 707 bis/16.VII.2021
 
-## Pagina PDF 55
+## Extras 55
 
 1
 
@@ -2584,7 +2584,7 @@ Membru
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 707 bis/16.VII.2021
 55
 
-## Pagina PDF 56
+## Extras 56
 
 2
 Membru
@@ -2649,7 +2649,7 @@ Prezentul raport de evaluare a fost întocmit în ....................... exempl
 56
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 707 bis/16.VII.2021
 
-## Pagina PDF 57
+## Extras 57
 
 1
 ANEXA Nr. 9
@@ -2661,16 +2661,16 @@ FIȘĂ DE EVALUARE
 
 
    I. DATE DE IDENTIFICARE LABORATOR
-    Proprietarul laboratorului: .............................................................................
-    Sediul social: ................................................................................................
-    Adresa laboratorului: ....................................................................................
-    Profilurile: ......................................................................................................
+Proprietarul laboratorului: .............................................................................
+Sediul social: ................................................................................................
+Adresa laboratorului: ....................................................................................
+Profilurile: ......................................................................................................
 
    II. MOD DE ÎNDEPLINIRE A CERINȚELOR PROFESIONALE
-      (conform specificații anexa 5 și documente solicitate la autorizare)
-    Numele și prenumele: ...................................................................................
-    Studii: ............................................................................................................
-    Vechimea în activitatea de laborator: ............................................................
+(conform specificații anexa 5 și documente solicitate la autorizare)
+Numele și prenumele: ...................................................................................
+Studii: ............................................................................................................
+Vechimea în activitatea de laborator: ............................................................
 
 
 Cerința
@@ -2707,7 +2707,7 @@ Data
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 707 bis/16.VII.2021
 57
 
-## Pagina PDF 58
+## Extras 58
 
 ANEXA nr. 10
 la procedură
@@ -2716,7 +2716,7 @@ la procedură
 58
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 707 bis/16.VII.2021
 
-## Pagina PDF 59
+## Extras 59
 
 ANEXA nr. 11
 la procedură
@@ -2724,7 +2724,7 @@ la procedură
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 707 bis/16.VII.2021
 59
 
-## Pagina PDF 60
+## Extras 60
 
 „Monitorul Oficial” R.A., Str. Parcului nr. 65, sectorul 1, București; 012329
 C.I.F. RO427282, IBAN: RO55RNCB0082006711100001 BCR

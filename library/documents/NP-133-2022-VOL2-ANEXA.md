@@ -8,7 +8,7 @@
 - **SHA-256 PDF original:** `a54ff5f524bb54331f5b27a33f0191790da7340e048bde011c280cf033895893`
 
 ---
-## Pagina PDF 1
+## Extras 1
 
 P A R T E A I
 LEGI, DECRETE, HOTĂRÂRI ȘI ALTE ACTE
@@ -24,7 +24,7 @@ execuția și exploatarea sistemelor de alimentare cu apă
 volumul II — Sisteme de canalizare”..........................
 3–273
 
-## Pagina PDF 2
+## Extras 2
 
 Art. 1. — Se aprobă reglementarea tehnică „Normativ privind
 proiectarea, execuția și exploatarea sistemelor de alimentare cu apă
@@ -95,7 +95,7 @@ Lucrărilor Publice și Administrației,
 Lucrărilor Publice și Administrației, cu modificările și completările ulterioare,
 ministrul dezvoltării, lucrărilor publice și administrației emite prezentul ordin.
 
-## Pagina PDF 3
+## Extras 3
 
 ANEXĂ
 
@@ -111,7 +111,7 @@ VOLUMUL II – SISTEME DE CANALIZARE
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 3
 
-## Pagina PDF 4
+## Extras 4
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -185,7 +185,7 @@ Criterii de proiectare a rețelelor de canalizare
 4
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 
-## Pagina PDF 5
+## Extras 5
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -252,7 +252,7 @@ Execuția stațiilor de pompare ape uzate
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 5
 
-## Pagina PDF 6
+## Extras 6
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -333,7 +333,7 @@ Bazinul de retenție
 6
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 
-## Pagina PDF 7
+## Extras 7
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -414,7 +414,7 @@ Fracționarea consumului chimic de oxigen (CCO-Cr)
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 7
 
-## Pagina PDF 8
+## Extras 8
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -478,7 +478,7 @@ Parametri de dimensionare
 8
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 
-## Pagina PDF 9
+## Extras 9
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -546,7 +546,7 @@ Concentrarea nămolurilor
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 9
 
-## Pagina PDF 10
+## Extras 10
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -610,7 +610,7 @@ Elemente de proiectare a stațiilor de pompare nămol
 10
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 
-## Pagina PDF 11
+## Extras 11
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -673,7 +673,7 @@ Tabelul 4.15. Conținutul apelor uzate și nămolurilor în substanțe fertiliza
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 11
 
-## Pagina PDF 12
+## Extras 12
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -738,7 +738,7 @@ Figura 3.4. Configurație montaj conductă colector în rețelele vacuumatice [S
 12
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 
-## Pagina PDF 13
+## Extras 13
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -797,7 +797,7 @@ Figura 4.35. Tipuri de pompe utilizate pentru pomparea nămolului
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 13
 
-## Pagina PDF 14
+## Extras 14
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -969,7 +969,7 @@ umiditatea reținerilor de pe grătare
 14
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 
-## Pagina PDF 15
+## Extras 15
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -1194,7 +1194,7 @@ concentrația MTS din apa uzată influentă în treapta biologică
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 15
 
-## Pagina PDF 16
+## Extras 16
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -1443,7 +1443,7 @@ exces provenită din eliminarea carbonului
 16
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 
-## Pagina PDF 17
+## Extras 17
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -1659,7 +1659,7 @@ timpul de fermentare
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 17
 
-## Pagina PDF 18
+## Extras 18
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -1743,7 +1743,7 @@ materii solide din nămolul efluent
 18
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 
-## Pagina PDF 19
+## Extras 19
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -1798,7 +1798,7 @@ c. exploatarea obiectelor sistemelor de canalizare.
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 19
 
-## Pagina PDF 20
+## Extras 20
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -1854,7 +1854,7 @@ sistemelor de canalizare;
 20
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 
-## Pagina PDF 21
+## Extras 21
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -1908,7 +1908,7 @@ tehnice de protecția apelor, și anume:
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 21
 
-## Pagina PDF 22
+## Extras 22
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -2001,7 +2001,7 @@ zone carosabile și pietonale. Partea 6: Dispozitive de acoperire și de închid
 22
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 
-## Pagina PDF 23
+## Extras 23
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -2124,7 +2124,7 @@ Canalizări. Stații de pompare. Prescripții generale de proiectare
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 23
 
-## Pagina PDF 24
+## Extras 24
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -2256,7 +2256,7 @@ a apelor uzate, cu modificările și completările ulterioare
 24
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 
-## Pagina PDF 25
+## Extras 25
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -2330,7 +2330,7 @@ denumit în continuare în prezentul document normativ P 118/3.
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 25
 
-## Pagina PDF 26
+## Extras 26
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -2384,7 +2384,7 @@ sistemul de canalizare și receptor.
 26
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 
-## Pagina PDF 27
+## Extras 27
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -2405,7 +2405,7 @@ Figura 2.1. Schema sistemului de canalizare unitar.
 3-colectoare principale
 7-canal deversor
 11-sisteme pentru valorificarea
-     nămolurilor rezultate din SE
+nămolurilor rezultate din SE
 4-sifon
 8-stație de epurare
 
@@ -2435,7 +2435,7 @@ canalizare separativ.
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 27
 
-## Pagina PDF 28
+## Extras 28
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -2474,7 +2474,7 @@ care le deservesc.
 28
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 
-## Pagina PDF 29
+## Extras 29
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -2502,7 +2502,7 @@ uzate generate în sate și orașe care sunt apropiate și conectate;
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 29
 
-## Pagina PDF 30
+## Extras 30
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -2567,7 +2567,7 @@ dezvoltările tehnologice.
 30
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 
-## Pagina PDF 31
+## Extras 31
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -2629,7 +2629,7 @@ rețea gravitațională, în care se asigură curgerea apei cu nivel liber;
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 31
 
-## Pagina PDF 32
+## Extras 32
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -2697,7 +2697,7 @@ descărcate în rețeaua de canalizare și a debitelor de ape de infiltrație î
 32
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 
-## Pagina PDF 33
+## Extras 33
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -2795,7 +2795,7 @@ cunoașterea „ploii de calcul”. Ploaia de calcul are durată egală cu timpu
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 33
 
-## Pagina PDF 34
+## Extras 34
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -2868,7 +2868,7 @@ scurgere se consideră constant pe fiecare suprafață.
 34
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 
-## Pagina PDF 35
+## Extras 35
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -2934,7 +2934,7 @@ Dni – diametrul colectorului [m].
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 35
 
-## Pagina PDF 36
+## Extras 36
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -2993,7 +2993,7 @@ motive de siguranță. Se recomandă analizarea de măsuri combinate, ca de exem
 36
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 
-## Pagina PDF 37
+## Extras 37
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -3054,7 +3054,7 @@ conform prevederilor SR 8591.
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 37
 
-## Pagina PDF 38
+## Extras 38
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -3124,7 +3124,7 @@ străzilor;
 38
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 
-## Pagina PDF 39
+## Extras 39
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -3185,7 +3185,7 @@ C. pe tronsoanele unde în exploatare s-au înregistrat deversări.
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 39
 
-## Pagina PDF 40
+## Extras 40
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -3242,7 +3242,7 @@ verticală, se poate utiliza secțiunea clopot.
 40
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 
-## Pagina PDF 41
+## Extras 41
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -3319,7 +3319,7 @@ acoperirea minimă se adoptă de 0,80 m;
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 41
 
-## Pagina PDF 42
+## Extras 42
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -3381,7 +3381,7 @@ minimă constructivă;
 42
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 
-## Pagina PDF 43
+## Extras 43
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -3457,7 +3457,7 @@ Pu – Perimetrul secțiunii udate, normală la direcția de curgere (m);
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 43
 
-## Pagina PDF 44
+## Extras 44
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -3600,7 +3600,7 @@ vpl – viteza la secțiune plină (m/s)
 44
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 
-## Pagina PDF 45
+## Extras 45
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -3651,7 +3651,7 @@ longitudinal al colectorului, utilizând un tabel de tipul celui prezentat în T
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 45
 
-## Pagina PDF 46
+## Extras 46
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -3795,7 +3795,7 @@ k
 46
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 
-## Pagina PDF 47
+## Extras 47
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -3855,7 +3855,7 @@ hidraulic existent), se indică:
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 47
 
-## Pagina PDF 48
+## Extras 48
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -3916,7 +3916,7 @@ precizarea cel puțin a cotelor la radierele aferente; opțional, mai poate fi
 48
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 
-## Pagina PDF 49
+## Extras 49
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -3974,7 +3974,7 @@ la 3.4.3.1 Criterii de proiectare a rețelelor de canalizare.
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 49
 
-## Pagina PDF 50
+## Extras 50
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -4033,7 +4033,7 @@ prevăd cu o camera de lucru cu dimensiuni minime:
 50
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 
-## Pagina PDF 51
+## Extras 51
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -4093,7 +4093,7 @@ maxim 80 m, pentru colectoare cu diametrul până la 1500 mm;
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 51
 
-## Pagina PDF 52
+## Extras 52
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -4154,7 +4154,7 @@ b. pentru colectoare cu diametrul între 500 mm și 1000 mm:
 52
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 
-## Pagina PDF 53
+## Extras 53
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -4188,7 +4188,7 @@ b. împiedicarea depunerii suspensiilor în secțiunea de coborâre bruscă a ra
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 53
 
-## Pagina PDF 54
+## Extras 54
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -4223,7 +4223,7 @@ exploatare;
 54
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 
-## Pagina PDF 55
+## Extras 55
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -4278,7 +4278,7 @@ de 1,5 m sub cota terenului;
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 55
 
-## Pagina PDF 56
+## Extras 56
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -4340,7 +4340,7 @@ stradal; în cazuri justificate, distanța se poate reduce până la 1,0 m.
 56
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 
-## Pagina PDF 57
+## Extras 57
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -4402,7 +4402,7 @@ racord în sistem „pieptene”.
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 57
 
-## Pagina PDF 58
+## Extras 58
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -4463,7 +4463,7 @@ de intrare și ieșire.
 58
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 
-## Pagina PDF 59
+## Extras 59
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -4510,7 +4510,7 @@ peste 800/1200 mm, care transportă debite de peste 250 l/s, se poate realiza de
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 59
 
-## Pagina PDF 60
+## Extras 60
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -4540,7 +4540,7 @@ n = 1 + n0
 
 
 (3.16)
-                                        n0 = Qmeteoric / Quzat
+n0 = Qmeteoric / Quzat
 
 
 (3.17)
@@ -4582,7 +4582,7 @@ a. asigurarea accesului și lucrului în camera deversorului:
 60
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 
-## Pagina PDF 61
+## Extras 61
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -4637,7 +4637,7 @@ așezate în patul receptorului, cu descărcarea apelor cât mai aproape de talv
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 61
 
-## Pagina PDF 62
+## Extras 62
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -4685,7 +4685,7 @@ Acestea pot fi amplasate în stradă sau în curte.
 62
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 
-## Pagina PDF 63
+## Extras 63
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -4743,7 +4743,7 @@ scoasă din funcțiune pentru intervenții maxim 20% din lungimea totală a reț
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 63
 
-## Pagina PDF 64
+## Extras 64
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -4817,7 +4817,7 @@ Media raportului Aer /Apa
 64
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 
-## Pagina PDF 65
+## Extras 65
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -4922,7 +4922,7 @@ a. volumul de apă se calculează cu relația:
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 65
 
-## Pagina PDF 66
+## Extras 66
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -4993,7 +4993,7 @@ conductelor cu poziția lor exactă în plan vertical și orizontal, cu evidenț
 66
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 
-## Pagina PDF 67
+## Extras 67
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -5049,7 +5049,7 @@ de curgere a apei în conducte să corespundă valorilor prezentate în Tabelul 
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 67
 
-## Pagina PDF 68
+## Extras 68
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -5153,7 +5153,7 @@ L - lungimea tronsonului [m];
 68
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 
-## Pagina PDF 69
+## Extras 69
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -5214,7 +5214,7 @@ Număr de case
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 69
 
-## Pagina PDF 70
+## Extras 70
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -5272,7 +5272,7 @@ prin calcul tehnico-economic minim două variante pentru instalare:
 70
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 
-## Pagina PDF 71
+## Extras 71
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -5332,7 +5332,7 @@ unor calcule comparative între sistemele de pozare aplicabile (de exemplu: esta
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 71
 
-## Pagina PDF 72
+## Extras 72
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -5391,7 +5391,7 @@ e. instalații de ventilare a structurii stației de pompare ape uzate;
 72
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 
-## Pagina PDF 73
+## Extras 73
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -5441,7 +5441,7 @@ fiecare unitate de pompare.
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 73
 
-## Pagina PDF 74
+## Extras 74
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -5486,7 +5486,7 @@ energetic național cât și printr-un sistem alternativ de alimentare cu energi
 74
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 
-## Pagina PDF 75
+## Extras 75
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -5582,7 +5582,7 @@ R – raza hidraulică, (m)
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 75
 
-## Pagina PDF 76
+## Extras 76
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -5645,7 +5645,7 @@ cuplate cu alte funcțiuni, în zone animate, cu circulație și supraveghere in
 76
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 
-## Pagina PDF 77
+## Extras 77
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -5703,7 +5703,7 @@ pe bază de senzori (fotocelule etc.).
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 77
 
-## Pagina PDF 78
+## Extras 78
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -5759,7 +5759,7 @@ supuse reabilitării se aplică prescripțiile tehnice din standardele și norma
 78
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 
-## Pagina PDF 79
+## Extras 79
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -5815,7 +5815,7 @@ colectoarelor de canalizare este prezentată în tabelul următor.
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 79
 
-## Pagina PDF 80
+## Extras 80
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -6000,7 +6000,7 @@ subteran”. Standardul SR EN 1401-1 (standard pe părți) ce definește acest s
 80
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 
-## Pagina PDF 81
+## Extras 81
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -6195,7 +6195,7 @@ solubile la hidrocarburi
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 81
 
-## Pagina PDF 82
+## Extras 82
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -6436,7 +6436,7 @@ costisitoare.
 82
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 
-## Pagina PDF 83
+## Extras 83
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -6534,7 +6534,7 @@ sistematizare a perimetrelor afectate.
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 83
 
-## Pagina PDF 84
+## Extras 84
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -6594,7 +6594,7 @@ al apelor  meteorice;
 84
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 
-## Pagina PDF 85
+## Extras 85
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -6655,7 +6655,7 @@ impermeabilitate, de până la un hectar ca mărime. Apa meteorică de șiroire 
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 85
 
-## Pagina PDF 86
+## Extras 86
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -6719,7 +6719,7 @@ c. intervenții în caz de necesitate:
 86
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 
-## Pagina PDF 87
+## Extras 87
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -6789,7 +6789,7 @@ prevăzută in SR 1846 – 2 Anexa B.1.2, utilizând următoarele ipoteze simpli
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 87
 
-## Pagina PDF 88
+## Extras 88
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -6837,7 +6837,7 @@ ramurii ascendente a hidrografului debitului în secțiunea de calcul. Valoarea 
 adoptă:
    - 2.5 pentru bazine cu suprafata de pana la 1 km2;
    - 3.5 pentru bazine cu suprafata de 2 km2;
-    - prin interpolare liniara pentru bazine cu suprafata intre 1 si 2 km2.
+- prin interpolare liniara pentru bazine cu suprafata intre 1 si 2 km2.
 (6) Conceptul constructiv al bazinului de retenție se stabilește cu respectarea următoarelor principii:
 a. bazinul de retenție se concepe să includă un compartiment mai mic, distinct, cu rol de cameră de
 încărcare a bazinului principal - asigură reținerea suspensiilor în primele 10 minute ale ploii,
@@ -6860,7 +6860,7 @@ vederea evitării mirosurilor neplăcute ce pot să apară datorită stagnării 
 88
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 
-## Pagina PDF 89
+## Extras 89
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -6916,7 +6916,7 @@ iii. după coborârea tuburilor în tranșee:
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 89
 
-## Pagina PDF 90
+## Extras 90
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -6976,7 +6976,7 @@ iii. presiunea de verificare:
 90
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 
-## Pagina PDF 91
+## Extras 91
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -7032,7 +7032,7 @@ aplicabile, în vigoare.
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 91
 
-## Pagina PDF 92
+## Extras 92
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -7091,7 +7091,7 @@ piulițele sunt complet strânse și placa de bază este orizontală;
 92
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 
-## Pagina PDF 93
+## Extras 93
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -7147,7 +7147,7 @@ unei rețele incorect alcătuite sau exploatate, prin apariția de deversări si
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 93
 
-## Pagina PDF 94
+## Extras 94
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -7207,7 +7207,7 @@ b. declanșării etapei de reparație, când este cazul.
 94
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 
-## Pagina PDF 95
+## Extras 95
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -7265,7 +7265,7 @@ g. documentația referitoare la recepția de la terminarea lucrărilor și de la
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 95
 
-## Pagina PDF 96
+## Extras 96
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -7320,7 +7320,7 @@ aprinderea chibriturilor sau fumatul.
 96
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 
-## Pagina PDF 97
+## Extras 97
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -7378,7 +7378,7 @@ periodic (lunar) starea de sănătate a personalului de exploatare;
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 97
 
-## Pagina PDF 98
+## Extras 98
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -7435,7 +7435,7 @@ din uz a stingătoarelor de incendiu, de către persoanele autorizate potrivit l
 98
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 
-## Pagina PDF 99
+## Extras 99
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -7494,7 +7494,7 @@ sau efectuării altor reparații.
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 99
 
-## Pagina PDF 100
+## Extras 100
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -7551,7 +7551,7 @@ hidrogenului sulfurat, este avansată.
 100
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 
-## Pagina PDF 101
+## Extras 101
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -7609,7 +7609,7 @@ b. controlul răspândirii mirosului sau a diverșilor vectori (muște, țânța
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 101
 
-## Pagina PDF 102
+## Extras 102
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -7665,7 +7665,7 @@ c. fără asigurarea continuității pantei între tronsoanele menținute în am
 102
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 
-## Pagina PDF 103
+## Extras 103
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -7721,7 +7721,7 @@ de funcționare pentru fiecare pompă să fie aproximativ același.
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 103
 
-## Pagina PDF 104
+## Extras 104
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -7778,7 +7778,7 @@ asemenea verificare, se reface diagrama Q = f (H), pentru fiecare pompă.
 104
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 
-## Pagina PDF 105
+## Extras 105
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -7793,7 +7793,7 @@ eficienței funcționării stației etc.
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 105
 
-## Pagina PDF 106
+## Extras 106
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -7846,7 +7846,7 @@ c. consumul chimic de oxigen, CCO-Cr, determinat prin metoda cu bicromat de pota
 106
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 
-## Pagina PDF 107
+## Extras 107
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -7905,7 +7905,7 @@ azotați ridicate.
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 107
 
-## Pagina PDF 108
+## Extras 108
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -8026,7 +8026,7 @@ mediu zilnic Quz zi med [m3/zi].
 108
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 
-## Pagina PDF 109
+## Extras 109
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -8087,7 +8087,7 @@ normativul NP 133 - Vol. I - Sisteme de alimentare cu apă.
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 109
 
-## Pagina PDF 110
+## Extras 110
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -8101,16 +8101,16 @@ tabelul următor.
 110
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 
-## Pagina PDF 111
+## Extras 111
 
 NORMATIV NP 133 – VOLUMUL II
 
 
-          CAPITOLUL 4
+CAPITOLUL 4
 SISTEME DE CANALIZARE
 
 
-                       Stații de epurare
+Stații de epurare
 
 
 109
@@ -8207,16 +8207,16 @@ meteorice
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 111
 
-## Pagina PDF 112
+## Extras 112
 
 NORMATIV NP 133 – VOLUMUL II
 
 
-          CAPITOLUL 4
+CAPITOLUL 4
 SISTEME DE CANALIZARE
 
 
-                       Stații de epurare
+Stații de epurare
 
 
 110
@@ -8242,7 +8242,7 @@ Deversor ape epurate mecanic
 –
  ή ୳୰୭୰୫ୟ୶െ୳୸୸୧୫ୟ୶
  ή ୳୸୭୰୫ୟ୶
-                                                 Biologică
+Biologică
 9
 Câmpuri de irigare și de infiltrare,
 filtre de nisip și iazuri (lagune) de
@@ -8347,16 +8347,16 @@ activat de recirculare.
 112
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 
-## Pagina PDF 113
+## Extras 113
 
 NORMATIV NP 133 – VOLUMUL II
 
 
-          CAPITOLUL 4
+CAPITOLUL 4
 SISTEME DE CANALIZARE
 
 
-                       Stații de epurare
+Stații de epurare
 
 
 111
@@ -8412,7 +8412,7 @@ n – coeficientul de majorare a debitului orar maxim al apei uzate necesar dete
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 113
 
-## Pagina PDF 114
+## Extras 114
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -8497,7 +8497,7 @@ mg O2/l
 114
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 
-## Pagina PDF 115
+## Extras 115
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -8576,7 +8576,7 @@ la caz în funcție de mărimea stației, numărul minim de linii fiind n = 2.
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 115
 
-## Pagina PDF 116
+## Extras 116
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -8605,7 +8605,7 @@ Proiectarea obiectelor tehnologice din treapta de epurare mecanică
 de a limita debitul de apă uzată admis în stația de epurare pe timp de ploaie.
 (2) Debitul maxim de apă care ajunge pe timp de ploaie de la rețeaua de canalizare a localității la
 deversor este:
-                                       ୘ൌ୳୸୭୰୫ୟ୶൅୫ሺȀሻ
+୘ൌ୳୸୭୰୫ୟ୶൅୫ሺȀሻ
 
 
 (4.3)
@@ -8645,7 +8645,7 @@ Pentru situațiile curente, când n = 2, relația (7.3) devine:
 116
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 
-## Pagina PDF 117
+## Extras 117
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -8742,7 +8742,7 @@ umplere, Hc1  reprezintă înălțimea totală a canalului amonte.
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 117
 
-## Pagina PDF 118
+## Extras 118
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -8833,7 +8833,7 @@ fără epurare;
 118
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 
-## Pagina PDF 119
+## Extras 119
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -8888,7 +8888,7 @@ prevedea numai grătar fin curățat mecanic.
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 119
 
-## Pagina PDF 120
+## Extras 120
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -8986,7 +8986,7 @@ mecanică
 120
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 
-## Pagina PDF 121
+## Extras 121
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -9080,7 +9080,7 @@ b   –  distanța (interspațiul) dintre barele grătarului, mm;
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 121
 
-## Pagina PDF 122
+## Extras 122
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -9165,7 +9165,7 @@ d. le transportă la suprafață, în containere.
 122
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 
-## Pagina PDF 123
+## Extras 123
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -9223,7 +9223,7 @@ deznisipatoarele pot fi amplasate și în avalul acesteia.
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 123
 
-## Pagina PDF 124
+## Extras 124
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -9315,7 +9315,7 @@ Ao – suprafața orizontală a oglinzii apei la debitul de calcul, (m2).
 124
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 
-## Pagina PDF 125
+## Extras 125
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -9355,7 +9355,7 @@ realiza ocolirea bazinului, sau din module de câte două cuve cuplate și ampla
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 125
 
-## Pagina PDF 126
+## Extras 126
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -9384,7 +9384,7 @@ lângă care se insuflă aerul). Insuflarea aerului se face pe toată lungimea b
 126
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 
-## Pagina PDF 127
+## Extras 127
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -9472,7 +9472,7 @@ A. Qc = Quz or max;
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 127
 
-## Pagina PDF 128
+## Extras 128
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -9521,7 +9521,7 @@ aspirație al stației de pompare a nămolului sau direct la fermentare, dacă s
 128
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 
-## Pagina PDF 129
+## Extras 129
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -9539,7 +9539,7 @@ disiparea energiei; 11. Ecran longitudinal; 12. Bașe pentru nisip; 13. Spre ins
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 129
 
-## Pagina PDF 130
+## Extras 130
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -9616,7 +9616,7 @@ b. încărcarea superficială:
 130
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 
-## Pagina PDF 131
+## Extras 131
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -9714,7 +9714,7 @@ degrosisare atunci când separatoarele lipsesc din schema de epurare; în cazul 
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 131
 
-## Pagina PDF 132
+## Extras 132
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -9791,7 +9791,7 @@ distribuție a debitelor (distribuitor); camera de distribuție asigură echirep
 132
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 
-## Pagina PDF 133
+## Extras 133
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -9894,7 +9894,7 @@ superioară la cel puțin 0,20 m deasupra nivelului maxim al apei.
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 133
 
-## Pagina PDF 134
+## Extras 134
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -9956,7 +9956,7 @@ pompare.
 134
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 
-## Pagina PDF 135
+## Extras 135
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -10034,7 +10034,7 @@ e. lățimea decantorului (valori recomandate: 3,0; 4,0; 5,0; 6,0; 7,0; 8,0; 9,0
 ୬ή୐ሺሻ
 (4.48)
 f. raportul:
-                              Ͷ ൑
+Ͷ ൑
 ୐
 ୠభ
 ൑ͳͲ
@@ -10084,7 +10084,7 @@ j. volumul de nămol primar:
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 135
 
-## Pagina PDF 136
+## Extras 136
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -10174,16 +10174,16 @@ prezentate dimensiunile recomandate pentru proiectarea decantoarelor longitudina
 136
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 
-## Pagina PDF 137
+## Extras 137
 
 NORMATIV NP 133 – VOLUMUL II
 
 
-          CAPITOLUL 4
+CAPITOLUL 4
 SISTEME DE CANALIZARE
 
 
-                       Stații de epurare
+Stații de epurare
 
 
 135
@@ -10355,7 +10355,7 @@ Notă: Semnificații notații tabel vezi Figura 4.3
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 137
 
-## Pagina PDF 138
+## Extras 138
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -10378,7 +10378,7 @@ cu fante.
 138
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 
-## Pagina PDF 139
+## Extras 139
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -10443,7 +10443,7 @@ a. secțiunea orizontală a oglinzii apei:
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 139
 
-## Pagina PDF 140
+## Extras 140
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -10468,16 +10468,16 @@ Cu aceste elemente, din Tabelul 4.11, se stabilesc dimensiunile efective: D, d3,
 140
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 
-## Pagina PDF 141
+## Extras 141
 
 NORMATIV NP 133 – VOLUMUL II
 
 
-          CAPITOLUL 4
+CAPITOLUL 4
 SISTEME DE CANALIZARE
 
 
-                       Stații de epurare
+Stații de epurare
 
 
 139
@@ -10686,7 +10686,7 @@ Pentru diametre D &gt; 45m, se impun întocmite studii prealabile privind  regim
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 141
 
-## Pagina PDF 142
+## Extras 142
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -10703,7 +10703,7 @@ limpezite; 6. Console de susținere a rigolei de colectare a apei limpezite; 7. 
 142
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 
-## Pagina PDF 143
+## Extras 143
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -10775,7 +10775,7 @@ Figura 4.5. Secțiune transversală prin jgheabul de decantare al apei.
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 143
 
-## Pagina PDF 144
+## Extras 144
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -10857,7 +10857,7 @@ c. pe baza diametrului ales se adoptă lățimea jgheabului și se verifică rel
 144
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 
-## Pagina PDF 145
+## Extras 145
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -10900,7 +10900,7 @@ Figura 4.6. Decantoare cu etaj. Dispoziție în plan și secțiuni caracteristic
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 145
 
-## Pagina PDF 146
+## Extras 146
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -10936,7 +10936,7 @@ de epurare cu max. o singură stație de pompare.
 146
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 
-## Pagina PDF 147
+## Extras 147
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -10992,7 +10992,7 @@ c. calitatea apei pompate (temperatura, conținutul de materii în suspensie, v�
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 147
 
-## Pagina PDF 148
+## Extras 148
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -11063,7 +11063,7 @@ agregatului de pompare
 148
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 
-## Pagina PDF 149
+## Extras 149
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -11160,7 +11160,7 @@ conducta generală de refulare. Pe refularea fiecărei pompe se montează obliga
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 149
 
-## Pagina PDF 150
+## Extras 150
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -11189,7 +11189,7 @@ D
  400 mm,  B =
 n
 D + 600 mm,
-                           H =
+H =
 n
 D + 400 mm.
 b. pentru
@@ -11197,7 +11197,7 @@ n
 D &gt; 400 mm,  B =
 n
 D + 800 mm,
-                          H =
+H =
 n
 D + 600 mm.
 (24) La montarea mai multor conducte în paralel, în același canal, distanța dintre pereții conductelor
@@ -11253,7 +11253,7 @@ ridicată, instalațiile electrice de iluminat se realizează pentru tensiune ne
 150
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 
-## Pagina PDF 151
+## Extras 151
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -11306,7 +11306,7 @@ apei în bazinul de recepție, se prevăd aparate de măsură și control coresp
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 151
 
-## Pagina PDF 152
+## Extras 152
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -11332,7 +11332,7 @@ epurare avansată
 în care:
 
 ୳୸ – concentrația MTS influentă în stația de epurare, (mg/l);
-      ୡ –  debitul de calcul, (m3/zi).
+ୡ –  debitul de calcul, (m3/zi).
 (2) Pentru CBO5:
 ୧ൌ
 ୶ఱ౫౰
@@ -11343,7 +11343,7 @@ epurare avansată
 (4.75)
 în care:
 ହ୳୸ - concentrația CBO5  din apa uzată influentă în stația de epurare, (mg O2/l);
-     ୡ   – debitul de calcul, (m3/zi).
+ୡ   – debitul de calcul, (m3/zi).
 
 (3) Pentru CCO-Cr:
 
@@ -11394,7 +11394,7 @@ epurare avansată
 152
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 
-## Pagina PDF 153
+## Extras 153
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -11481,7 +11481,7 @@ Qc   – debitul de calcul, (m3/zi).
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 153
 
-## Pagina PDF 154
+## Extras 154
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -11496,7 +11496,7 @@ SISTEME DE CANALIZARE                                                           
 ଵ଴଴଴ήୡሺȀሻ
 
 
-         (4.85)
+(4.85)
 în care:
 ହ୳୸
 ୠ
@@ -11564,7 +11564,7 @@ SISTEME DE CANALIZARE                                                           
 ଵ଴଴଴ήୡሺȀሻ
 
 
-                     (4.90)
+(4.90)
 în care:
 ହ୳୸
 ୟୢ୫െ concentrația de CBO5 din efluentul stației de epurare, (mg/l);
@@ -11584,7 +11584,7 @@ SISTEME DE CANALIZARE                                                           
 154
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 
-## Pagina PDF 155
+## Extras 155
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -11616,7 +11616,7 @@ SISTEME DE CANALIZARE                                                           
 ଵ଴଴଴ήୡሺȀሻ
 
 
-         (4.93)
+(4.93)
 în care:
 
 ୔
@@ -11646,7 +11646,7 @@ SISTEME DE CANALIZARE                                                           
 ൌୠǡେେ୓െୣ୴ǡେେ୓ሺȀሻ
 
 
-           (4.96)
+(4.96)
 în care: ୠǡେେ୓, ୣ୴ǡେେ୓ – definite anterior.
 
 (4) Pentru NT:
@@ -11692,7 +11692,7 @@ SISTEME DE CANALIZARE                                                           
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 155
 
-## Pagina PDF 156
+## Extras 156
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -11819,7 +11819,7 @@ anorganice, acestea din urmă nefiind incluse  înେେ୓
 156
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 
-## Pagina PDF 157
+## Extras 157
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -11935,7 +11935,7 @@ necesară urmărirea în timp a modificărilor fizico-chimice produse asupra sol
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 157
 
-## Pagina PDF 158
+## Extras 158
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -11995,7 +11995,7 @@ consideră zero.
 158
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 
-## Pagina PDF 159
+## Extras 159
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -12126,7 +12126,7 @@ Aif  – suprafața câmpurilor de infiltrare,   (ha).
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 159
 
-## Pagina PDF 160
+## Extras 160
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -12203,7 +12203,7 @@ considerare ultimul.
 160
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 
-## Pagina PDF 161
+## Extras 161
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -12297,7 +12297,7 @@ Teren nisipos
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 161
 
-## Pagina PDF 162
+## Extras 162
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -12352,7 +12352,7 @@ de epurare.
 162
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 
-## Pagina PDF 163
+## Extras 163
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -12428,7 +12428,7 @@ descompunerea sedimentelor și nămolului.
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 163
 
-## Pagina PDF 164
+## Extras 164
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -12507,7 +12507,7 @@ Coeficientul de degradare se determină cu relația:
 164
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 
-## Pagina PDF 165
+## Extras 165
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -12584,7 +12584,7 @@ Sursa: DWA T4 - 2016 – Bemessung von Klaranlagen in warmen und kalten Klimazon
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 165
 
-## Pagina PDF 166
+## Extras 166
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -12654,7 +12654,7 @@ a. tunderea și eliminarea stufului - anual (toamna);
 166
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 
-## Pagina PDF 167
+## Extras 167
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -12714,7 +12714,7 @@ b. debitul apei epurate de recirculare se calculează cu relația:
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 167
 
-## Pagina PDF 168
+## Extras 168
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -12793,7 +12793,7 @@ X
 168
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 
-## Pagina PDF 169
+## Extras 169
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -12884,7 +12884,7 @@ Fh= 1+R
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 169
 
-## Pagina PDF 170
+## Extras 170
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -12929,7 +12929,7 @@ filtru și suprafața orizontală a filtrului:
 ሺଷȀଶǡ ሻ
 
 
-            (4.142)
+(4.142)
 în care:
 Ao  – aria orizontală a  filtrului, (m2):
 ୭ൌ୕
@@ -13024,7 +13024,7 @@ treaptă de epurare biologică, cu formula:
 170
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 
-## Pagina PDF 171
+## Extras 171
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -13092,7 +13092,7 @@ f. clădirea care adăpostește instalația de filtre biologice cu biodiscuri.
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 171
 
-## Pagina PDF 172
+## Extras 172
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -13109,7 +13109,7 @@ pachet din biodiscuri; 8 – motoreductor; 9 – motor electric; 10 – postamen
 172
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 
-## Pagina PDF 173
+## Extras 173
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -13223,7 +13223,7 @@ Anlagen mit Rotationstauchkörpern und Anlagen mit getauchten Festbetten.
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 173
 
-## Pagina PDF 174
+## Extras 174
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -13374,7 +13374,7 @@ cu ajutorul mixerelor în sistemele anoxice și anaerobe.
 174
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 
-## Pagina PDF 175
+## Extras 175
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -13442,7 +13442,7 @@ fosforului:
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 175
 
-## Pagina PDF 176
+## Extras 176
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -13517,7 +13517,7 @@ nămol activat.
 176
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 
-## Pagina PDF 177
+## Extras 177
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -13581,7 +13581,7 @@ d. 3,4  – coeficient care ține seama de viteza maximă de creștere a bacteri
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 177
 
-## Pagina PDF 178
+## Extras 178
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -13700,7 +13700,7 @@ de ͳʹ௢ܥ, vârsta nămolului se poate reduce conform relației [1&#93;:
 178
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 
-## Pagina PDF 179
+## Extras 179
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -13828,7 +13828,7 @@ amoniacal de 2,0 mg N – NH+4/l, în calculele de dimensionare se consideră
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 179
 
-## Pagina PDF 180
+## Extras 180
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -13938,7 +13938,7 @@ pentru procesul aplicat (ec. 4.167, ec. 4.168 sau ec. 4.169).
 180
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 
-## Pagina PDF 181
+## Extras 181
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -14034,7 +14034,7 @@ b. pentru debitul: Quz or max + Qre (m3/zi).
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 181
 
-## Pagina PDF 182
+## Extras 182
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -14151,7 +14151,7 @@ dar nu cuprinde bazine anaerobe, concentrația de fosfor biologic în exces:
 182
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 
-## Pagina PDF 183
+## Extras 183
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -14228,7 +14228,7 @@ endogenă a biomasei, (mg/l);
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 183
 
-## Pagina PDF 184
+## Extras 184
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -14296,7 +14296,7 @@ ii.
 4,0 kg s.u./1 kg Al dozat.
 iv.
 cantitatea de nămol în exces din eliminarea fosforului:
-    ୣ୔ൌ୕
+ୣ୔ൌ୕
 ౫౰ǡ౰౟ǡౣ
 ౛ౚ
 ଵ଴଴଴
@@ -14327,7 +14327,7 @@ următor.
 184
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 
-## Pagina PDF 185
+## Extras 185
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -14434,7 +14434,7 @@ secundar [1&#93;:
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 185
 
-## Pagina PDF 186
+## Extras 186
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -14532,7 +14532,7 @@ d. durata totală a unui ciclu, dacă procesul de denitrificare este intermitent
 186
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 
-## Pagina PDF 187
+## Extras 187
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -14637,7 +14637,7 @@ a. capacitatea de oxigenare necesară pentru reducerea carbonului organic se det
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 187
 
-## Pagina PDF 188
+## Extras 188
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -14760,7 +14760,7 @@ carbonului în 2 ore de vârf și cantitatea de oxigen medie zilnică necesară.
 188
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 
-## Pagina PDF 189
+## Extras 189
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -14883,7 +14883,7 @@ CO
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 189
 
-## Pagina PDF 190
+## Extras 190
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -14993,7 +14993,7 @@ SOTR,
 190
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 
-## Pagina PDF 191
+## Extras 191
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -15016,7 +15016,7 @@ ofertantul (producătorul) dispozitivului.
 ሺଷ 
 Τ ሻ
 
-            (4.207)
+(4.207)
 în care:
 SOTR, 
 ୧ – definiți anterior;
@@ -15081,7 +15081,7 @@ c. epurare biologică cu nitrificare/denitrificare și stabilizarea aerobă a n�
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 191
 
-## Pagina PDF 192
+## Extras 192
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -15101,7 +15101,7 @@ funcție de necesitatea de reținere a poluanților.
 192
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 
-## Pagina PDF 193
+## Extras 193
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -15156,7 +15156,7 @@ poartă denumirea de nămol activat.
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 193
 
-## Pagina PDF 194
+## Extras 194
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -15229,7 +15229,7 @@ evacuarea apei să se facă uniform; pentru acces se recomandă prevederea de de
 194
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 
-## Pagina PDF 195
+## Extras 195
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -15308,7 +15308,7 @@ concentrația materiilor solide din  (
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 195
 
-## Pagina PDF 196
+## Extras 196
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -15437,7 +15437,7 @@ orizontală mai mare de 1:2 [1].
 196
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 
-## Pagina PDF 197
+## Extras 197
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -15497,7 +15497,7 @@ Sursa: DWA 131 - 2016 - Bemessung von einstufigen Belebungsanlagen.
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 197
 
-## Pagina PDF 198
+## Extras 198
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -15599,7 +15599,7 @@ min. 1
 198
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 
-## Pagina PDF 199
+## Extras 199
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -15660,7 +15660,7 @@ aici, nămolul este evacuat prin diferență de presiune hidrostatică spre trea
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 199
 
-## Pagina PDF 200
+## Extras 200
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -15685,16 +15685,16 @@ efluent; dn – conductă evacuare nămol.
 200
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 
-## Pagina PDF 201
+## Extras 201
 
 NORMATIV NP 133 – VOLUMUL II
 
 
-          CAPITOLUL 4
+CAPITOLUL 4
 SISTEME DE CANALIZARE
 
 
-                       Stații de epurare
+Stații de epurare
 
 
 199
@@ -15877,7 +15877,7 @@ Notă: Notațiile din Tabelul 4.29 corespund celor din Figura 4.13.
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 201
 
-## Pagina PDF 202
+## Extras 202
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -15931,7 +15931,7 @@ combaterea tendinței de creștere a turbulenței din cauza vântului.
 202
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 
-## Pagina PDF 203
+## Extras 203
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -15966,7 +15966,7 @@ de tipul epurării, se pot utiliza și valorile parametrilor recomandați în ta
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 203
 
-## Pagina PDF 204
+## Extras 204
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -16054,7 +16054,7 @@ acestuia.
 204
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 
-## Pagina PDF 205
+## Extras 205
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -16134,7 +16134,7 @@ ca reținerea compușilor insolubili să fie deficitară. De aceea precipitarea 
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 205
 
-## Pagina PDF 206
+## Extras 206
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -16192,7 +16192,7 @@ indicată atunci cand există un bazin anaerob pentru îndepartarea biologică a
 206
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 
-## Pagina PDF 207
+## Extras 207
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -16255,7 +16255,7 @@ b. 4 g SU/ g Al;
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 207
 
-## Pagina PDF 208
+## Extras 208
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -16338,7 +16338,7 @@ Elimination von Phosphor aus Abwasser.
 208
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 
-## Pagina PDF 209
+## Extras 209
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -16434,7 +16434,7 @@ nitrificare – denitrificare
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 209
 
-## Pagina PDF 210
+## Extras 210
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -16480,7 +16480,7 @@ Integrând relația (4.247) pentru ΔP = ct. și  a = tg α, rezultă:
 (4.248)
 (3) După valorile rezistenței specifice la filtrare (r):
 a. nămoluri greu filtrabile (nămoluri urbane brute și nămoluri fermentate):
-      ൌͳͲଵଶൊͳͲଵଷሺȀሻ
+ ൌͳͲଵଶൊͳͲଵଷሺȀሻ
 b. nămoluri cu filtrabilitate medie (nămoluri industriale):
  ൌͳͲଵ଴ൊͳͲଵଶሺȀሻ
 c. nămoluri ușor filtrabile (nămoluri urbane condiționate chimic, nămoluri minerale):
@@ -16505,7 +16505,7 @@ c. nămoluri incompresibile cu s = 0; rezistența specifică la filtrare este in
 210
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 
-## Pagina PDF 211
+## Extras 211
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -16582,7 +16582,7 @@ Plumb
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 211
 
-## Pagina PDF 212
+## Extras 212
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -16724,7 +16724,7 @@ nămol în vederea asigurării unui debit constant pentru procesele de prelucrar
 212
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 
-## Pagina PDF 213
+## Extras 213
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -16743,9 +16743,9 @@ nămol influent:
 
 
 (4.251)
-     în care:
-     Nef            - cantitatea de nămol efluentă, (kg s.u/zi);
-     Ninf 1, Ninf 2  - cantitățile de nămol influente, (kg s.u./zi).
+în care:
+Nef            - cantitatea de nămol efluentă, (kg s.u/zi);
+Ninf 1, Ninf 2  - cantitățile de nămol influente, (kg s.u./zi).
 (3) Volumele de nămol influente în bazinul de omogenizare – egalizare:
 ୬୧୬୤ଵൌ
 ୒౟౤౜భ
@@ -16808,7 +16808,7 @@ wef – umiditatea nămolului efluent
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 213
 
-## Pagina PDF 214
+## Extras 214
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -16886,7 +16886,7 @@ wef – umiditatea nămolului efluent
 214
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 
-## Pagina PDF 215
+## Extras 215
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -16951,7 +16951,7 @@ bg – biogaz
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 215
 
-## Pagina PDF 216
+## Extras 216
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -17010,7 +17010,7 @@ biogaz.
 216
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 
-## Pagina PDF 217
+## Extras 217
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -17081,7 +17081,7 @@ s – supernatant
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 217
 
-## Pagina PDF 218
+## Extras 218
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -17157,7 +17157,7 @@ reducere a umidității, astfel încât volumele de nămol efluente vor fi mai r
 218
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 
-## Pagina PDF 219
+## Extras 219
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -17235,7 +17235,7 @@ ls – limita tehnică de stabilizare
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 219
 
-## Pagina PDF 220
+## Extras 220
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -17305,7 +17305,7 @@ wef – umiditatea nămolului efluent
 220
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 
-## Pagina PDF 221
+## Extras 221
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -17413,7 +17413,7 @@ Nămol biologic de la filtrele biologice
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 221
 
-## Pagina PDF 222
+## Extras 222
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -17503,7 +17503,7 @@ considerare la dimensionarea unităților de deshidratare:
 222
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 
-## Pagina PDF 223
+## Extras 223
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -17576,7 +17576,7 @@ aerare prelungită
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 223
 
-## Pagina PDF 224
+## Extras 224
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -17639,7 +17639,7 @@ condiționării chimice. Acest parametru este evidențiat în Tabelul 4.39.
 224
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 
-## Pagina PDF 225
+## Extras 225
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -17800,7 +17800,7 @@ b. încărcarea cu substanță uscată nu va depăși limita maxim admisă.
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 225
 
-## Pagina PDF 226
+## Extras 226
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -17825,7 +17825,7 @@ cauciuc; 13. Piesă de fixare a lamei racloare; 14. Raclor central; 15. Evacuare
 226
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 
-## Pagina PDF 227
+## Extras 227
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -17947,7 +17947,7 @@ ACNo – aria orizontală utilă a concentratorului gravitațional, (m2).
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 227
 
-## Pagina PDF 228
+## Extras 228
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -18022,7 +18022,7 @@ parțială a supernatantului.
 228
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 
-## Pagina PDF 229
+## Extras 229
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -18058,7 +18058,7 @@ A,B-sistem de reducere presiune și creeare bule 30 - 80μm
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 229
 
-## Pagina PDF 230
+## Extras 230
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -18101,7 +18101,7 @@ c. centrifuge de separare – cu tambur neperforat, folosite pentru emulsii.
 230
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 
-## Pagina PDF 231
+## Extras 231
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -18157,7 +18157,7 @@ Piesă de fixare a lamei racloare; 14. Raclor central; 15. Evacuare nămol conce
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 231
 
-## Pagina PDF 232
+## Extras 232
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -18226,7 +18226,7 @@ nămol în exces
 232
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 
-## Pagina PDF 233
+## Extras 233
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -18304,7 +18304,7 @@ stabilizare aerobă și stabilizare alcalină.
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 233
 
-## Pagina PDF 234
+## Extras 234
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -18360,7 +18360,7 @@ datorită bacteriilor implicate în proces și sensibilității la variațiile d
 234
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 
-## Pagina PDF 235
+## Extras 235
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -18454,7 +18454,7 @@ cantităților de nămol rezultate în mediu;
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 235
 
-## Pagina PDF 236
+## Extras 236
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -18486,7 +18486,7 @@ Notații: 1. Zonă activă complet amestecată; 2. Gaz; 3. Evacuare gaz; 4. Evac
 236
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 
-## Pagina PDF 237
+## Extras 237
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -18552,7 +18552,7 @@ peste 100 000 l.e.
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 237
 
-## Pagina PDF 238
+## Extras 238
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -18654,7 +18654,7 @@ necesară acoperirii pierderilor prin cupolă, pereți și radier:
 238
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 
-## Pagina PDF 239
+## Extras 239
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -18733,7 +18733,7 @@ specifică de aproximativ 0,86 din greutatea specifică a aerului. Biogazul de f
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 239
 
-## Pagina PDF 240
+## Extras 240
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -18800,7 +18800,7 @@ procesului);
 240
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 
-## Pagina PDF 241
+## Extras 241
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -18833,7 +18833,7 @@ kWh/kg s.u.an.
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 241
 
-## Pagina PDF 242
+## Extras 242
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -18899,7 +18899,7 @@ rezervoare deschise.
 242
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 
-## Pagina PDF 243
+## Extras 243
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -19005,7 +19005,7 @@ e. capacitatea de oxigen necesară:
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 243
 
-## Pagina PDF 244
+## Extras 244
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -19028,7 +19028,7 @@ a. reacțiile cu constituenții anorganici includ:
 Calciu:     ଶା൅ʹ
 ଷି൅ ՜ ʹଷ൅
 ଶ
-         (4.313)
+(4.313)
 Fosfor:  ʹସ
 ଷି൅͸
 ା൅͵ ՜ ଷሺସሻଶ൅͵
@@ -19078,7 +19078,7 @@ a. platforme de uscare convenționale, cu pat de nisip;
 244
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 
-## Pagina PDF 245
+## Extras 245
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -19165,7 +19165,7 @@ separării prin forțele centrifuge conduc la migrarea materiilor solide în sus
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 245
 
-## Pagina PDF 246
+## Extras 246
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -19226,7 +19226,7 @@ STABILIZAT PE CALE AEROBĂ
 În exces
 8 – 10
 60 – 75
-      &gt; 90
+&gt; 90
 
 
 4.8.8.2.2 Deshidratarea cu filtre bandă presă
@@ -19254,7 +19254,7 @@ calitatea filtratului și efectul lor asupra sistemului de epurare a apelor uzat
 246
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 
-## Pagina PDF 247
+## Extras 247
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -19374,7 +19374,7 @@ insuflare de oxigen
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 247
 
-## Pagina PDF 248
+## Extras 248
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -19423,7 +19423,7 @@ supernatantului. Etapa de filtrare este oprită de un cronometru (programat pent
 248
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 
-## Pagina PDF 249
+## Extras 249
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -19531,7 +19531,7 @@ a. în condițiile impuse pentru umiditatea nămolului livrat de stația de epur
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 249
 
-## Pagina PDF 250
+## Extras 250
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -19572,7 +19572,7 @@ pentru întreținere și exploatare pentru personalul de operare.
 250
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 
-## Pagina PDF 251
+## Extras 251
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -19620,7 +19620,7 @@ c. înălțimile de pompare, calculate ținând seama de diferențele de nivel �
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 251
 
-## Pagina PDF 252
+## Extras 252
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -19660,7 +19660,7 @@ transportoare cu șnec.
 252
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 
-## Pagina PDF 253
+## Extras 253
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -19842,7 +19842,7 @@ reduce încălzirea și uzarea furtunului
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 253
 
-## Pagina PDF 254
+## Extras 254
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -19862,7 +19862,7 @@ presiune; e) pompă cu rotor elicoidal;
 254
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 
-## Pagina PDF 255
+## Extras 255
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -19879,7 +19879,7 @@ furtun.
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 255
 
-## Pagina PDF 256
+## Extras 256
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -19941,7 +19941,7 @@ combustibili auxiliari. Turtele uscate cu 30-50 % SU sau chiar mai mult pot înt
 256
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 
-## Pagina PDF 257
+## Extras 257
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -20001,7 +20001,7 @@ eroziunii solului, pentru îmbunătățirea proprietăților pământului și pe
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 257
 
-## Pagina PDF 258
+## Extras 258
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -20056,16 +20056,16 @@ a nămolurilor, precum și avantajele și dezavantajele celor 3 opțiuni.
 258
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 
-## Pagina PDF 259
+## Extras 259
 
 NORMATIV NP 133 – VOLUMUL II
 
 
-          CAPITOLUL 4
+CAPITOLUL 4
 SISTEME DE CANALIZARE
 
 
-        Stații de epurare
+Stații de epurare
 
 
 257
@@ -20172,7 +20172,7 @@ nămolului
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 259
 
-## Pagina PDF 260
+## Extras 260
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -20230,7 +20230,7 @@ orice debit, deversarea neînecată. Garda de neînecare se va considera de mini
 260
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 
-## Pagina PDF 261
+## Extras 261
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -20286,7 +20286,7 @@ influente în stația de epurare, parametri de calitate influent, parametri de c
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 261
 
-## Pagina PDF 262
+## Extras 262
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -20348,7 +20348,7 @@ d. Manualele de operare și întreținere a utilajelor și echipamentelor montat
 262
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 
-## Pagina PDF 263
+## Extras 263
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -20408,7 +20408,7 @@ calitatea apei și a nămolului (numărul de zile cu parametri depășiți);
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 263
 
-## Pagina PDF 264
+## Extras 264
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -20593,7 +20593,7 @@ Senzor MTS
 264
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 
-## Pagina PDF 265
+## Extras 265
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -20817,7 +20817,7 @@ momentană
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 265
 
-## Pagina PDF 266
+## Extras 266
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -21018,7 +21018,7 @@ momentană
 266
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 
-## Pagina PDF 267
+## Extras 267
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -21135,7 +21135,7 @@ capacelor și dispozitivelor respective etc.;
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 267
 
-## Pagina PDF 268
+## Extras 268
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -21195,7 +21195,7 @@ categorii de muncitori etc.
 268
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 
-## Pagina PDF 269
+## Extras 269
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -21258,7 +21258,7 @@ domenii de activitate (unități sanitare, clădiri de birouri, spații și cons
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 269
 
-## Pagina PDF 270
+## Extras 270
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -21315,7 +21315,7 @@ respectă condițiile:
 270
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 
-## Pagina PDF 271
+## Extras 271
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -21373,7 +21373,7 @@ a. amplasamentul obiectelor (cotele pe verticală sunt foarte importante);
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 271
 
-## Pagina PDF 272
+## Extras 272
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -21423,7 +21423,7 @@ instalația, se poate elabora regulamentul de exploatare a lucrării.
 272
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 
-## Pagina PDF 273
+## Extras 273
 
 NORMATIV NP 133 – VOLUMUL II
 
@@ -21454,7 +21454,7 @@ Abwasser.
 MONITORUL OFICIAL AL ROMÂNIEI, PARTEA I, Nr. 41 bis/13.I.2023
 273
 
-## Pagina PDF 274
+## Extras 274
 
 „Monitorul Oficial” R.A., Str. Parcului nr. 65, sectorul 1, București; 012329
 C.I.F. RO427282, IBAN: RO55RNCB0082006711100001 BCR

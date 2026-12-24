@@ -8,7 +8,7 @@
 - **SHA-256 PDF original:** `783f244f7d2d53ba585d939cdd16702fc886e8dafd796c82144afe5f7f9b2f1a`
 
 ---
-## Pagina PDF 1
+## Extras 1
 
 ORDINUL ARHITECȚILOR DIN ROMÂNIA
 Sediu: str. Pictor Arthur Verona nr. 19 | 010312 București | România
@@ -59,7 +59,7 @@ relevantă pentru exercitarea dreptului de semnătură ale candidatului prin
 intermediul unui interviu și în urma analizei portofoliului de lucrări prezentat de
 candidat.
 
-## Pagina PDF 2
+## Extras 2
 
 ORDINUL ARHITECȚILOR DIN ROMÂNIA - FILIALA NAȚIONAL
 Sediu: str. Pictor Arthur Verona nr. 19 | 010312 București | România
@@ -112,7 +112,7 @@ a) este arhitect și a îndeplinit cerințele privind efectuarea stagiului sub
 b) este arhitect și a dobândit o experiență de proiectare în arhitectură de
 minim 5 ani de la obținerea titlului de arhitect;
 
-## Pagina PDF 3
+## Extras 3
 
 ORDINUL ARHITECȚILOR DIN ROMÂNIA - FILIALA NAȚIONAL
 Sediu: str. Pictor Arthur Verona nr. 19 | 010312 București | România
@@ -163,7 +163,7 @@ ART. 13. În vederea dobândirii dreptului de semnătură, solicitanții vor for
 intermediul Sistemului Informatic al OAR, denumit în continuare SIOAR, o cerere
 de înscriere la sesiunea de acordare a dreptului de semnătură.
 
-## Pagina PDF 4
+## Extras 4
 
 ORDINUL ARHITECȚILOR DIN ROMÂNIA - FILIALA NAȚIONAL
 Sediu: str. Pictor Arthur Verona nr. 19 | 010312 București | România
@@ -219,7 +219,7 @@ curriculum vitae succint, 1-2 pagini;
 g) dovada achitării taxei pentru interviu în situația plății în contul bancar al
 OAR, conform ART. 24 lit. b).
 
-## Pagina PDF 5
+## Extras 5
 
 ORDINUL ARHITECȚILOR DIN ROMÂNIA - FILIALA NAȚIONAL
 Sediu: str. Pictor Arthur Verona nr. 19 | 010312 București | România
@@ -272,7 +272,7 @@ ART. 24. Taxa de interviu va fi stabilită de Consiliul național și se va achi
 solicitant până la data susținerii interviului, după cum urmează:
 a) online, prin intermediul SIOAR;
 
-## Pagina PDF 6
+## Extras 6
 
 ORDINUL ARHITECȚILOR DIN ROMÂNIA - FILIALA NAȚIONAL
 Sediu: str. Pictor Arthur Verona nr. 19 | 010312 București | România
@@ -321,7 +321,7 @@ referitoare la prezentarea lucrărilor din portofoliu în format digital.
 o listă semnată de arhitectul /arhitectul de interior îndrumător, cu ștampila firmei
 sau cu antetul acesteia.
 
-## Pagina PDF 7
+## Extras 7
 
 ORDINUL ARHITECȚILOR DIN ROMÂNIA - FILIALA NAȚIONAL
 Sediu: str. Pictor Arthur Verona nr. 19 | 010312 București | România
@@ -372,7 +372,7 @@ cu portofoliul prezentat, discursul și cadrul de referințe profesionale
 (teoretice sau practice) ale candidatului, analiza contextului și discursul
 arhitectura-referențial;
 
-## Pagina PDF 8
+## Extras 8
 
 ORDINUL ARHITECȚILOR DIN ROMÂNIA - FILIALA NAȚIONAL
 Sediu: str. Pictor Arthur Verona nr. 19 | 010312 București | România
@@ -418,7 +418,7 @@ ART. 43. Contestațiile vor fi soluționate într-un interval de cel mult 30 zil
 comisie a CNADS formată din 3 membri, alții decât cei care au participat la
 evaluarea candidatului.
 
-## Pagina PDF 9
+## Extras 9
 
 ORDINUL ARHITECȚILOR DIN ROMÂNIA - FILIALA NAȚIONAL
 Sediu: str. Pictor Arthur Verona nr. 19 | 010312 București | România

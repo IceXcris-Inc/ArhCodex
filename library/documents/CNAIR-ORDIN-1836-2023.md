@@ -9,7 +9,7 @@
 - **Note QA conversie:** Proveniență PDF oficial cu marcaj/export terț detectat: indaco, lege5 (necesită verificare juridică la publicare).
 
 ---
-## Pagina PDF 1
+## Extras 1
 
 Ministerul Transporturilor - MT
 Ordinul nr. 1836/2018 pentru aprobarea unor tarife aplicate de Compania
@@ -57,7 +57,7 @@ Tipărit de Raluca Palii la 17.09.2026.
 Document Lege5 - Copyright © 2026 Indaco Systems.
 1/38
 
-## Pagina PDF 2
+## Extras 2
 
 vehiculele rutiere înmatriculate în România sau în alte state, prevăzute în anexa nr. 5 la prezentul ordin.
 08/09/2025 - alineatul a fost abrogat prin Ordonanță 23/2025.
@@ -112,7 +112,7 @@ Tipărit de Raluca Palii la 17.09.2026.
 Document Lege5 - Copyright © 2026 Indaco Systems.
 2/38
 
-## Pagina PDF 3
+## Extras 3
 
 semnificații:
 a) vehicul - orice autovehicul rutier înmatriculat, având cel puțin două axe, sau un ansamblu format dintr-un
@@ -169,7 +169,7 @@ Tipărit de Raluca Palii la 17.09.2026.
 Document Lege5 - Copyright © 2026 Indaco Systems.
 3/38
 
-## Pagina PDF 4
+## Extras 4
 
 Oficial al României, Partea I, nr. 290 din 28 aprilie 2015, se abrogă.
 Prezentul ordin se publică în Monitorul Oficial al României, Partea I, și intră în vigoare la data de 1
@@ -250,7 +250,7 @@ Tipărit de Raluca Palii la 17.09.2026.
 Document Lege5 - Copyright © 2026 Indaco Systems.
 4/38
 
-## Pagina PDF 5
+## Extras 5
 
 mma))
 4.2.
@@ -316,7 +316,7 @@ Tipărit de Raluca Palii la 17.09.2026.
 Document Lege5 - Copyright © 2026 Indaco Systems.
 5/38
 
-## Pagina PDF 6
+## Extras 6
 
 al Ministerului Apărării Naționale;
 4. vehiculele rutiere deținute sau utilizate în baza unui drept legal de unitățile subordonate Ministerului
@@ -367,7 +367,7 @@ Tipărit de Raluca Palii la 17.09.2026.
 Document Lege5 - Copyright © 2026 Indaco Systems.
 6/38
 
-## Pagina PDF 7
+## Extras 7
 
 F) Tarifare pentru eliberarea documentelor prevăzute la pct. 1.1-1.4 și pct. 2 din tabelul de la partea 1
 1. Termenele prevăzute la pct. 1.1 și 1.2 curg din ziua următoare datei la care a fost înregistrată cererea pentru
@@ -418,7 +418,7 @@ Tipărit de Raluca Palii la 17.09.2026.
 Document Lege5 - Copyright © 2026 Indaco Systems.
 7/38
 
-## Pagina PDF 8
+## Extras 8
 
 c) 4% inclusiv, pentru masa pe axa dublă;
 d) 4% inclusiv, pentru masa pe axa triplă.
@@ -469,7 +469,7 @@ Tipărit de Raluca Palii la 17.09.2026.
 Document Lege5 - Copyright © 2026 Indaco Systems.
 8/38
 
-## Pagina PDF 9
+## Extras 9
 
 suplimentare de utilizare a drumurilor de interes național, după cum urmează:
 1. La cererea scrisă a solicitantului, depusă la emitent înainte de începerea termenului de valabilitate a
@@ -520,7 +520,7 @@ Tipărit de Raluca Palii la 17.09.2026.
 Document Lege5 - Copyright © 2026 Indaco Systems.
 9/38
 
-## Pagina PDF 10
+## Extras 10
 
 c) în cazul prevăzut la lit. G) pct. 11 se încasează valoarea minimă a tarifului de emitere prevăzut la pct. 1.4 din
 tabelul de la partea 1.
@@ -575,7 +575,7 @@ Tipărit de Raluca Palii la 17.09.2026.
 Document Lege5 - Copyright © 2026 Indaco Systems.
 10/38
 
-## Pagina PDF 11
+## Extras 11
 
 Tariful aferent autorizațiilor "cu plată", aplicabil și vehiculelor nou-cumpărate, se aplică astfel:
 - pentru autorizațiile de transport rutier internațional de marfă "cu plată", stabilite prin acordurile rutiere bilaterale
@@ -664,7 +664,7 @@ Tipărit de Raluca Palii la 17.09.2026.
 Document Lege5 - Copyright © 2026 Indaco Systems.
 11/38
 
-## Pagina PDF 12
+## Extras 12
 
 2.2. Vehicule rutiere cu masa totală maximă autorizată mai mare de
 3,5 tone și mai mică de 7,5 tone, exclusiv vehiculele rutiere de
@@ -755,7 +755,7 @@ Tipărit de Raluca Palii la 17.09.2026.
 Document Lege5 - Copyright © 2026 Indaco Systems.
 12/38
 
-## Pagina PDF 13
+## Extras 13
 
 sau în situații de calamitate, dezastre naturale ori în situații de urgență cauzate de fenomene meteorologice
 deosebite comunicate de Administrația Națională de Meteorologie prin cod portocaliu ori roșu;
@@ -806,7 +806,7 @@ Tipărit de Raluca Palii la 17.09.2026.
 Document Lege5 - Copyright © 2026 Indaco Systems.
 13/38
 
-## Pagina PDF 14
+## Extras 14
 
 Naționale (MApN), Corpului diplomatic sau de transport consular, dovada încadrării în excepțiile de plată se
 face prin prezentarea certificatului de înmatriculare sau a documentelor de transport.
@@ -857,7 +857,7 @@ Tipărit de Raluca Palii la 17.09.2026.
 Document Lege5 - Copyright © 2026 Indaco Systems.
 14/38
 
-## Pagina PDF 15
+## Extras 15
 
 care utilizează podul pentru a se deplasa la/de la serviciu - de la/la domiciliu;
 b) salariată a unei societăți comerciale care are puncte de lucru amplasate între secțiunea de încasare a
@@ -908,7 +908,7 @@ Tipărit de Raluca Palii la 17.09.2026.
 Document Lege5 - Copyright © 2026 Indaco Systems.
 15/38
 
-## Pagina PDF 16
+## Extras 16
 
 persoanele îndreptățite să beneficieze de gratuitate în numele persoanei cu handicap.
 31. Permisele de liberă trecere pentru persoanele cu handicap accentuat sau grav se acordă în urma depunerii
@@ -959,7 +959,7 @@ Tipărit de Raluca Palii la 17.09.2026.
 Document Lege5 - Copyright © 2026 Indaco Systems.
 16/38
 
-## Pagina PDF 17
+## Extras 17
 
 1. Începând cu data de 15.06.2026 se introduce colectarea tarifului de trecere prin mijloace electronice, prin
 intermediul Sistemului eTarifGiurgiuPod, denumit în continuare eTGP, aplicabil vehiculelor rutiere de transport
@@ -1010,7 +1010,7 @@ Tipărit de Raluca Palii la 17.09.2026.
 Document Lege5 - Copyright © 2026 Indaco Systems.
 17/38
 
-## Pagina PDF 18
+## Extras 18
 
 15/06/2026 - punctul a fost introdus prin Ordin 543/2026.
 11. Achitarea tarifului de trecere prin eTGP este condiționată de confirmarea finalizării tranzacției cu succes de
@@ -1061,7 +1061,7 @@ Tipărit de Raluca Palii la 17.09.2026.
 Document Lege5 - Copyright © 2026 Indaco Systems.
 18/38
 
-## Pagina PDF 19
+## Extras 19
 
 TARIFE DE TRECERE
 pentru utilizarea podului peste Dunăre între Giurgeni și Vadu Oii
@@ -1162,7 +1162,7 @@ Tipărit de Raluca Palii la 17.09.2026.
 Document Lege5 - Copyright © 2026 Indaco Systems.
 19/38
 
-## Pagina PDF 20
+## Extras 20
 
 III. unitățile Serviciului Român de Informații;
 IV. unitățile Serviciului de Informații Externe;
@@ -1213,7 +1213,7 @@ Tipărit de Raluca Palii la 17.09.2026.
 Document Lege5 - Copyright © 2026 Indaco Systems.
 20/38
 
-## Pagina PDF 21
+## Extras 21
 
 staționarea, desfășurarea de operațiuni sau tranzitul forțelor armate străine pe teritoriul României, republicată,
 cu modificările și completările ulterioare;
@@ -1264,7 +1264,7 @@ Tipărit de Raluca Palii la 17.09.2026.
 Document Lege5 - Copyright © 2026 Indaco Systems.
 21/38
 
-## Pagina PDF 22
+## Extras 22
 
 se solicită treceri preplătite la una din locațiile menționate la pct. 10;
 13. modelul pentru biletele matcă-cupon preplătite, modelul pentru cererea de eliberare a biletelor matcă-cupon
@@ -1315,7 +1315,7 @@ Tipărit de Raluca Palii la 17.09.2026.
 Document Lege5 - Copyright © 2026 Indaco Systems.
 22/38
 
-## Pagina PDF 23
+## Extras 23
 
 liberă trecere pentru riverani și procedura de emitere, gestionare și control al acestora vor fi stabilite de
 Compania Națională de Administrare a Infrastructurii Rutiere - S.A. prin Direcția Regională de Drumuri și Poduri
@@ -1366,7 +1366,7 @@ Tipărit de Raluca Palii la 17.09.2026.
 Document Lege5 - Copyright © 2026 Indaco Systems.
 23/38
 
-## Pagina PDF 24
+## Extras 24
 
 39. în cazul modificării condițiilor în baza cărora a fost acordată excepția de la plata tarifelor, persoanele care
 au solicitat permisele de liberă trecere pentru riverani sau pentru persoanele cu handicap accentuat sau grav
@@ -1457,7 +1457,7 @@ Tipărit de Raluca Palii la 17.09.2026.
 Document Lege5 - Copyright © 2026 Indaco Systems.
 24/38
 
-## Pagina PDF 25
+## Extras 25
 
 A. Tariful de trecere se poate achita în numerar sau cu card în Agenția de Încasare Fetești numai pe benzile
 marginale unde există operator și barieră, inscripționate cu semnul "cash", și numai pentru o trecere, având
@@ -1507,7 +1507,7 @@ Tipărit de Raluca Palii la 17.09.2026.
 Document Lege5 - Copyright © 2026 Indaco Systems.
 25/38
 
-## Pagina PDF 26
+## Extras 26
 
 procedura de emitere, gestionare și control al acestora vor fi stabilite de Compania Națională de Administrare a
 Infrastructurii Rutiere - S.A. prin Direcția Regională de Drumuri și Poduri Constanța;
@@ -1570,7 +1570,7 @@ Tipărit de Raluca Palii la 17.09.2026.
 Document Lege5 - Copyright © 2026 Indaco Systems.
 26/38
 
-## Pagina PDF 27
+## Extras 27
 
 pentru fiecare mp
 suplimentar
@@ -1654,7 +1654,7 @@ Tipărit de Raluca Palii la 17.09.2026.
 Document Lege5 - Copyright © 2026 Indaco Systems.
 27/38
 
-## Pagina PDF 28
+## Extras 28
 
 artistice, sportive, târguri, filmări, mitinguri și alte evenimente care se desfășoară pe drumurile aflate în
 administrare
@@ -1757,7 +1757,7 @@ Tipărit de Raluca Palii la 17.09.2026.
 Document Lege5 - Copyright © 2026 Indaco Systems.
 28/38
 
-## Pagina PDF 29
+## Extras 29
 
 canalizații devenite disponibile, care
 aparțin administratorului drumului, în
@@ -1862,7 +1862,7 @@ Tipărit de Raluca Palii la 17.09.2026.
 Document Lege5 - Copyright © 2026 Indaco Systems.
 29/38
 
-## Pagina PDF 30
+## Extras 30
 
 lucrări de artă
 ancorat de pod sau în altă soluție
@@ -1930,7 +1930,7 @@ Tipărit de Raluca Palii la 17.09.2026.
 Document Lege5 - Copyright © 2026 Indaco Systems.
 30/38
 
-## Pagina PDF 31
+## Extras 31
 
 Construirea, repararea, întreținerea și exploatarea căilor de acces la drumurile deschise circulației publice,
 inclusiv contravaloarea cheltuielilor aferente, sunt în sarcina părții care a încheiat contract cu administratorul
@@ -1981,7 +1981,7 @@ Tipărit de Raluca Palii la 17.09.2026.
 Document Lege5 - Copyright © 2026 Indaco Systems.
 31/38
 
-## Pagina PDF 32
+## Extras 32
 
 la faza de emitere a acordului prealabil.
 Tariful suplimentar se aplică în următoarele cazuri:
@@ -2032,7 +2032,7 @@ Tipărit de Raluca Palii la 17.09.2026.
 Document Lege5 - Copyright © 2026 Indaco Systems.
 32/38
 
-## Pagina PDF 33
+## Extras 33
 
 A.9.1 - Se percepe în cazul avizelor emise pentru manifestări culturale, artistice, sportive, târguri, filmări,
 mitinguri etc., indiferent de organizator. Tariful orar se va aplica integral, și nu fracționat, chiar dacă există
@@ -2083,7 +2083,7 @@ Tipărit de Raluca Palii la 17.09.2026.
 Document Lege5 - Copyright © 2026 Indaco Systems.
 33/38
 
-## Pagina PDF 34
+## Extras 34
 
 sau în administrarea C.N.A.I.R., prin realizarea locurilor de parcare, incluzând și penele de racordare la drum.
 16.
@@ -2134,7 +2134,7 @@ Tipărit de Raluca Palii la 17.09.2026.
 Document Lege5 - Copyright © 2026 Indaco Systems.
 34/38
 
-## Pagina PDF 35
+## Extras 35
 
 comunicațiile de date de arie extinsă prin infrastructura proprie de telecomunicații;
 f) instituțiile din subordinea Ministerului Apărării Naționale, sediile de poliție și ale serviciilor publice comunitare
@@ -2185,7 +2185,7 @@ Tipărit de Raluca Palii la 17.09.2026.
 Document Lege5 - Copyright © 2026 Indaco Systems.
 35/38
 
-## Pagina PDF 36
+## Extras 36
 
 rețele edilitare existente, pozate cu acordul administratorului de drum;
 d) acostamente, pe sectoare limitate ca lungime, cu soluție justificată de distanța minimă legală față de alte
@@ -2236,7 +2236,7 @@ Tipărit de Raluca Palii la 17.09.2026.
 Document Lege5 - Copyright © 2026 Indaco Systems.
 36/38
 
-## Pagina PDF 37
+## Extras 37
 
 amplasare propusă nu este corelată cu situația existentă în teren.
 32. Avizele/Acordurile prealabile au perioada de valabilitate egală cu cea a Certificatului de Urbanism eliberat
@@ -2287,7 +2287,7 @@ Tipărit de Raluca Palii la 17.09.2026.
 Document Lege5 - Copyright © 2026 Indaco Systems.
 37/38
 
-## Pagina PDF 38
+## Extras 38
 
 reprezentată legal prin dl/dna . . . . . . . . . ., având funcția de . . . . . . . . . ., și prin dl/dna . . . . . . . . . ., având
 funcția de . . . . . . . . . .

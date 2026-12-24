@@ -9,7 +9,7 @@
 - **Note QA conversie:** Proveniență PDF oficial cu marcaj/export terț detectat: indaco, lege5 (necesită verificare juridică la publicare).
 
 ---
-## Pagina PDF 1
+## Extras 1
 
 Parlamentul României
 Legea nr. 226/2023 privind aplicarea unor tarife rutiere pe rețeaua de
@@ -56,7 +56,7 @@ Tipărit de Raluca Palii la 17.09.2026.
 Document Lege5 - Copyright © 2026 Indaco Systems.
 1/21
 
-## Pagina PDF 2
+## Extras 2
 
 h) mijloc tehnic - echipament care, prin interfețe dedicate, permite verificarea în SER sau STRR, după caz, a
 achitării corespunzătoare a tarifului rutier pentru un anumit vehicul. Acesta poate fi: terminal de interogare a
@@ -107,7 +107,7 @@ Tipărit de Raluca Palii la 17.09.2026.
 Document Lege5 - Copyright © 2026 Indaco Systems.
 2/21
 
-## Pagina PDF 3
+## Extras 3
 
 încheiat în conformitate cu prevederile Legii nr. 100/2016 privind concesiunile de lucrări și concesiunile de
 servici, cu modificările și completările ulterioare;
@@ -159,7 +159,7 @@ Tipărit de Raluca Palii la 17.09.2026.
 Document Lege5 - Copyright © 2026 Indaco Systems.
 3/21
 
-## Pagina PDF 4
+## Extras 4
 
 utilizarea podurilor, tunelurilor și trecătorilor de munte.
 (3) Tarifele prevăzute la alin. (1) sunt stabilite în lei.
@@ -211,7 +211,7 @@ Tipărit de Raluca Palii la 17.09.2026.
 Document Lege5 - Copyright © 2026 Indaco Systems.
 4/21
 
-## Pagina PDF 5
+## Extras 5
 
 (3) În situația în care nu pot fi furnizate date privind încadrarea în clasa de emisii poluante, vehiculul se
 încadrează în clasa de emisii Euro 0.
@@ -265,7 +265,7 @@ Tipărit de Raluca Palii la 17.09.2026.
 Document Lege5 - Copyright © 2026 Indaco Systems.
 5/21
 
-## Pagina PDF 6
+## Extras 6
 
 marcate, de către Direcția generală permise de conducere și înmatriculări, în Registrul național de evidență a
 permiselor de conducere și a vehiculelor înmatriculate, ca exceptate de la plata tarifului de utilizare.
@@ -316,7 +316,7 @@ Tipărit de Raluca Palii la 17.09.2026.
 Document Lege5 - Copyright © 2026 Indaco Systems.
 6/21
 
-## Pagina PDF 7
+## Extras 7
 
 intermediul SETRE, complementar STRR. STRR oferă utilizatorilor SETRo acces la SETRE.
 *) Potrivit art. III, alin. (2) din Legea nr. 103/2026, prevederile art. 11 alin. (2) din Legea nr. 226/2023 privind aplicarea unor
@@ -365,7 +365,7 @@ Tipărit de Raluca Palii la 17.09.2026.
 Document Lege5 - Copyright © 2026 Indaco Systems.
 7/21
 
-## Pagina PDF 8
+## Extras 8
 
 (i) unitățile Ministerului Apărării Naționale;
 (ii) unitățile Ministerului Afacerilor Interne;
@@ -417,7 +417,7 @@ Tipărit de Raluca Palii la 17.09.2026.
 Document Lege5 - Copyright © 2026 Indaco Systems.
 8/21
 
-## Pagina PDF 9
+## Extras 9
 
 și (4) din Ordonanța Guvernului nr. 8/2022, aprobată prin Legea nr. 203/2022, cu modificările ulterioare.
 (1) Pentru serviciile de tarifare rutieră electronică prestate, furnizorii SETRo au dreptul la o
@@ -471,7 +471,7 @@ Tipărit de Raluca Palii la 17.09.2026.
 Document Lege5 - Copyright © 2026 Indaco Systems.
 9/21
 
-## Pagina PDF 10
+## Extras 10
 
 România au următoarele obligații:
 a) să declare în mod corect datele privind vehiculul, în conformitate cu informațiile înscrise în certificatul de
@@ -521,7 +521,7 @@ Tipărit de Raluca Palii la 17.09.2026.
 Document Lege5 - Copyright © 2026 Indaco Systems.
 10/21
 
-## Pagina PDF 11
+## Extras 11
 
 (i) de la Ministerul Afacerilor Interne - Direcția generală permise de conducere și înmatriculări. Datele persoanei
 sunt corelate cu datele furnizate de Direcția Generală pentru Evidența Persoanelor din Ministerul Afacerilor
@@ -573,7 +573,7 @@ Tipărit de Raluca Palii la 17.09.2026.
 Document Lege5 - Copyright © 2026 Indaco Systems.
 11/21
 
-## Pagina PDF 12
+## Extras 12
 
 a cheltuielilor administrative generate de notificare.
 (8) În vederea notificării prevăzute la alin. (7), deținătorul vehiculului este identificat în conformitate cu
@@ -607,13 +607,13 @@ Tipărit de Raluca Palii la 17.09.2026.
 Document Lege5 - Copyright © 2026 Indaco Systems.
 12/21
 
-## Pagina PDF 13
+## Extras 13
 
 Tipărit de Raluca Palii la 17.09.2026.
 Document Lege5 - Copyright © 2026 Indaco Systems.
 13/21
 
-## Pagina PDF 14
+## Extras 14
 
 PARTEA B
 Mod de aplicare
@@ -629,7 +629,7 @@ Tipărit de Raluca Palii la 17.09.2026.
 Document Lege5 - Copyright © 2026 Indaco Systems.
 14/21
 
-## Pagina PDF 15
+## Extras 15
 
 (i) TLRO reprezintă tariful TollRo;
 (ii) SI reprezintă scrisoarea de informare;
@@ -677,7 +677,7 @@ Tipărit de Raluca Palii la 17.09.2026.
 Document Lege5 - Copyright © 2026 Indaco Systems.
 15/21
 
-## Pagina PDF 16
+## Extras 16
 
 (16) Neplata TollRo datorat în termenul prevăzut la alin. (14) constituie contravenție și se sancționează cu
 amendă contravențională. În cazul TollRo contravenția nu este continuă.
@@ -722,7 +722,7 @@ Tipărit de Raluca Palii la 17.09.2026.
 Document Lege5 - Copyright © 2026 Indaco Systems.
 16/21
 
-## Pagina PDF 17
+## Extras 17
 
 Semnături
 Conducător vehicul (pentru luare la cunoștință):
@@ -769,7 +769,7 @@ Tipărit de Raluca Palii la 17.09.2026.
 Document Lege5 - Copyright © 2026 Indaco Systems.
 17/21
 
-## Pagina PDF 18
+## Extras 18
 
 f) temeiul legal privind aplicarea TollRo și consecințele juridice ale neplății;
 g) datele conducătorului vehiculului (rezident/nerezident, după caz);
@@ -819,7 +819,7 @@ Tipărit de Raluca Palii la 17.09.2026.
 Document Lege5 - Copyright © 2026 Indaco Systems.
 18/21
 
-## Pagina PDF 19
+## Extras 19
 
 (4) Sumele provenite din amenzile aplicate conform prezentei legi se fac venit integral la:
 a) bugetul de stat, în cazul persoanelor juridice române și străine, precum și în cazul persoanelor fizice fără
@@ -870,7 +870,7 @@ Tipărit de Raluca Palii la 17.09.2026.
 Document Lege5 - Copyright © 2026 Indaco Systems.
 19/21
 
-## Pagina PDF 20
+## Extras 20
 
 25/08/2025 - alineatul a fost modificat prin Ordonanță 14/2025
 27/06/2026 - alineatul a fost modificat prin Lege 103/2026
@@ -925,7 +925,7 @@ Tipărit de Raluca Palii la 17.09.2026.
 Document Lege5 - Copyright © 2026 Indaco Systems.
 20/21
 
-## Pagina PDF 21
+## Extras 21
 
 (2) Raportul prevăzut la alin. (1) cuprinde informații cu privire la:
 a) rovinietă, rețeaua de drumuri naționale din România prevăzută la art. 2 lit. l) și categoriile de vehicule vizate,

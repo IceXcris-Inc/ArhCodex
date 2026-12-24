@@ -8,7 +8,7 @@
 - **SHA-256 PDF original:** `c42939af395cd8d989a64f88557780b7f2ecc8c5cdd78388afa8e4f8db2a3e0c`
 
 ---
-## Pagina PDF 1
+## Extras 1
 
 ORDINUL ARHITECTILOR DIN ROMÂNIA
 
@@ -64,7 +64,7 @@ Program de dezvoltare profesională continuă (denumit în continuare program
 DPC) = totalitatea activităților cu caracter specializat propuse a se îndeplini pentru
 dezvoltarea competențelor profesionale.
 
-## Pagina PDF 2
+## Extras 2
 
 ORDINUL ARHITECTILOR DIN ROMÂNIA
 
@@ -120,7 +120,7 @@ g) urbaniștilor diplomați fără drept de semnătură sau cărora le-a fost ac
 condițiile legii, drept de semnătură similar conductorilor arhitecți;
 h) oricărui alt deținător al titlului de arhitect.
 
-## Pagina PDF 3
+## Extras 3
 
 ORDINUL ARHITECTILOR DIN ROMÂNIA
 
@@ -176,7 +176,7 @@ cu specialiști din discipline conexe;
 f)
 stimularea unui mediu inovativ în cadrul echipelor.
 
-## Pagina PDF 4
+## Extras 4
 
 ORDINUL ARHITECTILOR DIN ROMÂNIA
 
@@ -232,7 +232,7 @@ c) domeniul competențelor ecologice – se regăsesc toate elementele care cont
 la caracterul durabil al dezvoltării, atât în ceea ce privește proiectarea sustenabilă
 ecologic, cât și acțiuni concertate, țintite spre conservarea și reabilitarea mediului;
 
-## Pagina PDF 5
+## Extras 5
 
 ORDINUL ARHITECTILOR DIN ROMÂNIA
 
@@ -290,7 +290,7 @@ Art. 6 - Formele de realizare a dezvoltării profesionale continue
 a) dezvoltarea în practica de arhitectură - forme structurate / formale (care au
 atestat / evaluare): cursuri, ateliere, workshopuri.
 
-## Pagina PDF 6
+## Extras 6
 
 ORDINUL ARHITECTILOR DIN ROMÂNIA
 
@@ -346,7 +346,7 @@ d) participarea la târguri, expoziții în domeniu;
 (6) Dobândirea competențelor în cercetarea și educația de arhitectură se realizează
 prin activități de tipul:
 
-## Pagina PDF 7
+## Extras 7
 
 ORDINUL ARHITECTILOR DIN ROMÂNIA
 
@@ -398,7 +398,7 @@ a) în regim gratuit pentru programele destinate stagiarilor (conferințele de s
 b) în regim gratuit sau contra-cost, după caz, pentru programele care nu vizează
 pregătirea pentru obținerea dreptului de semnătură.
 
-## Pagina PDF 8
+## Extras 8
 
 ORDINUL ARHITECTILOR DIN ROMÂNIA
 
@@ -455,7 +455,7 @@ continuă
 (1) În urma participării la activitățile de dezvoltare profesională continuă, membrii OAR
 vor raporta voluntar anual participarea la evenimentele DPC și vor prezenta
 
-## Pagina PDF 9
+## Extras 9
 
 ORDINUL ARHITECTILOR DIN ROMÂNIA
 
@@ -510,7 +510,7 @@ publică pe site-ul OAR.
 CAPITOLUL 5 – Furnizori de servicii de dezvoltare profesională continuă
 Art. 12 Activități de dezvoltare profesională continuă organizate de către OAR
 
-## Pagina PDF 10
+## Extras 10
 
 ORDINUL ARHITECTILOR DIN ROMÂNIA
 
@@ -568,7 +568,7 @@ destinate arhitecților, în mediul academic, universitar, precum și pe piața 
 b) verifică îndeplinirea standardelor de calitate prezentate de filiale sau furnizorii de
 programe;
 
-## Pagina PDF 11
+## Extras 11
 
 ORDINUL ARHITECTILOR DIN ROMÂNIA
 
@@ -623,7 +623,7 @@ CAPITOLUL 6 – Prevederi operaționale și administrative
 Art. 15 Coordonarea DPC
 Prevederile prezentului plan se completează cu:
 
-## Pagina PDF 12
+## Extras 12
 
 ORDINUL ARHITECTILOR DIN ROMÂNIA
 

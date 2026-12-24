@@ -8,7 +8,7 @@
 - **SHA-256 PDF original:** `c42e9cfc182c99a3b203cf5c5583130950a8e300afb9a309b5e3b0a9f7d07a68`
 
 ---
-## Pagina PDF 1
+## Extras 1
 
 1
 
@@ -42,7 +42,7 @@ județe limitrofe.
 generale constitutive a membrilor, ocazie cu care se vor stabili:
 a)orașul de reședință a filialei teritoriale și sediul acesteia;
 
-## Pagina PDF 2
+## Extras 2
 
 2
 
@@ -83,7 +83,7 @@ de 50.
 se face prin hotărâri ale conferințelor teritoriale ale filialelor în cauză și cu respectarea
 prevederilor art. 2.
 
-## Pagina PDF 3
+## Extras 3
 
 3
 
@@ -116,7 +116,7 @@ g) asigură, împreună cu Ordinul, formarea profesională continuă a membrilor
 Programului național de pregătire profesională continuă, aprobat de Consiliul național al
 Ordinului;
 
-## Pagina PDF 4
+## Extras 4
 
 4
 
@@ -151,7 +151,7 @@ secundare.
 stagiatura în condițiile prezentului regulament, de la cea de domiciliu la cea în care se află locul
 de muncă.
 
-## Pagina PDF 5
+## Extras 5
 
 5
 
@@ -183,7 +183,7 @@ Ordinului, membrilor filialelor teritoriale le revin și alte obligații ce decu
 a) să participe la programele de formare profesională organizate de Ordin împreună cu filiala
 sau cu un grup de filiale;
 
-## Pagina PDF 6
+## Extras 6
 
 6
 
@@ -214,7 +214,7 @@ al Arhitecților sau în cazul suspendării dreptului de semnătură, indiferent
 suspendării, respectiv să solicite prestatorului de servicii de încredere calificat să suspende
 semnătura electronică calificată și să depună la filială dovada suspendării.
 
-## Pagina PDF 7
+## Extras 7
 
 7
 
@@ -246,7 +246,7 @@ b) consiliul de conducere teritorial;
 c) colegiul director teritorial;
 d) președintele filialei.
 
-## Pagina PDF 8
+## Extras 8
 
 8
 
@@ -281,7 +281,7 @@ conferinței teritoriale se va face cu cel puțin 10 zile înainte de data ședi
 pe adresa de e-mail a acesteia. Nerespectarea confirmării participării va fi sancționată conform
 regulamentului propriu de organizare și funcționare a filialei.
 
-## Pagina PDF 9
+## Extras 9
 
 9
 
@@ -312,7 +312,7 @@ j) adoptă hotărâri cu privire la toate problemele aflate pe ordinea de zi sta
 (2) Prezidiul lucrărilor conferinței teritoriale este asigurat de către membrii colegiului director
 teritorial.
 
-## Pagina PDF 10
+## Extras 10
 
 10
 
@@ -344,7 +344,7 @@ b) tabelul cu membrii filialei care au drept de vot;
 c) lista candidaților pentru forurile de conducere;
 d) lista candidaților pentru comisiile care se aleg;
 
-## Pagina PDF 11
+## Extras 11
 
 11
 
@@ -378,7 +378,7 @@ urmând să fie prezenți și membrii autori ai amendamentelor respinse.
 (6) Documentele în formă finală vor fi transmise membrilor filialei în termenul prevăzut la art.
 16 alin. (2).
 
-## Pagina PDF 12
+## Extras 12
 
 12
 
@@ -412,7 +412,7 @@ deschiderea lor.
 (2) Buletinele de vot vor avea culoare distinctă pentru fiecare for de conducere și fiecare
 comisie, inclusiv pentru al doilea tur de scrutin privind alegerea președintelui, după caz.
 
-## Pagina PDF 13
+## Extras 13
 
 13
 
@@ -443,7 +443,7 @@ vot deschis pentru aprobarea documentelor.
 (3) Procedura alegerii forurilor de conducere și a comisiilor este descrisă în Regulamentul de
 organizare și funcționare a Ordinului.
 
-## Pagina PDF 14
+## Extras 14
 
 14
 
@@ -475,7 +475,7 @@ c) Între 501 și 1000 de membri - 14 membri
 d) Între 1001 și 2500 de membri – 20 de membri
 e) Între 2501 și 5000 de membri – 26 de membri
 
-## Pagina PDF 15
+## Extras 15
 
 15
 
@@ -506,7 +506,7 @@ Art. 28: Votul fizic
 caz contrar ele urmând a fi anulate.
 (2)Fiecare buletin de vot va fi însoțit de instrucțiunile de votare.
 
-## Pagina PDF 16
+## Extras 16
 
 16
 
@@ -539,7 +539,7 @@ convocarea președintelui, de la data conferinței teritoriale la care acesta a 
 (3) Consiliul de conducere teritorial va proceda la alegerea membrilor colegiului director, prin
 vot secret al majorității membrilor prezenți.
 
-## Pagina PDF 17
+## Extras 17
 
 17
 
@@ -573,7 +573,7 @@ anterior, potrivit raportului comisiei de cenzori;
 e) pregătește conferința teritorială și avizează documentele proprii ale filialei, documente ce vor
 fi supuse aprobării conferinței;
 
-## Pagina PDF 18
+## Extras 18
 
 18
 
@@ -606,7 +606,7 @@ ori hibrid, conform regulamentului filialei, la convocarea președintelui filial
 (2) Președintele poate convoca consiliul de conducere teritorial ori de câte ori consideră necesar,
 în ședință extraordinară, cu avizul prealabil al colegiului director teritorial.
 
-## Pagina PDF 19
+## Extras 19
 
 19
 
@@ -642,7 +642,7 @@ de președinte și de secretarul executiv al filialei.
 definitivă, va fi transmis spre informare membrilor consiliului de conducere teritorial și ai
 colegiului director teritorial, membrilor filialei, precum și Ordinului, în termen de 12 zile.
 
-## Pagina PDF 20
+## Extras 20
 
 20
 
@@ -675,7 +675,7 @@ asumate de acesta sau, după caz, de unii membri ai acestuia.
 Art. 35: Atribuțiile colegiului director teritorial
  (1) Colegiul director teritorial are următoarele atribuții:
 
-## Pagina PDF 21
+## Extras 21
 
 21
 
@@ -707,7 +707,7 @@ conducere teritorial;
 n) analizează rapoartele de activitate a grupurilor de lucru și, după caz, dispune măsuri de
 îmbunătățire a activității acestora;
 
-## Pagina PDF 22
+## Extras 22
 
 22
 
@@ -738,7 +738,7 @@ cheltuielilor.
 (2) Proiectul de buget, pregătit de serviciul de specialitate al filialei și sub coordonarea
 trezorierului, se supune aprobării consiliului de conducere teritorial.
 
-## Pagina PDF 23
+## Extras 23
 
 23
 
@@ -771,7 +771,7 @@ aprobării.
 materialele votate, va fi transmis membrilor filialei, membrilor consiliului de conducere
 teritorial și Ordinului, în termen de cel mult 10 zile.
 
-## Pagina PDF 24
+## Extras 24
 
 24
 
@@ -804,7 +804,7 @@ colegiului director teritorial.
 (5) Președinte ales al filialei are un mandat de 4 ani și nu mai mult de două mandate consecutiv.
 (6) Președintele filialei teritoriale decade de drept din această funcție dacă:
 
-## Pagina PDF 25
+## Extras 25
 
 25
 
@@ -837,7 +837,7 @@ filialei, precum și registrul de luare în evidență a proiectelor de arhitect
 documentației tehnice pentru autorizarea executării lucrărilor de construire, documentației
 tehnice pentru autorizarea lucrărilor de desființare, documentației tehnice pentru autorizarea
 
-## Pagina PDF 26
+## Extras 26
 
 26
 
@@ -879,7 +879,7 @@ filialei teritoriale, înainte de conferința teritorială;
 c) în ședințe extraordinare, ori de câte ori este nevoie, la solicitarea președintelui filialei, a
 consiliului de conducere teritorial, a colegiului director teritorial sau în cazul unor sesizări.
 
-## Pagina PDF 27
+## Extras 27
 
 27
 
@@ -912,7 +912,7 @@ Art. 44: Comisia teritorială de disciplină
 (1) Dispozițiile privitoare la comisia teritorială de disciplină sunt prevăzute în cap. X din
 Regulamentul de organizare și funcționare a Ordinului.
 
-## Pagina PDF 28
+## Extras 28
 
 28
 
@@ -943,7 +943,7 @@ conferințelor teritoriale extraordinare.
 (2) Conferințele teritoriale extraordinare se organizează în condițiile prevăzute la art. 12 și
 următoarele.
 
-## Pagina PDF 29
+## Extras 29
 
 29
 

@@ -9,7 +9,7 @@
 - **Note QA conversie:** Proveniență PDF oficial cu marcaj/export terț detectat: indaco, lege5 (necesită verificare juridică la publicare).
 
 ---
-## Pagina PDF 1
+## Extras 1
 
 Ministerul Transporturilor, Infrastructurii și Comunicațiilor
 Ordinul nr. 2031/2020 privind aprobarea Procedurii de emitere a avizului
@@ -57,7 +57,7 @@ Tipărit de Raluca Palii la 09.02.2024.
 Document Lege5 - Copyright © 2024 Indaco Systems.
 1/3
 
-## Pagina PDF 2
+## Extras 2
 
 documentațiile de urbanism ale terților, ale căror amplasamente sunt situate:
 a) în zona infrastructurii de transport rutiere de interes național și în zona infrastructurii de transport feroviar
@@ -112,7 +112,7 @@ Tipărit de Raluca Palii la 09.02.2024.
 Document Lege5 - Copyright © 2024 Indaco Systems.
 2/3
 
-## Pagina PDF 3
+## Extras 3
 
 ANEXĂ
 PROCEDURĂ

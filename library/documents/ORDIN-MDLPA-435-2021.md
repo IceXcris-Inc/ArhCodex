@@ -8,7 +8,7 @@
 - **SHA-256 PDF original:** `a3beb72263312cd82be667bab49b5c908aedd8ae1f285bbd89216e3838378651`
 
 ---
-## Pagina PDF 1
+## Extras 1
 
 ORDIN nr. 435 din 31 martie 2021
 pentru aprobarea unor proceduri privind agrementul tehnic în construcții
@@ -60,7 +60,7 @@ Aprobată prin ORDINUL nr. 435 din 31 martie 2021, publicat în Monitorul Oficia
 20 aprilie 2021.
 Capitolul I
 
-## Pagina PDF 2
+## Extras 2
 
 Dispoziții generale
 Articolul 1
@@ -117,7 +117,7 @@ c)furnizarea în cuprinsul agrementului tehnic în construcții a datelor/inform
 fabricare, de punere în operă și de utilizare, precum și asupra comportării în exploatare a produsului
 pentru construcții respectiv, conform prevederilor anexei nr. 1 la Regulament;
 
-## Pagina PDF 3
+## Extras 3
 
 d)evaluarea producătorilor în ceea ce privește dotarea, experiența și organizarea controlului pe fluxul
 fabricației, în vederea menținerii calității și constanței caracteristicilor relevante ale produselor pentru
@@ -173,7 +173,7 @@ de agremente tehnice în construcții abilitate în acest scop de M.D.L.P.A., a 
 pe site-ul M.D.L.P.A., în cadrul căruia există grupă specializată corespunzătoare domeniului
 agrementului tehnic respectiv.
 
-## Pagina PDF 4
+## Extras 4
 
 (2) Solicitantul trebuie să prezinte o cerere, conform modelului din anexa nr. 1 a la prezenta procedură.
 (3) Prin cererea prevăzută la alin. (2), solicitantul se obligă să pună la dispoziția organismului
@@ -230,7 +230,7 @@ produsul/procedeul a fost utilizat, destinația avută, identitatea utilizatorul
 e)documentele tehnice, care trebuie să cuprindă, de regulă:
 – piese desenate întocmite de solicitant și verificate de elaborator;
 
-## Pagina PDF 5
+## Extras 5
 
 – rapoartele de încercare rezultate din încercările efectuate în laboratoare acreditate sau în
 laboratoare autorizate de Inspectoratul de Stat în Construcții - ISC; laboratoarele trebuie să fie
@@ -286,7 +286,7 @@ procesului-verbal al ședinței de deliberare din cadrul grupei specializate, nu
 participat la ședință, propunerea grupei specializate de aprobare a agrementului tehnic.
 Articolul 18
 
-## Pagina PDF 6
+## Extras 6
 
 (1) Grupa specializată analizează și concluzionează asupra rezultatelor consemnate în documentele
 cuprinse în documentația de referință și poate solicita efectuarea unor încercări suplimentare care se
@@ -343,7 +343,7 @@ care se vor ține ședințele pentru avizarea agrementelor tehnice în construc�
 cărui model este prevăzut în anexa nr. 1 c la prezenta procedură; convocatorul va cuprinde și lista
 agrementelor tehnice supuse avizării.
 
-## Pagina PDF 7
+## Extras 7
 
 Articolul 26
 După aprobarea convocatorului de către președintele C.T.P.C., membrii comisiilor de avizare sunt
@@ -398,7 +398,7 @@ agrement tehnic în construcții
 Articolul 33
 (1) Avizul tehnic însoțește agrementul tehnic aferent și are valabilitate 2 ani.
 
-## Pagina PDF 8
+## Extras 8
 
 (2) În cazul în care în această perioadă titularul agrementului tehnic face dovada îndeplinirii condițiilor
 privind menținerea calității și constanței caracteristicilor relevante ale produsului pentru construcții în
@@ -455,7 +455,7 @@ Articolul 42
 Procedura de avizare a modificării/extinderii unui agrement tehnic decurge în aceleași condiții cu
 procedura de avizare a unui agrement tehnic nou, astfel:
 
-## Pagina PDF 9
+## Extras 9
 
 1. după negociere și semnarea contractului, dacă solicitantul este de acord cu oferta, directorul
 organismului elaborator va completa o declarație, conform modelului din anexa nr. 1 b la prezenta
@@ -510,7 +510,7 @@ Am luat cunoștință că durata maximă de elaborare a agrementului tehnic este
 la care sunt îndeplinite toate obligațiile contractate cu organismul elaborator de agrement tehnic cu privire
 la asigurarea eșantioanelor de produs necesare efectuării încercărilor de laborator.
 
-## Pagina PDF 10
+## Extras 10
 
 Semnătură solicitant
 .....................................................................
@@ -565,7 +565,7 @@ Ca urmare a analizării conformității cu prevederile Procedurii privind elabor
 agrementelor tehnice în construcții, aprobată prin Ordinul ministrului dezvoltării, lucrărilor publice și
 administrației nr. 435/2021 pentru aprobarea unor proceduri privind agrementul tehnic în construcții,
 
-## Pagina PDF 11
+## Extras 11
 
 vă propunem spre avizare, în vederea eliberării Avizului tehnic, următoarele agremente tehnice:pentru
 Comisia de avizare nr. 1
@@ -610,7 +610,7 @@ după cum urmează:
 Nr. crt.Număr agrement tehnic Denumire produs/procedeu
 Producător
 
-## Pagina PDF 12
+## Extras 12
 
 1.
 2.
@@ -665,7 +665,7 @@ tehnic în construcții;
 – permiterea efectuării de încercări de laborator pe produse pentru construcții sau procedee utilizate la
 construcții reale (dacă este cazul);
 
-## Pagina PDF 13
+## Extras 13
 
 – permiterea constatării condițiilor de fabricație a produsului pentru construcții;
 – decontarea cheltuielilor privind modificarea/extinderea agrementului tehnic în construcții și de efectuare

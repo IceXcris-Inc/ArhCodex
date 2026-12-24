@@ -8,7 +8,7 @@
 - **SHA-256 PDF original:** `2078dcd0e05b89421b236bd3fb9e211125722796beb34fb7f1de57c3fd264bac`
 
 ---
-## Pagina PDF 1
+## Extras 1
 
 1
 
@@ -26,21 +26,21 @@ documentațiilor de urbanism
 Publicat în Monitorul Oficial, Partea I nr. 337 din 06 aprilie 2022. Formă
 aplicabilă la 08 iunie 2022.
 
-    Potrivit dispozițiilor Legii nr. 50/1991 privind autorizarea executării lucrărilor
+Potrivit dispozițiilor Legii nr. 50/1991 privind autorizarea executării lucrărilor
 de construcții, republicată, cu modificările și completările ulterioare, și ale Legii
 nr. 350/2001 privind amenajarea teritoriului și urbanismul, cu modificările și
 completările ulterioare,
-    în conformitate cu prevederile art. 1 alin. (2) din Ordonanța Guvernului nr.
+în conformitate cu prevederile art. 1 alin. (2) din Ordonanța Guvernului nr.
 63/2001 privind înființarea Inspectoratului de Stat în Construcții - I.S.C.,
 aprobată cu modificări prin Legea nr. 707/2001, cu modificările și completările
 ulterioare,
-    luând în considerare dispozițiile art. 3 pct. II lit. j) și pct. III lit. c) și d) din anexa
+luând în considerare dispozițiile art. 3 pct. II lit. j) și pct. III lit. c) și d) din anexa
 nr. 1 la Hotărârea Guvernului nr. 525/2013 pentru aprobarea atribuțiilor
 generale și specifice, a structurii organizatorice și a numărului maxim de posturi,
 precum și a normării parcului auto și a consumului de carburanți ale
 Inspectoratului de Stat în Construcții - I.S.C., cu modificările și completările
 ulterioare,
-    ținând seama de prevederile Normelor metodologice de aplicare a Legii nr.
+ținând seama de prevederile Normelor metodologice de aplicare a Legii nr.
 50/1991 privind autorizarea executării lucrărilor de construcții, aprobate prin
 Ordinul ministrului dezvoltării regionale și locuinței nr. 839/2009, cu modificările
 și completările ulterioare, și ale Normelor metodologice de aplicare a Legii nr.
@@ -48,19 +48,19 @@ Ordinul ministrului dezvoltării regionale și locuinței nr. 839/2009, cu modif
 actualizare a documentațiilor de urbanism, aprobate prin Ordinul viceprim-
 ministrului, ministrul dezvoltării regionale și administrației publice, nr. 233/2016,
 cu modificările și completările ulterioare,
-    având în vedere dispozițiile art. 6 alin. (1) și art. 12 lit. b) din Ordonanța de
+având în vedere dispozițiile art. 6 alin. (1) și art. 12 lit. b) din Ordonanța de
 urgență a Guvernului nr. 212/2020 privind stabilirea unor măsuri la nivelul
 administrației publice centrale și pentru modificarea și completarea unor acte
 normative, aprobată cu modificări prin Legea nr. 109/2021,
-    în temeiul art. 12 alin. (6) și art. 14 alin. (1) din Hotărârea Guvernului nr.
+în temeiul art. 12 alin. (6) și art. 14 alin. (1) din Hotărârea Guvernului nr.
 477/2020 privind organizarea și funcționarea Ministerului Dezvoltării, Lucrărilor
 Publice și Administrației,
 
-## Pagina PDF 2
+## Extras 2
 
 2
 
-    ministrul dezvoltării, lucrărilor publice și administrației emite următorul ordin:
+ministrul dezvoltării, lucrărilor publice și administrației emite următorul ordin:
 
    Art. 1. -   Se aprobă Procedura de control al statului privind respectarea
 prevederilor legale la emiterea certificatelor de urbanism, prevăzută în anexa
@@ -88,10 +88,10 @@ I.
 Ministrul dezvoltării, lucrărilor publice și administrației,
 Cseke Attila-Zoltán
 
-    București, 28 februarie 2022.
-    Nr. 310.
+București, 28 februarie 2022.
+Nr. 310.
 
-## Pagina PDF 3
+## Extras 3
 
 1
 
@@ -123,7 +123,7 @@ ulterioare, denumite în continuare Norme metodologice de aplicare a Legii nr. 5
 amenajarea teritoriului și urbanismul, cu modificările și completările ulterioare, denumită în continuare Legea nr. 350/2001,
 precum și de Normele metodologice de aplicare a Legii nr. 350/2001 privind amenajarea teritoriului și urbanismul și de
 
-## Pagina PDF 4
+## Extras 4
 
 2
 elaborare și actualizare a documentațiilor de urbanism, aprobate prin Ordinul viceprim-ministrului, ministrul dezvoltării
@@ -156,7 +156,7 @@ numărului maxim de posturi, precum și a normării parcului auto și a consumul
    m) Normele metodologice de aplicare a Legii nr. 50/1991 privind autorizarea executării lucrărilor de construcții, aprobate
 prin Ordinul ministrului dezvoltării regionale și locuinței nr. 839/2009, cu modificările și completările ulterioare;
 
-## Pagina PDF 5
+## Extras 5
 
 3
    n) Normele metodologice de aplicare a Legii nr. 350/2001 privind amenajarea teritoriului și urbanismul și de elaborare și
@@ -189,7 +189,7 @@ Abrevieri
    o) Hotărârea consiliului local - HCL;
    p) Hotărârea Consiliului General al Municipiului București - HCGMB;
 
-## Pagina PDF 6
+## Extras 6
 
 4
    q) Unitatea administrativ teritorială - UAT;
@@ -222,7 +222,7 @@ tematică prestabilită;
 care se va efectua controlul și se vor solicita informații privind existența pe rolul instanțelor de contencios administrativ
 competente a unui dosar în care este contestat certificatul de urbanism ce urmează a fi controlat, cât și informații referitoare
 
-## Pagina PDF 7
+## Extras 7
 
 5
 la toate certificatele de urbanism/autorizațiile de construire emise privind obiectivul controlat. Adresa va fi întocmită conform
@@ -255,7 +255,7 @@ metodologice de aplicare a Legii nr. 50/1991:
    1. cererea-tip redactată pe formularul-model F.1 din anexa nr. 1 la Normele metodologice de aplicare a Legii nr. 50/1991,
 cuprinzând:
 
-## Pagina PDF 8
+## Extras 8
 
 6
    a) elementele de identificare a solicitantului;
@@ -286,7 +286,7 @@ precizează informații referitoare la:
    3. reglementări ale administrației publice centrale și/sau locale cu privire la obligațiile fiscale ale investitorului;
    4. alte prevederi rezultate din hotărârile consiliului local sau județean cu privire la zona în care se află imobilul.
 
-## Pagina PDF 9
+## Extras 9
 
 7
    E. la redactarea certificatului de urbanism a fost completat corect regimul tehnic al imobilului în conformitate cu
@@ -319,7 +319,7 @@ urbanism și a regulamentelor locale aferente, conform prevederilor art. 31 lit.
 documentațiilor de urbanism aprobate, se va verifica dacă certificatul de urbanism cuprinde rubrica regimul de actualizare
 a documentațiilor și a regulamentelor locale aferente și dacă:
 
-## Pagina PDF 10
+## Extras 10
 
 8
    a) prin certificatul de urbanism s-a respins în mod justificat cererea de modificare a prevederilor documentațiilor de
@@ -352,7 +352,7 @@ instituția prefectului cu privire la acest fapt. Adresa de notificare va fi în
    (2) În situația în care, în baza certificatului de urbanism controlat emis cu nerespectarea prevederilor legale, s-a emis
 autorizația de construire/desființare, nu se mai dispun măsurile din prezenta procedură, în acest caz sunt aplicabile
 
-## Pagina PDF 11
+## Extras 11
 
 9
 prevederile art. 9, art. 21, art. 33 și art. 44 din Procedura de control al statului privind respectarea prevederilor legale la
@@ -385,7 +385,7 @@ următoarele măsuri:
    2. pentru lit. B.2 - sancționarea conform art. 26 din Legea nr. 50/1991;
    3. pentru lit. B.3 - atenționarea factorilor răspunzători în vederea prevenirii repetării.
 
-## Pagina PDF 12
+## Extras 12
 
 10
    Art. 12. -   În cazul nerespectării prevederilor legale, pentru constatările prevăzute la art. 8 lit. C se vor dispune
@@ -418,7 +418,7 @@ sancțiunile prevăzute de lege.
 aceeași faptă, respectiv pentru același certificat de urbanism și numai dacă aspectele constatate nu constituie fapte care,
 în condițiile legii, atrag răspunderea penală a autorilor acestora.
 
-## Pagina PDF 13
+## Extras 13
 
 11
    Art. 21. -   În cazul în care există fapte constatate care atrag răspunderea penală, se va informa structura cu atribuții
@@ -451,7 +451,7 @@ suport.
 certificatului de urbanism, cu specificarea detaliată, până la nivel de articol și alineat din prevederea legală/reglementarea
 tehnică aplicabilă.
 
-## Pagina PDF 14
+## Extras 14
 
 12
    Art. 31. -   Pentru neconformitățile constatate se vor păstra, în fotocopie, documente probatoare.
@@ -484,7 +484,7 @@ Responsabilități și răspunderi în derularea activității
    c) întocmește PVC;
    d) semnează și ștampilează PVC;
 
-## Pagina PDF 15
+## Extras 15
 
 13
    e) înaintează PVC, prin e-mail cât și în format fizic la mapă, inspectorului șef județean/șefului de birou în vederea
@@ -517,7 +517,7 @@ IJC/ICMB, având timp de păstrare în conformitate cu nomenclatorul de arhivare
    a) anexa nr. 1.1. - model proces-verbal de control;
    b) anexa nr. 1.2. - model proces-verbal de control în situația neprezentării documentației;
 
-## Pagina PDF 16
+## Extras 16
 
 14
    c) anexa nr. 1.3. - model adresă de anunțare a controlului;
@@ -559,7 +559,7 @@ prenumele)
 Nr. legitimație
 1. BAZA LEGALĂ A CONTROLULUI*:
 
-## Pagina PDF 17
+## Extras 17
 
 15
 a) Legea nr. 50/1991 privind autorizarea executării lucrărilor de construcții, republicată, cu modificările și completările
@@ -681,7 +681,7 @@ Calitatea
 Registrul de evidență a certificatelor de
 urbanism
 
-## Pagina PDF 18
+## Extras 18
 
 16
 7. SITUAȚIA CERTIFICATELOR DE URBANISM:
@@ -746,7 +746,7 @@ A.6. Scopul solicitat este precizat
 A.7. Termenul de valabilitate este precizat
 A.8. A fost prelungit cu respectarea prevederilor legii
 
-## Pagina PDF 19
+## Extras 19
 
 17
 B.1. Cererea-tip este întocmită pe formularul-model F.1 din anexa nr. 1
@@ -796,7 +796,7 @@ interdicții temporare sau definitive de construire)
 E.2. obligații/constrângeri de natură urbanistică ce vor fi avute în vedere
 la proiectarea investiției
 
-## Pagina PDF 20
+## Extras 20
 
 18
 (i) regimul de aliniere a terenului și construcțiilor față de drumurile
@@ -845,7 +845,7 @@ Aviz deținător rețea telefonie
 
 Aviz
 
-## Pagina PDF 21
+## Extras 21
 
 19
 Aviz
@@ -893,7 +893,7 @@ DE:
 
 11.3.
 
-## Pagina PDF 22
+## Extras 22
 
 20
 12. MĂSURI DISPUSE:
@@ -946,7 +946,7 @@ Nr . . . . . . . . . . Data . . . . . . . . . .
 PROCES -VERBAL DE CONTROL
 Încheiat astăzi, . . . . . . . . . . la sediul . . . . . . . . . .
 
-## Pagina PDF 23
+## Extras 23
 
 21
 
@@ -992,7 +992,7 @@ Arhitect-șef
 3.TIP CONTROL
 4. OBIECTIVUL CONTROLULUI: verificarea respectării prevederilor legale la emiterea Certificatului de urbanism nr...
 
-## Pagina PDF 24
+## Extras 24
 
 22
 5. LA CONTROL AU PARTICIPAT:
@@ -1024,28 +1024,28 @@ vor fi actualizate în funcție de modificările legislative intervenite
 
 ANEXA Nr. 1.3.
 
-    ANTET
+ANTET
 
-    Către,
-    PRIMĂRIA/CONSILIUL JUDEȚEAN . . . . . . . . . .
-    Adresă poștală . . . . . . . . . .
-    Domnului/Doamnei PRIMAR/PREȘEDINTE al CONSILIULUI JUDEȚEAN . . . . . . . . . .
-    Domnului/Doamnei ARHITECT ȘEF . . . . . . . . . .
+Către,
+PRIMĂRIA/CONSILIUL JUDEȚEAN . . . . . . . . . .
+Adresă poștală . . . . . . . . . .
+Domnului/Doamnei PRIMAR/PREȘEDINTE al CONSILIULUI JUDEȚEAN . . . . . . . . . .
+Domnului/Doamnei ARHITECT ȘEF . . . . . . . . . .
 
-## Pagina PDF 25
+## Extras 25
 
 23
-    Prin prezenta, delegăm pe . . . . . . . . . ., inspector în construcții în cadrul Inspectoratului Județean în Construcții . . . . . .
+Prin prezenta, delegăm pe . . . . . . . . . ., inspector în construcții în cadrul Inspectoratului Județean în Construcții . . . . . .
 . . . . /Inspectoratului în Construcții al Municipiului București, în vederea efectuării controlului de specialitate la . . . . . . . . .
 ., privind verificarea respectării prevederilor legale la emiterea certificatelor de urbanism și a autorizațiilor de
 construire/desființare la adresa . . . . . . . . . .
-    Controlul se efectuează ca urmare a . . . . . . . . . . și se va desfășura în perioada . . . . . . . . . .
-    Documentele supuse controlului vor fi puse la dispoziția inspectorului în construcții începând cu data de (va fi precizată
+Controlul se efectuează ca urmare a . . . . . . . . . . și se va desfășura în perioada . . . . . . . . . .
+Documentele supuse controlului vor fi puse la dispoziția inspectorului în construcții începând cu data de (va fi precizată
 prima zi a controlului) . . . . . . . . . .
-    Vă solicităm să ne comunicați, în scris, toate informațiile referitoare la certificatele de urbanism și autorizațiile de
+Vă solicităm să ne comunicați, în scris, toate informațiile referitoare la certificatele de urbanism și autorizațiile de
 construire/desființare emise privind imobilul de la adresa menționată, precum și informații privind existența pe rolul
 instanțelor de contencios administrativ a dosarului/dosarelor în care sunt contestate aceste acte administrative.
-    Pentru efectuarea controlului de specialitate, se vor prezenta toate documentațiile ce au stat la baza emiterii certificatelor
+Pentru efectuarea controlului de specialitate, se vor prezenta toate documentațiile ce au stat la baza emiterii certificatelor
 de urbanism și a autorizațiilor de construire/desființare, inventariate.
 
 
@@ -1053,29 +1053,29 @@ INSPECTOR ȘEF JUDEȚEAN/ INSPECTOR ȘEF AL ICMB
 
 ANEXA Nr. 1.4.
 
-    ANTET
+ANTET
 
-    Către,
-    PRIMĂRIA/CONSILIUL JUDEȚEAN . . . . . . . . . .
-    Adresă poștală . . . . . . . . . .
-    Domnului/Doamnei PRIMAR/PREȘEDINTE al CONSILIULUI JUDEȚEAN . . . . . . . . . .
-    Domnului/Doamnei ARHITECT ȘEF . . . . . . . . . .
-    Prin prezenta, delegăm pe . . . . . . . . . ., inspector în construcții în cadrul Inspectoratului Județean în Construcții . . . . . .
+Către,
+PRIMĂRIA/CONSILIUL JUDEȚEAN . . . . . . . . . .
+Adresă poștală . . . . . . . . . .
+Domnului/Doamnei PRIMAR/PREȘEDINTE al CONSILIULUI JUDEȚEAN . . . . . . . . . .
+Domnului/Doamnei ARHITECT ȘEF . . . . . . . . . .
+Prin prezenta, delegăm pe . . . . . . . . . ., inspector în construcții în cadrul Inspectoratului Județean în Construcții . . . . . .
 . . . . / Inspectoratului în Construcții al Municipiului București, în vederea efectuării controlului de specialitate la . . . . . . . . .
 ., privind verificarea respectării prevederilor legale la emiterea certificatelor de urbanism
-    Controlul se efectuează:
+Controlul se efectuează:
    - în baza programului trimestrial aprobat de conducerea ISC; sau
 
-## Pagina PDF 26
+## Extras 26
 
 24
    - din dispoziția conducerii ISC sau a inspectorului șef județean al Inspectoratului Județean în Construcții . . . . . . . . . . /
 Inspectoratului în Construcții al Municipiului București . . . . . . . . . . ;
-    sau
+sau
    - din dispoziția conducerii Ministerului Dezvoltării, Lucrărilor Publice și Administrației sau ISC cu o tematică prestabilită,
-    și se va desfășura în perioada . . . . . . . . . .
-    Vă solicităm să ne puneți la dispoziție registrul de evidență a certificatelor de urbanism emise în perioada . . . . . . . . . .
-    Pentru efectuarea controlului de specialitate se vor prezenta toate documentațiile ce au stat la baza emiterii certificatelor
+și se va desfășura în perioada . . . . . . . . . .
+Vă solicităm să ne puneți la dispoziție registrul de evidență a certificatelor de urbanism emise în perioada . . . . . . . . . .
+Pentru efectuarea controlului de specialitate se vor prezenta toate documentațiile ce au stat la baza emiterii certificatelor
 de urbanism și a autorizațiilor de construire, nominalizate din registrul de evidență de către inspectorul în construcții.
 
 
@@ -1083,24 +1083,24 @@ INSPECTOR ȘEF JUDEȚEAN/INSPECTOR ȘEF AL ICMB
 
 ANEXA Nr. 1.5.
 
-    ANTET
-    (se va întocmi pentru certificatul de urbanism ce a fost emis cu "interdicția de a construi sau conține alte limitări")
+ANTET
+(se va întocmi pentru certificatul de urbanism ce a fost emis cu "interdicția de a construi sau conține alte limitări")
 
-    Către,
-    INSTITUȚIA PREFECTULUI . . . . . . . . . .
-    Adresă poștală . . . . . . . . . .
-    Domnului/Doamnei PREFECT . . . . . . . . . .
-    Primarul . . . . . . . . . . a emis Certificatul de urbanism nr. . . . . . . . . . . în scopul " . . . . . . . . . . " la adresa . . . . . . . . . .
-    Ca urmare a controlului de specialitate, efectuat de Inspectoratul Județean în Construcții . . . . . . . . . . /Inspectoratul în
+Către,
+INSTITUȚIA PREFECTULUI . . . . . . . . . .
+Adresă poștală . . . . . . . . . .
+Domnului/Doamnei PREFECT . . . . . . . . . .
+Primarul . . . . . . . . . . a emis Certificatul de urbanism nr. . . . . . . . . . . în scopul " . . . . . . . . . . " la adresa . . . . . . . . . .
+Ca urmare a controlului de specialitate, efectuat de Inspectoratul Județean în Construcții . . . . . . . . . . /Inspectoratul în
 Construcții al Municipiului București, prin inspectorii în construcții, în baza Procedurii de control al statului privind
 respectarea prevederilor legale la emiterea certificatelor de urbanism, aprobată prin Ordinul nr. . . . . . . . . . ., la emiterea
 Certificatului de urbanism nr. . . . . . . . . . ., s-a încheiat Procesul-verbal de control nr. . . . . . . . . . ., prin care s-a constatat
 încălcarea prevederilor legale.
-    Față de cele prezentate mai sus, vă înaintăm Procesul-verbal de control nr. . . . . . . . . . . în vederea analizării oportunității
+Față de cele prezentate mai sus, vă înaintăm Procesul-verbal de control nr. . . . . . . . . . . în vederea analizării oportunității
 atacării certificatului de urbanism la instanța de contencios administrativ.
-    Anexăm prezentei, în copie, Certificatul de urbanism nr. . . . . . . . . . .
+Anexăm prezentei, în copie, Certificatul de urbanism nr. . . . . . . . . . .
 
-## Pagina PDF 27
+## Extras 27
 
 25
 
@@ -1111,13 +1111,13 @@ INSPECTOR ȘEF JUDEȚEAN/INSPECTOR ȘEF AL ICMB
 
 ANEXA Nr. 1.6.
 
-    ANTET
+ANTET
 
-    Către,
-    DOMNUL/DOAMNA
-    Adresă poștală . . . . . . . . . .
-    Primarul . . . . . . . . . . a emis Certificatul de urbanism nr. . . . . . . . . . . în scopul " . . . . . . . . . . " la adresa . . . . . . . . . .
-    Ca urmare a controlului de specialitate, efectuat de Inspectoratul Județean în Construcții . . . . . . . . . . /Inspectoratul în
+Către,
+DOMNUL/DOAMNA
+Adresă poștală . . . . . . . . . .
+Primarul . . . . . . . . . . a emis Certificatul de urbanism nr. . . . . . . . . . . în scopul " . . . . . . . . . . " la adresa . . . . . . . . . .
+Ca urmare a controlului de specialitate, efectuat de Inspectoratul Județean în Construcții . . . . . . . . . . /Inspectoratul în
 Construcții al Municipiului București, prin inspectorii în construcții, în baza Procedurii de control al statului privind
 respectarea prevederilor legale la emiterea certificatelor de urbanism, aprobată prin Ordinul nr. . . . . . . . . . ., la emiterea
 Certificatului de urbanism nr. . . . . . . . . . ., s-a încheiat procesul-verbal de control nr. . . . . . . . . . . prin care s-a constatat
@@ -1130,32 +1130,32 @@ INSPECTOR ȘEF JUDEȚEAN/INSPECTOR ȘEF AL ICMB
 
 ANEXA Nr. 1.7.
 
-    ANTET
+ANTET
 
-    Către,
-    INSTITUȚIA PREFECTULUI . . . . . . . . . .
-    Adresă poștală . . . . . . . . . .
-    Domnului/Doamnei PREFECT . . . . . . . . . .
+Către,
+INSTITUȚIA PREFECTULUI . . . . . . . . . .
+Adresă poștală . . . . . . . . . .
+Domnului/Doamnei PREFECT . . . . . . . . . .
 
-## Pagina PDF 28
+## Extras 28
 
 26
-    Primarul . . . . . . . . . . a emis Certificatul de Urbanism nr. . . . . . . . . . . în scopul " . . . . . . . . . . " la adresa . . . . . . . . . .
-    Ca urmare a controlului de specialitate, efectuat de Inspectoratul Județean în Construcții . . . . . . . . . . /Inspectoratul în
+Primarul . . . . . . . . . . a emis Certificatul de Urbanism nr. . . . . . . . . . . în scopul " . . . . . . . . . . " la adresa . . . . . . . . . .
+Ca urmare a controlului de specialitate, efectuat de Inspectoratul Județean în Construcții . . . . . . . . . . /Inspectoratul în
 Construcții al Municipiului București, prin inspectorii în construcții, în baza Procedurii de control al statului privind
 respectarea prevederilor legale la emiterea certificatelor de urbanism, aprobată prin Ordinul nr. . . . . . . . . . . la emiterea
 Certificatului de urbanism nr. . . . . . . . . . ., s-a încheiat Procesul-verbal de control nr. . . . . . . . . . ., prin care s-a constatat
 încălcarea prevederilor legale.
-    Față de cele prezentate mai sus, vă înaintăm Procesul-verbal de control nr. . . . . . . . . . . în vederea luării măsurilor legale
+Față de cele prezentate mai sus, vă înaintăm Procesul-verbal de control nr. . . . . . . . . . . în vederea luării măsurilor legale
 pe care le considerați necesare.
-    Anexăm prezentei, în copie, Certificatul de urbanism nr. . . . . . . . . . .
+Anexăm prezentei, în copie, Certificatul de urbanism nr. . . . . . . . . . .
 
 
 INSPECTOR ȘEF JUDEȚEAN/INSPECTOR ȘEF AL ICMB
 Șef birou: (după caz)
 Întocmit: inspector în construcții . . . . . . . . . .
 
-## Pagina PDF 29
+## Extras 29
 
 1
 
@@ -1185,7 +1185,7 @@ Legea nr. 50/1991 și de Normele metodologice de aplicare a Legii nr. 50/1991 pr
 construcții, aprobate prin Ordinul ministrului dezvoltării regionale și locuinței nr. 839/2009, cu modificările și completările
 ulterioare, denumite în continuare Normele metodologice de aplicare a Legii nr. 50/1991.
 
-## Pagina PDF 30
+## Extras 30
 
 2
 CAPITOLUL III
@@ -1217,7 +1217,7 @@ prin Ordinul ministrului dezvoltării regionale și locuinței nr. 839/2009, cu 
 actualizare a documentațiilor de urbanism, aprobate prin Ordinul ministrului dezvoltării regionale și administrației publice
 nr. 233/2016, cu modificările și completările ulterioare;
 
-## Pagina PDF 31
+## Extras 31
 
 3
    o) Regulamentul de organizare și funcționare al Inspectoratului de Stat în Construcții - I.S.C., aprobat prin Ordinul
@@ -1250,7 +1250,7 @@ Abrevieri
    r) Unitatea administrativ teritorială - UAT;
    s) Documentația tehnică pentru autorizarea executării lucrărilor de construcții - DTAC;
 
-## Pagina PDF 32
+## Extras 32
 
 4
    t) Documentația tehnică pentru autorizarea executării lucrărilor de desființare - DTAD;
@@ -1282,7 +1282,7 @@ de înregistrare al petiției și nu se vor specifica datele de identificare ale
    (3) Autoritatea administrației publice controlate va fi notificată printr-o adresă în care va fi menționată data/perioada în
 care se va efectua controlul și se vor solicita toate informațiile referitoare la certificatele de urbanism și autorizațiile de
 
-## Pagina PDF 33
+## Extras 33
 
 5
 construire/desființare emise privind imobilul supus controlului. Adresa va fi întocmită conform modelului prevăzut în anexa
@@ -1313,7 +1313,7 @@ urbanismului, amenajării teritoriului și autorizării executării lucrărilor 
    7. în cazul în care a fost prelungită, dacă se respectă dispozițiile art. 7 alin. (6), alin. (6¹), alin. (7) și alin. (7¹) din Legea
 nr. 50/1991;
 
-## Pagina PDF 34
+## Extras 34
 
 6
    8. documentația tehnică care stă la baza autorizațiilor de construire emise pentru continuarea lucrărilor în condițiile art.
@@ -1346,7 +1346,7 @@ de fundare a construcțiilor și a masivelor de pământ", conform reglementări
 la Legea nr. 50/1991 și ale Normelor metodologice de aplicare a Legii nr. 50/1991, cu excepția situațiilor prevăzute la art.
 7 alin. (16) din Legea nr. 50/1991 și are aplicată ștampila prevăzută în "anexa nr. 5 - Model ștampilă VIZAT SPRE
 
-## Pagina PDF 35
+## Extras 35
 
 7
 NESCHIMBARE" din Normele metodologice de aplicare a Legii nr. 50/1991, pe toate piesele scrise și desenate
@@ -1378,7 +1378,7 @@ pentru autorizarea lucrărilor de construcții, făcându-se referiri la:
    1.1. plan de încadrare în teritoriu - plan de încadrare în zonă a lucrării, întocmit la scările 1:10.000, 1:5.000, 1:2.000 sau
 1:1.000, după caz, emis de oficiul de cadastru și publicitate imobiliară teritorial.
 
-## Pagina PDF 36
+## Extras 36
 
 8
    1.2. plan de situație privind amplasarea obiectivelor investiției - plan cu reprezentarea reliefului, întocmit în sistemul de
@@ -1410,7 +1410,7 @@ colectare a acestora, inclusiv indicarea materialelor din care se execută înve
 cotele tuturor nivelurilor, înălțimile determinante ale acoperișului - cotele la coamă și la cornișă -, fundațiile clădirilor
 învecinate la care se alătură construcțiile proiectate;
 
-## Pagina PDF 37
+## Extras 37
 
 9
    d) toate fațadele, cu indicarea materialelor și finisajelor, inclusiv culorile, cotate și cu indicarea racordării la nivelul
@@ -1443,7 +1443,7 @@ nr. 50/1991.
    8. reglementările tehnico-edilitare și cele privind circulațiile - pentru modernizări, extinderi de drumuri, rețele de utilități și
 altele.
 
-## Pagina PDF 38
+## Extras 38
 
 10
 
@@ -1476,7 +1476,7 @@ Legea nr. 50/1991 și se va înainta procesul - verbal de control către institu
 oportunității atacării autorizației de construire la instanța de contencios administrativ. Procesul-verbal de control se va
 înainta instituției prefectului după soluționarea plângerii prealabile, sau, în situația în care nu s-a formulat plângere
 
-## Pagina PDF 39
+## Extras 39
 
 11
 prealabilă, după împlinirea termenului de 30 de zile de la data confirmării primirii procesului-verbal de control de către
@@ -1509,7 +1509,7 @@ autorizației de desființare, constatările privind încălcarea prevederilor l
    a) controale curente, pe bază de programe trimestriale aprobate de conducerea ISC;
    b) controalele prin sondaj, efectuate din dispoziția conducerii ISC sau a conducătorilor IJC/ICMB;
 
-## Pagina PDF 40
+## Extras 40
 
 12
    c) controale tematice dispuse de conducerea Ministerului Dezvoltării, Lucrărilor Publice și Administrației sau ISC, cu o
@@ -1540,7 +1540,7 @@ nr. 50/1991.
    2. conține semnăturile prevăzute la art. 7 alin. (13) din Legea nr. 50/1991;
    3. este emisă în termenul prevăzut la art. 7 alin. (1) și alin. (3²) din Legea nr. 50/1991;
 
-## Pagina PDF 41
+## Extras 41
 
 13
    4. este emisă cu respectarea competențelor de emitere, conform art. 4 din Legea nr. 50/1991, după caz. Se va solicita
@@ -1573,7 +1573,7 @@ din Normele metodologice de aplicare a Legii nr. 50/1991, pe toate piesele scris
    1. lista și semnăturile proiectanților.
    2. memoriu ce va conține:
 
-## Pagina PDF 42
+## Extras 42
 
 14
    2.1. date generale - descrierea construcției care urmează să fie desființată:
@@ -1606,7 +1606,7 @@ alimentare cu apă și canalizare.
 existente, cu indicarea cotelor, suprafețelor și a materialelor existente:
    a) planurile tuturor nivelurilor și planul acoperișului;
 
-## Pagina PDF 43
+## Extras 43
 
 15
    b) principalele secțiuni: transversală, longitudinală, alte secțiuni caracteristice, după caz;
@@ -1639,7 +1639,7 @@ prevăzute la art. 22 și art. 23, precum și cu excepția constatărilor de la 
 în vederea analizării necesității și oportunității atacării autorizației de desființare la instanța de contencios administrativ,
 prin adresă întocmită în conformitate cu modelul prevăzut în anexa nr. 2.6. Procesul-verbal de control se va înainta
 
-## Pagina PDF 44
+## Extras 44
 
 16
 instituției prefectului după soluționarea plângerii prealabile, sau, în situația în care nu s-a formulat plângere prealabilă, după
@@ -1671,7 +1671,7 @@ verifica și prevederile de la Secțiunea 1 și se vor dispune măsurile de la S
    Art. 29. -   În procesul-verbal de control la capitolul măsuri nu se vor menționa sancțiunile, acestea urmând a fi aplicate
 prin procesul-verbal de constatare și sancționare a contravențiilor.
 
-## Pagina PDF 45
+## Extras 45
 
 17
 SECȚIUNEA 5
@@ -1704,7 +1704,7 @@ originalul pe fiecare pagină. Documentele transmise vor fi inventariate și pre
 atribuții de control la data menționată în adresa prevăzută la alin. (3) se va întocmi proces - verbal de control conform
 modelului prevăzut în anexa nr. 2.2. Pentru neducerea la îndeplinire a măsurii dispuse prin PVC întocmit având în vedere
 
-## Pagina PDF 46
+## Extras 46
 
 18
 contravenția prevăzută la art. 26 alin. (1) lit. k) din Legea nr. 50/1991, se va sancționa conform art. 26 alin. (2) din Legea
@@ -1737,7 +1737,7 @@ conform anexei nr. 2 la Normele metodologice de aplicare a Legii nr. 50/1991;
    7. se va verifica dacă lucrările propuse se încadrează în caracterul provizoriu, așa cum este prevăzut în Legea nr.
 50/1991.
 
-## Pagina PDF 47
+## Extras 47
 
 19
    C. documentația tehnică - DT conține piese scrise și desenate în funcție de tipul construcției provizorii, dacă este
@@ -1769,7 +1769,7 @@ prefectului după soluționarea plângerii prealabile, sau, în situația în ca
 împlinirea termenului de 30 de zile de la data confirmării primirii procesului-verbal de control de către autoritatea controlată/
 beneficiarul autorizației de construire.
 
-## Pagina PDF 48
+## Extras 48
 
 20
    Art. 37. -   În cazul în care s-a dispus măsura completării documentației conform prevederilor art. 35, dacă la împlinirea
@@ -1799,7 +1799,7 @@ prin procesul-verbal de constatare și sancționare a contravențiilor.
 SECȚIUNEA 7
 Autorizarea executării lucrărilor de construcții în regim de urgență - mod de lucru
 
-## Pagina PDF 49
+## Extras 49
 
 21
    Art. 41. -   Prezenta secțiune stabilește metodologia de control privind verificarea prevederilor legale la emiterea
@@ -1832,7 +1832,7 @@ modelului prevăzut în anexa nr. 2.2. la prezenta procedură. Pentru neducerea 
 art. 26 alin. (2) din Legea nr. 50/1991.
    Art. 43. -   În activitatea de control se va verifica dacă autorizația de construire în regim de urgență:
 
-## Pagina PDF 50
+## Extras 50
 
 22
    1. este redactată pe formularul-model F.11 din anexa nr. 1 la Normele metodologice de aplicare a Legii nr. 50/1991;
@@ -1865,7 +1865,7 @@ nr. 2.6. Procesul-verbal de control se va înainta instituției prefectului dup�
 în care nu s-a formulat plângere prealabilă, după împlinirea termenului de 30 de zile de la data confirmării primirii
 procesului-verbal de control de către autoritatea controlată/ beneficiarul autorizației de construire.
 
-## Pagina PDF 51
+## Extras 51
 
 23
 
@@ -1897,7 +1897,7 @@ de cercetare penală.
    Art. 54. -   În cazul în care au fost constatate neconformități, cu excepția celor pentru care s-a dispus atenționarea
 factorilor răspunzători în vederea prevenirii repetării cu privire la autorizația de construire/desființare, se va notifica
 
-## Pagina PDF 52
+## Extras 52
 
 24
 beneficiarul autorizației de construire/desființare. Adresa de notificare se va întocmi conform modelului prevăzut în anexa
@@ -1930,7 +1930,7 @@ al ICMB.
 SECȚIUNEA 11
 Înregistrarea și trasabilitatea documentelor
 
-## Pagina PDF 53
+## Extras 53
 
 25
 
@@ -1963,7 +1963,7 @@ modelului prevăzut în anexa nr. 2.7.
    a) e) înaintează PVC expertului, de la nivelul IJC/ICMB în vederea încărcării în sistemul informatic al ISC a versiunii cu
 viza cu sau fără obiecțiuni;
 
-## Pagina PDF 54
+## Extras 54
 
 26
    f) restituie PVC întocmitorului;
@@ -2004,7 +2004,7 @@ Unitatea controlată: . . . . . . . . . .
 
 Nr . . . . . . . . . . Data . . . . . . . . . .
 
-## Pagina PDF 55
+## Extras 55
 
 27
 PROCES -VERBAL DE CONTROL
@@ -2050,7 +2050,7 @@ la: UAT Județ/Municipiu/Oraș/Comună . . . . . . . . . .
 Președinte/primar
 Adresa: . . . . . . . . . .
 
-## Pagina PDF 56
+## Extras 56
 
 28
 Secretar
@@ -2100,7 +2100,7 @@ nr.
 . . . . . . . . . .
 11. ASPECTE VERIFICATE:
 
-## Pagina PDF 57
+## Extras 57
 
 29
 DA
@@ -2146,7 +2146,7 @@ teren și/sau construcții
 B.3b există extrasul de plan cadastral actualizat/ ortofotoplan
 B.3c există extras de carte funciară de informare, actualizat
 
-## Pagina PDF 58
+## Extras 58
 
 30
 B.4+B.5 există avizele, acordurile, punctul de vedere al
@@ -2198,7 +2198,7 @@ Aviz...
 
 Studiu...
 
-## Pagina PDF 59
+## Extras 59
 
 31
 B.6.
@@ -2246,7 +2246,7 @@ C.I.2.1. Memorii pe specialități
 C.I.2.2 Date și indici care caracterizează investiția proiectată,
 cuprinși în anexa la cererea pentru autorizare
 
-## Pagina PDF 60
+## Extras 60
 
 32
 C.I.2.3. Devizul general al lucrărilor
@@ -2283,7 +2283,7 @@ Dotări și instalații tehnologice - Scheme ale fluxului
 tehnologic
 C.III.Plan general DTOE, după caz
 
-## Pagina PDF 61
+## Extras 61
 
 33
 C.IV. piesele scrise și desenate sunt însușite și semnate de
@@ -2331,7 +2331,7 @@ Răspunde:
 Prezentul proces-verbal, având . . . . . . . . . . pagini, a fost întocmit în 2 (două) exemplare, câte unul pentru fiecare
 parte semnatară. Va fi adus la cunoștința tuturor semnatarilor autorizației de construire/desființare.
 
-## Pagina PDF 62
+## Extras 62
 
 34
 SEMNĂTURI
@@ -2380,7 +2380,7 @@ De către personalul cu atribuții de control: (numele și prenumele)
 Nr. legitimație
 1. BAZA LEGALĂ A CONTROLULUI*:
 
-## Pagina PDF 63
+## Extras 63
 
 35
 a) Legea nr. 50/1991 privind autorizarea executării lucrărilor de construcții, republicată, cu modificările și completările
@@ -2432,7 +2432,7 @@ construire/desființare (AC/AD)
 Numele și prenumele
 Calitatea
 
-## Pagina PDF 64
+## Extras 64
 
 36
 6. NU S-AU PREZENTAT următoarele documente solicitate la control în baza delegației nr . . . . . . . . . . și prin adresa
@@ -2502,28 +2502,28 @@ vor fi actualizate în funcție de modificările legislative intervenite
 
 ANEXA Nr. 2.3.
 
-    ANTET
+ANTET
 
-    Către,
-    PRIMĂRIA/CONSILIUL JUDEȚEAN . . . . . . . . . .
-    Adresă poștală . . . . . . . . . .
-    Domnului/Doamnei PRIMAR/PREȘEDINTE al CONSILIULUI JUDEȚEAN . . . . . . . . . .
-    Domnului/Doamnei ARHITECT ȘEF . . . . . . . . . .
-    Prin prezenta, delegăm pe . . . . . . . . . ., inspector în construcții în cadrul Inspectoratului Județean în Construcții . . . . . .
+Către,
+PRIMĂRIA/CONSILIUL JUDEȚEAN . . . . . . . . . .
+Adresă poștală . . . . . . . . . .
+Domnului/Doamnei PRIMAR/PREȘEDINTE al CONSILIULUI JUDEȚEAN . . . . . . . . . .
+Domnului/Doamnei ARHITECT ȘEF . . . . . . . . . .
+Prin prezenta, delegăm pe . . . . . . . . . ., inspector în construcții în cadrul Inspectoratului Județean în Construcții . . . . . .
 . . . . /Inspectoratului în Construcții al Municipiului București, în vederea efectuării controlului de specialitate la . . . . . . . . .
 ., privind verificarea respectării prevederilor legale la emiterea certificatelor de urbanism și a autorizațiilor de
 construire/desființare la adresa . . . . . . . . . .
 
-## Pagina PDF 65
+## Extras 65
 
 37
-    Controlul se efectuează ca urmare a . . . . . . . . . . și se va desfășura în perioada . . . . . . . . . .
-    Documentele supuse controlului vor fi puse la dispoziția inspectorului în construcții începând cu data de (va fi precizată
+Controlul se efectuează ca urmare a . . . . . . . . . . și se va desfășura în perioada . . . . . . . . . .
+Documentele supuse controlului vor fi puse la dispoziția inspectorului în construcții începând cu data de (va fi precizată
 prima zi a controlului) . . . . . . . . . .
-    Vă solicităm să ne comunicați, în scris, toate informațiile referitoare la certificatele de urbanism și autorizațiile de
+Vă solicităm să ne comunicați, în scris, toate informațiile referitoare la certificatele de urbanism și autorizațiile de
 construire/desființare emise privind imobilul de la adresa menționată, precum și informații privind existența pe rolul
 instanțelor de contencios administrativ a dosarului/dosarelor în care sunt contestate aceste acte administrative.
-    Pentru efectuarea controlului de specialitate, se vor prezenta toate documentațiile ce au stat la baza emiterii certificatelor
+Pentru efectuarea controlului de specialitate, se vor prezenta toate documentațiile ce au stat la baza emiterii certificatelor
 de urbanism și a autorizațiilor de construire/desființare, inventariate.
 
 
@@ -2533,31 +2533,31 @@ INSPECTOR ȘEF JUDEȚEAN/ INSPECTOR ȘEF AL ICMB
 
 ANEXA Nr. 2.4.
 
-    ANTET
+ANTET
 
-    Către,
-    PRIMĂRIA/CONSILIUL JUDEȚEAN . . . . . . . . . .
-    Adresă poștală . . . . . . . . . .
-    Domnului/Doamnei PRIMAR/PREȘEDINTE al CONSILIULUI JUDEȚEAN . . . . . . . . . .
-    Domnului/Doamnei ARHITECT ȘEF . . . . . . . . . .
-    Prin prezenta, delegăm pe . . . . . . . . . ., inspector în construcții în cadrul Inspectoratului Județean în Construcții . . . . . .
+Către,
+PRIMĂRIA/CONSILIUL JUDEȚEAN . . . . . . . . . .
+Adresă poștală . . . . . . . . . .
+Domnului/Doamnei PRIMAR/PREȘEDINTE al CONSILIULUI JUDEȚEAN . . . . . . . . . .
+Domnului/Doamnei ARHITECT ȘEF . . . . . . . . . .
+Prin prezenta, delegăm pe . . . . . . . . . ., inspector în construcții în cadrul Inspectoratului Județean în Construcții . . . . . .
 . . . . / Inspectoratului în Construcții al Municipiului București, în vederea efectuării controlului de specialitate la . . . . . . . . .
 ., privind verificarea respectării prevederilor legale la emiterea certificatelor de urbanism și a autorizațiilor de
 construire/desființare.
-    Controlul se efectuează:
+Controlul se efectuează:
    - în baza programului trimestrial aprobat de conducerea ISC; sau
    - din dispoziția conducerii ISC sau a inspectorului șef județean al Inspectoratului Județean în Construcții . . . . . . . . . .
 /Inspectoratului în Construcții al Municipiului București;
 
-## Pagina PDF 66
+## Extras 66
 
 38
-    sau
+sau
    - din dispoziția conducerii Ministerului Dezvoltării, Lucrărilor Publice și Administrației sau ISC, cu o tematică prestabilită
-    și se va desfășura în perioada . . . . . . . . . .
-    Vă solicităm să ne puneți la dispoziție registrul de evidență a autorizațiilor de construire/desființare emise în perioada . .
+și se va desfășura în perioada . . . . . . . . . .
+Vă solicităm să ne puneți la dispoziție registrul de evidență a autorizațiilor de construire/desființare emise în perioada . .
 . . . . . . . .
-    Pentru efectuarea controlului de specialitate, se vor prezenta toate documentațiile ce au stat la baza emiterii certificatelor
+Pentru efectuarea controlului de specialitate, se vor prezenta toate documentațiile ce au stat la baza emiterii certificatelor
 de urbanism și a autorizațiilor de construire, nominalizate din registrul de evidență de către inspectorul în construcții.
 
 
@@ -2592,7 +2592,7 @@ De către personalul cu atribuții de control: (numele și prenumele)
 Nr. legitimație
 1. BAZA LEGALĂ A CONTROLULUI*:
 
-## Pagina PDF 67
+## Extras 67
 
 39
 a) Legea nr. 50/1991 privind autorizarea executării lucrărilor de construcții, republicată, cu modificările și completările
@@ -2639,7 +2639,7 @@ privind verificarea respectării prevederilor legale la emiterea autorizațiilor
 Numele și prenumele
 Calitatea
 
-## Pagina PDF 68
+## Extras 68
 
 40
 6. S-AU PREZENTAT următoarele documente solicitate pentru completare prin PVC nr . . . . . . . . . .
@@ -2669,31 +2669,31 @@ vor fi actualizate în funcție de modificările legislative intervenite
 
 ANEXA Nr. 2.6.
 
-    ANTET
+ANTET
 
-    Către,
-    INSTITUȚIA PREFECTULUI . . . . . . . . . .
-    Adresă poștală . . . . . . . . . .
-    Domnului/Doamnei PREFECT . . . . . . . . . .
-    Primarul . . . . . . . . . . a emis Certificatul de Urbanism/Autorizația de construire/desființare nr. . . . . . . . . . . în scopul/pentru
+Către,
+INSTITUȚIA PREFECTULUI . . . . . . . . . .
+Adresă poștală . . . . . . . . . .
+Domnului/Doamnei PREFECT . . . . . . . . . .
+Primarul . . . . . . . . . . a emis Certificatul de Urbanism/Autorizația de construire/desființare nr. . . . . . . . . . . în scopul/pentru
 " . . . . . . . . . . " la adresa . . . . . . . . . .
-    Inspectoratul Județean în Construcții . . . . . . . . . . /Inspectoratul în Construcții al Municipiului București, prin inspectorii
+Inspectoratul Județean în Construcții . . . . . . . . . . /Inspectoratul în Construcții al Municipiului București, prin inspectorii
 în construcții, a efectuat un control având ca obiect verificarea respectării prevederilor legale la emiterea Certificatului de
 urbanism/Autorizației de construire/desființare nr. . . . . . . . . . .
 
-## Pagina PDF 69
+## Extras 69
 
 41
-    Ca urmare a controlului de specialitate, efectuat în baza Procedurii de control al statului privind respectarea prevederilor
+Ca urmare a controlului de specialitate, efectuat în baza Procedurii de control al statului privind respectarea prevederilor
 legale la emiterea certificatelor de urbanism/autorizațiilor de construire/desființare, aprobate prin Ordinului nr. . . . . . . . . . .,
 cu privire la respectarea prevederilor legale la emiterea Certificatului de urbanism/Autorizației de construire/desființare nr.
 . . . . . . . . . ., s-au încheiat Procesele-verbale de control nr. . . . . . . . . . ., prin care s-a constatat încălcarea prevederilor
 legale.
-    Față de cele prezentate mai sus și având în vedere prevederile art. 12 alin. (1) din Legea nr. 50/1991 și ale Legii
+Față de cele prezentate mai sus și având în vedere prevederile art. 12 alin. (1) din Legea nr. 50/1991 și ale Legii
 contenciosului administrativ nr. 554/2004, Autorizația de construire nr..........., emisă cu încălcarea prevederilor legale,
 poate fi anulată de către instanța de contencios administrativ, ca urmare a introducerii acțiunii de către prefect, în urma
 activității de control a Inspectoratului de Stat în Construcții.
-    Anexăm prezentei, în copie, Procesul - verbal/ Procesele - verbale de control nr . . . . . . . . . . și Certificatul de
+Anexăm prezentei, în copie, Procesul - verbal/ Procesele - verbale de control nr . . . . . . . . . . și Certificatul de
 urbanism/Autorizația de construire/desființare nr. . . . . . . . . . .
 
 
@@ -2703,20 +2703,20 @@ INSPECTOR ȘEF JUDEȚEAN/ INSPECTOR ȘEF AL ICMB
 
 ANEXA Nr. 2.7.
 
-    ANTET
+ANTET
 
-    Către,
-    DOMNUL/DOAMNA
-    Adresă poștală . . . . . . . . . .
-    Primarul . . . . . . . . . . a emis Certificatul de urbanism nr. . . . . . . . . . . în scopul " . . . . . . . . . . " și Autorizația de
+Către,
+DOMNUL/DOAMNA
+Adresă poștală . . . . . . . . . .
+Primarul . . . . . . . . . . a emis Certificatul de urbanism nr. . . . . . . . . . . în scopul " . . . . . . . . . . " și Autorizația de
 construire/desființare nr. . . . . . . . . . . la adresa . . . . . . . . . .
-    Ca urmare a controlului de specialitate, efectuat de Inspectoratul Județean în Construcții . . . . . . . . . . /Inspectoratul în
+Ca urmare a controlului de specialitate, efectuat de Inspectoratul Județean în Construcții . . . . . . . . . . /Inspectoratul în
 Construcții al Municipiului București, prin inspectorii în construcții, în baza Procedurii de control al statului privind
 respectarea prevederilor legale la emiterea certificatelor de urbanism și Procedurii de control al statului privind respectarea
 prevederilor legale la emiterea autorizațiilor de construire/desființare, aprobate prin Ordinul nr. . . . . . . . . . . și nr. . . . . . . .
 . . ., la emiterea Certificatului de urbanism nr. . . . . . . . . . . și la emiterea Autorizației de construire/desființare nr. . . . . . . . .
 
-## Pagina PDF 70
+## Extras 70
 
 42
 . ., s-au încheiat procese-verbale de control nr. ... și nr. ..., prin care s-a constatat încălcarea prevederilor legale, proces-
@@ -2727,7 +2727,7 @@ INSPECTOR ȘEF JUDEȚEAN/ INSPECTOR ȘEF AL ICMB
 Șef birou: (după caz)
 Întocmit: inspector în construcții . . . . . . . . . .
 
-## Pagina PDF 71
+## Extras 71
 
 1
 
@@ -2758,7 +2758,7 @@ respectate cerințele specifice prevăzute de Legea nr. 350/2001 privind amenaja
 aprobate prin Ordinul viceprim-ministrului, ministrul dezvoltării regionale și administrației publice nr. 233/2016, cu
 modificările și completările ulterioare, denumite în continuare Norme metodologice.
 
-## Pagina PDF 72
+## Extras 72
 
 2
 CAPITOLUL III
@@ -2789,7 +2789,7 @@ ale documentațiilor de amenajare a teritoriului și de urbanism pentru zonele d
    n) Hotărârea Guvernului nr. 525/1996 pentru aprobarea Regulamentului general de urbanism, cu modificările și
 completările ulterioare;
 
-## Pagina PDF 73
+## Extras 73
 
 3
    o) Hotărârea Guvernului nr. 525/2013 pentru aprobarea atribuțiilor generale și specifice, a structurii organizatorice și a
@@ -2820,7 +2820,7 @@ modificările ulterioare;
 privind dobândirea dreptului de semnătură pentru documentațiile de amenajare a teritoriului și de urbanism și a
 Regulamentului referitor la organizarea și funcționarea Registrului Urbaniștilor din România;
 
-## Pagina PDF 74
+## Extras 74
 
 4
    z) Regulamentul de organizare și funcționare al Inspectoratului de Stat în Construcții - I.S.C., aprobat prin Ordinul
@@ -2853,7 +2853,7 @@ Procedura de control
    Art. 5. -   (1) Prezenta procedură reglementează controlul statului privind:
    a) Avizarea și aprobarea documentației de urbanism - plan urbanistic general;
 
-## Pagina PDF 75
+## Extras 75
 
 5
    b) Avizarea și aprobarea documentației de urbanism - plan urbanistic zonal;
@@ -2884,7 +2884,7 @@ originalul pe fiecare pagină. Documentele transmise vor fi inventariate și vor
 urbanism, nu se mai efectuează controlul privind respectarea prevederilor legale, având în vedere învestirea instanței de
 judecată privind controlul judecătoresc al legalității emiterii acesteia.
 
-## Pagina PDF 76
+## Extras 76
 
 6
 SECȚIUNEA 1
@@ -2917,7 +2917,7 @@ din Legea nr. 350/2001;
    1. sunt elaborate și sunt conform reglementărilor în vigoare următoarele studii de fundamentare, conform anexei nr. 2
 din Normele metodologice și anume:
 
-## Pagina PDF 77
+## Extras 77
 
 7
    1.1. studii de fundamentare cu caracter analitic:
@@ -2949,7 +2949,7 @@ din Normele metodologice și anume:
    b) regulamentul local de urbanism corelează și detaliază, sub formă de prescripții: permisivități și restricții, reglementările
 PUG din planșele desenate și e întocmit în conformitate cu Ghidul privind elaborarea și aprobarea regulamentelor locale
 
-## Pagina PDF 78
+## Extras 78
 
 8
 de urbanism - Indicativ GM-007- 2000, aprobat prin Ordinul ministrului lucrărilor publice și amenajării teritoriului nr.
@@ -2982,7 +2982,7 @@ după caz.
 Externe, Serviciul de Protecție și Pază, Serviciul de Telecomunicații Speciale, după caz;
    f) altele, în funcție de specificul unității administrativ-teritoriale.
 
-## Pagina PDF 79
+## Extras 79
 
 9
    2.3.3 se verifică dacă prevederile avizelor/acordurilor au fost preluate în documentația PUG. Nu se vor face mențiuni în
@@ -3014,7 +3014,7 @@ atenuarea riscurilor, utilizarea terenurilor și realizarea construcțiilor în 
    f) stabilirea și delimitarea zonelor cu interdicție temporară și definitivă de construire;
    g) delimitarea zonelor în care se preconizează operațiuni urbanistice de regenerare urbană.
 
-## Pagina PDF 80
+## Extras 80
 
 10
    3. PUG dacă au fost identificate zone pentru care se pot institui reglementări ce nu pot fi modificate prin planuri urbanistice
@@ -3046,7 +3046,7 @@ se sancționează persoanele responsabile prin procesul-verbal de constatare și
 numai dacă aspectele sesizate nu constituie fapte care potrivit legii atrag răspunderea penală a autorilor acestora.
    4. Dispoziții finale
 
-## Pagina PDF 81
+## Extras 81
 
 11
    Art. 13. -   (1) Documentația de urbanism PUG, aflată în valabilitate și în termenul de prescripție prevăzut la art. 64 alin.
@@ -3079,7 +3079,7 @@ anexa nr. 1 la Normele metodologice;
    4. avizul de oportunitate este întocmit în conformitate cu prevederile formularelor F1, F2, F3, din anexa 1 la Normele
 metodologice, aprobat conform competențelor, după caz;
 
-## Pagina PDF 82
+## Extras 82
 
 12
    5. există avizul UAT de bază solicitat conform prevederilor art. 32 alin. 1 lit. c) din Legea nr. 350/2001, întocmit în
@@ -3112,7 +3112,7 @@ sarcina autorității publice locale;
 utilităților.
    2. prin avizul de oportunitate s-au stabilit următoarele:
 
-## Pagina PDF 83
+## Extras 83
 
 13
    a) teritoriul care urmează să fie reglementat prin Planul urbanistic zonal;
@@ -3144,7 +3144,7 @@ transporturilor, construcțiilor și turismului nr. 562/2003, așa cum e prevăz
    4.1.2 planul de acțiune pentru implementarea investițiilor propuse prin planul de urbanism zonal, conform avizului de
 oportunitate prevăzut la art. 32 alin. (3) din Legea nr. 350/2001, evidențiază categoriile de costuri ce vor fi suportate de
 
-## Pagina PDF 84
+## Extras 84
 
 14
 investitorii privați și categoriile de costuri ce vor cădea în sarcina autorității publice locale, precum și etapizarea realizării
@@ -3176,7 +3176,7 @@ turismului nr. 562/2003, așa cum e prevăzut la art. 18 alin. (8) din Normele m
    e) propuneri de ilustrare urbanistică a zonei studiate, la aceeași scară cu planșa situației existente sau la scară redusă;
    f) alte planșe - cartograme, scheme, grafice, după caz.
 
-## Pagina PDF 85
+## Extras 85
 
 15
    5. avize, acorduri - solicitate conform legii, în funcție de condițiile specifice ale amplasamentului și natura obiectivului de
@@ -3208,7 +3208,7 @@ numărul de locuri de parcare necesare investiției;
 
 2. Măsuri
 
-## Pagina PDF 86
+## Extras 86
 
 16
    Art. 18. -   În cazul încălcării prevederilor legale, pentru constatările prevăzute la art. 17 se vor sancționa factorii
@@ -3239,7 +3239,7 @@ numai dacă aspectele sesizate nu constituie fapte care potrivit legii atrag ră
    (2) Dispozițiile prevăzute la alin. (1) nu se aplică în cazul solicitărilor formulate de către intanțele de judecată și organele
 de cercetare penală.
 
-## Pagina PDF 87
+## Extras 87
 
 17
    Art. 23. -   În cazul în care se constată fapte care atrag răspunderea penală, se va informa structura cu atribuții juridice
@@ -3271,7 +3271,7 @@ ministrului dezvoltării regionale și turismului nr. 2.701/2010;
 se verifică dacă pe piesele scrise și desenate este aplicată ștampila emisă de RUR, care confirmă dreptul de a proiecta și
 semna documentațiile de urbanism PUD, precum și competența de semnare a documentațiilor de urbanism;
 
-## Pagina PDF 88
+## Extras 88
 
 18
    6. există dovada achitării tarifului de exercitare a dreptului de semnătură în conformitate cu prevederile art. 56 alin. (6)
@@ -3304,7 +3304,7 @@ prevederile legale specifice domeniilor pentru care au fost emise.
    C. Se verifică dacă sunt respectate prevederile certificatului de urbanism, ale documentației de urbanism de rang superior
 și dacă se încadrează în prevederile art. 32 alin. (5), lit. b) și art. 48 din Legea 350/2001, referitoare la:
 
-## Pagina PDF 89
+## Extras 89
 
 19
    1. regimul de construire;
@@ -3336,7 +3336,7 @@ Urbaniștilor din România.
 se sancționează persoanele responsabile prin procesul-verbal de constatare și sancționare a contravențiilor, care se va
 întocmi cu respectarea prevederilor Ordonanței Guvernului nr. 2/2001.
 
-## Pagina PDF 90
+## Extras 90
 
 20
    Art. 30. -   Sancțiunile contravenționale se aplică numai dacă abaterile constatate nu au mai fost sancționate anterior și
@@ -3369,7 +3369,7 @@ controlate.
 toate informațiile suport.
    Art. 38. -   Se vor consemna toate documentele prezentate cu denumirea, data și numărul de înregistrare.
 
-## Pagina PDF 91
+## Extras 91
 
 21
    Art. 39. -   Se vor consemna constatările și neconformitățile raportate la prevederile legislației în vigoare la data aprobării
@@ -3402,7 +3402,7 @@ Responsabilități și răspunderi în derularea activității
    c) întocmește PVC;
    d) semnează și ștampilează PVC;
 
-## Pagina PDF 92
+## Extras 92
 
 22
    e) înaintează prin e-mail, cât și fizic, la mapă, inspectorului șef județean/șefului de birou, PVC în vederea verificării;
@@ -3435,7 +3435,7 @@ IJC/ICMB având timp de păstrare în conformitate cu nomenclatorul de arhivare 
    b) anexa nr. 3.2. - model proces-verbal de control PUZ;
    c) anexa nr. 3.3. - model proces-verbal de control PUD;
 
-## Pagina PDF 93
+## Extras 93
 
 23
    d) anexa nr. 3.4. - model adresă de anunțare a controlului;
@@ -3483,7 +3483,7 @@ De către personalul cu atribuții de control: (numele și prenumele)
 Nr. legitimație
 1. Baza legală a controlului*:
 
-## Pagina PDF 94
+## Extras 94
 
 24
 a) Legea nr. 350/2001 privind amenajarea teritoriului și urbanismul, cu modificările și completările ulterioare;
@@ -3531,7 +3531,7 @@ w) Ordinul ministrului lucrărilor publice și amenajării teritoriului nr. 21/2
 privind elaborarea și aprobarea regulamentelor locale de urbanism - Indicativ GM-007-2000;
 x) Ordinul ministrului dezvoltării regionale și turismului nr. 2701/2010 pentru aprobarea Metodologiei de informare și
 
-## Pagina PDF 95
+## Extras 95
 
 25
 consultare a publicului cu privire la elaborarea sau revizuirea planurilor de amenajare a teritoriului și de urbanism, cu
@@ -3545,7 +3545,7 @@ ulterioare;
 aa) reglementări tehnice - regulamente, proceduri, specificații, normative, instrucțiuni, ghiduri, metodologii, manuale și
 altele.
 
-## Pagina PDF 96
+## Extras 96
 
 26
 
@@ -3588,7 +3588,7 @@ conformitate cu prevederile art. 56 alin. (6) din Legea nr. 350/2001
 
 B. Structura și conținutul documentației de urbanism PUG
 
-## Pagina PDF 97
+## Extras 97
 
 27
 1.1. studii de fundamentare cu caracter analitic/prospectiv, după caz:
@@ -3627,7 +3627,7 @@ prospectiv - obligatoriu
 
 a2) strategia de dezvoltare spațială - obligatoriu
 
-## Pagina PDF 98
+## Extras 98
 
 28
 a3) elemente de mobilitate urbană - existente și propuse, după caz
@@ -3671,7 +3671,7 @@ j) rețeaua majoră de circulații; sistem integrat de transport public;
 modele de mobilitate și zonificare specifică, staționare, după caz
 2.3. AVIZE, ACORDURI - solicitate conform legii și emise de:
 
-## Pagina PDF 99
+## Extras 99
 
 29
 Emitent
@@ -3719,7 +3719,7 @@ d) delimitarea zonelor afectate de servituți publice
 e) modernizarea și dezvoltarea infrastructurii tehnico-
 edilitare
 
-## Pagina PDF 100
+## Extras 100
 
 30
 f) stabilirea zonelor protejate și de protecție a monumentelor
@@ -3767,7 +3767,7 @@ format analogic, la scara 1/5.000.
 9. NECONFORMITĂȚI CONSTATATE:
 ABATERI FAȚĂ DE:
 
-## Pagina PDF 101
+## Extras 101
 
 31
 9.1.
@@ -3821,12 +3821,12 @@ PROCES-VERBAL DE CONTROL
 De către personalul cu atribuții de control: (numele și prenumele)
 Nr. legitimație
 
-## Pagina PDF 102
+## Extras 102
 
 32
 1. Baza legală a controlului*:
 
-## Pagina PDF 103
+## Extras 103
 
 33
 a) Legea nr. 350/2001 privind amenajarea teritoriului și urbanismul, cu modificările și completările ulterioare;
@@ -3874,7 +3874,7 @@ w) Ordinul ministrului lucrărilor publice și amenajării teritoriului nr. 21/2
 privind elaborarea și aprobarea regulamentelor locale de urbanism - Indicativ GM-007-2000;
 x) Ordinul ministrului dezvoltării regionale și turismului nr. 2701/2010 pentru aprobarea Metodologiei de informare și
 
-## Pagina PDF 104
+## Extras 104
 
 34
 consultare a publicului cu privire la elaborarea sau revizuirea planurilor de amenajare a teritoriului și de urbanism, cu
@@ -3888,7 +3888,7 @@ ulterioare;
 aa) reglementări tehnice - regulamente, proceduri, specificații, normative, instrucțiuni, ghiduri, metodologii, manuale și
 altele.
 
-## Pagina PDF 105
+## Extras 105
 
 35
 
@@ -3934,7 +3934,7 @@ Observații / nr. document
 2. s-a stabilit, prin hotărârea de aprobare a documentației, durata de
 valabilitate a PUZ, conform art. 56 alin (4) din Legea nr. 350/2001
 
-## Pagina PDF 106
+## Extras 106
 
 36
 3. cererea pentru emiterea avizului de oportunitate este completată
@@ -3980,7 +3980,7 @@ verifica dacă sunt respectate prevederile art.
 32 alin. (7) și alin. (10) din lege. și ale anexei 2 din Regulamentul
 General de Urbanism
 
-## Pagina PDF 107
+## Extras 107
 
 37
 d) dotările de interes public necesare, asigurarea accesurilor, parcajelor,
@@ -4031,7 +4031,7 @@ transporturilor, construcțiilor și turismului nr. 562/2003, după caz
 
 4.2.PIESE DESENATE
 
-## Pagina PDF 108
+## Extras 108
 
 38
 a) încadrarea în localitate a zonei ce face obiectul PUZ (relaționarea cu
@@ -4079,7 +4079,7 @@ Observații
 
 5. coeficientul de utilizare a terenului
 
-## Pagina PDF 109
+## Extras 109
 
 39
 6. POT
@@ -4127,7 +4127,7 @@ Prenumele . . . . . . . . . .
    * actele normative/reglementările tehnice menționate ca temei legal al controlului, al constatărilor și măsurilor dispuse
 vor fi actualizate în funcție de modificările legislative intervenite
 
-## Pagina PDF 110
+## Extras 110
 
 40
 ANEXA Nr. 3.3
@@ -4159,7 +4159,7 @@ prenumele)
 Nr. legitimație
 1. Baza legală a controlului*:
 
-## Pagina PDF 111
+## Extras 111
 
 41
 a) Legea nr. 350/2001 privind amenajarea teritoriului și urbanismul, cu modificările și completările ulterioare;
@@ -4207,7 +4207,7 @@ w) Ordinul ministrului lucrărilor publice și amenajării teritoriului nr. 21/2
 privind elaborarea și aprobarea regulamentelor locale de urbanism - Indicativ GM-007-2000;
 x) Ordinul ministrului dezvoltării regionale și turismului nr. 2701/2010 pentru aprobarea Metodologiei de informare și
 
-## Pagina PDF 112
+## Extras 112
 
 42
 consultare a publicului cu privire la elaborarea sau revizuirea planurilor de amenajare a teritoriului și de urbanism, cu
@@ -4221,7 +4221,7 @@ ulterioare;
 aa) reglementări tehnice - regulamente, proceduri, specificații, normative, instrucțiuni, ghiduri, metodologii, manuale și
 altele.
 
-## Pagina PDF 113
+## Extras 113
 
 43
 2. CONTROLUL s-a efectuat în perioada
@@ -4269,7 +4269,7 @@ Observații / nr. document
 3. avizul arhitectului-șef - Plan urbanistic de detaliu - cu planșa de
 reglementări urbanistice anexată și vizată spre neschimbare
 
-## Pagina PDF 114
+## Extras 114
 
 44
 4. avizul arhitectului-șef redactat în conformitate cu prevederile
@@ -4311,7 +4311,7 @@ g) ilustrarea urbanistică a soluției propuse
 obiectivului de investiții, aflate în termenul de valabilitate la depunerea documentației spre aprobare prin hotărâre de
 consiliul județean/local/Consiliul General al Municipiului București
 
-## Pagina PDF 115
+## Extras 115
 
 45
 Emitent
@@ -4353,7 +4353,7 @@ Procesul verbal va fi adus la cunoștința primarului, președintelui Consiliul 
 Județean/ Local/ General al municipiului București
 SEMNĂTURI
 
-## Pagina PDF 116
+## Extras 116
 
 46
 Personalul cu atribuții de control ISC IJC/ICMB . . . . . . . . . .
@@ -4418,25 +4418,25 @@ vor fi actualizate în funcție de modificările legislative intervenite
 
 ANEXA Nr. 3.4.
 
-    ANTET
+ANTET
 
-    Către,
-    PRIMĂRIA/CONSILIUL JUDEȚEAN . . . . . . . . . .
-    Adresă poștală . . . . . . . . . .
-    Domnului/Doamnei PRIMAR/PREȘEDINTE al CONSILIULUI JUDEȚEAN . . . . . . . . . .
-    Domnului/Doamnei ARHITECT ȘEF . . . . . . . . . .
-    Prin prezenta, delegăm pe . . . . . . . . . ., inspector în construcții în cadrul Inspectoratului Județean în Construcții . . . . . .
+Către,
+PRIMĂRIA/CONSILIUL JUDEȚEAN . . . . . . . . . .
+Adresă poștală . . . . . . . . . .
+Domnului/Doamnei PRIMAR/PREȘEDINTE al CONSILIULUI JUDEȚEAN . . . . . . . . . .
+Domnului/Doamnei ARHITECT ȘEF . . . . . . . . . .
+Prin prezenta, delegăm pe . . . . . . . . . ., inspector în construcții în cadrul Inspectoratului Județean în Construcții . . . . . .
 . . . . /Inspectoratului în Construcții al Municipiului București, în vederea efectuării controlului de specialitate la . . . . . . . . . .
 . privind verificarea respectării prevederilor legale la avizarea și aprobarea documentației de urbanism . . . . . . . . . .
-    Controlul se efectuează ca urmare a . . . . . . . . . . și se va desfășura în perioada . . . . . . . . . .
-    Documentele supuse controlului vor fi puse la dispoziția inspectorului în construcții începând cu data de (va fi precizată
+Controlul se efectuează ca urmare a . . . . . . . . . . și se va desfășura în perioada . . . . . . . . . .
+Documentele supuse controlului vor fi puse la dispoziția inspectorului în construcții începând cu data de (va fi precizată
 prima zi a controlului) . . . . . . . . . .
-    Vă solicităm să ne comunicați, în scris, toate informațiile referitoare la existența pe rolul instanțelor de contencios
+Vă solicităm să ne comunicați, în scris, toate informațiile referitoare la existența pe rolul instanțelor de contencios
 administrativ a unui dosar în care este contestat acest act administrativ.
-    Pentru efectuarea controlului de specialitate, se vor prezenta toate documentele ce au stat la baza avizării și aprobării
+Pentru efectuarea controlului de specialitate, se vor prezenta toate documentele ce au stat la baza avizării și aprobării
 documentației de urbanism.
 
-## Pagina PDF 117
+## Extras 117
 
 47
 INSPECTOR ȘEF JUDEȚEAN/ INSPECTOR ȘEF AL ICMB
@@ -4445,26 +4445,26 @@ INSPECTOR ȘEF JUDEȚEAN/ INSPECTOR ȘEF AL ICMB
 
 ANEXA Nr. 3.5.
 
-    ANTET
+ANTET
 
-    Către,
-    PRIMĂRIA/CONSILIUL JUDEȚEAN . . . . . . . . . .
-    Adresă poștală . . . . . . . . . .
-    Domnului/Doamnei PRIMAR/PREȘEDINTE al CONSILIULUI JUDEȚEAN . . . . . . . . . .
-    Domnului/Doamnei ARHITECT ȘEF . . . . . . . . . .
-    Prin prezenta, delegăm pe . . . . . . . . . ., inspector în construcții în cadrul Inspectoratului Județean în Construcții . . . . . .
+Către,
+PRIMĂRIA/CONSILIUL JUDEȚEAN . . . . . . . . . .
+Adresă poștală . . . . . . . . . .
+Domnului/Doamnei PRIMAR/PREȘEDINTE al CONSILIULUI JUDEȚEAN . . . . . . . . . .
+Domnului/Doamnei ARHITECT ȘEF . . . . . . . . . .
+Prin prezenta, delegăm pe . . . . . . . . . ., inspector în construcții în cadrul Inspectoratului Județean în Construcții . . . . . .
 . . . . / Inspectoratului în Construcții al Municipiului București în vederea efectuării controlului de specialitate la . . . . . . . . . .
 . privind verificarea respectării prevederilor legale la avizarea și aprobarea documentațiilor de urbanism.
-    Controlul se efectuează:
+Controlul se efectuează:
    - în baza de programului trimestrial aprobat de conducerea ISC; sau
    - din dispoziția conducerii ISC sau a inspectorului șef județean al Inspectoratului Județean în Construcții . . . . . . . . . .
 /Inspectoratului în Construcții al Municipiului București;
-    sau
+sau
    - din dispoziția conducerii Ministerului Dezvoltării, Lucrărilor Publice și Administrației sau ISC, cu o tematică prestabilită
-    și se va desfășura în perioada . . . . . . . . . .
-    Vă solicităm să ne puneți la dispoziție Lista centralizatoare a documentațiilor de urbanism, situație actualizată la data . .
+și se va desfășura în perioada . . . . . . . . . .
+Vă solicităm să ne puneți la dispoziție Lista centralizatoare a documentațiilor de urbanism, situație actualizată la data . .
 . . . . . . . .
-    Pentru efectuarea controlului de specialitate, se vor prezenta documentațiile de urbanism nominalizate din Lista
+Pentru efectuarea controlului de specialitate, se vor prezenta documentațiile de urbanism nominalizate din Lista
 centralizatoare, de către inspectorul în construcții.
 
 
@@ -4472,32 +4472,32 @@ INSPECTOR ȘEF JUDEȚEAN/INSPECTOR ȘEF AL ICMB
 Șef birou: (după caz)
 Întocmit: inspector în construcții . . . . . . . . . .
 
-## Pagina PDF 118
+## Extras 118
 
 48
 
 ANEXA Nr. 3.6.
 
-    ANTET
+ANTET
 
-    Către,
-    INSTITUȚIA PREFECTULUI . . . . . . . . . .
-    Adresă poștală . . . . . . . . . .
-    Domnului/Doamnei PREFECT . . . . . . . . . .
+Către,
+INSTITUȚIA PREFECTULUI . . . . . . . . . .
+Adresă poștală . . . . . . . . . .
+Domnului/Doamnei PREFECT . . . . . . . . . .
 
-    Consiliul Local al . . . . . . . . . . /Consiliul Județean . . . . . . . . . . /Consiliul General al Municipiului București a aprobat
+Consiliul Local al . . . . . . . . . . /Consiliul Județean . . . . . . . . . . /Consiliul General al Municipiului București a aprobat
 documentația de urbanism " . . . . . . . . . . " prin Hotărârea nr . . . . . . . . . .
-    Inspectoratul Județean în Construcții . . . . . . . . . . / Inspectoratul în Construcții al Municipiului București, prin inspectorii
+Inspectoratul Județean în Construcții . . . . . . . . . . / Inspectoratul în Construcții al Municipiului București, prin inspectorii
 în construcții, a efectuat un control având ca obiect verificarea respectării prevederilor legale la avizarea și aprobarea
 documentației de urbanism menționată mai sus.
-    Ca urmare a controlului de specialitate, efectuat în baza Procedurii de control al statului privind respectarea prevederilor
+Ca urmare a controlului de specialitate, efectuat în baza Procedurii de control al statului privind respectarea prevederilor
 legale la avizarea și aprobarea documentațiilor de urbanism, aprobată prin Ordinul nr. . . . . . . . . . ., cu privire la respectarea
 prevederilor legale la avizarea și aprobarea documentației de urbanism " . . . . . . . . . . " s-a încheiat Procesul - verbal de
 control nr. . . . . . . . . . ., prin care s-a constatat încălcarea prevederilor legale.
-    Față de cele prezentate mai sus și având în vedere atributul instituției prefectului de control a legalității actelor
+Față de cele prezentate mai sus și având în vedere atributul instituției prefectului de control a legalității actelor
 administrative emise de autoritățile publice locale, vă solicităm să analizați și să dispuneți cu privire la atacarea în instanța
 de contencios administrativ a documentației de urbanism " . . . . . . . . . . " aprobată cu HCL/HCGMB nr . . . . . . . . . .
-    Anexăm prezentei, în copie, Procesul verbal de control nr. ... și HCL/HCGMB nr. . . . . . . . . . .
+Anexăm prezentei, în copie, Procesul verbal de control nr. ... și HCL/HCGMB nr. . . . . . . . . . .
 
 
 INSPECTOR ȘEF JUDEȚEAN/ INSPECTOR ȘEF AL ICMB
@@ -4506,18 +4506,18 @@ INSPECTOR ȘEF JUDEȚEAN/ INSPECTOR ȘEF AL ICMB
 
 ANEXA Nr. 3.7.
 
-## Pagina PDF 119
+## Extras 119
 
 49
-    ANTET
+ANTET
 
-    Către,
-    DOMNUL/DOAMNA/SOCIETATEA
-    Adresă poștală . . . . . . . . . .
+Către,
+DOMNUL/DOAMNA/SOCIETATEA
+Adresă poștală . . . . . . . . . .
 
-    Consiliul Local al . . . . . . . . . . /Consiliul Județean . . . . . . . . . . /Consiliul General al Municipiului București a aprobat
+Consiliul Local al . . . . . . . . . . /Consiliul Județean . . . . . . . . . . /Consiliul General al Municipiului București a aprobat
 documentația de urbanism " . . . . . . . . . . " prin Hotărârea nr. . . . . . . . . . .
-    Ca urmare a controlului de specialitate, efectuat de Inspectoratul Județean în Construcții . . . . . . . . . . /Inspectoratul în
+Ca urmare a controlului de specialitate, efectuat de Inspectoratul Județean în Construcții . . . . . . . . . . /Inspectoratul în
 Construcții al Municipiului București, prin inspectorii în construcții, în baza Procedurii de control al statului privind
 respectarea prevederilor legale la avizarea și aprobarea documentațiilor de urbanism, aprobată prin Ordinul nr. . . . . . . . .
 . . privind documentația de urbanism . . . . . . . . . ., s-a încheiat procesul-verbal de control nr. ... prin care s-a constatat
