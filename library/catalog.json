@@ -722,22 +722,6 @@
       "assets": []
     },
     {
-      "id": "AND-554-2002",
-      "title": "Normativ privind lucrările de întreținere și reparare a drumurilor publice.",
-      "category": "Normative",
-      "domain": "D26",
-      "edition": "Sursă oficială MDLPA (mixt, 20 pag., 19 dig / 1 OCR) — Campanie MDLPA R2",
-      "legal_status": "Reglementare tehnică rutieră (Decizia CNADNR nr. 13/2002; în vigoare conform listei MDLPA)",
-      "legal_checked_at": "2026-12-24",
-      "integrity": "complet",
-      "path": "documents/AND-554-2002.md",
-      "sha256": "b49fe9d5b0511a708c3aa7846fb1d13cfe078b9649b92a822cc6560dfd4d10ba",
-      "source_url": "https://www.mdlpa.ro/userfiles/reglementari/Domeniul_XXVI/26_87_AND%20554_2002.pdf",
-      "redistribution": "approved",
-      "rights_evidence": "Document oficial publicat de MDLPA (www.mdlpa.ro)",
-      "assets": []
-    },
-    {
       "id": "AND-558-1999",
       "title": "Metodologie pentru executarea lucrărilor de cadastru al drumurilor publice.",
       "category": "Normative",
@@ -1300,7 +1284,7 @@
     {
       "id": "ANEXA-MODEL-CONTRACT-CADRU-ESCO",
       "title": "Anexa - Model contract-cadru",
-      "category": "Regulamente",
+      "category": "Ghiduri",
       "domain": "S07 Contract-cadru ESCO",
       "edition": "Sursă oficială MDLPA (ocr, 43 pag., 0 dig / 43 OCR) — Campanie MDLPA R2",
       "legal_status": "Anexă la Ordin MDLPA — model orientativ contract-cadru ESCO (caracter orientativ)",
@@ -3151,22 +3135,6 @@
       "source_url": "https://legislatie.just.ro",
       "redistribution": "approved",
       "rights_evidence": "Art. 9 lit. b) din Legea 8/1996; act normativ/reglementare tehnică oficială. Publicare aprobată de proprietar la 23.12.2026 (Admin #49).",
-      "assets": []
-    },
-    {
-      "id": "C-150-1999",
-      "title": "Normativ privind calitatea îmbinărilor sudate din oţel ale construcţiilor civile, industriale şi agricole.",
-      "category": "Normative",
-      "domain": "D21",
-      "edition": "Sursă oficială MDLPA (mixt, 36 pag., 3 dig / 33 OCR) — Campanie MDLPA R2",
-      "legal_status": "Reglementare tehnică MDLPA (O.M.L.P.A.T. nr. 81/N/1999; în vigoare conform listei MDLPA)",
-      "legal_checked_at": "2026-12-24",
-      "integrity": "complet",
-      "path": "documents/C-150-1999.md",
-      "sha256": "159c988c3a31eb310976e00a41d603c164ce8cc2a1a1fec10d6ec7fcc971dd16",
-      "source_url": "https://www.mdlpa.ro/userfiles/reglementari/Domeniul_XXI/21_12_C_150_1999.pdf",
-      "redistribution": "approved",
-      "rights_evidence": "Document oficial publicat de MDLPA (www.mdlpa.ro)",
       "assets": []
     },
     {
@@ -7138,22 +7106,6 @@
       "assets": []
     },
     {
-      "id": "GT-041-2002",
-      "title": "Ghid privind reabilitarea finisajelor pereţilor şi pardoselilor clădirilor civile.",
-      "category": "Ghiduri",
-      "domain": "D10",
-      "edition": "Sursă oficială MDLPA (mixt, 24 pag., 2 dig / 22 OCR) — Campanie MDLPA R2",
-      "legal_status": "Ghid tehnic MDLPA (O.M.L.P.T.L. nr. 1575/2002; caracter de îndrumare)",
-      "legal_checked_at": "2026-12-24",
-      "integrity": "complet",
-      "path": "documents/GT-041-2002.md",
-      "sha256": "c8921a0cc905ba94d5b6dd4486ae9e1115bc099747f7bde17109075800c1765d",
-      "source_url": "https://www.mdlpa.ro/userfiles/reglementari/Domeniul_X/10_03_GT_041_2002.pdf",
-      "redistribution": "approved",
-      "rights_evidence": "Document oficial publicat de MDLPA (www.mdlpa.ro)",
-      "assets": []
-    },
-    {
       "id": "GT-043-2002",
       "title": "Ghid privind îmbunătățirea calităților termoizolatoare ale ferestrelor la clădirile civile existente",
       "category": "Ghiduri",
@@ -7548,7 +7500,7 @@
     {
       "id": "HG-1034-2020-STRATEGIE-RENOVARE-2050",
       "title": "Strategia națională de renovare pe termen lung pentru sprijinirea renovării parcului național de clădiri rezidențiale și nerezidențiale, atât publice, cât și private, și transformarea sa treptată într-un parc imobiliar cu un nivel ridicat de eficiență energetică și decarbonat până în anul 2050, aprobată prin Hotărârea Guvernului nr. 1034/2020",
-      "category": "Hotarari-de-Guvern",
+      "category": "Hotărâri de Guvern",
       "domain": "S06 Performanța energetică a clădirilor",
       "edition": "Sursă oficială MDLPA (mixt, 114 pag., 112 dig / 2 OCR) — Campanie MDLPA R2",
       "legal_status": "Hotărâre de Guvern oficială — Strategie națională pe termen lung (2050)",
@@ -7739,7 +7691,7 @@
     {
       "id": "HG-363-2010-STANDARDE-COST",
       "title": "HOTARARE nr. 363/14.04.2010",
-      "category": "Hotarari-de-Guvern",
+      "category": "Hotărâri de Guvern",
       "domain": "S08 Legislație în construcții",
       "edition": "Sursă oficială MDLPA (ocr, 59 pag., 0 dig / 59 OCR) — Campanie MDLPA R2",
       "legal_status": "Hotărâre de Guvern oficială — standarde de cost (act normativ; consultare istorică)",
@@ -7955,7 +7907,7 @@
     {
       "id": "HG-717-2010",
       "title": "HOTARARE nr. 717/14.07.2010",
-      "category": "Hotarari-de-Guvern",
+      "category": "Hotărâri de Guvern",
       "domain": "S08 Legislație în construcții",
       "edition": "Sursă oficială MDLPA (ocr, 24 pag., 0 dig / 24 OCR) — Campanie MDLPA R2",
       "legal_status": "Hotărâre de Guvern oficială (act normativ; statut consolidare necertificat)",
@@ -8044,22 +7996,6 @@
           "rights_evidence": "Facsimil oficial din Anexa 5 la HG nr. 766/1997 (Portal 194018); art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
         }
       ]
-    },
-    {
-      "id": "HG-808-2010",
-      "title": "Hotărârea Guvernului nr. 808/2010 (secțiunea Legislație în construcții MDLPA)",
-      "category": "Hotarari-de-Guvern",
-      "domain": "S08 Legislație în construcții",
-      "edition": "Sursă oficială MDLPA (hotarare_808_2010.doc, digital nativ)",
-      "legal_status": "Hotărâre de Guvern oficială (act normativ; statut consolidare necertificat)",
-      "legal_checked_at": "2026-12-24",
-      "integrity": "complet",
-      "path": "documents/HG-808-2010.md",
-      "sha256": "4cb64f1ff20ec0745357be3b787d9a2f075216444579e44a44f0a5cf61a51677",
-      "source_url": "https://www.mdlpa.ro/userfiles/hotarare_808_2010.doc",
-      "redistribution": "approved",
-      "rights_evidence": "Act normativ oficial publicat de MDLPA (www.mdlpa.ro)",
-      "assets": []
     },
     {
       "id": "HG-856-2002",
@@ -8416,7 +8352,7 @@
     {
       "id": "HG-PROGRAM-ACTIUNI-RISC-SEISMIC-2012",
       "title": "HOTARARE pentru aprobarea Programului de actiuni pe anul 2012",
-      "category": "Hotarari-de-Guvern",
+      "category": "Hotărâri de Guvern",
       "domain": "S08 Legislație în construcții",
       "edition": "Sursă oficială MDLPA (ocr, 2 pag., 0 dig / 2 OCR) — Campanie MDLPA R2",
       "legal_status": "Hotărâre de Guvern anuală — program acțiuni 2012 (act istoric cu aplicabilitate încheiată)",
@@ -11677,22 +11613,6 @@
       "source_url": "https://legislatie.just.ro",
       "redistribution": "approved",
       "rights_evidence": "Art. 9 lit. b) din Legea 8/1996; act normativ/reglementare tehnică oficială. Publicare aprobată de proprietar la 23.12.2026 (Admin #49).",
-      "assets": []
-    },
-    {
-      "id": "MC-001-6-2013",
-      "title": "Parametrii climatici necesari determinării performanței energetice a clădirilor noi și existente, dimensionării instalațiilor de climatizare a clădirilor și dimensionării higrotermice a elementelor de anvelopă ale clădirilor. Partea a VI-a.",
-      "category": "Normative",
-      "domain": "D27",
-      "edition": "Sursă oficială MDLPA (digital, 2615 pag., 2615 dig / 0 OCR) — Campanie MDLPA R2",
-      "legal_status": "Reglementare tehnică MDLPA (O.M.D.R.A.P. nr. 2210/2013; Partea a VI-a — parametri climatici)",
-      "legal_checked_at": "2026-12-24",
-      "integrity": "complet",
-      "path": "documents/MC-001-6-2013.md",
-      "sha256": "a70e8bc78955b9ef53d9efd9dd5a6d9069e8567423b48ea5840aa731321b2f2f",
-      "source_url": "https://www.mdlpa.ro/userfiles/reglementari/Domeniul_XXVII/27_11_MC_001_6_2013.pdf",
-      "redistribution": "approved",
-      "rights_evidence": "Document oficial publicat de MDLPA (www.mdlpa.ro)",
       "assets": []
     },
     {
@@ -17491,7 +17411,7 @@
     {
       "id": "OG-16-2010",
       "title": "ORDONANTA nr. 16/21.07.2010",
-      "category": "Legi",
+      "category": "Ordonanțe",
       "domain": "S08 Legislație în construcții",
       "edition": "Sursă oficială MDLPA (ocr, 2 pag., 0 dig / 2 OCR) — Campanie MDLPA R2",
       "legal_status": "Ordonanță de Guvern oficială (act normativ; statut consolidare necertificat)",
@@ -17507,7 +17427,7 @@
     {
       "id": "OG-16-2011",
       "title": "ORDONANTA nr. 16/24.08.2011",
-      "category": "Legi",
+      "category": "Ordonanțe",
       "domain": "S08 Legislație în construcții",
       "edition": "Sursă oficială MDLPA (ocr, 4 pag., 0 dig / 4 OCR) — Campanie MDLPA R2",
       "legal_status": "Ordonanță de Guvern oficială (act normativ; statut consolidare necertificat)",
@@ -19369,22 +19289,6 @@
       "source_url": "https://www.mdlpa.ro/",
       "redistribution": "approved",
       "rights_evidence": "Art. 9 lit. b) din Legea 8/1996; document oficial public. Publicare aprobată de proprietar la 24.12.2026 (Admin #49, Phase 2).",
-      "assets": []
-    },
-    {
-      "id": "ORDIN-MDLPA-60-2021-ROF-CTPC",
-      "title": "O.M.D.L.P.A. nr. 60/2021 privind aprobarea Regulamentului de organizare şi funcţionare a C.T.P.C., publicat în Monitorul Oficial al României, Partea I, nr. 79 din 25 ianuarie 2021, cu modificările și completările ulterioare",
-      "category": "Ordine",
-      "domain": "S08 Legislație în construcții",
-      "edition": "Sursă oficială MDLPA (digital, 6 pag., 6 dig / 0 OCR) — Campanie MDLPA R2",
-      "legal_status": "Ordin ministerial MDLPA nr. 60/2021 (M.Of. nr. 79/25.01.2021)",
-      "legal_checked_at": "2026-12-24",
-      "integrity": "complet",
-      "path": "documents/ORDIN-MDLPA-60-2021-ROF-CTPC.md",
-      "sha256": "203322e61bbd4de166a0bbaf709299cd05b6fc41400b7147d38ee764b8bec95b",
-      "source_url": "https://mdlpa.ro/uploads/articole/attachments/605b184becb17706380896.pdf",
-      "redistribution": "approved",
-      "rights_evidence": "Document oficial publicat de MDLPA (www.mdlpa.ro)",
       "assets": []
     },
     {
@@ -23930,22 +23834,6 @@
       "source_url": "https://legislatie.just.ro",
       "redistribution": "approved",
       "rights_evidence": "Art. 9 lit. b) din Legea 8/1996; reglementare tehnică oficială. Publicare aprobată de proprietar la 23.12.2026 (Admin #49).",
-      "assets": []
-    },
-    {
-      "id": "ST-043-2001",
-      "title": "Specificaţie tehnică privind cerinţele şi criteriile de performanţă pentru ancorarea în beton cu sisteme mecanice şi metode de încercare.",
-      "category": "Normative",
-      "domain": "D04",
-      "edition": "Sursă oficială MDLPA (mixt, 49 pag., 3 dig / 46 OCR) — Campanie MDLPA R2",
-      "legal_status": "Reglementare tehnică MDLPA (O.M.L.P.T.L. nr. 1620/2001; în vigoare conform listei MDLPA)",
-      "legal_checked_at": "2026-12-24",
-      "integrity": "complet",
-      "path": "documents/ST-043-2001.md",
-      "sha256": "75df167663799b69cd43c329059527319f44823466c9852119f8940d9060f421",
-      "source_url": "https://www.mdlpa.ro/userfiles/reglementari/Domeniul_IV/IV_28_ST_043_2001.pdf",
-      "redistribution": "approved",
-      "rights_evidence": "Document oficial publicat de MDLPA (www.mdlpa.ro)",
       "assets": []
     },
     {
