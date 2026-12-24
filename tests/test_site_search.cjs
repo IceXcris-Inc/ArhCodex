@@ -1,7 +1,7 @@
 "use strict";
 const test = require("node:test");
 const assert = require("node:assert/strict");
-const { matchesDocument, tokens } = require("../assets/site.js");
+const { matchesDocument, matchesTheme, tokens } = require("../assets/site.js");
 const housing = { id: "NP-057-2002", title: "Normativ privind proiectarea clădirilor de locuințe", category: "Normative", domain: "Locuințe" };
 const access = { id: "NP-051-2012", title: "Adaptarea clădirilor civile", category: "Normative", domain: "Accesibilitate" };
 test("accepts short and long normative aliases", () => {
@@ -60,4 +60,20 @@ test("accepts the way people write acts", () => {
   assert.equal(matchesDocument(fire,"P118/3-2015"),true);
   assert.equal(matchesDocument(law,"Legea 51/1991"),false);
   assert.equal(matchesDocument(fire,"P118/2-2013"),false);
+});
+test("treats both spellings of a category as one", () => {
+  const old = {...housing, category: "Hotarari-de-Guvern"};
+  assert.equal(matchesDocument(old, "", "Hotărâri de Guvern"), true);
+  assert.equal(matchesDocument(old, "", "Ordonanțe"), false);
+});
+test("groups documents by theme", () => {
+  const fire = {...housing, title: "Norme de prevenire a incendiilor", domain: "Utilaje"};
+  const road = {...housing, title: "Îmbrăcăminți rutiere din beton de ciment", domain: "Transporturi"};
+  const chemicals = {...housing, title: "Regulament privind autorizarea substanțelor chimice", domain: "Produse"};
+  assert.equal(matchesTheme(fire, "incendiu"), true);
+  assert.equal(matchesTheme(road, "drumuri"), true);
+  assert.equal(matchesTheme(road, "structuri"), false);
+  assert.equal(matchesTheme(chemicals, "urbanism"), false);
+  assert.equal(matchesTheme(access, "accesibilitate"), true);
+  assert.equal(matchesTheme(chemicals, ""), true);
 });

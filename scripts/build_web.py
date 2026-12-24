@@ -12,7 +12,7 @@ from check_public import ROOT, BASE_FILES, validate, render_index, require
 
 SITE = {
     "index.html", "catalog.html", "access.html", "methodology.html",
-    "privacy.html", "references.html", "support.html", "terms.html",
+    "plugin.html", "privacy.html", "references.html", "support.html", "terms.html",
     "README.md", "METHODOLOGY.md", "PRIVACY.md", "REFERENCES.md",
     "SUPPORT.md", "TERMS.md", "references.json",
     "assets/brand.svg", "assets/mark.svg", "assets/site.css", "assets/site.js",
