@@ -1,7 +1,7 @@
 "use strict";
 const test = require("node:test");
 const assert = require("node:assert/strict");
-const { matchesDocument, matchesTheme, tokens } = require("../assets/site.js");
+const { matchesDocument, matchesTheme, pageNumbers, tokens } = require("../assets/site.js");
 const housing = { id: "NP-057-2002", title: "Normativ privind proiectarea clădirilor de locuințe", category: "Normative", domain: "Locuințe" };
 const access = { id: "NP-051-2012", title: "Adaptarea clădirilor civile", category: "Normative", domain: "Accesibilitate" };
 test("accepts short and long normative aliases", () => {
@@ -76,4 +76,10 @@ test("groups documents by theme", () => {
   assert.equal(matchesTheme(chemicals, "urbanism"), false);
   assert.equal(matchesTheme(access, "accesibilitate"), true);
   assert.equal(matchesTheme(chemicals, ""), true);
+});
+test("lists first, last and neighbouring pages", () => {
+  assert.deepEqual(pageNumbers(1, 1), [1]);
+  assert.deepEqual(pageNumbers(1, 29), [1, 2, 0, 29]);
+  assert.deepEqual(pageNumbers(15, 29), [1, 0, 14, 15, 16, 0, 29]);
+  assert.deepEqual(pageNumbers(29, 29), [1, 0, 28, 29]);
 });

@@ -61,7 +61,16 @@ function matchesDocument(document, query, category = "") {
   return words.every(word => [...index].some(candidate =>
     isNumber(word) ? isNumber(candidate) && numericKey(candidate) === numericKey(word) : candidate.startsWith(word)));
 }
-if (typeof module !== "undefined" && module.exports) module.exports = { matchesDocument, matchesTheme, tokens };
+// Prima pagină, ultima și vecinele celei curente; 0 ține locul paginilor sărite.
+function pageNumbers(current, total) {
+  const pages = [];
+  for (let n = 1; n <= total; n++) {
+    if (n === 1 || n === total || Math.abs(n - current) <= 1) pages.push(n);
+    else if (pages.at(-1) !== 0) pages.push(0);
+  }
+  return pages;
+}
+if (typeof module !== "undefined" && module.exports) module.exports = { matchesDocument, matchesTheme, pageNumbers, tokens };
 if (typeof window !== "undefined" && typeof document !== "undefined") {
 const query = document.getElementById("query");
 const category = document.getElementById("category");
@@ -71,13 +80,13 @@ document.getElementById("search").addEventListener("submit", event => {
   event.preventDefault();
   showResults();
 });
-const more = document.getElementById("more");
+const pages = document.getElementById("pages");
 const chips = [...document.querySelectorAll("[data-theme]")];
 const PAGE = 20;
 const TYPES = {"normative": "Normativ", "ghiduri": "Ghid", "legi": "Lege", "ordine": "Ordin", "hotarari de guvern": "Hotărâre de Guvern", "ordonante": "Ordonanță", "regulamente": "Regulament"};
 let documents = [];
 let theme = "";
-let shown = PAGE;
+let page = 1;
 function element(tag, value, className) {
   const node = document.createElement(tag);
   node.textContent = value;
@@ -89,13 +98,38 @@ function empty(title, detail) {
   node.append(element("strong", title), element("p", detail));
   results.replaceChildren(node);
 }
+function pageButton(label, target, name) {
+  const button = element("button", label);
+  button.type = "button";
+  button.setAttribute("aria-label", name);
+  button.addEventListener("click", () => {
+    page = target;
+    render();
+    showResults();
+    results.querySelector("a").focus({preventScroll: true});
+  });
+  return button;
+}
+function renderPages(total) {
+  pages.hidden = total <= 1;
+  const previous = pageButton("‹", page - 1, "Pagina anterioară");
+  const next = pageButton("›", page + 1, "Pagina următoare");
+  previous.disabled = page === 1;
+  next.disabled = page === total;
+  pages.replaceChildren(previous, ...pageNumbers(page, total).map(n => {
+    if (!n) return element("span", "…");
+    const button = pageButton(n, n, "Pagina " + n);
+    if (n === page) button.setAttribute("aria-current", "page");
+    return button;
+  }), next);
+}
 function render() {
   const items = documents.filter(d => matchesTheme(d, theme) && matchesDocument(d, query.value, category.value));
   count.textContent = items.length === 1 ? "1 document" : items.length + (items.length % 100 >= 20 || (items.length && items.length % 100 === 0) ? " de documente" : " documente");
-  more.hidden = items.length <= shown;
+  renderPages(Math.ceil(items.length / PAGE));
   if (!items.length) return empty("Niciun rezultat", "Încearcă alt cuvânt sau alege „Toate temele” și „Toate tipurile”.");
   results.replaceChildren();
-  for (const d of items.slice(0, shown)) {
+  for (const d of items.slice((page - 1) * PAGE, page * PAGE)) {
     if (!/^[A-Za-z0-9][A-Za-z0-9-]*$/.test(d.id)) continue;
     const row = element("article", "", "document");
     const link = element("a", d.id.replace(/-(?=[A-Za-z])|(?<=[A-Za-z])-/g, " "));
@@ -109,7 +143,7 @@ function render() {
   }
 }
 function update() {
-  shown = PAGE;
+  page = 1;
   render();
 }
 function showResults() {
@@ -146,12 +180,6 @@ async function load() {
       for (const other of chips) other.setAttribute("aria-pressed", String(other === chip));
       update();
       showResults();
-    });
-    more.addEventListener("click", () => {
-      const next = shown;
-      shown += PAGE;
-      render();
-      results.children[next].querySelector("a").focus();
     });
     stats();
     render();

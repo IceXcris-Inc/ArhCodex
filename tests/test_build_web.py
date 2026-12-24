@@ -115,14 +115,21 @@ class WebBundleTests(unittest.TestCase):
                         path = "library/" + item["path"]
                         expected.add(path)
                         self.assertEqual(hashlib.sha256(z.read(path)).hexdigest(), item["sha256"])
-                self.assertEqual(names, PUBLIC_SITE | expected)
+                self.assertEqual(names, PUBLIC_SITE | expected | {"sitemap.xml"})
+                site = "https://icexcris-inc.github.io/ArhCodex/"
+                listed = [u.removeprefix(site) for u in re.findall("<loc>(.+?)</loc>", z.read("sitemap.xml").decode())]
+                self.assertEqual({u for u in listed if u.startswith("acte/")}, {f"acte/{d['id']}/" for d in catalog["documents"]})
+                for u in listed:
+                    self.assertIn(u if u.endswith(".html") else u + "index.html", names)
+                    if u.startswith("acte/"):
+                        self.assertIn(f'<link rel="canonical" href="{site}{u}">', z.read(u + "index.html").decode())
                 manifest = json.loads(a.with_suffix(".manifest.json").read_text())
                 self.assertEqual(set(manifest["files"]), names)
                 self.assertEqual(manifest["source_commit"], subprocess.check_output(
                     ["git", "-C", str(ROOT), "rev-parse", "HEAD"], text=True).strip())
                 for n in names:
                     self.assertEqual(manifest["files"][n], hashlib.sha256(z.read(n)).hexdigest())
-                    if n not in readers and n != "catalog.html":
+                    if n not in readers and n not in {"catalog.html", "sitemap.xml"}:
                         self.assertEqual(z.read(n), (ROOT / n).read_bytes())
                 self.assertEqual(manifest["zip_sha256"], hashlib.sha256(a.read_bytes()).hexdigest())
 
@@ -330,7 +337,7 @@ class WebBundleSafetyTests(unittest.TestCase):
         with zipfile.ZipFile(self.temp / "site.zip") as archive:
             self.assertEqual(set(archive.namelist()), PUBLIC_SITE | {
                 "library/catalog.json", "library/INDEX.md", "library/ACCESS-CHECK.md",
-                "library/documents/TEST-1.md", "acte/TEST-1/index.html"})
+                "library/documents/TEST-1.md", "acte/TEST-1/index.html", "sitemap.xml"})
             self.assertNotIn("unregistered.txt", archive.namelist())
 
     def test_credential_signature_in_committed_allowed_file_rejected(self):

@@ -19,6 +19,9 @@ SITE = {
     "assets/act.css", "assets/act.js",
 }
 
+URL = "https://icexcris-inc.github.io/ArhCodex/"
+INDEXED = ("", "catalog.html", "references.html", "methodology.html", "plugin.html")
+
 # High-confidence credential signatures only; scan bytes without logging matches.
 # ponytail: not an exhaustive secret detector (encoded or compressed content,
 # arbitrary passwords and new token formats require separate review).
@@ -42,6 +45,10 @@ def add_readers(files, docs):
         require(catalog.count(original) == 1, f"Missing catalog entry: {source}")
         catalog = catalog.replace(original, f'<a href="{page}">Citește</a> · '.encode() + original)
     files["catalog.html"] = catalog
+    pages = [*INDEXED, *(f"acte/{doc['id']}/" for doc in docs)]
+    files["sitemap.xml"] = ('<?xml version="1.0" encoding="UTF-8"?>\n'
+        '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+        + "".join(f"<url><loc>{URL}{page}</loc></url>\n" for page in pages) + "</urlset>\n").encode()
     for name, data in files.items():
         if name == "catalog.html" or name.startswith("acte/"):
             require(CREDENTIAL.search(data) is None, f"Credential signature in public file: {name}")

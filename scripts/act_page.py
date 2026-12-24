@@ -182,7 +182,7 @@ def reading_page(doc, data, ids):
         warning = ('<p class="warn"><strong>Text obținut prin OCR.</strong> Poate conține litere, cifre sau tabele '
                    "greșite. Verifică în original orice valoare înainte de a o folosi în proiect.</p>")
     return TEMPLATE.format(
-        **d, name=d["id"].replace("-", " ", 1), checked=f"{int(day)} {MONTHS[int(month) - 1]} {year}",
+        **d, name=d["id"].replace("-", " ", 1), summary=d["title"].rstrip("."), checked=f"{int(day)} {MONTHS[int(month) - 1]} {year}",
         source=source, warning=warning, toc=toc, tocname="Cuprins" if nav else "Pagini",
         hidden="" if toc else " hidden", nopages="" if pages else " hidden", body=body, sheet="".join(sheet)).encode()
 
@@ -192,6 +192,8 @@ TEMPLATE = """<!doctype html>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; script-src 'self'; base-uri 'none'">
 <title>{name}: {title} | ArhCodex România</title>
+<meta name="description" content="{summary}. Citește gratuit textul în biblioteca ArhCodex; rol consultativ.">
+<link rel="canonical" href="https://icexcris-inc.github.io/ArhCodex/acte/{id}/">
 <link rel="icon" href="../../assets/mark.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../../assets/act.css"></head>
 <body data-act="{name}">
