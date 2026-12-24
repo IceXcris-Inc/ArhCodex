@@ -98,6 +98,22 @@
       "assets": []
     },
     {
+      "id": "AND-558-1999",
+      "title": "Metodologie pentru executarea lucrărilor de cadastru al drumurilor publice.",
+      "category": "Normative",
+      "domain": "Transporturi și drumuri",
+      "edition": "Sursă digitală nativă (DIGITAL_10p, AND-558-1999__Ordin_496_1998.pdf)",
+      "legal_status": "Reproducere din sursă digitală oficială cu rol consultativ. Verificați modificările ulterioare.",
+      "legal_checked_at": "2026-12-24",
+      "integrity": "complet",
+      "path": "documents/AND-558-1999.md",
+      "sha256": "88eb27b551ceaa65ddb093c50bd3c777c45baf84a46f41ecfe6711c23fc3f4e2",
+      "source_url": "https://www.gsengineering.ro",
+      "redistribution": "approved",
+      "rights_evidence": "Art. 9 lit. b) din Legea 8/1996; act normativ / reglementare tehnică oficială. Publicare aprobată de proprietar la 23.12.2026 (Admin #49).",
+      "assets": []
+    },
+    {
       "id": "AND-563-2001",
       "title": "Instrucțiuni tehnice privind metodologia de determinare a planeității suprafeței drumurilor cu ajutorul analizorului de profil longitudinal APL 72.",
       "category": "Normative",
@@ -1567,6 +1583,22 @@
       "source_url": "https://legislatie.just.ro",
       "redistribution": "approved",
       "rights_evidence": "Art. 9 lit. b) din Legea 8/1996; reglementare tehnică oficială. Publicare aprobată de proprietar la 23.12.2026 (Admin #49).",
+      "assets": []
+    },
+    {
+      "id": "GM-009-2000",
+      "title": "Ghid privind metodologia de elaborare şi conţinutul-cadru al planului urbanistic de detaliu.",
+      "category": "Ghiduri",
+      "domain": "Urbanism și PUD",
+      "edition": "Sursă digitală nativă (DIGITAL_27p, GM-009-2000_PUD.pdf)",
+      "legal_status": "Reproducere din sursă digitală oficială cu rol consultativ. Verificați modificările ulterioare.",
+      "legal_checked_at": "2026-12-24",
+      "integrity": "complet",
+      "path": "documents/GM-009-2000.md",
+      "sha256": "f7ccee77811358522af8f6a025acc02c7ed71492ae248a21ece14c86a20d9b3f",
+      "source_url": "https://archive.primarias1.ro",
+      "redistribution": "approved",
+      "rights_evidence": "Art. 9 lit. b) din Legea 8/1996; act normativ / reglementare tehnică oficială. Publicare aprobată de proprietar la 23.12.2026 (Admin #49).",
       "assets": []
     },
     {
@@ -3820,6 +3852,22 @@
           "rights_evidence": "Facsimil integrat în actul oficial: Panouri pentru echipamente de stingere a incendiilor. Sursa: https://legislatie.just.ro/ImaginiDinActe/168536_A108.jpg. Identitate SHA-256 verificată; QA pe dovezi PASS și distribuire aprobată de proprietar."
         }
       ]
+    },
+    {
+      "id": "I-13-2015-MODIFICARE-SI-COMPLETARE-I13-2015",
+      "title": "Normativ pentru proiectarea, executarea şi exploatarea instalaţiilor de încălzire centrală.",
+      "category": "Normative",
+      "domain": "Instalații de încălzire",
+      "edition": "Sursă digitală nativă (DIGITAL_79p, I-13-2015-MODIFICARE-SI-COMPLETARE-I13-2015.pdf)",
+      "legal_status": "Reproducere din sursă digitală oficială cu rol consultativ. Verificați modificările ulterioare.",
+      "legal_checked_at": "2026-12-24",
+      "integrity": "complet",
+      "path": "documents/I-13-2015-MODIFICARE-SI-COMPLETARE-I13-2015.md",
+      "sha256": "11f5c43bbe667b92f7ed521a2b36703134ebe0dd7fe4146a87468a9ce2f56b52",
+      "source_url": "https://www.mdlpa.ro",
+      "redistribution": "approved",
+      "rights_evidence": "Art. 9 lit. b) din Legea 8/1996; act normativ / reglementare tehnică oficială. Publicare aprobată de proprietar la 23.12.2026 (Admin #49).",
+      "assets": []
     },
     {
       "id": "I-14-1976",
@@ -6477,6 +6525,22 @@
       "source_url": "https://legislatie.just.ro",
       "redistribution": "approved",
       "rights_evidence": "Art. 9 lit. b) din Legea 8/1996; reglementare tehnică oficială. Publicare aprobată de proprietar la 23.12.2026 (Admin #49).",
+      "assets": []
+    },
+    {
+      "id": "NE-011-1999-AND-555-1999",
+      "title": "Normativ pentru execuţia tratamentelor bituminoase cu emulsii pe bază de bitum modificat cu polimeri.",
+      "category": "Normative",
+      "domain": "Transporturi și drumuri",
+      "edition": "Sursă digitală nativă (DIGITAL_103p, NE-011-1999-AND-555-1999.pdf)",
+      "legal_status": "Reproducere din sursă digitală oficială cu rol consultativ. Verificați modificările ulterioare.",
+      "legal_checked_at": "2026-12-24",
+      "integrity": "complet",
+      "path": "documents/NE-011-1999-AND-555-1999.md",
+      "sha256": "7729b4192a55ea539dc8e4252d3353231b68fb5f6e2ceac0a2a527f4d9ae4a7c",
+      "source_url": "https://www.cnadnr.ro",
+      "redistribution": "approved",
+      "rights_evidence": "Art. 9 lit. b) din Legea 8/1996; act normativ / reglementare tehnică oficială. Publicare aprobată de proprietar la 23.12.2026 (Admin #49).",
       "assets": []
     },
     {
@@ -9553,6 +9617,38 @@
       "assets": []
     },
     {
+      "id": "NTPA-001-2002",
+      "title": "Evacuarea apelor uzate în receptorii naturali",
+      "category": "Normative",
+      "domain": "Mediu și ape uzate",
+      "edition": "Sursă digitală nativă (DIGITAL_24p, NTPA-001-2002_HG188_insp.pdf)",
+      "legal_status": "Reproducere din sursă digitală oficială cu rol consultativ. Verificați modificările ulterioare.",
+      "legal_checked_at": "2026-12-24",
+      "integrity": "complet",
+      "path": "documents/NTPA-001-2002.md",
+      "sha256": "cc8a0bb4cb1014de6684a20791a2bff8662faa32af9f29f9ce550093c0e805db",
+      "source_url": "https://insp.gov.ro",
+      "redistribution": "approved",
+      "rights_evidence": "Art. 9 lit. b) din Legea 8/1996; act normativ / reglementare tehnică oficială. Publicare aprobată de proprietar la 23.12.2026 (Admin #49).",
+      "assets": []
+    },
+    {
+      "id": "NTPA-002-2002",
+      "title": "Evacuarea apelor uzate în rețelele de canalizare",
+      "category": "Normative",
+      "domain": "Mediu și ape uzate",
+      "edition": "Sursă digitală nativă (DIGITAL_5p, NTPA-002-2002.pdf)",
+      "legal_status": "Reproducere din sursă digitală oficială cu rol consultativ. Verificați modificările ulterioare.",
+      "legal_checked_at": "2026-12-24",
+      "integrity": "complet",
+      "path": "documents/NTPA-002-2002.md",
+      "sha256": "31198c4e35133138ae7393b482993b764ead1b20fe21e1d6fa49319755dee740",
+      "source_url": "https://www.cupfocsani.ro",
+      "redistribution": "approved",
+      "rights_evidence": "Art. 9 lit. b) din Legea 8/1996; act normativ / reglementare tehnică oficială. Publicare aprobată de proprietar la 23.12.2026 (Admin #49).",
+      "assets": []
+    },
+    {
       "id": "OG-20-2010",
       "title": "Ordonanță privind aplicarea unitară a legislației UE care armonizează comercializarea produselor",
       "category": "Ordonanțe",
@@ -9926,6 +10022,22 @@
       "assets": []
     },
     {
+      "id": "ORDIN-MC-2260-2008",
+      "title": "Clasarea și inventarierea monumentelor istorice",
+      "category": "Ordine",
+      "domain": "Patrimoniu și monumente istorice",
+      "edition": "Sursă digitală nativă (DIGITAL_26p, ORDIN-MC-2260-2008.pdf)",
+      "legal_status": "Reproducere din sursă digitală oficială cu rol consultativ. Verificați modificările ulterioare.",
+      "legal_checked_at": "2026-12-24",
+      "integrity": "complet",
+      "path": "documents/ORDIN-MC-2260-2008.md",
+      "sha256": "8dce27e5199d298b2b30732e78e1c3f65cf11ec1724a92020ed7e2dd17d5b57a",
+      "source_url": "https://www.oar-bucuresti.ro",
+      "redistribution": "approved",
+      "rights_evidence": "Art. 9 lit. b) din Legea 8/1996; act normativ / reglementare tehnică oficială. Publicare aprobată de proprietar la 23.12.2026 (Admin #49).",
+      "assets": []
+    },
+    {
       "id": "ORDIN-MC-2495-2010",
       "title": "Ordinul MCPN nr. 2.495/2010 pentru aprobarea Normelor metodologice privind atestarea specialiștilor, experților și verificatorilor tehnici în domeniul protejării monumentelor istorice (cu Anexa integrală).",
       "category": "Ordine",
@@ -9939,6 +10051,22 @@
       "source_url": "https://legislatie.just.ro/Public/DetaliiDocumentAfis/122071",
       "redistribution": "approved",
       "rights_evidence": "Art. 9 lit. b) din Legea 8/1996; act normativ oficial. Publicare aprobată de proprietar la 23.12.2026 (Admin #49).",
+      "assets": []
+    },
+    {
+      "id": "ORDIN-MC-2828-2015",
+      "title": "Lista monumentelor istorice",
+      "category": "Ordine",
+      "domain": "Patrimoniu și monumente istorice",
+      "edition": "Sursă digitală nativă (HTML_FULL, ORDIN-MC-2828-2015.html)",
+      "legal_status": "Reproducere din sursă digitală oficială cu rol consultativ. Verificați modificările ulterioare.",
+      "legal_checked_at": "2026-12-24",
+      "integrity": "complet",
+      "path": "documents/ORDIN-MC-2828-2015.md",
+      "sha256": "505b28d0734ca16dd0a672731dc7c16e05c93f88b7b8db413da26c4184ed736e",
+      "source_url": "https://www.cultura.ro/lista-monumentelor-istorice/",
+      "redistribution": "approved",
+      "rights_evidence": "Art. 9 lit. b) din Legea 8/1996; act normativ / reglementare tehnică oficială. Publicare aprobată de proprietar la 23.12.2026 (Admin #49).",
       "assets": []
     },
     {
@@ -10554,6 +10682,22 @@
       "source_url": "https://legislatie.just.ro",
       "redistribution": "approved",
       "rights_evidence": "Art. 9 lit. b) din Legea 8/1996; act normativ/reglementare tehnică oficială. Publicare aprobată de proprietar la 23.12.2026 (Admin #49).",
+      "assets": []
+    },
+    {
+      "id": "ORDIN-MT-49-1998",
+      "title": "Norme tehnice pentru străzile din localitățile urbane",
+      "category": "Ordine",
+      "domain": "Drumuri și străzi urbane",
+      "edition": "Sursă digitală nativă (DIGITAL_7p, ORDIN-MT-49-1998.pdf)",
+      "legal_status": "Reproducere din sursă digitală oficială cu rol consultativ. Verificați modificările ulterioare.",
+      "legal_checked_at": "2026-12-24",
+      "integrity": "complet",
+      "path": "documents/ORDIN-MT-49-1998.md",
+      "sha256": "8135d0fd26194096382664d3163d4a5bdd2053147a8c08ee96e4e2a3e5ae2c86",
+      "source_url": "https://www.cnadnr.ro",
+      "redistribution": "approved",
+      "rights_evidence": "Art. 9 lit. b) din Legea 8/1996; act normativ / reglementare tehnică oficială. Publicare aprobată de proprietar la 23.12.2026 (Admin #49).",
       "assets": []
     },
     {
@@ -11341,6 +11485,22 @@
       "assets": []
     },
     {
+      "id": "PAT-1-2004-PAT-2-2004-PAT-3-2004",
+      "title": "Proceduri privind agrementul tehnic în construcţii: -Procedură de agrement tehnic pentru produse, procedee şi echipamente noi în construcţii. -Procedură de abilitare a organismelor elaboratoare de agremente tehnice în construcţii. -Procedură privind avizarea agrementelor tehnice în construcţii.",
+      "category": "Normative",
+      "domain": "Amenajarea teritoriului",
+      "edition": "Sursă digitală nativă (HTML_FULL, PAT-1-2004-PAT-2-2004-PAT-3-2004.html)",
+      "legal_status": "Reproducere din sursă digitală oficială cu rol consultativ. Verificați modificările ulterioare.",
+      "legal_checked_at": "2026-12-24",
+      "integrity": "complet",
+      "path": "documents/PAT-1-2004-PAT-2-2004-PAT-3-2004.md",
+      "sha256": "b7f95a4d3206aa3662d6d3e08212ff44d25a1e39c48f33cdcb49e1cd5635a96b",
+      "source_url": "https://legislatie.just.ro/Public/DetaliiDocument/57517",
+      "redistribution": "approved",
+      "rights_evidence": "Art. 9 lit. b) din Legea 8/1996; act normativ / reglementare tehnică oficială. Publicare aprobată de proprietar la 23.12.2026 (Admin #49).",
+      "assets": []
+    },
+    {
       "id": "PC-1-1-1993",
       "title": "Îndrumător de diagnosticarea stării de degradare şi metode de remediere şi protecţie anticorozivă a elementelor din beton armat degradate prin coroziune în medii agresive pe bază de clor.",
       "category": "Normative",
@@ -11661,6 +11821,22 @@
       "assets": []
     },
     {
+      "id": "RTC-11-2022",
+      "title": "Ghid de bune practici privind măsuri de adaptare aplicabile clădirilor existente și clădirilor noi, situate în zone inundabile",
+      "category": "Ghiduri",
+      "domain": "Protecție la inundații",
+      "edition": "Sursă digitală nativă (DIGITAL_80p, RTC-11-2022.pdf)",
+      "legal_status": "Reproducere din sursă digitală oficială cu rol consultativ. Verificați modificările ulterioare.",
+      "legal_checked_at": "2026-12-24",
+      "integrity": "complet",
+      "path": "documents/RTC-11-2022.md",
+      "sha256": "46b509efc119dd26412c8d2414ded0958978cecad50b0e15972ccd3765c36136",
+      "source_url": "https://inundatii.ro",
+      "redistribution": "approved",
+      "rights_evidence": "Art. 9 lit. b) din Legea 8/1996; act normativ / reglementare tehnică oficială. Publicare aprobată de proprietar la 23.12.2026 (Admin #49).",
+      "assets": []
+    },
+    {
       "id": "RTC-12-2022",
       "title": "Ghid de bune practici privind măsuri de protecție aplicabile clădirilor existente și clădirilor noi, situate în zone inundabile",
       "category": "Ghiduri",
@@ -11869,6 +12045,22 @@
       "assets": []
     },
     {
+      "id": "RTC-9-2022",
+      "title": "Ghid privind utilizarea instrumentelor de generare și gestionare a datelor digitale aferente construcțiilor",
+      "category": "Ghiduri",
+      "domain": "Digitalizare și BIM",
+      "edition": "Sursă digitală nativă (DIGITAL_92p, RTC-9-2022__MOf_975bis.pdf)",
+      "legal_status": "Reproducere din sursă digitală oficială cu rol consultativ. Verificați modificările ulterioare.",
+      "legal_checked_at": "2026-12-24",
+      "integrity": "complet",
+      "path": "documents/RTC-9-2022.md",
+      "sha256": "dc9c0d9a5b1dcb51621f501b51715bcb52d5d1569d4085ac1199dba72b5cedbb",
+      "source_url": "https://www.mdlpa.ro",
+      "redistribution": "approved",
+      "rights_evidence": "Art. 9 lit. b) din Legea 8/1996; act normativ / reglementare tehnică oficială. Publicare aprobată de proprietar la 23.12.2026 (Admin #49).",
+      "assets": []
+    },
+    {
       "id": "SC-006-2001",
       "title": "Soluţii cadru pentru reabilitarea şi modernizarea instalaţiilor de încălzire din clădiri de locuit.",
       "category": "Normative",
@@ -11898,6 +12090,22 @@
       "source_url": "https://legislatie.just.ro",
       "redistribution": "approved",
       "rights_evidence": "Art. 9 lit. b) din Legea 8/1996; act normativ/reglementare tehnică oficială. Publicare aprobată de proprietar la 23.12.2026 (Admin #49).",
+      "assets": []
+    },
+    {
+      "id": "SIC-OAR",
+      "title": "Sistemul de Informații asupra Costurilor de Proiectare",
+      "category": "Ghiduri",
+      "domain": "Sistem de informare OAR",
+      "edition": "Sursă digitală nativă (DIGITAL_98p, SIC-OAR.pdf)",
+      "legal_status": "Reproducere din sursă digitală oficială cu rol consultativ. Verificați modificările ulterioare.",
+      "legal_checked_at": "2026-12-24",
+      "integrity": "complet",
+      "path": "documents/SIC-OAR.md",
+      "sha256": "2ac917b19ce5bdeef1c9d4d005c837542f2aa873d2994e1d56e682a86f9e3bd1",
+      "source_url": "https://oar.archi",
+      "redistribution": "approved",
+      "rights_evidence": "Art. 9 lit. b) din Legea 8/1996; act normativ / reglementare tehnică oficială. Publicare aprobată de proprietar la 23.12.2026 (Admin #49).",
       "assets": []
     },
     {
