@@ -722,6 +722,22 @@
       "assets": []
     },
     {
+      "id": "AND-554-2002",
+      "title": "Normativ privind întreținerea și repararea drumurilor publice (AND 554-2002)",
+      "category": "Normative",
+      "domain": "Infrastructură rutieră (CNAIR)",
+      "edition": "Sursă digitală nativă colaționată cu B.T.R. nr. 13/2002",
+      "legal_status": "Reglementare tehnică oficială (Decizia AND nr. 13/2002)",
+      "legal_checked_at": "2026-12-25",
+      "integrity": "complet",
+      "path": "documents/AND-554-2002.md",
+      "sha256": "c098a753ac4ac43fa1f31c4b8b4811890dbb8450c8cfb33a51b68fefa69383ad",
+      "source_url": "https://www.cnadnr.ro/ro/comunicare/publicatii/administrare",
+      "redistribution": "approved",
+      "rights_evidence": "Art. 9 lit. a)/b) din Legea 8/1996; act normativ / reglementare tehnică oficială publică. Publicare pregătită pentru recepție owner la 25.12.2026 (Admin #49).",
+      "assets": []
+    },
+    {
       "id": "AND-558-1999",
       "title": "Metodologie pentru executarea lucrărilor de cadastru al drumurilor publice.",
       "category": "Normative",
@@ -3135,6 +3151,22 @@
       "source_url": "https://legislatie.just.ro",
       "redistribution": "approved",
       "rights_evidence": "Art. 9 lit. b) din Legea 8/1996; act normativ/reglementare tehnică oficială. Publicare aprobată de proprietar la 23.12.2026 (Admin #49).",
+      "assets": []
+    },
+    {
+      "id": "C-150-1999",
+      "title": "Normativ privind calitatea îmbinărilor sudate din oțel ale construcțiilor civile, industriale și agricole (C 150-1999)",
+      "category": "Normative",
+      "domain": "Structuri metalice și sudură (MDLPA)",
+      "edition": "OCR local Tesseract ron+eng 0° upright din scan oficial MDLPA (67 pag. B.C. 7/2000)",
+      "legal_status": "Reglementare tehnică oficială (B.C. nr. 7/2000)",
+      "legal_checked_at": "2026-12-25",
+      "integrity": "complet",
+      "path": "documents/C-150-1999.md",
+      "sha256": "3a32e35a4e31e102d35ea2bfdb156d0e46dec94d9d757258357e4924e21cd3d9",
+      "source_url": "https://www.mdlpa.ro/userfiles/reglementari/Domeniul_XXI/21_12_C_150_1999.pdf",
+      "redistribution": "approved",
+      "rights_evidence": "Art. 9 lit. a)/b) din Legea 8/1996; act normativ / reglementare tehnică oficială publică. Publicare pregătită pentru recepție owner la 25.12.2026 (Admin #49).",
       "assets": []
     },
     {
@@ -7106,6 +7138,22 @@
       "assets": []
     },
     {
+      "id": "GT-041-2002",
+      "title": "Ghid privind reabilitarea finisajelor pereților și pardoselilor clădirilor civile (GT 041-2002)",
+      "category": "Ghiduri",
+      "domain": "Finisaje și reabilitare clădiri (MDLPA)",
+      "edition": "OCR local Tesseract ron+eng 250 DPI 0° upright din scan oficial MDLPA (48 pag. B.C. 6/2003)",
+      "legal_status": "Ghid tehnic oficial (B.C. nr. 6/2003)",
+      "legal_checked_at": "2026-12-25",
+      "integrity": "complet",
+      "path": "documents/GT-041-2002.md",
+      "sha256": "ba9f6913e7344f5c5ea52fec33c5e93677cfb5e5ea98fcdcd6ebe419e540b508",
+      "source_url": "https://www.mdlpa.ro/userfiles/reglementari/Domeniul_X/10_03_GT_041_2002.pdf",
+      "redistribution": "approved",
+      "rights_evidence": "Art. 9 lit. a)/b) din Legea 8/1996; act normativ / reglementare tehnică oficială publică. Publicare pregătită pentru recepție owner la 25.12.2026 (Admin #49).",
+      "assets": []
+    },
+    {
       "id": "GT-043-2002",
       "title": "Ghid privind îmbunătățirea calităților termoizolatoare ale ferestrelor la clădirile civile existente",
       "category": "Ghiduri",
@@ -7996,6 +8044,22 @@
           "rights_evidence": "Facsimil oficial din Anexa 5 la HG nr. 766/1997 (Portal 194018); art. 9 lit. b) din Legea 8/1996. Publicare aprobată de proprietar la 23.12.2026."
         }
       ]
+    },
+    {
+      "id": "HG-808-2010",
+      "title": "Hotărârea Guvernului nr. 808/2010 pentru modificarea ROF I.S.C. (HG 1378/2009), HG 1631/2009 și HG 405/2007",
+      "category": "Hotărâri de Guvern",
+      "domain": "Organizare instituțională I.S.C. / construcții",
+      "edition": "Sursă oficială digitală nativă (legislatie.just.ro, M.Of. 564/10.08.2010)",
+      "legal_status": "Act normativ oficial (statut istoric / actele modificate abrogate ulterior)",
+      "legal_checked_at": "2026-12-25",
+      "integrity": "complet",
+      "path": "documents/HG-808-2010.md",
+      "sha256": "30da9cc590bad470015dbd22b587f300081c900d8a8dfcdd09bfd016a2f80e97",
+      "source_url": "https://legislatie.just.ro/Public/DetaliiDocument/121351",
+      "redistribution": "approved",
+      "rights_evidence": "Art. 9 lit. a)/b) din Legea 8/1996; act normativ / reglementare tehnică oficială publică. Publicare pregătită pentru recepție owner la 25.12.2026 (Admin #49).",
+      "assets": []
     },
     {
       "id": "HG-856-2002",
@@ -23834,6 +23898,22 @@
       "source_url": "https://legislatie.just.ro",
       "redistribution": "approved",
       "rights_evidence": "Art. 9 lit. b) din Legea 8/1996; reglementare tehnică oficială. Publicare aprobată de proprietar la 23.12.2026 (Admin #49).",
+      "assets": []
+    },
+    {
+      "id": "ST-043-2001",
+      "title": "Specificație tehnică privind ancorarea în beton cu sisteme mecanice și metode de încercare (ST 043-2001)",
+      "category": "Normative",
+      "domain": "Structuri din beton și ancore mecanice (MDLPA)",
+      "edition": "OCR local Tesseract ron+eng 0° upright din scan oficial MDLPA (98 pag. B.C. 12/2002)",
+      "legal_status": "Reglementare tehnică oficială (Ordin MLPTL nr. 1620/2001, B.C. nr. 12/2002)",
+      "legal_checked_at": "2026-12-25",
+      "integrity": "complet",
+      "path": "documents/ST-043-2001.md",
+      "sha256": "5b63bdcc8876dc4b94c91ab89c7dd9a2d91a6869a03d3a517cb9c7fb5c880634",
+      "source_url": "https://www.mdlpa.ro/userfiles/reglementari/Domeniul_IV/IV_28_ST_043_2001.pdf",
+      "redistribution": "approved",
+      "rights_evidence": "Art. 9 lit. a)/b) din Legea 8/1996; act normativ / reglementare tehnică oficială publică. Publicare pregătită pentru recepție owner la 25.12.2026 (Admin #49).",
       "assets": []
     },
     {
