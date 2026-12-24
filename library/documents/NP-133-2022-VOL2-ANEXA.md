@@ -1432,7 +1432,7 @@ coeficientul de randament pentru sursa externă de carbon
 ଵ
 coeficientul descompunerii endogene la 15oC
 106
-	୘
+୘
 -
 factorul de temperatură pentru respirația endogenă
 107 ܰ
@@ -12811,7 +12811,7 @@ b-strat util (”de lucru”); c-strat suport (de susținere sau de rezistență
 
 (8) Factorul hidraulic al recirculării reprezintă raportul dintre debitul de apă uzată introdus în filtru pe
 timpul recirculării și debitul de calcul:
-	୦ൌ୕
+୦ൌ୕
 ౙା୕
 ఽ౎୕
 ౙ
@@ -12821,7 +12821,7 @@ timpul recirculării și debitul de calcul:
 (4.138)
 
 
-	ୠൌ
+ୠൌ
 ୊౞
 ሾଵାሺଵି୤ሻήୖሿమ
 
@@ -14267,7 +14267,7 @@ concentrația în CCO-Cr din biomasa formată se determină cu relația:
 CCO degradat);
  ൌͲǡͳ͹ሺିଵሻ  - coeficientul descompunerii endogene la 15oC;
 TN – vârsta nămolului, (zile);
-	୘ൌͳǡͲ͹ʹሺ்ି
+୘ൌͳǡͲ͹ʹሺ்ି
 ଵହሻെ factorul de temperatură pentru respirația endogenă;.
 ii.
 concentrația în CCO-Cr din solidele inerte rămase din descompunerea endogenă a
