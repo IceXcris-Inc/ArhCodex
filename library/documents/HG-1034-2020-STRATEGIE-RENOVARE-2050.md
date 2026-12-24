@@ -109,23 +109,23 @@ In acest numér bis.
 ## Pagina PDF 2
 
 1 
- 
+
 ANEXĂ 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
+
+
+
+
+
+
+
+
+
+
+
+
+
 STRATEGIA NAŢIONALĂ DE RENOVARE PE 
-TERMEN LUNG  
+TERMEN LUNG 
 PENTRU SPRIJINIREA RENOVĂRII PARCULUI NAȚIONAL DE CLĂDIRI REZIDENȚIALE ȘI 
 NEREZIDENȚIALE, ATÂT PUBLICE CÂT ȘI PRIVATE ȘI TRANSFORMAREA SA TREPTATĂ ÎNTR-
 UN PARC IMOBILIAR CU UN NIVEL RIDICAT DE EFICIENȚĂ ENERGETICĂ ȘI DECARBONAT 
@@ -134,7 +134,7 @@ PÂNĂ ÎN 2050
 ## Pagina PDF 3
 
 2 
- 
+
 CUPRINS 
 Capitolul I Introducere ............................................................................................ 5 
 Capitolul II Informații generale relevante privind cadrul stabilit prin directiva EPBD ................... 6 
@@ -175,7 +175,7 @@ Guvernanță ...................................................................
 ## Pagina PDF 4
 
 3 
- 
+
 3. 
 Monitorizarea, raportarea și evaluarea ................................................................................................ 91 
 4. Principalele acțiuni de implementare ...................................................................................................... 92 
@@ -184,9 +184,9 @@ Anexă. Părțile interesate implicate în timpul elaborării strategiei și sin
 ## Pagina PDF 5
 
 4 
- 
+
 Abrevieri și acronime 
- 
+
 ANRE 
 Autoritatea Națională de Reglementare în domeniul Energiei 
 ANCPI 
@@ -202,15 +202,15 @@ Sistemul de management al energiei clădirilor
 BERD 
 Banca Europeană pentru Reconstrucție și Dezvoltare 
 BF 
-Beneficiar financiar  
+Beneficiar financiar 
 BM 
 Banca Mondială 
 BPIE 
-Institutul European pentru Performanța Clădirilor  
+Institutul European pentru Performanța Clădirilor 
 CE 
 Comisia Europeană 
 CMF 
-Clădiri multifamiliale  
+Clădiri multifamiliale 
 CNSP 
 Comisia Națională de Strategie și Prognoză 
 CoPE 
@@ -218,19 +218,19 @@ Contract de performanță energetică
 CPE 
 Certificat de performanță energetică 
 DH 
-Termoficare  
+Termoficare 
 EE 
 Eficiență energetică 
 EED 
 Directiva 2012/27/UE privind eficiența energetică (UE) 
 EPBD 
-Directiva 2010/31/UE privind performanța energetică a clădirilor  
+Directiva 2010/31/UE privind performanța energetică a clădirilor 
 ESCO 
 Companie de servicii energetice 
 FEE 
 Fondul pentru Eficiență Energetică 
 F 
-„Fond”  
+„Fond” 
 GEFF 
 Facilitatea de Finanțare a Economiei Verzi a BERD 
 IF 
@@ -252,7 +252,7 @@ LAP
 Legislația privind achizițiile publice 
 LUF 
 Locuință unifamilială 
-MLPDA  
+MLPDA 
 Ministerul Lucrărilor Publice, Dezvoltării și Administrației 
 Mtep 
 milioane tone echivalent petrol 
@@ -267,7 +267,7 @@ Planul Național de Acțiune în domeniul Eficienței Energetice
 PNUD 
 Programul Națiunilor Unite pentru Dezvoltare 
 POR 
-Programul Operațional Regional  
+Programul Operațional Regional 
 PRC 
 Pașaport de renovare a clădirilor 
 SFMIS 
@@ -275,7 +275,7 @@ Sistemul informațional de gestionare a fondurilor structurale
 SGG 
 Secretariatul General al Guvernului 
 SRTL 
-Strategia Națională  de Renovare pe Termen Lung 
+Strategia Națională de Renovare pe Termen Lung 
 STC 
 Sisteme tehnice din construcții 
 tep 
@@ -288,9 +288,9 @@ Convenția-cadru a Organizației Națiunilor Unite asupra Schimbărilor Climatic
 ## Pagina PDF 6
 
 5 
- 
+
 Capitolul I Introducere 
- 
+
 România dispune de politici publice și de un cadru legislativ bine dezvoltat de reglementare a 
 problematicii în domeniul eficienței energetice (EE) a clădirilor, în mare parte bazat pe directivele 
 relevante europene: Directiva 2010/31/UE a Parlamentului European și a Consiliului din 19 mai 2010 
@@ -300,7 +300,7 @@ a Consiliului din 25 octombrie 2012 privind eficienţa energetică, de modificar
 2009/125/CE a Parlamentului European și a Consiliului din 21 octombrie 2009 de instituire a unui cadru 
 pentru stabilirea cerințelor în materie de proiectarea ecologică și etichetarea energetică. Acest cadru 
 este susținut de o serie de strategii și planuri naționale, de stabilirea la nivel instituțional a 
-responsabilităților și de programe de sprijin.  
+responsabilităților și de programe de sprijin. 
 România a reușit să realizeze o serie de progrese în ultimul deceniu în ceea ce privește reducerea 
 consumului total de energie, însă trebuie să accelereze ritmul de implementare a măsurilor. Deși 
 consumul de energie primară a scăzut cu 8,9% între 2010 și 2016, consumul de energie finală a scăzut 
@@ -329,21 +329,21 @@ ridicat de eficiență energetică şi decarbonat până în 2050.
 Administrației, în calitate de autoritate competentă în domeniul construcțiilor și eficienței energetice 
 în clădiri, a efectuat o analiză a situației actuale, prin intermediul proiectului Consolidarea capacității 
 de planificare strategică a MLPDA în renovarea fondului construit național din perspectiva eficienței 
-energetice și a riscului seismic - SIPOCA 606.  
+energetice și a riscului seismic - SIPOCA 606. 
 Această analiză a fost realizată pentru a susține pregătirea unei strategii realiste și care să poată fi 
 pusă în aplicare. Raportul de analiză a vizat patru domenii tematice care sunt considerate esențiale 
 pentru o aplicare cu succes a directivei EPBD în România și pentru punerea în aplicare a SRTL: (i) 
 strategii și politici; (ii) legislație și reglementări; (iii) instituții și piață; și (iv) finanțare și punere în 
-aplicare.  
- 
+aplicare. 
+
 Pregătirea acestei strategii a beneficiat de discuții, schimburi de opinii profesionale și trei runde de 
-consultări ample cu grupuri largi de părți interesate (în martie, iunie și septembrie 2019). Anexa  
+consultări ample cu grupuri largi de părți interesate (în martie, iunie și septembrie 2019). Anexa 
 include lista părților interesate implicate în proces și sinteza consultărilor publice efectuate.
 
 ## Pagina PDF 7
 
 6 
- 
+
 Capitolul II Informații generale relevante privind cadrul stabilit prin 
 directiva EPBD 
 Directiva EPBD revizuită include mai multe schimbări, care ar putea fi rezumate după cum urmează: 
@@ -380,7 +380,7 @@ creșterea ratei de renovare a clădirilor publice.
 Statele membre trebuie să dezvolte acum inițiative de promovare a tehnologiilor inteligente și 
 a clădirilor bine conectate într-un mod care să aibă un impact pozitiv asupra economiilor de 
 energie. De asemenea, directiva EPBD revizuită prevede că SRTL trebuie să includă și beneficii 
-mai extinse, precum cele asociate cu sănătatea, siguranța și calitatea aerului.  
+mai extinse, precum cele asociate cu sănătatea, siguranța și calitatea aerului. 
 • 
 Directiva EPBD revizuită conține cerințe mai detaliate privind modul în care statele membre 
 pot să faciliteze accesul la mecanisme financiare pentru a sprijini mobilizarea investițiilor în 
@@ -400,7 +400,7 @@ implementării SRTL.
 Raportarea privind conținutul și progresul implementării SRTL a fost transferată la noul 
 regulament de guvernanță care impune ca SRTL să fie revizuită și analizată din zece în zece ani 
 de către statele membre (Regulamentul UE 2018/1999 privind Guvernanța uniunii energetice şi 
-a acțiunilor climatice).  
+a acțiunilor climatice). 
 • 
 Există și alte schimbări, prin care se abordează obstacolele în calea electromobilității: (i) în 
 cazul clădirilor nerezidențiale supuse unor renovări majore (și care dețin mai mult de 10 locuri
@@ -408,7 +408,7 @@ cazul clădirilor nerezidențiale supuse unor renovări majore (și care dețin 
 ## Pagina PDF 8
 
 7 
- 
+
 de parcare), statele membre vor asigura instalarea a cel puțin unui punct de reîncărcare pentru 
 vehiculele electrice sau infrastructură de cablare (respectiv conducte pentru cabluri electrice) 
 pentru cel puțin cinci locuri de parcare; (ii) în cazul clădirilor rezidențiale supuse unor renovări 
@@ -477,14 +477,14 @@ energetică;
 ## Pagina PDF 9
 
 8 
- 
+
 • 
 O estimare a economiilor de energie preconizate și beneficii mai extinse, precum cele asociate cu 
 sănătatea, securitatea și calitatea aerului. 
- 
+
 Capitolul III Politici existente și cadrul juridic actual 
 1. Tendințele consumului de energie în România 
- 
+
 În ultimul deceniu, țările din cadrul UE au implementat măsuri de eficiență energetică (EE) în toate 
 sectoarele economice, care au contribuit considerabil la o scădere a consumului de energie. Cu toate 
 acestea, după o scădere treptată între 2007 și 2014, consumul de energie în UE a crescut între 2014 și 
@@ -508,20 +508,20 @@ decât clădiri, aceste valori indică reducerea consumului de energie în secto
 privind progresul realizat în îndeplinirea obiectivelor naționale de eficiență energetică din 2018 al 
 Autorității Naționale de Reglementare în Domeniul Energiei (ANRE) din România indică un progres 
 relativ similar.2 
- 
+
 Figura 1: Consumul de energie, Mtep 
- 
-Sursa: Comisia Europeană, Sectorul energetic european în cifre 2018  (EU Energy in Figures 2018) 
+
+Sursa: Comisia Europeană, Sectorul energetic european în cifre 2018 (EU Energy in Figures 2018) 
 Versiunea preliminară a Planului Național Integrat în domeniul Energiei și al Schimbărilor Climatice 
 (PNIESC) al României, care a fost transmis Comisiei Europene (CE) în aprilie 2020, prezintă evoluția 
- 
+
 1 Comisia Europeană, EU energy in figures, Statistical Pocketbook 2018, pag. 220-221. 
 2 ANRE, Raport privind progresul înregistrat în îndeplinirea obiectivelor naționale de eficiență energetică, 26 aprilie 2018, pag. 11.
 
 ## Pagina PDF 10
 
 9 
- 
+
 consumului primar și final de energie din 2005, defalcată pe sectoare de utilizare finală3. Datele 
 (Figura 2) evidențiază că, în cazul sectorului rezidențial și al sectorului terțiar (servicii) cotele 
 respective au rămas relativ stabile pe parcursul acelei perioade4. Interesante sunt, pe de o parte, 
@@ -529,7 +529,7 @@ scăderea semnificativă a consumului în cazul industriei și, pe de altă part
 consumului în cazul transporturilor. Cu toate acestea, sectorul rezidențial rămâne cel mai mare sector 
 de utilizare finală, cu aproximativ 33% din totalul consumului de energie final. 
 Figura 2: Consumul primar și final de energie, Mtep, inclusiv alocarea pe sectoare, 2005–2017 
- 
+
 Sursa: PNIESC, Aprilie 2020. 
 Conform Raportului de Progres al Planului Național de Acțiune în domeniul Eficienței Energetice 
 (PNAEE) al ANRE, în România, consumul de energie din sectorul clădirilor, pe cap de locuitor, așa cum 
@@ -549,7 +549,7 @@ aproximativ 2,5% pe an în continuare. De asemenea, România a depus eforturi pe
 energetică a fondului său de clădiri - publice și private, rezidențiale și nerezidențiale - cu și fără 
 sprijinul sectorului public. ANRE a monitorizat, până în 2019, progresul realizat în cadrul programelor 
 de renovare a clădirilor ca parte a procesului mai larg de monitorizare prevăzut în Planurile Naționale 
- 
+
 3 Ministerul Economiei, Energiei şi Mediului de Afaceri, proiectul Planului Național Integrat în domeniul Energiei și Schimbărilor Climatice 
 pentru perioada 2021-2030, pag. 129 (2018). 
 4 S-a înregistrat o creştere a consumului final de energie în perioada 2015-2016 care poate să fie datorată temperaturilor extrem de scăzute 
@@ -560,7 +560,7 @@ Eurostat, a fost de 2,918 în 2016, în comparaţie cu anul anterior, când a fo
 ## Pagina PDF 11
 
 10 
- 
+
 de Acțiune în Domeniul Eficienței Energetice (PNAEE), iar din 2020 această sarcină revine Ministerului 
 Economiei, Energiei și Mediului de Afaceri. 
 Întrucât în condițiile în care intervențiile pentru îmbunătățirea eficienței energetice a fondului 
@@ -572,12 +572,12 @@ de clădiri efectuate doar de sectorul privat (rezidențial, comercial, industri
 statului, sunt și mai puține. Figura 3 evidențiază realizările raportate pentru anul 2018 în ceea ce 
 privește economia de energie. Totuși, este foarte probabil ca aceste realizări să fie subestimate, din 
 cauza lipsei de raportare la nivelul municipalităților și al sectorului privat. 
- 
+
 Figura 3: Rezultatele monitorizării PNAEE pentru anul 2018 - Indicatori relevanți pentru sectorul de 
 renovare a clădirilor 
- 
+
 Sursa: Monitorizarea PNAEE realizată de către ANRE pentru 2018.5 
- 
+
 Figura 4 prezintă o defalcare a consumului de energie pentru încălzire în clădiri pe tipuri de 
 combustibil. În sectorul rezidențial, cea mai mare pondere (3,11 Mtep) este consumată la generarea 
 de energie la fața locului folosind surse de încălzire cu lemne sau biomasă (în principal sobe de 
@@ -586,19 +586,19 @@ pondere (2,16 Mtep), se situează consumul de gaze naturale pentru încălzire. 
 gazul reprezintă cea mai mare pondere din utilizarea de energie (0,78 Mtep). Aceste tipuri de 
 combustibil sunt principalele surse de consum de energie în sectorul construcțiilor, unde se pot realiza 
 cele mai mari reduceri. 
- 
- 
- 
- 
+
+
+
+
 5https://www.anre.ro/ro/eficienta-energetica/rapoarte/rapoarte-de-monitorizare-a-implementarii-planului-national-de-actiune-in-
 domeniul-eficientei-energetice-pnaee
 
 ## Pagina PDF 12
 
 11 
- 
+
 Figura 4: Consumul de energie în clădiri în România, 2013–2016 (Mtep) 
- 
+
 Sursa: Analiza Băncii Mondiale a datelor despre clădiri, UE, date Eurostat 2013-2016 
 2. Strategii naționale, politici și cadrul legislativ 
 Cadrul general de politici în domeniul eficienței energetice și al clădirilor din România este ghidat de 
@@ -606,19 +606,19 @@ o serie de strategii și planuri naționale adoptate de către Guvern sau aflate
 România există mai multe strategii naționale și politici privind clima și energia, care, în general, 
 asigură o bază solidă pentru angajarea Guvernului în scopul obținerii eficienței energetice în toate 
 sectoarele, inclusiv cel al clădirilor. Caseta 2 prezintă principalele documente. 
-Caseta 2: Principalele strategii și politici relevante  
+Caseta 2: Principalele strategii și politici relevante 
 • 
-Strategia națională pentru dezvoltarea durabilă a României 2030.  
+Strategia națională pentru dezvoltarea durabilă a României 2030. 
 • 
-Proiectul Strategiei energetice pentru România 2019-2030, perspectiva anului 2050  
+Proiectul Strategiei energetice pentru România 2019-2030, perspectiva anului 2050 
 • 
 Strategia națională privind schimbările climatice și creșterea economică bazată pe emisii reduse 
-de carbon pentru perioada 2013-2020,  
+de carbon pentru perioada 2013-2020, 
 • 
-Planul național de acțiune privind schimbările climatice 2016-2020  
+Planul național de acțiune privind schimbările climatice 2016-2020 
 • 
 Cea de-a 7-a comunicare națională privind schimbările climatice, decembrie 2017. Comunicarea a 
-fost trimisă Convenției-cadru a Organizației Națiunilor Unite asupra schimbărilor climatice  
+fost trimisă Convenției-cadru a Organizației Națiunilor Unite asupra schimbărilor climatice 
 • 
 Proiectul Planului Național Integrat în domeniul Energiei și Schimbărilor Climatice decembrie 
 2018. PNIESC este obligatoriu conform Regulamentului UE 2018/1999 privind guvernanța uniunii 
@@ -627,7 +627,7 @@ energetice și a acțiunilor climatice.6
 Planul național de acțiune în domeniul eficienței energetice (2017, aprobat în 2019). Planurile 
 naționale de acțiune în domeniul eficienței energetice (PNAEE-uri) trebuie actualizate din trei în 
 trei ani, conform cerințelor EED.7. 
- 
+
 6 Comisia Europeană a furnizat comentarii pe marginea proiectului de PNIESC (a se vedea „Recomandarea Comisiei din 18.06.2019 privind 
 proiectul Planul Național Integrat în domeniul Energiei şi Schimbărilor Climatice al României pentru perioada 2021-2030”, 2019! 
 7 PNAEE pe 2017 a fost aprobat prin Hotărârea de Guvern 203/2019 în aprilie 2019.
@@ -635,7 +635,7 @@ proiectul Planul Național Integrat în domeniul Energiei şi Schimbărilor Clim
 ## Pagina PDF 13
 
 12 
- 
+
 În privința reabilitării energetice a fondului construit, cea mai recentă strategie pentru mobilizarea 
 investițiilor în renovarea fondului de clădiri rezidențiale şi comerciale, atât publice cât şi private a 
 fost elaborată de MLPDA în 2014, cu sprijinul Institutului European pentru Performanța Clădirilor (BPIE) 
@@ -643,7 +643,7 @@ fost elaborată de MLPDA în 2014, cu sprijinul Institutului European pentru Per
 România dispune de un cadru legislativ amplu privind EE în renovarea clădirilor, în mare parte bazat 
 pe directivele relevante europene: Directiva 2010/31/UE privind performanța energetică a clădirilor 
 (EPBD), Directiva 2012/27/UE privind eficiența energetică (EED), Directiva 2009/125/CE de instituire 
-a unui cadru pentru stabilirea cerințelor în materie de proiectarea ecologică și etichetarea energetică8.  
+a unui cadru pentru stabilirea cerințelor în materie de proiectarea ecologică și etichetarea energetică8. 
 În egală măsură România dispune de un cadru legislativ complex cu privire la arhitectura clădirilor și 
 calitatea în construcții, reabilitarea arhitectural ambientală a fondului construit, protecția 
 monumentelor istorice, calitatea locuirii, renovarea pe termen lung a fondului construit trebuind să 
@@ -653,14 +653,14 @@ ample de regenerare urbană, care să asigure nu doar eficientizarea energetică
 creșterea calității locuirii. Totodată, eficiența energetică va trebui tratată la nivel urban, prin 
 complementare acțiunilor în cele șase domenii cheie care contribuie la consumul de energie - clădiri, 
 sisteme tehnice de încălzire și răcire, sisteme de apă și apă uzată, transport, iluminat public și 
-gestiunea deșeurilor.  
+gestiunea deșeurilor. 
 Tabelul 1 enumeră domeniile și principalele acte normative incidente privind eficiența energetică a 
 clădirilor precum și o parte din legislația conexă relevantă (încălzire centralizată, cogenerare, 
-achiziții).  
-Tabelul 1. Domenii tematice și acte normative incidente  
+achiziții). 
+Tabelul 1. Domenii tematice și acte normative incidente 
 Domeniu tematic 
-Acte normative  
- 
+Acte normative 
+
 Eficienţă energetică 
 • 
 Legea nr. 121/2014 privind eficiența energetică, modificată prin 
@@ -678,14 +678,14 @@ privind
 performanța energetică a clădirilor (EPBD) 
 • 
 Legea serviciului public de alimentare cu energie termică nr. 
-325/2006, cu modificările și completările ulterioare  
+325/2006, cu modificările și completările ulterioare 
 • 
 Hotărârea de Guvern nr. 1215/2009 privind stabilirea criteriilor şi a 
 condițiilor necesare implementării schemei de sprijin pentru 
 promovarea cogenerării de înaltă eficiență pe baza cererii de energie 
-termică utilă, cu modificările și completările ulterioare.  
+termică utilă, cu modificările și completările ulterioare. 
 • 
-Legislația secundară este în principal elaborată de ANRE.  
+Legislația secundară este în principal elaborată de ANRE. 
 Reglementări tehnice 
 privind 
 performanța 
@@ -699,27 +699,27 @@ modificarea
 şi 
 completarea 
 reglementării tehnice „Metodologie de calcul al performanței 
-energetice a clădirilor“, aprobată prin  Ordinul ministrului 
+energetice a clădirilor“, aprobată prin Ordinul ministrului 
 transporturilor, construcțiilor şi turismului nr. 157/2007. 
 • 
 Normativul privind calculul termotehnic al elementelor de 
 construcție ale clădirilor (C107-2005), aprobat prin ordinul MLPDA nr. 
 2055/2005, modificat prin Ordinul nr. 2513/2010, Ordinul nr. 
 1590/2012, Ordinul nr. 386/2016 
- 
+
 8 De asemenea, Directiva privind sursele de energie regenerabile are o relevanţă ridicată în contextul prevederilor privind clădirile cu 
 consum de energie aproape zero ale EPBD şi ţinta referitoare la un fond de clădiri cu emisii scăzute de carbon până în 2050.
 
 ## Pagina PDF 14
 
 13 
- 
+
 • 
 Metodologie de calcul pentru calculul performanței energetice a 
 clădirilor: Ordinul nr. 157/2007 al Ministerului Transporturilor, 
 Construcțiilor şi Turismului, modificat prin Ordinul nr. 1071/2009, 
 Ordinul nr. 1217/2010, Ordinul nr. 2210/2013, Ordinul nr. 2641/2017 
- 
+
 Certificatele de 
 performanță 
 energetică 
@@ -756,7 +756,7 @@ resurse al produselor cu impact energetic și pentru abrogarea unor
 acte normative 
 Legislația privind 
 locuințele și 
-organizarea  
+organizarea 
 asociațiilor de 
 proprietari 
 • 
@@ -766,9 +766,9 @@ proprietari pentru fiecare bloc de locuințe în care locuiesc
 proprietari sau de chiriași pentru susținerea drepturilor în raport cu 
 proprietarii. Legea locuinței prevede standarde de calitate a 
 locuințelor (suprafețe și dotări minimale) ce trebuie respectate la 
-realizarea construcțiilor noi sau  la reabilitarea integrată a fondului 
+realizarea construcțiilor noi sau la reabilitarea integrată a fondului 
 construit, care nu vizează doar reabilitarea din punct de vedere 
-energetic   
+energetic 
 • 
 Legea nr.196/2018 privind înființarea, organizarea și funcționarea 
 asociațiilor de proprietari și administrarea condominiilor, cu 
@@ -782,7 +782,7 @@ condominiilor,
 înființate 
 potrivit 
 prevederilor legale în vigoare. 
- 
+
 Domeniu tematic 
 Reglementări 
 Eficiența energetică 
@@ -791,7 +791,7 @@ O cotă de 3% din suprafața totală a clădirilor încălzite şi/sau răcite
 deținute şi ocupate de administrația publică centrală trebuie să fie 
 renovată în fiecare an pentru a îndeplini cel puțin cerințele minime 
 privind performanța energetică (Obligație din directiva EED privind 
-eficiența energetică).  
+eficiența energetică). 
 • 
 Directiva EED privind eficiența energetică trasează obligații 
 referitoare la utilități. România a optat pentru implementarea de 
@@ -807,7 +807,7 @@ reglementării, până în 2022.
 ## Pagina PDF 15
 
 14 
- 
+
 Companiile de servicii 
 energetice (ESCO) 
 • 
@@ -854,14 +854,14 @@ privind concesiunile de lucrări și concesiunile de servicii, cu
 modificările și completările ulterioare Prin Hotărârea de Guvern nr. 
 901/2015 a fost aprobată o strategie naţională în domeniul 
 achiziţiilor publice. 
- 
- 
-Capitolul IV Definirea problemei  
- 
+
+
+Capitolul IV Definirea problemei 
+
 1. Prezentarea generală a fondului național de clădiri 
 Fondul construit național este format din clădiri publice și private, rezidențiale și nerezidențiale, 
 situate în mediul urban și în mediul rural, în zone de dezvoltare, zone în echilibru economic și zone în 
-declin atât economic și/sau demografic.  
+declin atât economic și/sau demografic. 
 La acest moment, România se confruntă cu un fenomen accentuat de scădere a populației, preconizată 
 la peste 15% până în 2050. Conform Recensământului Populației și al Locuințelor 2011, numărul 
 locuințelor depășește numărul familiilor - aproximativ 8 milioane de locuințe la 7,2 milioane de familii, 
@@ -871,7 +871,7 @@ ultimii ani a generat o depopulare masivă a unor localități din mediul rural 
 ## Pagina PDF 16
 
 15 
- 
+
 din zonele aflate în declin economic. În acest context, politicile de renovare din punct de vedere 
 energetic a fondului construit vor trebui să aibă în vedere un set complex de criterii care, pe lângă 
 caracteristicile tehnice ale clădirilor, să se refere și la ansamblul condițiilor economice, sociale și 
@@ -910,12 +910,12 @@ există aproximativ 5,6 milioane de clădiri, ceea ce reprezintă 644 milioane m
 milioane m2, iar clădirile nerezidențiale constituie restul (aproximativ 62 milioane m2, sau 10%). Dintre 
 clădirile rezidențiale, locuințele unifamiliale reprezintă cea mai mare pondere, deținând aproximativ 
 58% din total, urmată de clădirile multifamiliale, cu aproximativ 33%. 
- 
- 
- 
- 
- 
- 
+
+
+
+
+
+
 9 Eșantionarea se bazează pe un exercițiu de colectare a datelor lansat de MLPDA ca parte din elaborarea proiectului de SRTL. Ministerele 
 de resort și alte autorități publice locale au transmis informații privind fondul de clădiri al acestora (anul construcției, renovare, destinația, 
 suprafața etc.). Alte surse de date includ Observatorul fondului de clădiri la nivelul UE și proiectul Odyssee finanțat de UE.
@@ -923,117 +923,117 @@ suprafața etc.). Alte surse de date includ Observatorul fondului de clădiri la
 ## Pagina PDF 17
 
 16 
- 
+
 Figura 5: Fondul de clădiri - ponderea clădirilor pe categorii 
- 
+
 Sursa: Analiza Băncii Mondiale, 2019.
 
 ## Pagina PDF 18
 
 17 
- 
+
 Tabelul 2: Fondul de clădiri – principalele caracteristici și cote ale ritmului de renovare estimate până în 2020 
-  
+
 Sursa: analiza Băncii Mondiale, 2019. 
 Rurale
 3810737
-          247.80          217.840 
+247.80 217.840 
 3%
-            211.30 
+211.30 
 Urbane
 1354263
-          124.46          102.012 
+124.46 102.012 
 8%
-              93.85 
+93.85 
 &lt;=P+4 etaje
 92332
-            94.51              77.50 
+94.51 77.50 
 7%
-              72.07 
+72.07 
 >P+4 etaje
 61554
-          115.51              94.72 
+115.51 94.72 
 7%
-              88.09 
+88.09 
 Educație
 Instituții de învăţământ
 18000
-            17.50              16.63 
+17.50 16.63 
 15%
-              14.13 
+14.13 
 Spitale
 547
-              5.47                5.42 
+5.47 5.42 
 1%
-                5.36 
+5.36 
 Alte servicii de asistenţă 
 medicală şi asistenţă socială 
 50766
-              3.80                3.61 
+3.80 3.61 
 1%
-                3.58 
+3.58 
 Clădiri administrative
 6000
-              5.26                4.73 
+5.26 4.73 
 5%
-                4.50 
+4.50 
 Clădiri din sticlă și oțel
 1500
-              3.10                0.05 
+3.10 0.05 
 5%
-                0.05 
+0.05 
 Hoteluri
 7642
-              4.23                0.85 
+4.23 0.85 
 5%
-                0.80 
+0.80 
 Restaurante/cafenele
 36000
-              1.82                1.28 
+1.82 1.28 
 5%
-                1.21 
+1.21 
 Magazine
 122000
-            20.83              14.58 
+20.83 14.58 
 10%
-              13.12 
+13.12 
 Subtotal rezidențial
 90%
 5,318,886
-          
+
 582.27
-         
+
 492.06
-          
+
 5%
 465.31
-           
+
 Subtotal comercial și public
 10%
 242,455
-              
+
 62.01
-           
+
 47.14
-            
+
 9%
 42.75
-             
+
 Total
 100.0%
 5,561,341
-          
+
 644.29
-         
+
 539.20
-          
+
 6%
 508.07
-           
+
 Renovată 
 până în 
 2020 [%]
- Zona 
+Zona 
 nerenovată 
 [Mm2] 
 Tipuri de clădiri
@@ -1064,27 +1064,27 @@ Clădiri comerciale
 ## Pagina PDF 19
 
 18 
- 
+
 Dacă se continuă ritmul actual, pe baza programelor susținute din fonduri de la bugetul de stat 
 și bugetele locale, fonduri UE și instituții financiare internaționale (IFI), aproximativ 6% din 
 clădiri vor fi renovate din punct de vedere energetic până la finele anului 2020 (5% în cazul 
 clădirilor rezidențiale și, respectiv, 9% în cazul clădirilor publice și comerciale). Astfel, restul de 
 aproximativ 77% din suprafața totală a fondului de clădiri va trebui renovată până în 2050. Cea 
 mai mare pondere (aproximativ 91%) din clădirile care necesită renovare se află în sectorul 
-rezidențial, din care locuințele unifamiliale aflate atât în mediul rural cât și urban  ( deci inclusiv 
-în satele depopulate) reprezentând aproximativ 65%.  
+rezidențial, din care locuințele unifamiliale aflate atât în mediul rural cât și urban ( deci inclusiv 
+în satele depopulate) reprezentând aproximativ 65%. 
 De asemenea, România are un fond important de clădiri, construite între anii 1960 și 1990 (Figura 
 6), cu un grad scăzut de măsuri privind eficiența energetică (fără izolare termică sau cu izolare 
 termică minimă, adaptate exigențelor de izolare termică existente în perioada 1960-1985), unele 
 dintre acestea prezentând deficiențe structurale, o parte dintre acestea având puține (sau 
-deloc) lucrări de întreținere după zeci de ani de utilizare.  
- 
+deloc) lucrări de întreținere după zeci de ani de utilizare. 
+
 Figura 6: Detalierea fondului de clădiri în funcție de anul construcției 
- 
- 
+
+
 Sursa: MLPDA, Strategia pentru mobilizarea investiţiilor în renovarea fondului de clădiri 
 rezidenţiale şi comerciale, atât publice cât şi private, existente la nivel naţional (2017). 
- 
+
 La nivel național, consumul final de energie în sectorul clădirilor reprezintă 42% din totalul 
 consumului final de energie, din care 34% reprezintă clădiri rezidențiale, iar restul (aproximativ 
 8%) clădiri comerciale și publice (Figura 7). Consumul final de energie pe categorii de clădiri este 
@@ -1096,21 +1096,21 @@ finală.
 ## Pagina PDF 20
 
 19 
- 
- 
+
+
 Figura 7: Consumul final de energie pe sectoare din România 
- 
+
 Sursa: analiza Băncii Mondiale, 2019. 
- 
+
 Figura 8: Consumul final de energie pe categorii de clădiri 
- 
+
 Sursa: Analiza Băncii Mondiale, 2019.
 
 ## Pagina PDF 21
 
 20 
- 
- 
+
+
 2. Prezentarea generală a problemelor identificate în domeniul eficienței 
 energetice a clădirilor 
 În ciuda potențialului ridicat de eficiență energetică, există o serie de obstacole la nivel de 
@@ -1126,9 +1126,9 @@ rămâne ridicată, este necesară intervenția Guvernului pentru depășirea ș
 durabil a obstacolelor, astfel încât piețele să poată funcționa corect. În acest context, UE a 
 elaborat directiva EPBD revizuită și prevederi specifice pentru SRTL, împreună cu instrumente 
 financiare și programe, pentru a contribui la atingerea potențialului semnificativ de creștere a 
-EE în sectorul clădirilor.  
+EE în sectorul clădirilor. 
 Tabelul 3. Principalele probleme privind asigurarea eficienței energetice a clădirilor din 
-România  
+România 
 Pentru toate 
 tipurile de 
 clădiri 
@@ -1157,7 +1157,7 @@ implementării/contractanţilor sau insuficiența instrumentelor de
 monitorizare, lipsa de cunoştinţe privind oportunităţile şi beneficiile 
 eficienței energetice, consecință a unui sistem de informare/instruire 
 insuficient sub aspect cantitativ și calitativ, element generator al unei 
-anumite inerţii comportamentale.  
+anumite inerţii comportamentale. 
 Obstacole 
 specifice în 
 cazul clădirilor 
@@ -1170,7 +1170,7 @@ imposibilitatea reportării economiilor de energie în bugetele locale pe
 anii viitori, utilizarea economiilor din costurile de exploatare pentru a 
 plăti cheltuielile de capital), limite de împrumutare la nivel public, 
 reglementări privind achiziţiile (care favorizează prețul cel mai scăzut 
-şi limitează contractarea companiilor de servicii energetice).  
+şi limitează contractarea companiilor de servicii energetice). 
 • 
 Financiare: dobânzi comerciale mari, lipsa garanţiilor sau supra-
 garantarea, proiecte de dimensiuni mici care duc la costuri mari cu
@@ -1178,7 +1178,7 @@ garantarea, proiecte de dimensiuni mici care duc la costuri mari cu
 ## Pagina PDF 22
 
 21 
- 
+
 dezvoltarea proiectelor şi cu tranzacţiile, lipsa de solvabilitate a 
 municipalităţilor. 
 • 
@@ -1193,9 +1193,9 @@ Obstacole
 specifice în 
 sectorul 
 rezidenţial 
- 
+
 Clădiri 
-multifamiliale  
+multifamiliale 
 • 
 Politici publice: nefacturarea pe baza consumului real la nivel de 
 apartament, legislaţie privind asociaţiile de proprietari care impune 
@@ -1222,8 +1222,8 @@ Obstacole
 specifice în 
 sectorul 
 rezidenţial 
- 
- 
+
+
 Locuinţe 
 unifamiliale 
 • 
@@ -1239,11 +1239,11 @@ scăzute
 ale 
 proprietarilor, costuri imediate mari şi perioade de rambursare mari, 
 costuri mai mari pentru combustibili ecologici, insuficienta accesare a 
-programelor existente (OG nr. 69/2010)  
+programelor existente (OG nr. 69/2010) 
 • 
 Instituţionale şi informaţionale: lipsa unor mecanisme clare şi credibile 
 pentru renovarea energetică, lipsa de informații privind costurile 
-asociate unei calităţi scăzute a aerului interior  
+asociate unei calităţi scăzute a aerului interior 
 Obstacole 
 specifice 
 pentru 
@@ -1261,13 +1261,13 @@ asupra
 clienţilor, 
 firmele 
 multinaţionale pot avea procese decizionale centralizate (în exteriorul 
-României).  
+României). 
 • 
 Regimul de proprietate care face necesară dezvoltarea unor scheme de 
-ajutor de stat  
- 
-Capitolul V Obiective  
- 
+ajutor de stat 
+
+Capitolul V Obiective 
+
 Strategia stabilește necesarul de investiții publice și private, identifică un set specific de măsuri 
 și acțiuni privind politicile și propune opțiuni pentru mecanismele de finanțare și programele 
 naționale care ar trebui puse în aplicare având ca scop sprijinirea renovării parcului național 
@@ -1276,7 +1276,7 @@ de clădiri rezidențiale și nerezidențiale, publice și private, într-un par
 ## Pagina PDF 23
 
 22 
- 
+
 ridicat de eficiență energetică și decarbonat până în 2050, facilitând transformarea eficace, 
 din punct de vedere al costurilor, a clădirilor existente. 
 Obiectivele principale ale Strategiei Naționale de Renovare pe Termen Lung sunt următoarele: 
@@ -1286,7 +1286,7 @@ consumului de energie, a emisiilor de carbon și extinderea utilizării surselor
 energie la clădiri; 
  
 îmbunătățirea calității vieții pentru toți utilizatorii prin îmbunătățirea confortului 
-termic, a condițiilor de igienă, a siguranței și calității aerului;  
+termic, a condițiilor de igienă, a siguranței și calității aerului; 
  
 reducerea nivelului sărăciei energetice și asigurarea unei încălziri accesibile financiar 
 pentru familiile cu venituri modeste; 
@@ -1294,21 +1294,21 @@ pentru familiile cu venituri modeste;
 eficientizarea mecanismelor de finanțare privind renovarea fondului construit; 
  
 dezvoltarea competențelor profesionale privind eficiența energetică în clădiri și 
-susținerea inovării;  
+susținerea inovării; 
  
 creșterea calității fondului construit prin îmbunătățirea siguranței clădirilor și asigurarea 
-calității arhitecturale și de integrare în mediul urban a intervențiilor de renovare.  
- 
-Capitolul VI Principii generale  
+calității arhitecturale și de integrare în mediul urban a intervențiilor de renovare. 
+
+Capitolul VI Principii generale 
 Dincolo de respectarea cerințelor directivei EPBD revizuită, SRTL asigură respectarea 
 următoarelor principii generale: 
 • 
-În etapa de fundamentare a SRTL,  au fost luate în considerare mai multe scenarii (în 
+În etapa de fundamentare a SRTL, au fost luate în considerare mai multe scenarii (în 
 ceea ce privește profunzimea și ritmul renovării clădirilor) pentru a sprijini procesul 
-decizional la nivelul  Guvernului. Scenariul selectat în cadrul strategiei reflectă nivelul 
+decizional la nivelul Guvernului. Scenariul selectat în cadrul strategiei reflectă nivelul 
 de ambiție la nivel național în ceea ce privește economiile de energie în sectorul 
 construcțiilor și indică contribuția clădirilor la țintele privind economisirea de energie 
-pentru 2030 și ulterior.  
+pentru 2030 și ulterior. 
 • 
 Strategia este aplicabilă în condițiile respectării următoarelor principii : 
 o este susținută în totalitate de o analiză și o planificare adecvate și este însoțită 
@@ -1330,7 +1330,7 @@ fondurilor publice limitate.
 ## Pagina PDF 24
 
 23 
- 
+
 • 
 Rolurile factorilor cheie implicați în implementarea strategiei trebuie să fie bine definite 
 și, în mod ideal, aceștia trebuie să aibă responsabilități pentru acțiuni și rezultate clar 
@@ -1342,13 +1342,13 @@ care consumă cea mai mare cantitate de energie), cu rate de ocupare ridicate (�
 așteptări ca aceste clădiri să fie ocupate pentru următorul deceniu sau pentru 
 următoarele două decenii) și cele care necesită investiții relativ scăzute pentru 
 îmbunătățiri structurale și de siguranță. Această prioritizare presupune acțiuni de 
-planificare ale autorităților locale și analize interdisciplinare.  
+planificare ale autorităților locale și analize interdisciplinare. 
 • 
 Este necesară organizarea unor acțiuni de educare și comunicare. Proprietarilor trebuie 
 să li se prezinte beneficiile și costurile pentru participarea la programele de renovare 
 (inclusiv potențialele consecințe în caz de neparticipare), împreună cu procedurile, 
 informațiile de contact și site-urile web (sau „ghișee unice”) cu toate informațiile 
-necesare pentru a depune proiecte, a participa la programe și a raporta.  
+necesare pentru a depune proiecte, a participa la programe și a raporta. 
 • 
 Autoritățile și organele responsabile de implementarea și aplicarea programelor trebuie 
 să aibă resurse de personal și bugete corespunzătoare pentru a-și îndeplini 
@@ -1384,9 +1384,9 @@ program național multianual de renovare.
 ## Pagina PDF 25
 
 24 
- 
+
 Capitolul VII Direcţii de acţiune 
- 
+
 1. Asigurarea unor abordări eficiente din punct de vedere al costurilor 
 pentru renovare10 
 Pentru analizarea și identificarea de măsuri și pachete de renovare eficiente din punct de vedere 
@@ -1396,23 +1396,23 @@ considerare cele mai comune caracteristici arhitecturale, tipuri și zone climat
 Caseta 3 prezintă pe scurt tipurile de clădiri de referință selectate. Analiza a fost realizată în 
 conformitate cu cadrul metodologiei de calcul al nivelurilor optime, din punct de vedere al 
 costurilor, ale cerințelor minime de performanță energetică a clădirilor și a elementelor 
-acestora, stabilită la nivelul UE.11  
-În analiză au fost luate în considerare următoarele trei pachete de renovare:  
+acestora, stabilită la nivelul UE.11 
+În analiză au fost luate în considerare următoarele trei pachete de renovare: 
 (i) 
 pachetul minimal - Pachetul P1 (pentru a se îndeplini reglementările tehnice naționale 
 privind performanța energetică a clădirilor, adică aproape de clasa C din CPE conform 
-reglementărilor tehnice în vigoare);  
+reglementărilor tehnice în vigoare); 
 (ii) 
 pachetul mediu - Pachetul P2 (renovare aprofundată pentru a se evita realizarea de 
 lucrări care vor trebui refăcute ulterior sau înlocuite pentru a răspunde cerințelor viitoare 
-NZEB, și cu o utilizare minimă a soluțiilor de energie din surse regenerabile); și  
+NZEB, și cu o utilizare minimă a soluțiilor de energie din surse regenerabile); și 
 (iii) 
 pachetul maximal de renovare - Pachetul P3 (standard de renovare aprofundată sau 
 NZEB, inclusiv toate opțiunile privind energia din surse regenerabile, cum ar fi panouri 
 fotovoltaice pe acoperiș, prepararea apei calde menajere cu ajutorul energiei solare sau 
 pompe de căldură geotermale). 
 Caseta 3: Clădiri de referință selectate ca reprezentative pentru fondul de clădiri 
- 
+
 A. Clădiri rezidențiale cu mai multe apartamente existente: 
 • 
 A.1. Clădiri multifamiliale existente racordate la sistemele de termoficare - subsol + parter 
@@ -1421,21 +1421,21 @@ A.1. Clădiri multifamiliale existente racordate la sistemele de termoficare - s
 A.2. Clădiri multifamiliale rezidențiale existente neracordate la sistemele de încălzire 
 centrală, cu centrale termice individuale care funcționează cu gaz pentru fiecare 
 apartament - subsol + parter + patru etaje 
- 
+
 B. Clădiri unifamiliale (individuale) existente: 
 • 
 B.1. Clădiri alimentate prin centrală termică individuală, care funcționează cu gaz 
 • 
 B.2. Clădiri cu sobe care funcționează cu biomasă solidă (lemn) 
- 
+
 C. Clădiri sociale, de sănătate și ale instituțiilor de învățământ: 
 • 
 C.1. Clădiri racordate la sistemele de încălzire centrală 
 • 
 C.2. Clădiri alimentate prin centrală termică individuală, care funcționează cu gaz 
- 
- 
-10 Pachetele de măsuri se referă exclusiv la eficiență energetică. Pentru  o abordarea integrată a renovării vor trebui avute în vedere 
+
+
+10 Pachetele de măsuri se referă exclusiv la eficiență energetică. Pentru o abordarea integrată a renovării vor trebui avute în vedere 
 și alte acțiuni decât cele de renovare energetică, precum cele ce vor fi dezvoltate în cadrul Strategiei de reducere a riscului seismic 
 și în Strategia Națională a Locuirii sau din aplicarea Legii nr. 153/2011 privind creșterea calității arhitectural-ambientale a clădirilor. 
 11ANEXA 1 din Regulamentul UE nr. 244/2012 și Legea 372/2005 revizuită și republicată în MO 451/ 23.VII.2013 privind performanța 
@@ -1444,7 +1444,7 @@ energetică a clădirilor.
 ## Pagina PDF 26
 
 25 
- 
+
 D. Clădiri de birouri și alte clădiri comerciale: 
 • 
 D.1. Clădiri racordate la sistemele de încălzire centrală 
@@ -1471,22 +1471,22 @@ corelată cu influența acestora asupra performanței energetice a clădirii și
 pentru trei zone climatice din România (I, II și III).13 
 Pentru fiecare categorie de clădiri, au fost, de asemenea, definite pragurile de declanșare 
 pentru renovări, cu scopul de a se identifica momentele oportune din ciclul de viață al unei 
-clădiri pentru efectuarea renovărilor în vederea creșterii eficienței energetice.14  
+clădiri pentru efectuarea renovărilor în vederea creșterii eficienței energetice.14 
 Considerentul 12 din Directiva (UE) 2018/844 clarifică faptul că un „prag de declanșare” este 
 „un moment oportun în ciclul de viață al unei clădiri, de exemplu din perspectiva raportului 
 cost-eficacitate sau a întreruperilor, pentru realizarea unor renovări vizând eficiența energetică. 
 Corelarea renovărilor cu pragurile de declanșare va asigura că măsurile cu impact energetic nu 
-sunt neglijate sau omise în etapele ulterioare ale ciclului de viață al clădirii.  
+sunt neglijate sau omise în etapele ulterioare ale ciclului de viață al clădirii. 
 Concentrarea pe eficiență energetică în cazul pragurilor de declanșare identificate limitează 
 riscul de a rata oportunitățile care pot apărea într-o renovare în etape și crește posibilele sinergii 
 cu alte măsuri. Pragurile de declanșare pot conduce la o renovare eficientă din punct de vedere 
 al costurilor datorită economiilor relative care pot fi obținute dacă renovările cu impact 
 energetic sunt efectuate în același timp cu alte lucrări necesare sau reabilitări planificate. 
-Clădiri multifamiliale  
+Clădiri multifamiliale 
 Abordarea renovării eficiente din punct de vedere al costurilor a clădirilor multifamiliale include 
 măsuri similare cu cele luate în considerare în pachetul P2 cu sau fără instalare de panouri solare 
 pentru apă caldă menajeră în prima etapă de renovare, cu posibilitatea de a instala, în 
- 
+
 12 Costurile globale sunt calculate ca valoarea actuală netă a tuturor costurilor suportate într-o perioadă dată - 30 de ani, luând în 
 considerare costurile de înlocuire și valorile reziduale ale echipamentelor cu durate de viață mai lungi. 
 13 În România sunt în total cinci zone climatice (I-V). Cu toate acestea, având în vedere că trei zone conțin cea mai mare pondere a 
@@ -1499,19 +1499,19 @@ inundație). Anumite clădiri nu pot fi supuse unor praguri de declanșare, de u
 ## Pagina PDF 27
 
 26 
- 
+
 următoarea etapă de renovare, panouri solare pentru prepararea apei calde menajere și panouri 
-fotovoltaice.  
+fotovoltaice. 
 Pentru a se evita riscul de a efectua lucrări care trebuie refăcute în viitor, trebuie de la bun 
 început să fie prevăzută obligatoriu o termoizolație adecvată pentru clădirile multifamiliale 
 pentru a nu fi nevoie să se crească ulterior nivelul de termoizolație sau să se înlocuiască izolația 
 termică într-o etapă ulterioară de renovare; astfel, se impune un nivel minim al rezistenței 
-termice (sau „valoare R”), așa cum este stabilit în pachetul P2.  
+termice (sau „valoare R”), așa cum este stabilit în pachetul P2. 
 Abordarea recomandată permite clădirilor renovate să atingă un nivel de performanță energetică 
 specific clasei A conform CPE sau mai puțin decât 70 kWh/m2an consum specific de energie 
 pentru încălzire. 
 Figura 9: Abordări eficiente din punct de vedere al costurilor pentru clădirile multifamiliale 
- 
+
 * Modificările aduse canalelor de ventilare naturală din interiorul clădirii și apartamentelor trebuie evaluate corect 
 și se va propune o soluție relevantă de strategie de ventilare. 
 Pragurile de declanșare pentru renovarea clădirilor multifamiliale ar putea include următoarele: 
@@ -1531,8 +1531,8 @@ Reparație capitală majoră planificată a clădirii, inclusiv măsuri pentru s
 deficiențelor structurale sau de siguranța seismică, măsuri pentru asigurarea cerințelor 
 funcționale, pentru care administratorul clădirii sau proprietarii de apartamente solicită 
 autorizație pentru executarea lucrărilor de renovare și alte avize și acorduri 
-corespunzătoare din partea autorităților locale.  
- 
+corespunzătoare din partea autorităților locale. 
+
 Locuințe unifamiliale 
 Renovarea eficientă din punct de vedere al costurilor pentru locuințele unifamiliale include 
 măsuri similare cu cele din pachetul P1, cu posibilitatea ca în aceeași etapă sau în etapa 
@@ -1541,20 +1541,20 @@ ulterioară renovării să se instaleze o pompă de căldură cu motor cu gaz (G
 ## Pagina PDF 28
 
 27 
- 
+
 căldură aer-apă (HP) cu panouri solare pentru prepararea apei calde menajere (ACM) și panouri 
-fotovoltaice (PV), în funcție de analiza cost-eficiență și accesibilitate, de la caz la caz.  
+fotovoltaice (PV), în funcție de analiza cost-eficiență și accesibilitate, de la caz la caz. 
 Pentru clădirile încălzite cu sobe cu lemne, se recomandă punerea în aplicare a unor programe 
 separate pentru utilizarea eficientă a lemnului de foc în paralel cu programele de renovare 
 termică. Abordarea recomandată ar permite caselor renovate să obțină un consum corespunzător 
 clasei A sau B conform CPE sau mai puțin decât 120 kWh/m2an consum specific de energie pentru 
 încălzire. 
- 
+
 Figura 10: Abordări eficiente din punct de vedere al costurilor pentru locuințe unifamiliale 
- 
+
 * Este necesar un program specific pentru utilizarea eficientă a lemnului de foc, a biomasei, a sistemelor moderne 
 de producere a căldurii, în special pentru încălzirea în mediul rural (PNIESC) 
- 
+
 Pragurile de declanșare pentru renovarea locuințelor unifamiliale - ar putea avea în vedere 
 următoarele: 
 a) O planificare sau o listă de priorități în renovarea locuințelor unifamiliale, creată de 
@@ -1578,9 +1578,9 @@ corespunzătoare din partea autorităților locale.
 ## Pagina PDF 29
 
 28 
- 
- 
- 
+
+
+
 Clădiri sociale, clădiri pentru activități educaționale și clădiri pentru activități medicale 
 Renovarea eficientă din punct de vedere al costurilor a clădirilor din domeniul educației, 
 sănătății și social include măsuri din pachetul P3, care ar putea reduce consumul de energie al 
@@ -1588,10 +1588,10 @@ clădirii până la cele mai scăzute niveluri, cu o pondere ridicată a utiliz�
 regenerabile (de la apă caldă menajeră preparată solar și de la PV). Abordarea recomandată ar 
 permite clădirilor renovate să atingă un nivel de performanță aferent clasei A din CPE sau sub 
 70 kWh/m2an de consum specific de energie pentru încălzire. 
- 
+
 Figura 11: Abordări eficiente din punct de vedere al costurilor pentru clădiri sociale, clădiri 
 pentru activități educaționale și clădiri pentru activități medicale 
- 
+
 Pragurile de declanșare pentru renovarea clădirilor sociale, clădirilor pentru activități 
 educaționale și clădirilor pentru activități medicale pot fi: 
 a) Programele de optimizare a unităților de educație, sănătate, sociale și administrative, 
@@ -1606,15 +1606,15 @@ c) Reparația capitală majoră planificată a clădirilor sociale, clădirilor 
 educaționale, clădirilor pentru activități medicale și clădirilor administrative pentru care 
 administratorii de clădiri vor necesita autorizații pentru executarea lucrărilor de 
 renovare și avize și acorduri corespunzătoare din partea autorităților locale. 
- 
- 
+
+
 15 Este important de menționat că unitățile din domeniul educației, sănătăţii și social ar trebui să fie considerate o prioritate pentru 
 evaluarea seismică și consolidarea cu mult înaintea manifestării evenimentelor de dezastre.
 
 ## Pagina PDF 30
 
 29 
- 
+
 Clădiri de birouri și alte clădiri comerciale 
 Renovarea eficientă din punct de vedere al costurilor a clădirilor de birouri și a altor clădiri 
 comerciale include măsuri similare cu cele considerate în pachetul P3, care ar putea duce 
@@ -1622,10 +1622,10 @@ consumul de energie al clădirilor la cele mai scăzute niveluri, cu o pondere r
 surselor de energie regenerabile. Abordarea recomandată ar permite clădirilor renovate să 
 atingă un nivel de consum de energie corespunzător clasei A din CPE sau sub 70 kWh/m2an de 
 consum specific de energie pentru încălzire. 
- 
+
 Figura 12: Abordări eficiente din punct de vedere al costurilor pentru clădirile de birouri și 
-alte clădiri comerciale  
- 
+alte clădiri comerciale 
+
 Pragurile de declanșare pentru renovarea clădirilor de birouri/clădirilor comerciale pot fi 
 următoarele: 
 a) O tranzacție (vânzare sau închiriere/leasing) a clădirii pentru care proprietarului i se va 
@@ -1647,7 +1647,7 @@ energetice.
 ## Pagina PDF 31
 
 30 
- 
+
 2. Stimularea renovării aprofundate a clădirilor, eficace din punct de vedere 
 al costurilor 
 Renovarea aprofundată este caracterizată prin renovări care reduc atât consumul de energie 
@@ -1658,7 +1658,7 @@ reglementări tehnice pentru a determina nivelul renovării aprofundate și măs
 pentru finanțare din fonduri publice. 
 Pentru majoritatea categoriilor de clădiri, analiza Pachetelor P2 și P3 prezentate mai sus arată 
 că ambele pachete ar putea fi considerate renovări aprofundate, deoarece punerea în aplicare 
-a acestora poate conduce la o reducere a consumului de energie cu mai mult de 60%.  
+a acestora poate conduce la o reducere a consumului de energie cu mai mult de 60%. 
 Pentru locuințele unifamiliale, pachetul P1 este recomandat ca fiind optim din punct de vedere 
 al costurilor, deoarece Pachetele P2 și P3 pot fi în continuare prea costisitoare pentru proprietari 
 și necesită durate mari de recuperare a investițiilor. În proiectarea instrumentelor de sprijin 
@@ -1681,7 +1681,7 @@ geotermale/din sol, apă caldă menajeră preparată cu sistem solar, PV, cazane
 unități de producere combinată de căldură și energie electrică (cogenerare), după caz). Această 
 abordare prin care se reduce și se reutilizează energia în prima fază optimizează cantitatea de 
 energie necesară pentru încălzire sau răcire în timp ce în a doua fază se completează necesarul 
-rămas de energie pentru încălzire/răcire utilizând, pe cât posibil, surse regenerabile.  
+rămas de energie pentru încălzire/răcire utilizând, pe cât posibil, surse regenerabile. 
 În acest context, trebuie avută în vedere analiza oportunității implementării în legislația 
 națională a pașaportului energetic de renovare a clădirii. Pașaportul promovează o abordare pas 
 cu pas (renovare în etape) pe toată durata de viață a unei clădiri care permite utilizatorilor 
@@ -1690,7 +1690,7 @@ confortului și bunăstării locatarilor săi. Pașaportul de renovare a clădir
 conține o foaie de parcurs de renovare pas-cu-pas pe termen lung (cu cât mai puțini pași posibil 
 pentru 15-20 de ani) pentru o clădire specifică care poate rezulta dintr-un audit energetic la 
 fața locului, care îndeplinește criterii specifice de calitate și care evidențiază măsuri și renovări 
-relevante care ar putea îmbunătăți performanțele energetice ale acesteia.  
+relevante care ar putea îmbunătăți performanțele energetice ale acesteia. 
 Pașaportul de renovare a clădirii se integrează în Cartea tehnică a construcției întocmită conform 
 legislației privind calitatea în construcții, la capitolul D: Documentația privind exploatarea, 
 întreținerea, repararea, urmărirea comportării în timp și postutilizarea construcției. În condițiile
@@ -1698,7 +1698,7 @@ legislației privind calitatea în construcții, la capitolul D: Documentația p
 ## Pagina PDF 32
 
 31 
- 
+
 digitalizării, pașaportul de renovare a clădirii poate fi realizat în format electronic și poate 
 include și alte seturi de informații legate de fiecare clădire, cum ar fi opțiunile de finanțare 
 disponibile în zonă pentru proiecte de renovare (de exemplu, împrumuturi verzi, stimulente, 
@@ -1747,7 +1747,7 @@ Instalarea dispozitivelor de autoreglare a încălzirii și răcirii, iluminat a
 de economisire, senzor de prezență și furnizare de LED-uri cu consum redus de energie; 
 • 
 Utilizarea calculatoarelor de birou cu consum de energie redus (pentru clădiri publice); 
- 
+
 16 Cu toate acestea, în cazul în care apartamentele individuale s-au debranșat de la sistemele de termoficare, ar trebui să li se 
 solicite să se racordeze la rețelele de încălzire centralizată ca o condiție pentru a putea primi fonduri publice pentru renovarea 
 clădirii, acolo unde sistemele de termoficare sunt eficiente și viabile financiar.
@@ -1755,7 +1755,7 @@ clădirii, acolo unde sistemele de termoficare sunt eficiente și viabile financ
 ## Pagina PDF 33
 
 32 
- 
+
 • 
 Organizarea campaniilor de informare pentru utilizatorii de clădiri, cu privire la 
 temperatura adecvată de confort, evitând supraîncălzirea/suprarăcirea camerei, 
@@ -1791,9 +1791,9 @@ ulterioară, a punctelor de reîncărcare a vehiculelor electrice; și
 • 
 Renovarea balcoanelor și logiilor (cu potențial beneficiu de creștere a spațiului util al 
 locuinței). 
- 
+
 Caseta 4. Importanța sistemelor de răcire în România 
- 
+
 În timp ce răcirea reprezintă o pondere relativ mică a consumului de energie la nivel global, 
 cererea de răcire s-a triplat începând cu 1990 (în mare parte în țările în curs de dezvoltare) 
 și se preconizează că se va tripla din nou până în 2050 pe măsură ce veniturile gospodăriilor 
@@ -1806,7 +1806,7 @@ ar trebui să urmărească să asigure răcire pentru clădirile private care nu
 aceasta înainte, ci trebuie să țină seama de faptul că se va adăuga probabil răcirea în 
 proiectele de renovare. Adăugarea răcirii pentru clădirile publice trebuie evaluată, având în 
 vedere că multe clădiri publice, cum ar fi școlile și spitalele, deservesc publicul larg. 
- 
+
 17 Chiar și atunci când este recomandată instalarea de panouri fotovoltaice, este important să se calculeze sarcinile suplimentare 
 pentru terasele, acoperișurile sau pereții exteriori ai clădirii, pentru a se evita deteriorarea sau încărcarea excesivă asupra 
 structurilor clădirii. Prin urmare, în funcție de fiecare caz specific, structura trebuie să fie evaluată și verificată tehnic înainte de a 
@@ -1816,8 +1816,8 @@ trebuie autorizate să furnizeze / să vândă surplusul de energie electrică, 
 ## Pagina PDF 34
 
 33 
- 
- 
+
+
 Prin urmare, punerea în aplicare a SRTL trebuie să ia în considerare câteva acțiuni critice 
 care să contribuie la gestionarea acestei cereri de răcire: 
 • 
@@ -1843,7 +1843,7 @@ Vor fi cel mai probabil necesare informații suplimentare, prin etichetare și c
 publice, precum și scheme de stimulare specifice pentru a încuraja gospodăriile să 
 instaleze cele mai eficiente sisteme, deoarece multe sisteme pot avea o durată de 
 viață de 15-20 de ani. 
- 
+
 Pentru implementarea acțiunilor de renovare aprofundată și pentru atingerea obiectivului 
 privind dezvoltarea competențelor privind eficiența energetică în clădiri și susținerea inovării, 
 o acțiune complementară dar esențială este dezvoltarea unor programe educaționale specifice. 
@@ -1851,10 +1851,10 @@ Este necesară dezvoltarea de programe universitare și postuniversitare, progra
 profesională continuă privind renovarea aprofundată/NZEB prin care să fie formați actorii 
 implicați precum arhitecții, inginerii, auditorii energetici pentru clădiri, și responsabilii tehnici 
 cu execuția, diriginții de șantier cu privire la modul de planificare, proiectare, dezvoltare și 
-execuție corectă a pachetelor de renovare aprofundată.  
+execuție corectă a pachetelor de renovare aprofundată. 
 Programele de formare profesională continuă trebuie să includă lecții învățate de la verificările 
 ex-post și evaluările programelor anterioare, astfel încât deficiențele și erorile să poată fi 
-abordate în mod corespunzător și cele mai bune practici să fie integrate.  
+abordate în mod corespunzător și cele mai bune practici să fie integrate. 
 Implementarea programelor de specializare NZEB/renovare aprofundată trebuie susținută 
 financiar cu fonduri publice și atent monitorizată pentru a asigura calitatea programelor de 
 training și acreditarea unui număr minim de absolvenți cu competențe noi. 
@@ -1867,10 +1867,10 @@ reduse privind performanța energetică.
 ## Pagina PDF 35
 
 34 
- 
+
 Anul 2000 a fost considerat de referință, deoarece în anul 2020 clădirile construite înainte de 
 acest an vor fi mai vechi de 20 de ani și ar putea necesita anumite intervenții mai ales dacă sunt 
-îndeplinite și alte criterii legate de consumul ridicat de energie.  
+îndeplinite și alte criterii legate de consumul ridicat de energie. 
 De asemenea, majoritatea clădirilor cu cel mai mare consum de energie (consum final specific 
 de energie mai mare de 400 kWh/m2an și consum specific final de energie pentru încălzire mai 
 mare de 250 kWh/m2an) sunt locuințele unifamiliale cu surse de încălzire pe gaz și lemn 
@@ -1886,7 +1886,7 @@ unități de învățământ, cu gaz și surse de termoficare, situate în zonel
 precum și clădiri de birouri situate în zona climatică I.Trebuie avut în vedere că o parte dintre 
 aceste clădiri pot fi amplasate în zone aflate în declin demografic, să se afle într-o stare de 
 degradare avansată și să nu se mai justifice finanțarea unor lucrări de renovare din punctul de 
-vedere al eficienței energetice.  
+vedere al eficienței energetice. 
 Pe baza informațiilor de mai sus, pentru a determina segmentele cu cele mai scăzute 
 performanțe din fondul de clădiri, au fost avute în vedere următoarele criterii pentru evaluare: 
 • anul de construcție înainte de 2000 (durata de viață de mai mare de 20 de ani de la data 
@@ -1895,9 +1895,9 @@ construcției);
 • consumul final specific de energie pentru încălzire peste 200 kWh/m2an; 
 • în cazul clădirilor multifamiliale, peste 30% dintre proprietarii de apartamente intra în 
 categoria celor mai vulnerabile segmente ale populației și primesc diferite forme de ajutor 
-de la stat  
+de la stat 
 • în cazul locuințelor unifamiliale, proprietarii din categoria celor mai vulnerabile segmente 
-ale populației primesc diferite forme de ajutor din partea statului de la stat    
+ale populației primesc diferite forme de ajutor din partea statului de la stat 
 • clădiri bine conectate la sistemele de transport și comunicații (inclusiv accesul la internet) 
 și la serviciile publice principale (sănătate, educație, protecție socială), pentru a se evita 
 investițiile în clădiri izolate care au șanse mai mari de a fi abandonate. 
@@ -1913,7 +1913,7 @@ economice sau de accesibilitate se estimează că vor fi depopulate.
 ## Pagina PDF 36
 
 35 
- 
+
 4. Reducerea sărăciei energetice 
 Sărăcia energetică poate fi definită ca o situație în care o gospodărie sau o persoană nu își poate 
 permite servicii energetice de bază (încălzire, răcire, iluminat, mobilitate și energie electrică) 
@@ -1928,7 +1928,7 @@ a îmbunătăți măsurarea, monitorizarea și împărtășirea cunoștințelor 
 în privința sărăciei energetice. 
 Sărăcia energetică este un aspect esențial, care trebuie inclus cu atenție în politicile publice 
 pentru a îmbunătăți eficienta energetică în sectorul rezidențial, evitând, în același timp, 
-necesitatea de a reglementa sau de a subvenționa prețurile energiei la utilizatorul final.  
+necesitatea de a reglementa sau de a subvenționa prețurile energiei la utilizatorul final. 
 Caseta 5 prezintă bunele practici existente la ora actuală în Europa. 
 Caseta 5: Bune practici pentru abordarea integrată a sărăciei energetice și eficienței 
 energetice 
@@ -1947,7 +1947,7 @@ energetică și de a îmbunătăți eficienta energetică în gospodării este p
 Fosta Republică Iugoslavă a Macedoniei, Croația și Slovenia). Obiectivele proiectului au fost să 
 permită gospodăriilor care se confruntă cu sărăcia energetică să acționeze pentru a economisi 
 energie, pentru a-și schimba comportamentele și să stabilească sărăcia energetică drept 
-problemă care necesită politici și măsuri adaptate la nivel local, național și al UE.  
+problemă care necesită politici și măsuri adaptate la nivel local, național și al UE. 
 În cadrul proiectului, partenerii au colectat date și au analizat aspectele specifice ale sărăciei 
 energetice, au implicat actorii locali în combaterea sărăciei energetice și au permis gospodăriilor 
 care se confruntă cu sărăcia energetică să-și reducă consumul de energie și apă. În cadrul 
@@ -1957,15 +1957,15 @@ oferit dispozitive gratuite de economisire a energiei și au comunicat informaț
 practici din alte țări ale UE. În cooperare cu autoritățile locale și cu comunitatea locală, 
 partenerii de proiect au identificat gospodăriile care se confruntă cu sărăcia energetică și au 
 elaborat soluții specifice (audituri energetice, instalarea de dispozitive de economisire a 
- 
+
 18Recomandarea Comisiei (UE) 2019/786 din 8 mai 2019 privind renovarea clădirilor - bune practici, secţiunea 2.7.
 
 ## Pagina PDF 37
 
 36 
- 
+
 energiei, asistență post-vizită pentru gospodării, inclusiv recomandări pentru a solicita fonduri 
-pentru termoizolare).  
+pentru termoizolare). 
 Pe baza celor aproximativ 1500 de gospodării, partenerii de proiect au pregătit soluții extinse, 
 care au contribuit la strategiile de sustenabilitate. Impactul măsurilor a fost monitorizat, iar 
 rezultatele au fost utilizate la elaborarea de recomandări pentru politicile de nivel mai înalt 
@@ -2004,17 +2004,17 @@ ponderea cheltuielilor legate de energie din venit disponibil, acces la energie,
 performanța energetică a clădirii) pentru a aborda mai bine sărăcia energetică; 
 (ii) 
 pregătirea unui plan de acțiune pentru sărăcia energetică, așa cum prevede Legea nr. 
-123/2012 a energiei electrice și a gazelor naturale);  
+123/2012 a energiei electrice și a gazelor naturale); 
 (iii) 
 definirea responsabilităților pentru programe specifice care vizează utilizatorii 
-vulnerabili) și cerințele de resurse;  
- 
+vulnerabili) și cerințele de resurse; 
+
 19 http://democracycenter.ro/application/files/4515/1152/3672/raport_tehno.pdf
 
 ## Pagina PDF 38
 
 37 
- 
+
 (iv) 
 eficientizarea ajutorului pentru încălzire existent pentru a asigura echitatea în rândul 
 beneficiarilor și condiții de egalitate în ceea ce privește sursele de încălzire, extinzând 
@@ -2050,22 +2050,22 @@ consumului de energie și a economiilor potențiale;
 (c) lipsa unor produse de finanțare atractive; și 
 (d) adoptarea limitată a tehnologiilor eficiente și inteligente.21 
 Informațiile limitate despre fondul de clădiri și lipsa de înțelegere a consumului de energie și a 
-economiilor potențiale sunt principalele obstacole în România.  
+economiilor potențiale sunt principalele obstacole în România. 
 Pentru monitorizarea strategiei și a impactului programelor de investiții în renovarea clădirilor, 
 după aprobarea acesteia, MLPDA va identifica resursele necesare pentru a dezvolta și gestiona 
 și a menține o bază de date pentru clădiri, care să integreze rezultatele diferitelor programe de 
 renovare pe parcursul implementării SRTL. Baza de date trebuie să includă întregul fond al 
 clădirilor, tipologii de clădiri și perioadele de construcție, date privind certificatele de 
- 
+
 20 Este de așteptat ca mai multe clădiri cu un număr mai mare de persoane vulnerabile să fie vizate în primii 10 ani. Consultați 
 criteriile pentru clădirile cu cele mai scăzute performanțe în Secțiunea 7.3. 
-21A se vedea Recomandarea 2019/786 a Comisiei din 8 mai 2019 privind renovarea clădirilor, disponibilă la  https://eur-
+21A se vedea Recomandarea 2019/786 a Comisiei din 8 mai 2019 privind renovarea clădirilor, disponibilă la https://eur-
 lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32019H0786&from=PT
 
 ## Pagina PDF 39
 
 38 
- 
+
 performanță energetică, consumul de energie și tipul de combustibili pentru încălzirea clădirilor, 
 intervenții orientate pe consolidarea seismică și altele asemenea O astfel de bază de date este 
 esențială pentru a realiza analize de politici adecvate și a formula programe și evaluări, pentru 
@@ -2091,11 +2091,11 @@ economiile de energie și alte date utile privind performanța energetică. Case
 practici existente pentru constituirea unei baze de date a fondului național de clădiri și 
 monitorizarea performanței energetice. 
 Caseta 6: Bune practici în constituirea unei baze de date a fondului național de clădiri și 
-monitorizarea performanței energetice  
+monitorizarea performanței energetice 
 În ceea ce privește datele aferente fondului de clădiri, în evaluarea Joint Research Centre a 
 strategiilor de renovare ale Statelor Membre, singura țară care a îndeplinit complet cerința a 
 fost Franța, în timp ce Belgia (regiunea Valonia), Malta și Finlanda au furnizat aproape toate 
-datele solicitate.  
+datele solicitate. 
 În Franța, pentru sectorul rezidențial, se utilizează statisticile pentru cinci perioade de 
 construcție principale, separat pentru locuințe unifamiliale și clădiri multifamiliale. Datele 
 includ cota locuințelor principale, tipul de locatar (proprietar sau chiriaș), cele mai frecvente 
@@ -2108,7 +2108,7 @@ Proiectele finanțate de UE EPISCOPE și TABULA din 2014 au furnizat date detali
 de clădiri din mai multe țări, inclusiv din Franța, care sunt disponibile online 
 (http://episcope.eu). Datele conțin tipologiile de clădiri pentru fiecare țară, intervenții tipice 
 pentru realizarea economiilor de energie și o monitorizare complexă a fondului de clădiri 
-începând cu 2016, inclusiv scenarii și proiecții.  
+începând cu 2016, inclusiv scenarii și proiecții. 
 În ceea ce privește consumul de energie și CPE-urile, Irlanda oferă exemple relevante de cele 
 mai bune practici. În Irlanda au fost introduse, în 2007, CPE-uri pentru toate clădirile. 
 Autoritatea Irlandeză pentru Energie Sustenabilă (SEAI) găzduiește o bază de date amplă a CPE-
@@ -2118,7 +2118,7 @@ elaborat în 2015 un instrument de cartografiere a CPE-urilor, implementat ca pr
 ## Pagina PDF 40
 
 39 
- 
+
 partea de nord a orașului Dublin (disponibil la http://energyaction-static.s3-website-eu-west-
 1.amazonaws.com/index.html). Aceasta este o hartă interactivă, în care se pot suprapune 
 straturi de caracteristici ale clădirilor (în principal pereți, ferestre, acoperișuri și planșee, dar 
@@ -2131,7 +2131,7 @@ energetice sau pentru investiții în infrastructură. 22 Pe baza experienței a
 (Energy Action) și ENERMAP, instrumentul ENERFUND a fost dezvoltat în cadrul programului 
 HORIZON 2020 al Uniunii Europene și poate fi folosit și ca instrument online pentru a facilita 
 decizia de finanțare pentru renovări aprofundate de eficiență energetică. 
- 
+
 În ceea ce privește monitorizarea performanțelor energetice, Irlanda colectează informații 
 privind performanța energetică a tuturor organismelor publice și școlilor, utilizând un instrument 
 de raportare online (https://www.seai.ie/energy-in-business/monitoring-and-reporting). Pagina 
@@ -2154,7 +2154,7 @@ fie vizibile și inteligibile pentru proprietari. La fel de important este ca au
 pentru clădiri să fie conștienți de instrument și să se simtă încrezători cu privire la utilizarea și 
 eficacitatea acestuia. Totodată, proiectanții - arhitecți și ingineri - care realizează atât 
 proiectele de renovare cât și alte lucrări de intervenții asupra clădirilor existente, trebuie să 
-aibă acces la aceste date.  
+aibă acces la aceste date. 
 În prezent, nu există campanii largi de conștientizare sau programe de informare despre 
 eficiența energetică a clădirilor. ANRE are un serviciu de informații limitat care oferă informații 
 de bază, dar nu neapărat pentru a motiva consumatorii de energie să ia măsuri. Centrele de 
@@ -2162,18 +2162,18 @@ informare energetică sunt adeseori finanțate doar prin proiecte finanțate ext
 nu este diseminată pe scară largă. Pentru a depăși acest obstacol, campaniile de conștientizare 
 trebuie dezvoltate, asigurând, în același timp, un preț al energiei care să reflecte costurile care 
 să asigure viabilitatea financiară a aprovizionării cu energie și să ofere stimulente pentru 
-eficiență energetică.  
+eficiență energetică. 
 Campaniile de comunicare trebuie să promoveze beneficiile renovării aprofundate, cu îndrumări 
 relevante privind strategiile de construcție adecvate pentru a realiza renovări aprofundate, 
 luând în considerare cele mai bune practici și accesul la instrumentele financiare publice. 
- 
+
 22 Mai multe detalii privind proiectul pilot şi utilizările acestuia se găsesc la http://bpie.eu/wp-content/uploads/2015/10/A-case-
 study-of-an-EPC-mapping-application-Michael-Hanratty-Energy-Action.pdf.
 
 ## Pagina PDF 41
 
 40 
- 
+
 Campaniile de comunicare ar trebui, de asemenea, să promoveze schimbările de comportament 
 ca parte a efortului de stabilire a prețurilor la energie care să reflecte costurile reale. Această 
 problemă este deosebit de relevantă în ceea ce privește stabilirea prețurile energiei termice 
@@ -2193,10 +2193,10 @@ De asemenea, este necesară introducerea unor programe de formare şi calificare
 lucrătorii din construcții. 
 Programele de formare profesională trebuie să cuprindă materiale provenind de la verificările 
 ex post și evaluări ale programelor, astfel încât deficiențele și erorile să poată fi abordate 
-corespunzător, iar bunele practici să poată fi integrate.  În cursurile de formare se pot include 
+corespunzător, iar bunele practici să poată fi integrate. În cursurile de formare se pot include 
 și studii de caz privind renovări aprofundate, proiecte pilot de clădiri la nivel NZEB, tehnologii 
 mai noi, astfel încât piața să se dezvolte în sensul obiectivelor pe termen lung și al direcțiilor 
-din SRTL.  
+din SRTL. 
 Caseta 7: Prezentare exemplificativă a unor programelor naționale de promovare a 
 competențelor și educației în domeniul eficienței energetice a clădirilor 
 Pregătirea tehnică privind eficiența energetică este esențială pentru a crea ansamblul de 
@@ -2223,17 +2223,17 @@ eficiență energetică (la nivelul nZEB).
 ## Pagina PDF 42
 
 41 
- 
- 
+
+
 Dezvoltarea unei piețe funcționale a societăților de tip ESCO este, de asemenea, esențială 
 pentru implementarea SRTL. Pe lângă soluționarea obstacolelor juridice în cazul ESCO-urilor, 
 sunt necesare eforturi pentru dezvoltarea și implementarea contractelor simplificate cu ESCO-
-urile, sub formă de proiecte pilot folosind mecanisme de finanțare publică; pe baza acestora    
+urile, sub formă de proiecte pilot folosind mecanisme de finanțare publică; pe baza acestora 
 putându-se ajusta legislația și politicile actuale. Multe țări au depășit astfel de obstacole de 
 reglementare creând intermediari (de exemplu, ESCO-uri publice sau super-ESCO-uri, fonduri 
 publice pentru eficiență energetică, ESCO-uri bazate pe furnizarea de utilități) care colaborează 
 cu agențiile guvernamentale pentru a organiza licitații pentru companiile ESCO locale cu scopul 
-de a desfășura proiecte de eficiență energetică.  
+de a desfășura proiecte de eficiență energetică. 
 Ca entități independente, acești intermediari pot să preia funcții de achiziții (deoarece pot să 
 utilizeze metode alternative de achiziții, de exemplu bazate pe cea mai mare valoare netă 
 actualizată, în locul contractelor bazate pe cele mai scăzute prețuri și pe livrabile, orientate pe 
@@ -2276,7 +2276,7 @@ de proprietari, firme de întreținere, municipalități, ESCO-uri, companii de 
 ## Pagina PDF 43
 
 42 
- 
+
 asemenea). De asemenea, băncile și instituțiile financiare trebuie încurajate să aducă inovații 
 produselor financiare adaptate nevoilor pieței. 
 Adoptarea unor standarde pentru echipamente și materiale de construcții, precum și a unor 
@@ -2300,7 +2300,7 @@ panouri solare fotovoltaice, termoficare și apă caldă cu ajutorul energiei so
 căldură geotermale sau biomasă, deși implementarea acestora va fi probabil o provocare. Alte 
 orașe, precum Alba Iulia, sunt mai avansate și ar trebui luate drept model pentru cele mai bune 
 practici (a se vedea caseta 8). 
- 
+
 Caseta 8: Inițiativa Orașului Inteligent Alba Iulia 
 La nivel local au existat diverse inițiative pentru promovarea conceptului de oraș inteligent, care 
 au fost comasate în Grupul de Orașe Inteligente din România. Liderul este Alba Iulia - care s-a 
@@ -2319,7 +2319,7 @@ rețele inteligente de electricitate și integrarea surselor regenerabile, plus 
 • 
 un sistem al ”internetului obiectelor” (IoT) pentru furnizorii de utilități, care monitorizează 
 în timp real consumul și calitatea energiei în două puncte ale sistemului de iluminat public; 
- 
+
 23 Singura măsură în curs de implementare constă în introducerea contorizării inteligente a energiei electrice (inițial prevăzută 
 pentru 2020, ţinta actuală este 2028. Puține proiecte-pilot au fost implementate, acestea acoperă mai puțin de 10% din 
 consumatori).
@@ -2327,7 +2327,7 @@ consumatori).
 ## Pagina PDF 44
 
 43 
- 
+
 • 
 un instrument software pentru monitorizarea consumului de energie și a costurilor privind 
 clădirile aparținând universității, care beneficiază și de un alt proiect pilot pentru integrarea 
@@ -2340,7 +2340,7 @@ rezidențiale, administrative și de birouri.
 • 
 Într-o creșă, un alt proiect pilot introduce un sistem termodinamic solar care produce apă în 
 permanență, inclusiv peste noapte. 
- 
+
 Versiunea actuală a PNIESC conține mai multe priorități privind tehnologiile inteligente. PNIESC 
 se referă la (i) încurajarea dezvoltării prosumatorilor alături de dezvoltarea rețelelor de 
 electricitate și a contoarelor inteligente; (ii) distribuție inteligentă de tensiune medie și joasă; 
@@ -2385,7 +2385,7 @@ promovarea de noi tehnologii și noi tehnici de renovare aprofundată (incluse �
 ## Pagina PDF 45
 
 44 
- 
+
 • 
 Conceptul de oraș inteligent ar trebui să fie implementat pas cu pas, integrând 
 infrastructura de ultimă generație; implementarea pas cu pas a Internetului obiectelor -
@@ -2393,7 +2393,7 @@ ului la nivel rezidențial.
 Asimilarea tehnologiilor eficiente și inteligente ar putea fi accelerată prin acțiuni mai extinse: 
 • 
 Îmbogățirea ghidurilor de proiectare și a reglementărilor tehnice existente și elaborarea 
-de ghiduri pentru NZEB (proiectare și execuție lucrări)24.  
+de ghiduri pentru NZEB (proiectare și execuție lucrări)24. 
 • 
 Elaborarea de documente de achiziții standard, îndrumare și achiziții centralizate, 
 utilizarea instrumentelor electronice de pe platformele electronice 
@@ -2404,7 +2404,7 @@ o Formare la nivel de master în inginerie civilă și în arhitectură
 o Formare profesională continuă - sistem pe bază de credite pentru auditorii 
 energetici pentru clădiri și pentru diverșii specialiști în sectorul construcțiilor 
 (Legea nr. 10/1995 privind calitatea în construcții, republicată, cu modificările și 
-completările ulterioare)  
+completările ulterioare) 
 o Programe de instruire pentru formarea și calificarea în domeniul activității de 
 supervizare lucrări de construcții 
 o Programe de instruire, pentru formarea și calificarea constructorilor și 
@@ -2429,14 +2429,14 @@ acestea, mecanismele de finanțare adecvate care permit proprietarului sau chiri
 utiliza economiile de costuri energetice rezultate pentru a plăti o parte din investiție, ar putea 
 fi dezvoltate pentru a depăși această problema a divizării stimulentelor (a se vedea Secțiunea 
 10). 
- 
+
 24 Acțiune în curs la nivelul MLPDA prin intermediul proiectului SIPOCA 731 
 25 Raportul 2014 al Centrului comun de cercetare (JRC) Overcoming the split-incentive barrier in the building sector
 
 ## Pagina PDF 46
 
 45 
- 
+
 Pentru clădirile mai noi, legislația actuală care solicită niveluri minime de performanță 
 energetică contribuie la abordarea obstacolelor referitoare la divizarea stimulentelor. Cu toate 
 acestea, pentru clădirile publice, acest factor de descurajare persistă. Prin urmare, fie vor fi 
@@ -2488,12 +2488,12 @@ lucru este relevant în special pentru anumite categorii de clădiri considerate
 ## Pagina PDF 47
 
 46 
- 
+
 • 
 Analiza cost-beneficiu (ACB) pentru clădiri încadrate în clase de risc seismic prin 
 compararea a cel puțin două variante alternative obligatorii: 
 o 1) Renovarea clădirii la nivelul nZEB împreună cu măsurile de intervenție pentru 
-reducerea riscului  seismic; 
+reducerea riscului seismic; 
 o 2) Demolarea și construirea de clădiri noi corespunzătoare cerințelor nZEB. 26 
 • 
 Cerință obligatorie pentru reducerea riscului seismic al clădirilor pe baza rezultatelor 
@@ -2542,7 +2542,7 @@ națională și aplicarea legislației naționale privitoare la acestea pentru a
 clasifica reacția la foc a materialelor de construcție, rezistența la foc a componentelor 
 și performanța acestora atunci când sunt utilizate la acoperișuri și motivele pentru 
 răspândirea incendiilor și accesul la rutele de evacuare în caz de incendiu. 
- 
+
 26 Acest lucru se realizează, de obicei, comparând costurile renovării cu costurile tipice de construcție pentru o clădire nouă. 
 Costurile de construcție pentru o clădire nouă sunt în general de aproximativ 500 EUR/m2, dar trebuie utilizate costurile reale de 
 construcție, luând în considerare localitatea și tipul de clădire.
@@ -2550,7 +2550,7 @@ construcție, luând în considerare localitatea și tipul de clădire.
 ## Pagina PDF 48
 
 47 
- 
+
 8. Renovarea clădirilor publice 
 În conformitate cu articolul 2a alineatul (1) litera (e) din directiva EPBD revizuită, fiecare SRTL 
 trebuie să cuprindă politici și acțiuni destinate tuturor clădirilor publice. Aceasta ar trebui să 
@@ -2601,7 +2601,7 @@ a energiei:
 ## Pagina PDF 49
 
 48 
- 
+
 • 
 Dezvoltarea unui portofoliu de proiecte („project pipeline”) și a sistemului de asistență 
 pentru dezvoltare în cazul proiectelor de clădiri publice prioritare pentru a asigura 
@@ -2641,7 +2641,7 @@ Implementarea cu succes a SRTL va necesita partajarea eficientă a experienței 
 competențelor tehnice și de management pentru renovări vizând eficiența energetică care există 
 deja la nivelul agențiilor publice, precum și utilizarea competențelor existente în renovarea 
 clădirilor, inclusiv audituri energetice și proiecte tehnice, achiziții pentru lucrări de proiectare 
-și construcție, gestionare de contracte și recepția clădirii.  
+și construcție, gestionare de contracte și recepția clădirii. 
 De asemenea, evenimente de diseminare și consultare anuale vor fi organizate și implementate 
 de MLPDA (în parteneriat cu sau prin delegare către o organizație reprezentativă în domeniu) 
 pentru a disemina cunoștințe coordonatorilor energetici pentru clădiri și managerilor energetici. 
@@ -2655,14 +2655,14 @@ renovări și (ii) reparații sau renovări capitale planificate. Abordarea priv
 publice ar trebui să ia în considerare perspectivele pe termen lung ale clădirilor care trebuie să 
 fie renovate. Consolidările și închiderile planificate, privatizarea, extinderea ar trebui să fie 
 analizate cu atenție, precum și schimbările preconizate în asigurarea serviciilor publice de 
- 
+
 27 Se va avea în vedere armonizarea cadrului legislativ aplicabil acestor tipuri de contracte cu metodologia UE privind tratamentul 
 statistic la contractele de performanță energetică.
 
 ## Pagina PDF 50
 
 49 
- 
+
 furnizare (de exemplu, creșterea serviciilor de e-guvernare, telecomunicații, educație online și 
 altele asemenea). În plus, auditurile energetice ar trebui să ia în considerare atât măsuri de 
 rambursare pe termen mai scurt (de exemplu, schimbarea comportamentului, optimizarea 
@@ -2716,7 +2716,7 @@ prin economii de costuri de energie garantate pe durată determinată, oferind u
 ## Pagina PDF 51
 
 50 
- 
+
 un cadru eficient din punct de vedere al costurilor și simplificat în cadrul căruia își pot 
 îmbunătăți sistemele energetice. 
 Capitolul VIII Rezultatele politicilor și acțiunilor 
@@ -2760,7 +2760,7 @@ fiecare deceniu. Un astfel de scenariu ar fi foarte dificil de pus în aplicare 
 deoarece piața ar putea să nu fie pregătită pentru un ritm atât de ridicat al renovării. De 
 asemenea, finanțarea ar fi mult mai dificil de mobilizat. Cu toate acestea, acest lucru ar reflecta 
 mai exact ritmul necesar pentru a atinge ținta din 2050 și țintele intermediare. 
- 
+
 28 Pentru pachetele de renovare selectate, s-a aplicat un coeficient de 70 % la economiile de energie și de emisii de carbon pentru 
 a lua în considerare proiecțiile conservatoare în estimările de economii. Cu toate acestea, costurile de investiții estimate nu au fost 
 modificate în analiza scenariului.
@@ -2768,199 +2768,199 @@ modificate în analiza scenariului.
 ## Pagina PDF 52
 
 51 
- 
+
 Tabelul 4. Pachetele de renovare în funcție de tipul clădirii și tipul de combustibil și costurile și beneficiile estimate pentru analiza 
 scenariului (Analiză Banca Mondială, 2019) 
- 
+
 Pachet 
 renovare
- Costul 
+Costul 
 investiției 
 [Lei/m2] 
- Reducerea 
+Reducerea 
 energiei 
 finale 
 [kWh/m2 an] 
- Reducerea 
+Reducerea 
 CO2 [kg 
 CO2/kWh 
 m2] 
 Pachet 
 renovare
- Costul 
+Costul 
 investiției 
 [Lei/m2] 
- Reducerea 
+Reducerea 
 energiei 
 finale 
 [kWh/m2 
 an] 
- Reducerea 
+Reducerea 
 CO2 [kg 
 CO2/kWh 
 m2] 
- Tipul de 
+Tipul de 
 combustibil 
 Rurale
 3810737
-          247.80          217.840 
+247.80 217.840 
 3%
-            211.30 
+211.30 
 P1
-             951                  195                    40 
+951 195 40 
 P1
-            932                240                   1 
+932 240 1 
 lemne
 Urbane
 1354263
-          124.46          102.012 
+124.46 102.012 
 8%
-              93.85 
+93.85 
 P1
-             951                  195                    40 
+951 195 40 
 P1
-            932                240                   1 
+932 240 1 
 lemne
 &lt;=P+4 etaje
 92332
-            94.51              77.50 
+94.51 77.50 
 7%
-              72.07 
+72.07 
 P2
-             694                    68                    19 
+694 68 19 
 P2
-            694                  68                 19 
+694 68 19 
 Termoficare
 >P+4 etaje
 61554
-          115.51              94.72 
+115.51 94.72 
 7%
-              88.09 
+88.09 
 P2
-             597                  111                    28 
+597 111 28 
 P2
-            597                111                 28 
+597 111 28 
 Termoficare
 Educație
 Instituții de învăţământ
 18000
-            17.50              16.63 
+17.50 16.63 
 15%
-              14.13 
+14.13 
 P3
-          1,664                  126                    40 
+1,664 126 40 
 P3
-        1,664                107                 41 
+1,664 107 41 
 Termoficare
 Spitale
 547
-              5.47                5.42 
+5.47 5.42 
 1%
-                5.36 
+5.36 
 P3
-          1,664                  126                    40 
+1,664 126 40 
 P3
-        1,664                107                 41 
+1,664 107 41 
 Termoficare
 Alte servicii de asistenţă 
 medicală şi asistenţă socială 
 50766
-              3.80                3.61 
+3.80 3.61 
 1%
-                3.58 
+3.58 
 P3
-          1,664                  126                    40 
+1,664 126 40 
 -
-          
-               -                     -                    -   Termoficare
+
+- - - Termoficare
 Clădiri administrative
 6000
-              5.26                4.73 
+5.26 4.73 
 5%
-                4.50 
+4.50 
 P3
-          1,807                  150                    48 
+1,807 150 48 
 P3
-        1,807                134                 48 
+1,807 134 48 
 Termoficare
 Clădiri din sticlă și oțel
 1500
-              3.10                0.05 
+3.10 0.05 
 5%
-                0.05 
+0.05 
 P3
-          1,807                  150                    48 
+1,807 150 48 
 -
-          
-               -                     -                    -   Termoficare
+
+- - - Termoficare
 Hoteluri
 7642
-              4.23                0.85 
+4.23 0.85 
 5%
-                0.80 
+0.80 
 P3
-          1,807                  150                    48 
+1,807 150 48 
 -
-          
-               -                     -                    -   Termoficare
+
+- - - Termoficare
 Restaurante/cafenele
 36000
-              1.82                1.28 
+1.82 1.28 
 5%
-                1.21 
+1.21 
 P3
-          1,807                  150                    48 
+1,807 150 48 
 -
-          
-               -                     -                    -   Termoficare
+
+- - - Termoficare
 Magazine
 122000
-            20.83              14.58 
+20.83 14.58 
 10%
-              13.12 
+13.12 
 P3
-          1,807                  150                    48 
+1,807 150 48 
 P3
-        1,807                134                 48 
+1,807 134 48 
 Termoficare
 Subtotal rezidențial
 90%
 5,318,886
-          
+
 582.27
-         
+
 492.06
-          
+
 5%
 465.31
-           
+
 Subtotal comercial și public
 10%
 242,455
-              
+
 62.01
-           
+
 47.14
-            
+
 9%
 42.75
-             
+
 Total
 100.0%
 5,561,341
-          
+
 644.29
-         
+
 539.20
-          
+
 6%
 508.07
-           
+
 Clădiri încălzite prin lemne și termoficare
 Renovată 
 până în 
 2020 [%]
- Zona 
+Zona 
 nerenovată 
 [Mm2] 
 Clădiri încălzite cu gaz
@@ -2992,27 +2992,27 @@ Clădiri comerciale
 ## Pagina PDF 53
 
 52 
- 
+
 Tabelul 5 și, respectiv, figurile 13 și 14 prezintă ratele anuale de renovare pentru fiecare 
 perioadă de 10 ani, creșteri anuale ale ratelor de renovare și renovări de clădiri cumulate ale 
 fiecărui scenariu până în 2050. 
 Tabelul 5. Rate anuale de renovare a clădirilor în fiecare scenariu 
- 
+
 Rate anuale de 
-renovare 2021-2030  
+renovare 2021-2030 
 Rate anuale de 
-renovare 2031-2040  
+renovare 2031-2040 
 Rate anuale de 
-renovare 2041-2050  
+renovare 2041-2050 
 Starea de fapt – 
 scenariul actual 
-„Business as usual”  
+„Business as usual” 
 0,5% 
 0,5% 
 0,5% 
 Scenariul 1 
 Creșterea graduală de 
-la 0,53% la 1,56%  
+la 0,53% la 1,56% 
 Creșterea graduală de 
 la 2,22% la 4,78% 
 Creșterea graduală de 
@@ -3027,7 +3027,7 @@ Scenariul 3
 3,24% 
 3,62% 
 (Analiză Banca Mondială, 2019) 
- 
+
 Scenariul actual presupune că ritmul actual al renovărilor clădirilor, aproximativ 0,5% din 
 totalul fondului de clădiri, este menținut pe parcursul perioadei de trei decenii. Un astfel de 
 scenariu va permite României să renoveze aproximativ 15% din clădirile care rămân de renovat. 
@@ -3038,23 +3038,23 @@ până în 2050, conform cerințelor EPBD revizuită.
 ## Pagina PDF 54
 
 53 
- 
+
 Figura 13. Rate anuale de renovare a clădirilor pentru fiecare scenariu (Analiza Banca Mondială, 2019) 
- 
+
 Analiză Banca Mondială, 2019
 
 ## Pagina PDF 55
 
 54 
- 
-Figura 14. Rate de renovare a clădirilor pentru fiecare scenariu  
- 
+
+Figura 14. Rate de renovare a clădirilor pentru fiecare scenariu 
+
 Analiză Banca Mondială, 2019
 
 ## Pagina PDF 56
 
 55 
- 
+
 Figura 15 prezintă o comparație între scenarii în ceea ce privește clădirile renovate și 
 beneficiile cheie, cum ar fi economiile de energie, reducerea emisiilor de CO2, creșterea cotei 
 energiei regenerabile și numărul de beneficiari. Scenariile 1 și 2 au același număr de clădiri 
@@ -3063,21 +3063,21 @@ multifamiliale sunt vizate în perioada 2020-2030. Figura 16 oferă detalii supl
 la aria utilă a clădirilor renovate, numărul beneficiarilor și cerințele respective de investiții 
 pentru fiecare scenariu. 
 Figura 15. Compararea beneficiilor de renovare pentru fiecare scenariu până în 2030 
- 
- 
+
+
 Analiză Banca Mondială, 2019
 
 ## Pagina PDF 57
 
 56 
- 
+
 Figura 16. Suprafața clădirilor renovate, numărul de beneficiari (axa din stânga) și valoarea investițiilor pentru fiecare scenariu 
 (axa din dreapta)
 
 ## Pagina PDF 58
 
 57 
- 
+
 Fiecare scenariu a fost, de asemenea, evaluat în ceea ce privește impactul potențial pe 
 piața de renovare a clădirilor. Figura 17 prezintă estimări anuale pentru numărul de 
 lucrători necesari din sectorul construcțiilor pentru a se realiza renovarea planificată a 
@@ -3109,26 +3109,26 @@ clădirilor pentru fiecare scenariu
 ## Pagina PDF 59
 
 58 
- 
+
 Figura 18. Numărul de angajați în domeniul ingineriei necesari în vederea renovării clădirilor 
 pentru fiecare scenariu 
- 
+
 De asemenea, pentru fiecare scenariu29 propus au fost estimate potențiale beneficii pentru 
-sănătate, iar acestea sunt prezentate pe scurt în tabelul 6.  
+sănătate, iar acestea sunt prezentate pe scurt în tabelul 6. 
 Economiile directe anuale legate de furnizarea serviciilor de sănătate datorate renovării 
 clădirilor au fost estimate la aproximativ 69 milioane EURO pentru Scenariul 2, în timp ce 
 valoarea anuală totală a beneficiilor sociale de sănătate este estimată la 1.480 milioane EURO, 
 ceea ce reprezintă aproximativ 11,5% din costurile totale de investiții. 
 Perioada estimată de recuperare a investițiilor de aproximativ 12.784 milioane EURO, luând în 
 considerare doar beneficiile pentru sănătate, ar fi de aproximativ 8,6 ani. 
- 
+
 29 Calculele privind beneficiile de sănătate sunt obținute din rezultatele modelului pentru România din raportul de cercetare “The 
 cost of poor housing in the European Union”, Simon Nicol, Mike Roys, David Ormandy şi Veronique Ezratty, BRE 2016
 
 ## Pagina PDF 60
 
 59 
- 
+
 Tabelul 6. Beneficiile de sănătate estimate pentru fiecare scenariu 
 Scenariu 
 Populația 
@@ -3202,7 +3202,7 @@ Scenariul
 121 
 2.471 
 2.953 
- 
+
 Măsurile de eficiență energetică, precum izolarea termică, încălzirea (și reglarea temperaturii), 
 ventilarea, reglarea umidității, utilizarea combustibilului, suprafața și orientarea ferestrelor, 
 sunt factori cheie care contribuie la reducerea riscului de a avea un mediu prea rece sau prea 
@@ -3221,7 +3221,7 @@ economiilor de energie estimate pe baza modelărilor, a reducerilor de emisii de
 impactului asupra sectorului construcțiilor, Scenariul 2 apare ca cel mai potrivit pentru SRTL 
 și, prin urmare, este recomandat. Acesta corespunde unei sume estimate de investiții necesare 
 de aproximativ 12,8 miliarde EUR între 2020 și 2030, ce vor trebui asigurate atât din fonduri 
-private cât și din fonduri publice.  
+private cât și din fonduri publice. 
 Așa cum s-a precizat și mai sus, numărul real al clădirilor ce vor trebui renovate va fi identificat 
 pe baza unor analize la nivel local, pe lângă starea tehnică a clădirilor, avându-se în vedere un 
 complex de factori economici, sociali, demografici, geografici, tendințe de depopulare a unor 
@@ -3233,7 +3233,7 @@ finanțarea costurilor administrative ale programului și activitățile de spri
 ## Pagina PDF 61
 
 60 
- 
+
 profesională și asistența tehnică care vizează dezvoltarea pieței, îmbunătățirea capacității, 
 campanii de informare/conștientizare, sprijin instituțional și implementarea programului. 
 Tabelul 7 prezintă rezultatele cheie ale Scenariului 2, pentru care sunt propuse opțiuni și 
@@ -3242,20 +3242,20 @@ Tabelul 7. Costurile recomandate pentru scenariu (Scenariul 2) și rezultatele c
 Tipul clădirii 
 Categoria 
 Suprafața 
- 
+
 [M m2] 
 Clădiri 
- 
+
 [număr] 
 Investiție 
- 
+
 [M EUR] 
 Economii 
 de 
 energie 
 [M tep] 
 Reducere 
-CO2  
+CO2 
 [M tonă] 
 Pondere 
 crescută 
@@ -3322,7 +3322,7 @@ Altele
 3,11 
 Birouri 
 administrative 
- 
+
 1,35 
 1.539 
 236,55 
@@ -3359,7 +3359,7 @@ Total
 0,83 
 2,34 
 217,31 
- 
+
 Figurile 19, 20 și 21 prezintă impactul implementării asupra economiilor de energie, reducerii 
 emisiilor de CO2 și instalațiilor de utilizare a energiei din surse regenerabile pentru fiecare 
 scenariu, în comparație cu scenariul Business as usual (BaU).
@@ -3367,31 +3367,31 @@ scenariu, în comparație cu scenariul Business as usual (BaU).
 ## Pagina PDF 62
 
 61 
- 
+
 Figura 19. Economii de energie 
- 
+
 Notă: Valorile din tabel sunt cumulate până în 2030
 
 ## Pagina PDF 63
 
 62 
- 
+
 Figura 20. Reducerea emisiilor de CO2 
- 
+
 Notă: Valorile din tabel sunt cumulate până în anul 2030
 
 ## Pagina PDF 64
 
 63 
- 
+
 Figura 21. Ponderea crescută a energiilor din surse regenerabile 
- 
+
 Notă: Valorile din tabel sunt cumulate până în anul 2030
 
 ## Pagina PDF 65
 
 64 
- 
+
 Analiza a examinat, de asemenea, contribuțiile Scenariului 2 la obiectivele generale de 
 economisire a energiei din România, așa cum este prezentat în proiectul PNIESC. Scenariul 
 recomandat asigură faptul că sectorul clădirilor contribuie cu aproximativ 30% din obiectivul 
@@ -3417,7 +3417,7 @@ cu risc seismic. De asemenea, creșterea rezilienței post-dezastru și o recupe
 rapidă. Din punct de vedere al eficienței costurilor, al economiilor și a creșterii de 
 eficiență semnificative pot fi obținute atunci când renovarea clădirilor este planificată 
 și întreprinsă într-un mod integrat, având în vedere eficiența energetică, siguranța 
-seismică și alte intervenții privind creșterea calității arhitecturale.   
+seismică și alte intervenții privind creșterea calității arhitecturale. 
 • 
 Susținerea creșterii economice și generarea de locuri de muncă, susținerea viabilității 
 financiare a sistemelor de termoficare (prin promovarea rebranșărilor), 
@@ -3432,15 +3432,15 @@ locuri de muncă.
 ## Pagina PDF 66
 
 65 
- 
+
 Figura 22. Scenariu recomandat: contribuția la țintele din Planul Național Integrat în domeniul 
-Energiei și Schimbărilor Climatice  
- 
- 
- 
+Energiei și Schimbărilor Climatice 
+
+
+
 Capitolul IX Indicatori 
 1. Foaie de parcurs pentru implementare 
- 
+
 În conformitate cu articolul 2a alineatul (2) din EPBD revizuită, în SRTL, fiecare stat membru 
 trebuie să stabilească o foaie de parcurs în implementare cu măsuri și indicatori de progres 
 măsurabili definiți pe plan intern, pentru a se asigura un fond construit național extrem de 
@@ -3455,7 +3455,7 @@ parcurs în implementare pentru SRTL.
 ## Pagina PDF 67
 
 66 
- 
+
 Tabelul 8. Rezultate, indicatori de impact și etape intermediare ale renovării clădirilor 
 Indicator 
 Unitate Valoare 
@@ -3463,8 +3463,8 @@ de
 referință 
 Valori țintă (creștere 
 graduală) 
- 
- 
+
+
 2020 
 2030 
 2040 
@@ -3472,13 +3472,13 @@ graduală)
 Economii de energie finală 
 M Tep 
 0 
- 
+
 0,83 
- 
+
 3,32 
- 
+
 6,14 
- % 
+% 
 0% 
 9% 
 35% 
@@ -3486,197 +3486,197 @@ M Tep
 -Rezidențiale 
 M Tep 
 0 
- 
+
 0,77 
- 
+
 3,19 
- 
+
 5,88 
 CMF 
 M Tep 
 0 
- 
+
 0,47 
- 
+
 0,79 
- 
+
 1,08 
 LUF 
 M Tep 
 0 
- 
+
 0,31 
- 
+
 2,40 
- 
+
 4,80 
 - nerezidențiale 
 M Tep 
 0 
- 
+
 0,06 
- 
+
 0,13 
- 
+
 0,26 
 clădiri publice 
 M Tep 
 0 
- 
+
 0,05 
- 
+
 0,09 
- 
+
 0,16 
 clădiri comerciale 
 M Tep 
 0 
- 
+
 0,01 
- 
+
 0,04 
- 
+
 0,10 
-Reducere emisii de CO2  
+Reducere emisii de CO2 
 M Tep 
 0 
- 2,34 
- 
+2,34 
+
 4,91 
- 
+
 7,85 
- % 
+% 
 0% 
 24% 
 50% 
 80% 
--  Rezidențiale 
+- Rezidențiale 
 M m2 
 0 
- 
+
 2,03 
- 
+
 4,20 
- 
+
 6,41 
 Clădiri multifamiliale 
 M m2 
 0 
- 
+
 1,87 
- 
+
 3,19 
- 
+
 4,37 
-Locuințe unifamiliale  
+Locuințe unifamiliale 
 M m2 
 0 
- 
+
 0,16 
- 
+
 1,02 
- 
+
 2,03 
--  nerezidențiale 
+- nerezidențiale 
 M m2 
 0 
- 
+
 0,31 
- 
+
 0,71 
- 
+
 1,45 
 clădiri publice 
 M m2 
 0 
- 
+
 0,25 
- 
+
 0,49 
- 
+
 0,82 
 clădiri comerciale 
 M m2 
 0 
- 
+
 0,06 
- 
+
 0,22 
- 
+
 0,63 
-Creșterea numărului de NZEB  
+Creșterea numărului de NZEB 
 (PE &lt;50kWh/m2/y; SRE >40%; CO2 &lt;7kgCO2m2) 
 M m2 
 0 
- 
+
 3,45 
- 
+
 20,58 
- 
+
 117,40 
- % 
+% 
 0 
 1% 
 4% 
 23% 
--  Rezidențiale 
+- Rezidențiale 
 M m2 
 0 
- 
+
 0,86 
 13,31 
- 
+
 93,06 
 Clădiri multifamiliale 
 M m2 
 0 
- 
+
 0,66 
- 
+
 5,69 
- 
+
 32,03 
 Locuințe unifamiliale 
 M m2 
 0 
- 
+
 0,20 
- 
+
 7,63 
- 
+
 61,03 
--  nerezidențiale 
+- nerezidențiale 
 M m2 
 0 
- 
+
 2,60 
- 
+
 7,27 
- 
+
 24,34 
 clădiri publice 
 M m2 
 0 
- 
+
 2,52 
- 
+
 6,74 
- 
+
 16,75 
 clădiri comerciale 
 M m2 
 0 
- 
+
 0,07 
- 
+
 0,53 
- 
+
 7,59
 
 ## Pagina PDF 68
 
 67 
- 
+
 Reducerea numărului de persoane afectate de sărăcia 
 energetică 
 % 
@@ -3698,17 +3698,17 @@ inteligente similare
 18% 
 45% 
 100% 
--  nerezidențiale 
+- nerezidențiale 
 Unități 
-0  30.537  76.488  170.221 
+0 30.537 76.488 170.221 
 clădiri publice 
 Unități 
-0  20.384  40.768 
- 
+0 20.384 40.768 
+
 67.947 
 clădiri comerciale 
 Unități 
-0  10.153  35.720  102.275 
+0 10.153 35.720 102.275 
 Numărul inițiativelor de tip ghișeu unic 
 Nu 
 0 
@@ -3717,21 +3717,21 @@ Nu
 6 
 Creșterea nivelului de sensibilizare care a condus la 
 acțiuni concrete 
-%  
+% 
 0 
 19% 
 57% 
 100% 
 (% dintre proprietarii care întreprind acțiuni de renovare 
 din total proprietari vizați) 
- 
- 
- 
- 
- 
- 
+
+
+
+
+
+
 Tabelul 9 prezintă o listă de indicatori care ar trebui să fie monitorizați în timpul implementării 
-SRTL.  
+SRTL. 
 Lista finală a indicatorilor trebuie să fie definitivată și convenită pe baza planului de acțiune 
 pentru implementarea strategiei, pentru a se garanta că toate elementele relevante pentru 
 ținte sunt acoperite, împreună cu sursele de informare, instituțiile responsabile de colectarea 
@@ -3744,15 +3744,15 @@ programelor, acțiunilor și măsurilor din cadrul SRTL.
 ## Pagina PDF 69
 
 68 
- 
+
 Tabelul 9. Indicatori cheie pentru a fi monitorizați în timpul implementării
 
 ## Pagina PDF 70
 
 69 
- 
+
 Capitolul X Implicații bugetare 
-1. Mecanisme financiare pentru sprijinirea mobilizării investițiilor  
+1. Mecanisme financiare pentru sprijinirea mobilizării investițiilor 
 Articolul 2a alineatul (3) din EPBD revizuită impune statelor membre să faciliteze accesul la 
 mecanisme financiare pentru a sprijini mobilizarea investițiilor în renovarea necesară 
 pentru atingerea obiectivelor prevăzute la articolul 2a alineatul (1), respectiv un fond 
@@ -3775,7 +3775,7 @@ propriu.
 România a avut o experiență semnificativă în ultimele două decenii în ceea ce privește 
 programele de renovare a clădirilor și schemele de finanțare. Cu toate acestea, chiar și în 
 prezent, există programe care se suprapun și care concurează reciproc, care oferă cerințe, 
-termeni și instrumente de finanțare diferite.  
+termeni și instrumente de finanțare diferite. 
 În acest context, în cadrul strategiei viziunea este de a consolida programele existente în 
 cadrul unui program cu măsuri diferite pentru fiecare segment al pieței. O mare parte din 
 renovările clădirilor s-a bazat în mod substanțial pe finanțarea din partea UE și IFI, cu 
@@ -3791,7 +3791,7 @@ Având în vedere analiza scenariilor de investiții, nivelul necesităților de
 îndeplinirea țintei de eficiență energetică pentru 2030 necesită o finanțare substanțial mai 
 mare decât asigură actualmente UE și IFI. Deși s-ar putea lua în considerare creșterea cotei 
 alocate de Guvern din bugetul de stat alocat pentru astfel de programe, acest lucru nu 
-poate acoperi deficitul de finanțare.  
+poate acoperi deficitul de finanțare. 
 Prin urmare, un element esențial al SRTL este reprezentat de inițierea unei tranziții rapide 
 de la subvenții la alte scheme financiare prin reducerea progresivă a subvențiilor, 
 creșterea nivelului cofinanțării și prin dezvoltarea de mecanisme de finanțare comercială.
@@ -3799,12 +3799,12 @@ creșterea nivelului cofinanțării și prin dezvoltarea de mecanisme de finanț
 ## Pagina PDF 71
 
 70 
- 
+
 În cazul clădirilor publice, doar o mică parte din fondurile din subvenții (de obicei 20 - 30%) 
 poate fi necesară, pentru a permite durate de recuperare a investiției mai mici de 8 - 10 
 ani. Echilibrul trebuie asigurat prin credite reînnoibile automat („revolving”), capitalizate 
 cu fonduri UE sau de la Guvern. De asemenea, pe această piață ar putea fi aduse și 
-companiile de tip ESCO, cu utilizarea unor finanțări publice.  
+companiile de tip ESCO, cu utilizarea unor finanțări publice. 
 În cazul clădirilor rezidențiale trebuie stabilită și comunicată politica de scădere progresivă 
 a ratei subvențiilor iar proprietarii de locuințe trebuie să fie informați asupra beneficiilor 
 renovării clădirilor, cu argumentarea avantajelor renovării. La început, subvenția va fi mai 
@@ -3833,7 +3833,7 @@ tip
 (la 
 nivelul 
 intermediarilor 
-de  
+de 
 implementare), care ar putea acoperi cerințele de cofinanțare cu o obligație din 
 partea proprietarilor de clădiri de a rambursa pe o perioadă determinată, de 
 exemplu 5 - 10 ani; 
@@ -3852,7 +3852,7 @@ de rezervă pentru pierderi de împrumut, fonduri de garantare a performanței,
 cu unele scheme de rambursare; 
 • 
 Scheme de credite destinate persoanelor fizice pentru a sprijini achiziționarea 
-și instalarea investițiilor complementare, precum robinete cu termostat,  
+și instalarea investițiilor complementare, precum robinete cu termostat, 
 repartitoare de costuri pentru energia termică, echipamente eficiente, inclusiv 
 pentru ventilare cu recuperarea căldurii și climatizare. 
 Acest tip de mecanism de finanțare ar fi similar schemelor utilizate în alte state membre, 
@@ -3862,22 +3862,22 @@ precum:
 ## Pagina PDF 72
 
 71 
- 
+
 (ii) o combinație între împrumuturi, asistență tehnică și granturi pentru renovarea clădirilor 
-multifamiliale în Estonia;  
+multifamiliale în Estonia; 
 (iii) granturi și împrumuturi implementate de Kreditanstalt für Wiederaufbau (KfW) pentru 
-renovarea clădirilor din punct de vedere energetic în Germania  
+renovarea clădirilor din punct de vedere energetic în Germania 
 (iv) facilitarea de finanțare pentru energia durabilă implementată de BERD în Slovacia, 
-SlovSEFF.  
-(v)  facilitarea de finanțare pentru energia durabilă implementată de BERD în România, 
+SlovSEFF. 
+(v) facilitarea de finanțare pentru energia durabilă implementată de BERD în România, 
 RoSEFF. La nivel național, implementarea acestei facilității de finanțare (RoSEFF) a 
 contribuit la finanțarea cu aproape 4 miliarde de Euro a investițiilor în domeniul eficienței 
-energetice și al energiei din surse regenerabile în 24 de țări.  În România, au fost dezvoltate 
+energetice și al energiei din surse regenerabile în 24 de țări. În România, au fost dezvoltate 
 trei programe de tip SEFF cu ajutorul cărora s-au finanțat 473 proiecte de investiții cu o 
 valoare totală de 189 milioane Euro. 
-2. Cadrul instituțional privind mecanismele financiare  
+2. Cadrul instituțional privind mecanismele financiare 
 Cadrul instituțional pentru gestionarea mecanismelor financiare avute în vedere în 
-implementarea strategiei, trebuie să stabilească următoarele roluri:  
+implementarea strategiei, trebuie să stabilească următoarele roluri: 
 • 
 MLPDA - minister responsabil pentru coordonarea generală a politicii de eficiență 
 energetică în clădiri, a programului național de renovare și proiectarea și gestionarea 
@@ -3916,7 +3916,7 @@ Beneficiarii finali - proprietarii sau chiriașii clădirilor care sunt de acord
 ## Pagina PDF 73
 
 72 
- 
+
 supraveghere în domeniile de responsabilitate respective și să efectueze 
 rambursările necesare pentru schemele fără granturi. 
 MLPDA va deține rolul de coordonator al Programului național de renovare a clădirilor în 
@@ -3926,15 +3926,15 @@ național și va asigura funcționarea adecvată a tuturor aspectelor programulu
 proiectarea și supravegherea mecanismelor de finanțare publică. Monitorizarea continuă a 
 programului, evaluările și analizele periodice și dialogul continuu cu diverși parteneri în 
 implementare vor fi esențiale pentru a asigura desfășurarea corespunzătoare a schemelor 
-de finanțare cu o cerere suficientă.  
-„Fondul”, cu rol de mobilizare de fonduri și administrare de fluxuri,  poate identifica nevoi 
+de finanțare cu o cerere suficientă. 
+„Fondul”, cu rol de mobilizare de fonduri și administrare de fluxuri, poate identifica nevoi 
 financiare, contribui la mobilizarea și derularea finanțării, inclusiv prin mecanisme 
 financiare pe care să le administreze, poate acționa drept creditor sau agent de plată pentru 
 schemele de grant/credite reînnoibile de tip „revolving”, și duce la îndeplinire alte sarcini 
 conform statutului său. „Fondul” se va înființa prin intermediul unui act normativ cu putere 
 de lege, prin care se va stabili statutul juridic al acestuia. 
 Pentru a sprijini introducerea acestor mecanisme, intermediarii vor fi un element de bază 
-al programului național.  Acești intermediari ar include intermediarii financiari, cum ar fi 
+al programului național. Acești intermediari ar include intermediarii financiari, cum ar fi 
 băncile, pentru a contribui la furnizarea cofinanțării atunci când este necesar și 
 „intermediari de implementare” - care pot include autoritățile administrației publice 
 locale, companii publice sau private de întreținere, ESCO-uri, companii de utilități sau alte 
@@ -3952,48 +3952,48 @@ instituții și posibilele roluri ale acestora sunt prezentate succint în tabel
 ## Pagina PDF 74
 
 73 
- 
+
 Tabelul 10. Instituții propuse pentru implementarea mecanismelor financiare30 
- 
+
 Nu toate nivelurile de mai sus trebuie să fie implicate în gestionarea și implementarea 
 programului. Pe baza acestor niveluri diferite de instituții, au fost analizate opt opțiuni 
 instituționale (figura 23). Primul set de opțiuni (1 - 4) include o structură a programului cu 
 un „Fond” (F); opțiunile intermediare (3 - 6) includ Intermediarii Financiari (IF); unele 
 opțiuni (2, 3, 5, 7) se bazează, de asemenea, pe Intermediarii de Implementare (II); toate 
 opțiunile implică Beneficiarii Finali (BF). 
- 
+
 Figura 23. Opțiuni instituționale 
- 
- 
- 
+
+
+
 30 Banca Națională de Dezvoltare – în calitate de Fond al Fondurilor, poate fi luată în considerare doar la momentul înființării 
 acesteia, estimat pentru anul 2022.
 
 ## Pagina PDF 75
 
 74 
- 
-Opțiunile a1 – a4 prevăd un „Fond” care prezintă următoarele avantaje:  
+
+Opțiunile a1 – a4 prevăd un „Fond” care prezintă următoarele avantaje: 
 (a) „Fondul” poate consolida resursele financiare (de exemplu, bugetul de stat, credite 
-IFI, fonduri UE) pentru implementarea programelor de investiții;  
+IFI, fonduri UE) pentru implementarea programelor de investiții; 
 (b) MLPDA poate delega sarcini unei entități unice pentru a-și reduce sarcina de 
-administrare;  
+administrare; 
 (c) este mai ușor să fie atrase resurse financiare de la instituțiile financiare 
 internaționale care nu sunt concepute pentru a face față nivelurilor regionale/locale 
-sau mai multor debitori; și  
+sau mai multor debitori; și 
 (d) „Fondul” va fi desemnat pentru a-și asuma riscurile pe care băncile locale (IF-uri) nu 
-doresc să și le asume, cum ar fi creditarea asociațiilor de proprietari.  
-Cu toate acestea, „Fondul” are și o serie de dezavantaje:  
+doresc să și le asume, cum ar fi creditarea asociațiilor de proprietari. 
+Cu toate acestea, „Fondul” are și o serie de dezavantaje: 
 (i) 
-reduce controlul guvernamental asupra implementării programului;  
+reduce controlul guvernamental asupra implementării programului; 
 (ii) 
 termenii și condițiile „Fondului” trebuie să fie elaborate și negociate cu taxe de 
-gestionare și administrative adecvate;  
+gestionare și administrative adecvate; 
 (iii) MLPDA ar trebui să dezvolte suficiente mecanisme de monitorizare și control 
 pentru a se asigura că fondurile sunt utilizate în scopurile pentru care au fost 
-prevăzute;  
+prevăzute; 
 (iv) „Fondul”poate necesita consolidarea suplimentară a capacității pentru a-și 
-îndeplini toate funcțiile; și  
+îndeplini toate funcțiile; și 
 (v) 
 este posibil ca „Fondul” să nu fie dispus să își asume toate riscurile asociate unui 
 împrumut către proprietarii de clădiri, în special în cazul clădirilor 
@@ -4001,66 +4001,66 @@ multifamiliale.
 Următoarele două opțiuni (5 și 6) implică Intermediari Financiari (IF) fără „Fond” (F). Aceste 
 opțiuni sunt în concordanță cu liniile de credit tipice, care sunt obișnuite în regiune, în mare 
 parte pentru investiții industriale și comerciale vizând eficiența energetică. 
-Există o serie de avantaje pentru intermediarii financiari:  
+Există o serie de avantaje pentru intermediarii financiari: 
 (a) utilizarea intermediarilor financiari permite programului să se angajeze direct în 
 relația cu băncile comerciale și să introducă produse bancare pentru proprietarii de 
-clădiri, asigurând în același timp sustenabilitatea pe termen lung;  
+clădiri, asigurând în același timp sustenabilitatea pe termen lung; 
 (b) intermediarii financiari își pot folosi fondurile proprii, reducând astfel valoarea 
 finanțării pe care Guvernul ar trebui să o obțină pentru program; 
 (c) programul se poate baza pe capacitățile financiare existente ale intermediarilor 
 financiari, reducând astfel necesitatea de asistență tehnică și permițând o 
-demarare rapidă a programului; și  
+demarare rapidă a programului; și 
 (d) proprietarii de clădiri vor fi obligați să deschidă conturi de întreținere/reparații și 
 conturi pentru renovare capitală la băncile de creditare, contribuind astfel la 
-asigurarea rambursărilor.  
+asigurarea rambursărilor. 
 Totuși, astfel de opțiuni prezintă și potențiale puncte slabe:
 
 ## Pagina PDF 76
 
 75 
- 
+
 (i) 
 la fel ca în cazul primelor opțiuni, MLPDA are mai puțin control asupra 
 implementării curente a programului și o capacitate redusă de a direcționa 
 intermediarii financiari pentru a finanța asociațiile de proprietari; 
 (ii) 
 MLPDA ar putea să fie nevoit să efectueze un proces de selecție și să 
-realizeze verificarea prealabilă a intermediarilor financiari  participanți;  
+realizeze verificarea prealabilă a intermediarilor financiari participanți; 
 (iii) 
 MLPDA ar trebui să depună eforturi administrative și de coordonare 
-suplimentare pentru a gestiona mai mulți intermediar financiari;  
+suplimentare pentru a gestiona mai mulți intermediar financiari; 
 (iv) 
 termenii și condițiile pentru intermediarii financiari participanți ar trebui 
 elaborate, împreună cu cotizațiile negociate (negotiated fees) plătite de 
-Guvern sau de proprietarii de clădiri;  
+Guvern sau de proprietarii de clădiri; 
 (v) 
 intermediarii financiari pot solicita asistență tehnică pentru a dezvolta 
 securizarea adecvată a împrumuturilor pentru proprietarii de clădiri și 
-pentru a evalua investițiile cu privire la eficiență energetică; și  
+pentru a evalua investițiile cu privire la eficiență energetică; și 
 (vi) 
 este posibil ca intermediarii financiar să nu fie dispuși să își asume toate 
 riscurile asociate creditării proprietarilor de clădiri, ceea ce poate limita 
 aria de acoperire a programului. 
 Opțiunile 7 și 8 implică aranjamente de implementare care nu includ un „Fond” sau 
-intermediari financiari. Aceste structuri ar putea permite programului:  
+intermediari financiari. Aceste structuri ar putea permite programului: 
 (a) să ofere sprijin financiar direct la nivelul investițiilor, fără să instituie noi mecanisme 
-de livrare și finanțare;  
+de livrare și finanțare; 
 (b) să se lanseze mai rapid, deoarece nu ar fi nevoie de negocieri prealabile cu un 
-„Fond” sau cu intermediarii financiari;  
+„Fond” sau cu intermediarii financiari; 
 (c) să-și asume un control direct asupra implementării și monitorizării programului (prin 
 interacțiunea cu entitățile de implementare a programului, colectarea feedback-ului 
-și identificarea problemelor de implementare);  
+și identificarea problemelor de implementare); 
 (d) să evite plata comisioanelor de gestionare pe care „Fondul” sau intermediarii 
-financiari le-ar impune, reducând astfel costurile de finanțare; și  
+financiari le-ar impune, reducând astfel costurile de finanțare; și 
 (e) să se asigure că fondurile sunt accesibile tuturor participanților eligibili la program 
-fără riscurile percepute în caz de neplată sau restricții de bonitate.  
-Cu toate acestea, astfel de opțiuni ar:  
+fără riscurile percepute în caz de neplată sau restricții de bonitate. 
+Cu toate acestea, astfel de opțiuni ar: 
 (i) 
 impune sarcini administrative suplimentare pentru MLPDA în ceea ce privește 
-gestionarea curentă a programului;  
+gestionarea curentă a programului; 
 (ii) 
 impune agențiilor guvernamentale să aibă controale financiare drastice și 
-personal și resurse adecvate și calificate; și  
+personal și resurse adecvate și calificate; și 
 (iii) 
 obliga Guvernul să stabilească mecanisme de finanțare și rambursare a unui 
 număr mare de împrumuturi mici. 
@@ -4068,30 +4068,30 @@ Introducerea Intermediarilor de Implementare (II) care pot sprijini proprietarii
 să implementeze investiții, să contribuie la supravegherea contractorilor și să ajute la 
 colectarea sumelor aferente rambursărilor, oferă mai multe avantaje programului. Deși 
 autoritățile administrației publice locale servesc drept intermediari de implementare în 
-cadrul programelor actuale finanțate prin fondurile structurale ale  UE și Banca Europeană
+cadrul programelor actuale finanțate prin fondurile structurale ale UE și Banca Europeană
 
 ## Pagina PDF 77
 
 76 
- 
+
 de Investiții (BEI) în unele sectoare din București, introducerea unui program național extins 
 care ar necesita un ritm accelerat de implementare necesită identificarea unui grup mai 
 larg de profesioniști care pot îndeplini aceste funcții. În plus, există posibilitatea ca un 
 număr mare din autoritățile administrației publice locale mai mici să nu poată avea 
 capacitățile tehnice și administrative, să nu fie dispuse să-și asume astfel de funcții sau este 
 posibil să nu aibă capacitatea de a li se repartiza o datorie suficientă pentru a servi drept 
-agregator.  
+agregator. 
 În ciuda acestui fapt, multe alte țări din Europa de Est, inclusiv Lituania, Croația, Bulgaria 
 și Belarus, s-au bazat pe sau intenționează să utilizeze intermediari de implementare (în 
 special prin societăți de întreținere municipale) pentru a îndeplini aceste funcții și a 
 implementa proiecte agregate de renovare cu un profesionalism mai mare, care poate fi 
 mai eficient și oferă beneficiarilor o altă opțiune pentru finanțarea și gestionarea 
 renovărilor lor. La punctul 4 sunt prezentate opțiunile instituționale corespunzător 
-opțiunilor financiare selectate pentru fiecare tip de clădiri.  
- 
- 
+opțiunilor financiare selectate pentru fiecare tip de clădiri. 
+
+
 3. Opțiuni financiare pentru renovarea clădirilor 
- 
+
 Programele de renovare a clădirilor din UE utilizează de obicei următoarele produse 
 financiare: granturi, împrumuturi combinate cu granturi și granturi rambursabile. 
 Tabelul 11 oferă o prezentare generală a produselor financiare și a avantajelor aferente 
@@ -4123,11 +4123,11 @@ financiar) și alți factori.
 ## Pagina PDF 78
 
 77 
- 
+
 În situațiile în care este relevant și posibil, finanțarea publică pusă la dispoziție pentru 
 locuințe multifamiliale și clădirile publice ar trebui să fie condiționată (sau cel puțin să fie 
 recomandat) de reconectarea la sistemul de termoficare după renovare. 
- 
+
 Tabelul 11. Opțiuni financiare și granturi pentru implementarea strategiei 
 Avantaje 
 Dezavantaje 
@@ -4155,7 +4155,7 @@ financiare
 publice 
 suficiente 
 • 
-Reducerea subvențiilor pentru a se obține  
+Reducerea subvențiilor pentru a se obține 
 eficiența investițiilor 
 • 
 Nu este sustenabil 
@@ -4192,7 +4192,7 @@ credite
 municipalităților 
 sau 
 clădirilor 
-multifamiliale.  
+multifamiliale. 
 Grant parțial rambursabil (20 - 60%) 
 • 
 Aduce mai multă disciplină proiectului și 
@@ -4238,14 +4238,14 @@ cum este prezentat succint în figura 24.
 ## Pagina PDF 79
 
 78 
- 
+
 Figura 24. Opțiuni de finanțare și rambursare pentru renovările clădirilor
- 
- 
-4. Opțiuni pentru scheme de finanțare în vederea renovării clădirilor  
- 
+
+
+4. Opțiuni pentru scheme de finanțare în vederea renovării clădirilor 
+
 Pe baza analizelor de mai sus, în implementarea strategiei se vor analiza cu prioritate 
-următoarele opțiuni pentru fiecare segment de piață:  
+următoarele opțiuni pentru fiecare segment de piață: 
 o Opțiunea instituțională 1 și Opțiunea de finanțare 1 pentru clădirile administrației 
 publice centrale; 
 o Opțiunea instituțională 1 și Opțiunea de finanțare 3 pentru clădirile administrației 
@@ -4253,12 +4253,12 @@ publice locale;
 o Opțiunea instituțională 2 și Opțiunea de finanțare 3 pentru clădiri multifamiliale; 
 o Opțiunea instituțională 4 și Opțiunea de finanțare 2 pentru locuințe unifamiliale; 
 o Opțiunea instituțională 4 și Opțiunea de finanțare 4 (fără grant) pentru clădirile 
-comerciale.  
+comerciale. 
 (a se vedea figurile 25-29). 
 Utilizarea unui „Fond” poate contribui la mobilizarea finanțării necesare pentru renovarea 
 clădirilor și își poate asuma gestiunea zilnică prin desemnarea unei unități de implementare 
 a programului (UIP). În timp ce intermediarii financiar ar trebui încurajați să preia 
-cofinanțarea pe termen mediu-lung, din discuțiile cu băncile locale reiese că  acestea nu 
+cofinanțarea pe termen mediu-lung, din discuțiile cu băncile locale reiese că acestea nu 
 sunt încă dispuse să își asume riscurile asociate împrumuturilor pentru unele municipalități 
 și AP-uri/proprietari de apartamente, iar costurile de finanțare pentru acoperirea riscurilor 
 percepute de acestea pot fi mari. Cu toate acestea, pe măsură ce rambursările către „Fond” 
@@ -4269,26 +4269,26 @@ de proprietari și pot asigura o implementare solidă a programului.
 ## Pagina PDF 80
 
 79 
- 
+
 Cu toate acestea, având în vedere nivelul de dezvoltare incipient al companiilor de 
 întreținere și a altor intermediari de implementare potențiali, Programul ar trebui să 
 prevadă în paralel asistență tehnică pentru a promova o gamă largă de categorii de 
-intermediari de implementare, incluzând:  
+intermediari de implementare, incluzând: 
 (a) autorități ale administrației publice locale, unele dintre ele putând fi capabile și dornice 
 să împrumute și să încaseze rambursări; 
 (b) companii care furnizează servicii de utilități solide din punct de vedere financiar, având 
-în vedere reglementările actuale ale EEO; și  
+în vedere reglementările actuale ale EEO; și 
 (c) companii de furnizare servicii de operare, întreținere, mentenanță (facility 
 management) /ESCO-uri/firme de construcții, care pot fi încurajate să își asume astfel de 
-funcții în cadrul activităților paralele ale programului.  
+funcții în cadrul activităților paralele ale programului. 
 De fapt, în unele țări (de exemplu, Lituania) care au companii de întreținere dezvoltate, 
 nevoia de a stabili asociații de proprietari a fost mai puțin esențială, deoarece aceste firme 
 pot identifica nevoile de investiții, le pot prezenta proprietarilor de locuințe direct, 
 monitorizează votarea și implementează proiecte aprobate care ar fi plătite din cotizațiile 
 lunare ale proprietarilor de locuințe. 
 Figura 25. Cadrul instituțional și finanțarea propuse pentru clădirile administrației centrale 
- 
- 
+
+
 • 
 Se vor mobiliza fonduri publice pentru a acoperi renovarea clădirilor 
 administrației publice centrale în coordonare cu MLPDA 
@@ -4302,12 +4302,12 @@ inclusiv procesele de achiziții și supraveghere
 ## Pagina PDF 81
 
 80 
- 
+
 Figura 26. Cadrul instituțional și finanțarea propuse pentru clădirile administrației 
-locale  
-Figura 27. Cadrul instituțional și finanțarea propuse pentru clădiri multifamiliale31  
- 
- 
+locale 
+Figura 27. Cadrul instituțional și finanțarea propuse pentru clădiri multifamiliale31 
+
+
 31 Asociațiile de proprietari trebuie să fie implicate activ în proces, îndeosebi în implementarea renovării și recepției, în 
 calitate de beneficiari finali ai renovării. Acest lucru este valabil pentru toate opțiunile financiare / instituționale. 
 • 
@@ -4320,7 +4320,7 @@ de întreținere și alte entități, vor selecta clădirile multifamiliale și 
 la programul național, vor primi granturi parțiale (până la 80% în primii ani, 
 în scădere în timp) și granturi rambursabile (începând de la 20% si crescând 
 în timp), vor angaja contractori și vor supraveghea renovarea clădirii, vor 
-colecta cotizații/rambursări de la proprietari și vor rambursa către „Fond”  
+colecta cotizații/rambursări de la proprietari și vor rambursa către „Fond” 
 • 
 MLPDA va trebui să promoveze crearea și recrutarea altor Intermediari 
 pentru Implementare pentru a se alătura programului în timp, este posibil să 
@@ -4331,7 +4331,7 @@ Implementare/autorități publice locale
 va servi ca agent de plată pentru toate facturile aprobate de Beneficiarii 
 Financiari, va asigura eligibilitatea tuturor cheltuielilor, va îndeplini funcții 
 de management financiar, inclusiv de verificare și control 
- 
+
 • 
 „Fondul” va mobiliza 100% din fonduri publice pentru a acoperi renovarea 
 clădirilor publice locale în coordonare cu MLPDA 
@@ -4365,20 +4365,20 @@ limita posibilităților.
 ## Pagina PDF 82
 
 81 
- 
-Figura 28. Cadrul instituțional și finanțarea propuse pentru locuințe unifamiliale  
- 
-Figura 29. Cadrul instituțional și finanțarea propuse pentru clădirile comerciale  
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
+
+Figura 28. Cadrul instituțional și finanțarea propuse pentru locuințe unifamiliale 
+
+Figura 29. Cadrul instituțional și finanțarea propuse pentru clădirile comerciale 
+
+
+
+
+
+
+
+
+
+
 • 
 „Fondul” va mobiliza fonduri publice pentru a acoperi renovarea locuințelor 
 unifamiliale în coordonare cu MLPDA 
@@ -4392,13 +4392,13 @@ garantare) pentru cerințele de cofinanțare
 pentru a respecta criteriile de eligibilitate ale programului, să asigure 
 eligibilitatea tuturor cheltuielilor, să îndeplinească funcții de management 
 financiar, inclusiv de verificare și control 
- 
+
 • 
 „Fondul” va mobiliza finanțarea comercială prin intermediul Intermediarilor 
 Financiari pentru a acoperi renovarea clădirilor comerciale în coordonare cu 
 MLPDA, un anumit sprijin cum ar fi prin intermediul liniilor de credit, 
 împrumuturi acordate de „Fond” către Intermediarii Financiari, pot fi necesare 
-scheme de garantare  
+scheme de garantare 
 • 
 „Fondul” poate să atribuie o parte din supraveghere către Intermediarii 
 Financiari pentru a respecta criteriile de eligibilitate ale programului, să asigure 
@@ -4412,57 +4412,57 @@ finanțare pentru renovare
 ## Pagina PDF 83
 
 82 
- 
+
 Figura 30 de mai jos este un exemplu al fluxurilor financiare pentru clădirile multifamiliale. 
-Figura 30. Fluxurile instituționale și financiare recomandate pentru clădirile multifamiliale  
- 
- 
+Figura 30. Fluxurile instituționale și financiare recomandate pentru clădirile multifamiliale 
+
+
 În mod similar, exemplul fluxurilor financiare pentru locuințe unifamiliale este prezentat 
 în figura 31 de mai jos. 
- 
+
 Figura 31. Fluxurile instituționale și financiare recomandate pentru locuințe unifamiliale
 
 ## Pagina PDF 84
 
 83 
- 
+
 Figura 32 de mai jos este un exemplu al fluxurilor financiare pentru clădirile administrației 
 publice centrale/locale. 
 Figura 32. Fluxurile instituționale și financiare recomandate pentru clădirile 
 administrației publice locale 
- 
+
 5. Buget necesar 
- 
+
 După cum s-a menționat în Capitolul VIII, pe baza calculelor realizate conform scenariului 
 adoptat și a eșantionării statistice este necesară o finanțare estimată totală în valoare de 
 12,8 miliarde EUR (aproximativ 64 miliarde lei) pentru costurile de investiții pentru 
-implementarea scenariului recomandat până în 2030.  
+implementarea scenariului recomandat până în 2030. 
 Acest fond trebuie constituit din toate categoriile de fonduri, atât publice cât și private, 
 luând în considerare modelarea statistică a numărului de clădiri. 
 În plus, în funcție de mecanismul de implementare selectat, cca. 700 milioane EUR 
 (aproximativ 3,5 miliarde lei) trebui mobilizați pentru a sprijini elaborarea proiectelor de 
 renovare, dezvoltarea pieței și costurile de gestionare a programului (sau aproximativ 70 
-milioane EUR, respectiv 350 milioane lei, în fiecare an până în 2030).  
+milioane EUR, respectiv 350 milioane lei, în fiecare an până în 2030). 
 De asemenea, se estimează că administrația centrală va trebui să furnizeze între 40 
 milioane EUR (aproximativ 200 milioane lei) și 200 milioane EUR (aproximativ 1 miliard 
 lei), anual, pentru a sprijini rambursarea investițiilor către persoane vulnerabile din punct 
 de vedere social. O combinație între sprijinul bugetar direct, utilizarea finanțării și 
-contribuțiile finanțării private ar putea permite mobilizarea finanțării necesare.  
+contribuțiile finanțării private ar putea permite mobilizarea finanțării necesare. 
 Caseta 9 oferă o prezentare de ansamblu a defalcării investițiilor pe tipuri de clădiri și surse 
 potențiale de finanțare pentru prima decadă a strategiei, respectiv până în 2030. 
- 
+
 Caseta 9: Defalcarea investițiilor pe tipuri de clădiri și surse potențiale de finanțare până 
 în 2030
 
 ## Pagina PDF 85
 
 84 
- 
+
 Clădirile administrației publice centrale (300 milioane EUR din bugetul public/fondurile 
 UE) 
 • 
 Opțiunea 1 (sprijinul de 100% din buget) poate fi cea mai potrivită pentru clădirile 
-administrației centrale, deoarece se bazează pe o opțiune de subvenție de 100%.  
+administrației centrale, deoarece se bazează pe o opțiune de subvenție de 100%. 
 • 
 Dacă există economii, se pot reduce alocările de buget pentru costurile cu energia și 
 întreținerea în cazul clădirilor renovate. 
@@ -4476,7 +4476,7 @@ public/fonduri UE, ~ 4,2 miliarde EUR din sectorul privat)
 • 
 Opțiune cu un credit reînnoibil (de tip „revolving”) și o subvenție parțial rambursabilă. 
 De exemplu, un nivel maxim inițial de 80%, scăzând la 60% după cinci ani, 40% după 10 
-ani   
+ani 
 • 
 Sumele rambursate ar putea fi colectate și utilizate pentru rambursarea IFI-urilor sau s-
 ar putea reînnoi în cadrul programului pentru etapele viitoare 
@@ -4485,18 +4485,18 @@ public/fonduri UE, 2,7 miliarde EUR din sectorul privat)
 • 
 Credite ipotecare și subvenții parțiale pentru izolare termică, ventilare mecanică cu 
 recuperarea căldurii și instalații SRE 
-Clădirile comerciale  (~ 300 milioane EUR din sectorul privat) 
+Clădirile comerciale (~ 300 milioane EUR din sectorul privat) 
 • 
 Finanțarea proprie a proprietarilor de clădiri comerciale 
 • 
 Împrumuturi de la băncile comerciale 
- 
+
 Pentru prima perioadă a implementării, până în 2030, se estimează că aproximativ 5 
 miliarde EUR (aproximativ 25 miliarde lei) vor trebui mobilizați din bugetul de stat precum 
 și prin intermediul unui pachet de măsuri financiare care vor cuprinde granturi din fonduri 
 europene din Planul Național de Reconstrucție și Reziliență și Programele Operaționale 
 Regionale, cu încadrarea în prevederile legislației privind finanțele publice, datoria publică 
-și strategiei fiscal bugetare.  
+și strategiei fiscal bugetare. 
 În primii ani până la înființarea și operaționalizarea „Fondului”, se vor utiliza mecanismele 
 de finanțare existente, reglementate prin programele actuale cu finanțare de la bugetul de 
 stat și din fonduri UE (de exemplu Programul național de creștere a performanței energetice 
@@ -4508,7 +4508,7 @@ Regionale, cu precădere în mediul urban, sunt susținute investițiile în cl�
 precum și investițiile în clădirile nerezidențiale publice, în vederea creșterii eficienței 
 energetice, abordând integrat și măsuri de consolidare structurală în funcție de nivelul de 
 expunere și vulnerabilitate la seism. 
-Alocarea totală, estimată  pentru aceste intervenții, pentru perioada 2021-2027, la nivelul 
+Alocarea totală, estimată pentru aceste intervenții, pentru perioada 2021-2027, la nivelul 
 celor 8 Programe Operaționale Regionale este de peste 870 milioane EUR, din care 700 
 milioane EUR din Fondul European de Dezvoltare Regională. 
 De asemenea, la nivelul Planului Național de Relansare și Reziliență aprobat prin Ordonanța 
@@ -4519,7 +4519,7 @@ rambursabile şi nerambursabile în cadrul Mecanismului de redresare şi rezilie
 ## Pagina PDF 86
 
 85 
- 
+
 în vedere investiții în creșterea performanței energetice a clădirilor publice (inclusiv clădiri 
 monument istoric) și a celor rezidențiale multietajate. Alocarea totală estimată pentru 
 aceste intervenții, pentru perioada 2021-2023, este de 1,25 miliarde EUR. 
@@ -4537,7 +4537,7 @@ colectare a datelor, transferul de cunoștințe către piață și beneficiari �
 modalitățile de optimizare a consumului și altele asemenea). Astfel de intervenții ar 
 necesita un buget de aproximativ 70 milioane EUR anual (350 milioane lei) pentru următorii 
 10 ani, pentru un total de cca. 700 milioane EUR până în 2030 (3,5 miliarde lei), costurile 
-fiind defalcate în tabelul 12.  
+fiind defalcate în tabelul 12. 
 Figura 33 de mai jos prezintă pe scurt opțiunile de finanțare pentru a satisface nevoile de 
 investiții. 
 Figura 33.Opțiuni de finanțare și utilizare
@@ -4545,14 +4545,14 @@ Figura 33.Opțiuni de finanțare și utilizare
 ## Pagina PDF 87
 
 86 
- 
+
 Tabelul 12. Defalcare privind estimarea costurilor de asistență tehnică în funcție de tipul 
-de activitate  
+de activitate 
 Asistență tehnică, activități de pregătire și gestionare a programelor de 
 renovare 
 Milioane 
-EUR  
-Structura strategiei mecanismului de guvernare  
+EUR 
+Structura strategiei mecanismului de guvernare 
 0,5 
 Evaluarea mecanismelor financiare și dezvoltarea de programe de evaluare 
 0,5 
@@ -4566,7 +4566,7 @@ Eficiență Energetică cu alte interoperabilități ale sistemului IT: baza de 
 clădirilor centrale (registru), baza de date Certificate de performanță 
 energetică, Sistemul informațional de gestionare a fondurilor structurale. 
 1,5 
-Selectarea intermediarilor financiari participanți  
+Selectarea intermediarilor financiari participanți 
 0,5 
 Campanii de comunicare 
 10 
@@ -4582,37 +4582,37 @@ costuri de proiectare)
 400 
 TOTAL: 
 700 
- 
-Capitolul XI Implicaţii juridice  
- 
+
+Capitolul XI Implicaţii juridice 
+
 Tabelul 13 de mai jos prezintă principalele modificări ale cadrului normativ care stau la 
 baza punerii în aplicare a măsurilor cheie propuse în SRTL. Mecanismul descris în cele de 
 mai sus, care cuprinde intermediari financiari și intermediari de implementare, poate 
 funcționa doar în condițiile modificării legislației privind finanțele publice. 
- 
+
 Astfel, în ipoteza modificării legislației în vigoare privind finanțele publice, se va putea 
 implementa mecanismul de finanțare prezentat, iar în condițiile în care nu este fezabilă 
 ipoteza modificării legislației respective, se va avea în vedere simplificarea acestuia, cu 
-respectarea legislației în vigoare.  
- 
+respectarea legislației în vigoare. 
+
 Tabelul 13. Implicațiile juridice ale măsurilor cheie ale SRTL 
 Acțiune 
- 
+
 Acte normative necesar a fi elaborate și 
 aprobate 
 Cerințe legislative principale 
- 
- 
+
+
 Elaborarea planului de acțiune a SRTL, 
 aprobarea planului de acțiune a SRTL și a 
-structurii de guvernanță pentru SRTL  
+structurii de guvernanță pentru SRTL 
 Hotărârea de Guvern prin care să se aprobe: 
 - 
 Planul 
 de 
 acțiune 
 pentru 
-implementarea SRTL  
+implementarea SRTL 
 - 
 Formarea comitetului interministerial 
 de 
@@ -4623,15 +4623,15 @@ responsabilităților fiecărei instituții;
 ## Pagina PDF 88
 
 87 
- 
+
 Finalizarea regulamentului ESCO 
 Ordin MEEMA pentru implementarea ESCO în 
-sectorul rezidențial  
- 
-Operaționalizarea Fondului  
+sectorul rezidențial 
+
+Operaționalizarea Fondului 
 Elaborarea și Aprobarea legii/ordonanței de 
-infiintare  a „Fondului” 
- 
+infiintare a „Fondului” 
+
 Mecanismul financiar selectat pentru SRTL 
 (surse, management, operaționalizare) 
 Actualizarea de normative tehnice 
@@ -4655,7 +4655,7 @@ de
 proprietari 
 Analizarea necesității modificării Legii nr. 
 196/2018 
- 
+
 privind 
 integrarea 
 surselor 
@@ -4666,11 +4666,11 @@ asociațiilor
 de 
 proprietari în supravegherea renovării; 
 Cerințe legislative secundare 
- 
- 
+
+
 Stabilirea prețurilor la energie pe baza 
 principiilor de piață 
-Modificarea O.U.G. nr. 114/2018  privind 
+Modificarea O.U.G. nr. 114/2018 privind 
 instituirea 
 unor 
 măsuri 
@@ -4686,7 +4686,7 @@ reglementează prețurile la energie
 Planul Național Integrat în domeniul Energiei 
 și Schimbărilor Climatice 
 Aprobarea prin Hotărâre de Guvern a PNIESC 
-Termoficare  
+Termoficare 
 Modificarea Legii nr. 325/2006 revizuită 
 privind serviciul public de alimentare cu 
 energie termică, cu modificările ulterioare 
@@ -4702,7 +4702,7 @@ nr.
 pentru 
 accelerarea contorizării inteligente înainte 
 de termenul actual 2028; includerea rețelelor 
-inteligente;  
+inteligente; 
 Ordin ANRE pentru contorizare inteligentă, 
 Ordin ANRE pentru proiectul pilot privind 
 implementarea BEM în clădirile publice și 
@@ -4712,13 +4712,13 @@ legislației
 privind 
 sărăcia 
 energetică 
-Revizuirea  Legii nr. 196/2016 pentru a 
+Revizuirea Legii nr. 196/2016 pentru a 
 include 
 ajutorul 
 pentru 
 încălzire 
 și 
-introducerea criteriilor de venit disponibil  
+introducerea criteriilor de venit disponibil 
 Elaborarea și aprobarea planului de acțiune 
 privind sărăcia energetică 
 Hotărârea de Guvern pentru aprobare a 
@@ -4729,14 +4729,14 @@ de Ministerul Muncii și Protecției Sociale
 ## Pagina PDF 89
 
 88 
- 
+
 Capitolul XII Proceduri de monitorizare și evaluare 
 1. Consultare publică pe parcursul implementării strategiei 
 Planul de implementare a SRTL ar trebui să includă, de asemenea, proiectarea și livrarea 
 mecanismelor de comunicare pentru a se asigura faptul că părțile interesate pot să se 
 exprime cu privire la activitățile curente și planificate; mecanisme pentru a solicita idei și 
 feedback, să prezinte progresul privind implementarea și să disemineze provocările și 
-soluțiile/lecțiile învățate.  
+soluțiile/lecțiile învățate. 
 În acest sens sunt prevăzute următoarele mecanisme de consultare publică: 
 • 
 Formalizarea unui grup larg de părți interesate sub forma unui forum cu caracter 
@@ -4783,7 +4783,7 @@ aceștia sunt încurajați să împărtășească periodic informațiile cu priv
 ## Pagina PDF 90
 
 89 
- 
+
 de confort termic și calitatea aerului din interior (prea rece sau prea cald, starea 
 aerului, aerul uscat, curenții de aer care deranjează aerul în zona de lucru, zgomot 
 prea ridicat de la ventilatoare sau instalații de tratare a aerului); 
@@ -4804,7 +4804,7 @@ cetățenii săi. Acestea ar trebui să includă mecanisme de comunicare pentru 
 informații cu privire la activitățile actuale și planificate; mecanisme pentru a solicita idei 
 și feedback, diseminarea progresului implementării, diseminarea provocărilor și 
 soluțiilor/lecțiilor învățate; și mecanisme pentru a îndeplini alte sarcini, astfel cum sunt 
-definite în SRTL.  
+definite în SRTL. 
 Figura 34 prezintă un potențial cadru de guvernanță pentru SRTL și implementarea sa. 
 Cadrul va fi definit și aprobat prin Hotărâre a Guvernului, împreună cu planul de acțiuni 
 pentru implementare a prezentei strategii.
@@ -4872,7 +4872,7 @@ si grupuri de lucru cu alte m
 ## Pagina PDF 92
 
 91 
- 
+
 Astfel, se va constitui un Comitet de coordonare interministerial pentru monitorizarea 
 implementării strategiei. Comitetul de coordonare va include ministerele, agențiile și alte 
 instituții cu responsabilități esențiale și cunoștințe tehnice cu privire la strategia de 
@@ -4889,7 +4889,7 @@ coordonare ar trebui, de asemenea, să înlesnească comunicarea cu privire la p
 renovare implementate de fiecare minister implicat, sprijinind eforturile MLPDA de a 
 construi baze de date și raportări precise. Secretariatul comitetului interministerial și 
 monitorizarea activității ministerelor de linie pot fi asigurate de departamentul de strategie 
-de la nivelul secretariatului general al Guvernului.  
+de la nivelul secretariatului general al Guvernului. 
 Pentru o implementare de succes, MLPDA trebuie să beneficieze de resursele adecvate 
 pentru a-și îndeplini rolul instituțional de autoritate principală, și trebuie să aibă capacitatea 
 administrativă pentru a îmbunătăți implementarea, sprijinul politicilor, gestionarea datelor 
@@ -4900,12 +4900,12 @@ responsabilitățile și să clarifice autoritatea sa de a colecta date, de a im
 de a disemina informații și instrumente, de a proiecta și de a lansa instrumente de finanțare, 
 de a oferi instruire, de a coordona eforturile și alte funcții, așa cum sunt definite în planurile 
 programului. 
- 
+
 3. Monitorizarea, raportarea și evaluarea 
 Ca parte a cadrului de guvernanță pentru SRTL, trebuie dezvoltat un sistem eficient de 
 monitorizare și evaluare pentru a monitoriza mai bine progresele și pentru a oferi un 
 feedback pentru îmbunătățirile viitoare ale politicilor și programelor. În prezent, singurul 
-sistem de monitorizare în privința eficienței energetice  existent este cel conceput în cadrul 
+sistem de monitorizare în privința eficienței energetice existent este cel conceput în cadrul 
 PNAEE, care sprijină colectarea de date de către ANRE cu privire la măsuri mai ample care 
 vizează eficiența energetică, deși monitorizarea renovării clădirilor este destul de limitată 
 și fragmentată, iar proprietarii de clădiri nu sunt obligați să raporteze periodic. Acoperirea 
@@ -4920,7 +4920,7 @@ Capitolului VII).
 
 ## Pagina PDF 93
 
-92  
+92 
 Anumite date, inclusiv datele privind evoluțiile din sectorul privat, ar putea fi colectate prin 
 procese automatizate; de exemplu, o bază de date în care CPE-urile sunt generate prin 
 intermediul site-ului MLPDA. Pentru colectarea datelor cu privire la fondul construit la nivel 
@@ -4930,7 +4930,7 @@ Aceste rapoarte de sinteză pot include diferite caracteristici ale clădirii (c
 de clădiri, suprafața utilă totală, perioada de construcție, zona climatică, materialele 
 principale utilizate pentru structură, materialele principale utilizate pentru anvelopă, 
 consumul de energie, sursa de încălzire/combustibil, clasa de risc seismic, programele de 
-consolidare și altele asemenea)32  
+consolidare și altele asemenea)32 
 Monitorizarea și evaluarea cuprinzătoare pot reflecta mai bine politicile sau deficiențele de 
 implementare, de exemplu, necesitatea unor programe care să vizeze eficiența energetică 
 în locuințele individuale din zonele rurale sărace ale căror proprietari nu își pot permite 
@@ -4955,17 +4955,17 @@ SRTL pentru a asigura implementarea acesteia. După aprobarea de către Guvern a
 luarea deciziilor finale cu privire la diversele opțiuni de politici, abordări de implementare, 
 mecanisme de finanțare, structuri instituționale și măsuri, trebuie să fie pregătite, în mod 
 special, acțiuni detaliate și propuneri de programe pentru implementarea strategiei.
- 
+
 32 SRTL-urile din 2017 din regiunea Valonă (Belgia), Franța și Malta sunt exemple de bune practici în prezentarea unei imagini 
 de ansamblu asupra fondului construit național.
 
 ## Pagina PDF 94
 
 93 
- 
- 
-Tabelul 14 –Acțiuni principale pentru implementarea strategiei  
- 
+
+
+Tabelul 14 –Acțiuni principale pentru implementarea strategiei 
+
 Acțiuni principale 
 Descrierea 
 acțiunilor 
@@ -4979,8 +4979,8 @@ trimestru
 Bugetare 
 pentru 
 asistență 
-tehnică  
- 
+tehnică 
+
 Organizarea structurii 
 mecanismului de guvernanță a 
 SRTL 
@@ -4999,19 +4999,19 @@ de
 renovare pe termen 
 lung și monitorizarea 
 implementării 
-acesteia,  
+acesteia, 
 SGG, MLPDA, 
 ministere de 
 resort 
-2020  t4 
+2020 t4 
 nu 
 Organizarea 
 mecanismului 
 de 
 guvernanță a SRTL 
 Comitetul de 
-coordonare  
-2020  t4 
+coordonare 
+2020 t4 
 nu 
 Elaborarea și aprobarea 
 Planului de acțiuni pentru 
@@ -5029,7 +5029,7 @@ HG
 avizarea 
 interministerială) 
 Comitetul de 
-coordonare   
+coordonare 
 2020 t4 
 nu 
 Identificarea 
@@ -5044,7 +5044,7 @@ implementarea
 planului de acțiuni al 
 SRTL 
 Comitetul de 
-coordonare  
+coordonare 
 2021 t1 
 nu 
 Dezvoltarea 
@@ -5057,7 +5057,7 @@ implementării SRTL
 în 
 privința 
 indicatorilor tehnici 
-  
+
 MLPDA cu 
 asistență 
 tehnică 
@@ -5066,7 +5066,7 @@ da
 
 ## Pagina PDF 95
 
-94  
+94 
 Modificarea cadrului normativ 
 necesar pentru implementarea 
 SRTL 
@@ -5078,10 +5078,10 @@ implementarea
 acțiunilor prevăzute 
 în Planul de acțiuni 
 pentru 
-implementarea SRTL  
+implementarea SRTL 
 Ministere de 
-resort  
-2021 -  
+resort 
+2021 - 
 2022 
 nu 
 Dezvoltarea 
@@ -5092,7 +5092,7 @@ renovare
 acord 
 cu 
 obiectivele generale ale SRTL și 
-cu direcțiile de acțiune  
+cu direcțiile de acțiune 
 Pregătirea 
 mecanismelor 
 financiare 
@@ -5107,22 +5107,22 @@ strategiei
 de 
 investiții 
 pentru 
-renovare:  
+renovare: 
 • clădirile 
 administrației 
 publice 
-centrale;  
+centrale; 
 • clădirile 
 administrației 
 publice locale; 
 • clădirile 
-multifamiliale;  
+multifamiliale; 
 • locuințele 
-unifamiliale;  
+unifamiliale; 
 • clădirile 
 comerciale. 
 Ministerele 
-de resort, cu  
+de resort, cu 
 asistență 
 tehnică 
 2021 t1 
@@ -5136,7 +5136,7 @@ programului
 de 
 renovare 
 Ministerele 
-de resort, cu  
+de resort, cu 
 asistență 
 tehnică 
 2021 t1 
@@ -5159,7 +5159,7 @@ implementare
 și 
 finanțare 
 Ministerele 
-de resort, cu  
+de resort, cu 
 asistență 
 tehnică 
 2021 t2 
@@ -5172,7 +5172,7 @@ pentru
 clădirile 
 administrației 
 Ministerele 
-de resort, cu  
+de resort, cu 
 asistență 
 tehnică 
 2021 t2 
@@ -5180,7 +5180,7 @@ da
 
 ## Pagina PDF 96
 
-95  
+95 
 publice 
 locale, 
 inclusiv cerințele de 
@@ -5203,7 +5203,7 @@ implementare
 și 
 finanțare 
 Ministerele 
-de resort, cu  
+de resort, cu 
 asistență 
 tehnică 
 2021 t2 
@@ -5223,7 +5223,7 @@ implementare
 și 
 finanțare 
 Ministerele 
-de resort, cu  
+de resort, cu 
 asistență 
 tehnică 
 2021 t2 
@@ -5242,7 +5242,7 @@ implementare
 și 
 finanțare 
 Ministerele 
-de resort, cu  
+de resort, cu 
 asistență 
 tehnică 
 2021 t2 
@@ -5258,9 +5258,9 @@ proiectelor
 de 
 renovare 
 a 
-clădirilor  
+clădirilor 
 Ministerele 
-de resort, cu  
+de resort, cu 
 asistență 
 tehnică 
 2021 t2 
@@ -5279,9 +5279,9 @@ mecanismele
 de 
 finanțare 
 MLPDA 
-împreună cu  
+împreună cu 
 MFP și 
-MEEMA   
+MEEMA 
 2021-2022 
 nu 
 Propuneri 
@@ -5290,14 +5290,14 @@ modificare
 a 
 cadrului 
 legislativ, 
-după caz  
+după caz 
 Ministerele 
 de resort 
 nu
 
 ## Pagina PDF 97
 
-96  
+96 
 Adaptarea 
 mecanismelor 
 de 
@@ -5318,7 +5318,7 @@ comunicare a SRTL
 Elaborarea 
 strategiei 
 de 
-comunicare  
+comunicare 
 MLDPA 
 cu 
 parteneri și 
@@ -5327,7 +5327,7 @@ tehnică
 2021 t4 
 da 
 Elaborarea planului 
-de comunicare  
+de comunicare 
 MLDPA 
 cu 
 parteneri și 
@@ -5341,7 +5341,7 @@ de
 rețele 
 sociale 
 pentru comunicarea 
-programelor  
+programelor 
 MLDPA 
 cu 
 parteneri și 
@@ -5437,7 +5437,7 @@ da
 
 ## Pagina PDF 98
 
-97  
+97 
 construcții 
 și 
 arhitectură precum 
@@ -5447,7 +5447,7 @@ profesională
 din 
 România, cu scopul 
 de a furniza cursuri 
-de formare  
+de formare 
 asistență 
 tehnică 
 Elaborarea 
@@ -5493,9 +5493,9 @@ cercetare
 aplicare 
 experimentală a soluțiilor de 
 proiectare 
- 
- 
- 
+
+
+
 Dezvoltarea 
 unor 
 proiecte de referință 
@@ -5509,7 +5509,7 @@ tehnice și estimări
 financiare, 
 implementare 
 în 
-etape  
+etape 
 MLDPA 
 cu 
 parteneri și 
@@ -5538,12 +5538,12 @@ inovatoare
 care 
 pot 
 fi 
-implementate  în 
+implementate în 
 domeniul renovărilor 
 aprofundate și nZEB, 
 pentru 
 anumite 
-tipuri de clădiri  
+tipuri de clădiri 
 MLDPA 
 cu 
 parteneri și 
@@ -5555,30 +5555,30 @@ da
 ## Pagina PDF 99
 
 98 
- 
-Anexă la Strategie  
- 
- 
+
+Anexă la Strategie 
+
+
 Părțile interesate implicate în timpul elaborării strategiei și 
-sinteza consultărilor  
+sinteza consultărilor 
 • 
 Ministerul Dezvoltării Regionale și Administrației Publice, actualmente Ministerul 
 Lucrărilor Publice, Dezvoltării și Administrației (MLPDA) - responsabilitate generală 
-pentru implementarea directivei EPBD şi minister coordonator al elaborării SRTL  
+pentru implementarea directivei EPBD şi minister coordonator al elaborării SRTL 
 - 
 Direcția Generală Dezvoltare Regională și Infrastructură 
-o Direcția Tehnică  
+o Direcția Tehnică 
 o Direcția Politici și Strategii 
-o Direcția Lucrări Publice  
+o Direcția Lucrări Publice 
 - 
 Direcția Generală Programul Operațional Regional 
 • 
 Ministerul Economiei, Energiei şi Mediului de Afaceri – Direcția Generală Politici 
 Energetice; Direcția Eficiență Energetică 
 • 
-Agentia Fondului de Mediu – Programul Casa Verde  
+Agentia Fondului de Mediu – Programul Casa Verde 
 • 
-Inspectoratul de Stat în Construcții  
+Inspectoratul de Stat în Construcții 
 • 
 Institutul Național de Cercetare-Dezvoltare în Construcții, Urbanism și Dezvoltare 
 Teritorială Durabilă (INCD URBAN INCERC) 
@@ -5592,22 +5592,22 @@ Secretariatul General al Guvernului
 • 
 Ministerul Fondurilor Europene – Direcția Politici 
 • 
-Ministerul Finanțelor Publice  
+Ministerul Finanțelor Publice 
 • 
 Ministerul Educației Naționale, actualmente Ministerul Educației și Cercetării – 
-Departamentul responsabil pentru construcția și  renovarea școlilor – Direcția 
-Generală Infrastructură – Școli, Universități  
+Departamentul responsabil pentru construcția și renovarea școlilor – Direcția 
+Generală Infrastructură – Școli, Universități 
 • 
 Ministerul Sănătății – Departamentul responsabil pentru construcția și renovarea 
 spitalelor – Direcția Generală Achiziții, Patrimoniu și IT – Unități spitalicești și de 
-asistență medicală - Ministerul deține și o serie de spitale în întreaga țară  
+asistență medicală - Ministerul deține și o serie de spitale în întreaga țară 
 • 
 Ministerul Culturii și Identității Naționale, actualmente Ministerul Culturii – 
 Direcția Achiziții, Administrativ și Investiții 
 • 
 Ministerul Afacerilor Interne – MAI are mai multe entități (inclusiv de forțe de 
 ordine) sub controlul său care dețin mai multe clădiri/unități, inclusiv 
-Poliția/Autoritatea Vamală, Agenția de Protecție a Frontierelor   
+Poliția/Autoritatea Vamală, Agenția de Protecție a Frontierelor 
 • 
 Ministerul Justiției – Direcția Avizare Acte Normative; Direcția Investiții 
 • 
@@ -5620,16 +5620,16 @@ Ministerul Muncii și Protecției Sociale – Direcția Generală Investiții, A
 Ministerul Economiei, actualmente Ministerul Economiei, Energiei și Mediului de 
 Afaceri – Direcția Generală Investiții, Achiziții Publice și Servicii Interne 
 • 
-Ministerul Transporturilor –  Direcția Achiziții Publice și Administrarea Domeniului 
+Ministerul Transporturilor – Direcția Achiziții Publice și Administrarea Domeniului 
 Public 
 • 
-RAPPS Regia Autonomă „Administrația Patrimoniului Protocolului de Stat”  
+RAPPS Regia Autonomă „Administrația Patrimoniului Protocolului de Stat” 
 • 
 Ministerul Tineretului și Sportului – Direcția Investiții, Achiziții, Patrimoniu;
 
 ## Pagina PDF 100
 
-99  
+99 
 • 
 Ministerul Turismului, actualmente parte din Ministerul Economiei, Energiei și 
 Mediului de Afaceri– Direcția Economică, Achiziții Publice și Logistică 
@@ -5643,40 +5643,40 @@ Ministerul Apelor și Pădurilor, actualmente Ministerul Mediului, Apelor și
 Pădurilor 
 • 
 Ministerul Cercetării și Inovării, actualmente parte a Ministerului Educației și 
-Cercetării  
+Cercetării 
 • 
 Ministerul Comunicațiilor și Societății Informaționale, actualmente parte din 
-Ministerul Transporturilor, Infrastructurii și Comunicațiilor  
+Ministerul Transporturilor, Infrastructurii și Comunicațiilor 
 • 
-Ministerul Afacerilor Externe  
+Ministerul Afacerilor Externe 
 • 
-Ministerul Apărării Naționale  
+Ministerul Apărării Naționale 
 • 
 Asociația Cluster pentru Promovarea Clădirilor cu Consum de Energie Aproape 
 Egal cu Zero (Pro-nZEB) 
 • 
-Asociația Producătorilor Materialelor de Construcții din România (APMCR)  
+Asociația Producătorilor Materialelor de Construcții din România (APMCR) 
 • 
-Asociația Româna a Antreprenorilor din Construcții (ARACO)  
+Asociația Româna a Antreprenorilor din Construcții (ARACO) 
 • 
-Patronatul Societăților din Construcții (PSC)  
+Patronatul Societăților din Construcții (PSC) 
 • 
-Camera de Comerț și Industrie a României (CCIR)  
+Camera de Comerț și Industrie a României (CCIR) 
 • 
 Asociația Producătorilor de Surse Regenerabile (SUNE) 
 • 
-Asociația Româna pentru Promovarea Eficienței Energetice (ARPEE)  
+Asociația Româna pentru Promovarea Eficienței Energetice (ARPEE) 
 • 
 Asociația pentru Promovarea Eficienței Energetice în Clădiri din România 
-(ROENEF)  
+(ROENEF) 
 • 
 Consiliul Român pentru Clădiri Verzi (ROGBC) 
 • 
-Federația Asociațiilor Companiilor de Utilități din Energie  
+Federația Asociațiilor Companiilor de Utilități din Energie 
 • 
 Energynomics 
 • 
-Asociația Inginerilor de Instalații din Romania (AIIR)  
+Asociația Inginerilor de Instalații din Romania (AIIR) 
 • 
 Asociația Inginerilor Constructori Proiectanți de Structuri din România (AICPS) 
 • 
@@ -5686,15 +5686,15 @@ Asociația Auditorilor Energetici din pentru Clădiri din România (AAECR)
 • 
 Ordinul Arhitecților din România (OAR) 
 • 
-Liga Asociațiilor de Proprietari Habitat  
+Liga Asociațiilor de Proprietari Habitat 
 • 
-Federația Asociațiilor de Proprietari din România  
+Federația Asociațiilor de Proprietari din România 
 • 
 Comunitatea de profesioniști IT „Code for Romania” 
 • 
-Asociația Municipiilor din România  
+Asociația Municipiilor din România 
 • 
-Asociația Orașelor din România   
+Asociația Orașelor din România 
 • 
 Primăria Sectorului 1 București 
 • 
@@ -5704,7 +5704,7 @@ Primăria Brașov
 • 
 Organizația non-profit „Orașe Energie România” (OER) 
 • 
-Asociația Română a Băncilor (ARB)  
+Asociația Română a Băncilor (ARB) 
 • 
 Banca Transilvania 
 • 
@@ -5723,16 +5723,16 @@ Universitatea de Arhitectură și Urbanism „Ion Mincu” din București
 
 ## Pagina PDF 101
 
-100  
+100 
 • 
 Universitatea Politehnică din București 
 • 
-Institutul European pentru Performanța Clădirilor (BPIE)  
- 
- 
- 
+Institutul European pentru Performanța Clădirilor (BPIE) 
+
+
+
 Punctele-cheie ale discuțiilor: Consultarea părților interesate - mai 201933 
- 
+
 1. 14 mai 2019 – Asociații profesionale și mediul academic (Biroul BM) 
 o Nu există o bază de date dedicată renovărilor termice ale clădirilor și nici un model 
 funcțional pentru colectarea datelor. Colectarea de date a fost responsabilitatea URBAN-
@@ -5753,14 +5753,14 @@ ani, dar nu s-au concretizat niciodată.
 o A fost exprimată opinia că baza de date ar trebui să fie păstrată și întreținută de o 
 entitate privată. Cu câțiva ani în urmă, AIIR (Asociația Inginerilor de Instalații din 
 România) a propus MLPDA să preia baza de date privind certificatele de performanță 
-energetică, dar s-a acceptat externalizarea  informațiilor. 
+energetică, dar s-a acceptat externalizarea informațiilor. 
 o Mai multe tipuri de informații despre terenuri și clădiri ar trebui să fie disponibile la 
 Ministerul Finanțelor Publice (MFP), pe baza impozitelor plătite de proprietari. Agenția 
 Națională de Administrare Fiscală (ANAF)/MFP păstrează evidența clădirilor în scopuri 
 fiscale, dar informațiile sunt limitate la metri pătrați, deși impozitele se bazează pe 
 calitatea materialelor de construcție utilizate pentru clădiri, amplasarea proprietății 
 (mediu rural, mediu urban, centru), dimensiune și altele asemenea. 
-o Există probleme generate de lipsa cadastrului general la nivel național.  
+o Există probleme generate de lipsa cadastrului general la nivel național. 
 o Localitățile de peste 5.000 de locuitori trebuie să raporteze cu privire la EE către 
 autoritatea de reglementare a energiei, ANRE. Agenția oferă orașelor modelul de 
 colectare și raportare a datelor. Orașele trebuie să elaboreze Planul de acțiune pentru 
@@ -5771,17 +5771,17 @@ o Piața a evoluat în timp, în prezent cerințele zilnice sunt mai mari, iar r
 a clădirilor a crescut. Consiliul Român pentru Clădiri Verzi (RoGBC) folosește mai multe 
 calcule pentru performanța energetică pentru a crește nivelul de utilizare a energiei 
 regenerabile (ER) în clădiri de la 10 la 20%. 
- 
+
 33 NOTA - Punctele cheie de discuție sunt prezentate în această anexă, astfel cum au fost prezentate de părțile 
 interesate. Acestea pot conține opinii incorecte sau eronat exprimate. Prezentarea lor nu înseamnă asumarea 
 acestora de către MLPDA sau Guvern.
 
 ## Pagina PDF 102
 
-101  
+101 
 o Există probleme legate de capacitatea funcționarilor publici. Deoarece de cele mai multe 
 ori rapoartele sunt pregătite în termen scurt, documentația nu este exactă, prin urmare, 
-funcționarii publici nu pot oferi cele mai potrivite concluzii și soluții.  
+funcționarii publici nu pot oferi cele mai potrivite concluzii și soluții. 
 o Finanțarea comercială prin BEI este disponibilă în România de 20 de ani și este una dintre 
 soluțiile pentru finanțarea programelor de renovare/EE a clădirilor. Împrumutul acoperă 
 până la 75% din costul proiectului, în timp ce diferența este acoperită de autoritățile 
@@ -5794,24 +5794,24 @@ utilizând în majoritatea cazurilor criteriul “prețul cel mai scăzut”. Ut
 criterii de atribuire presupune identificarea unor factori de evaluare relevanți pentru 
 natura contractului de achiziție publică, respectiv evaluarea propunerilor conform 
 factorilor identificați, lucru greu de îndeplinit de către UAT-uri, acestea fiind în mare 
-parte lipsite de personal calificat în materie de achiziții publice.  
+parte lipsite de personal calificat în materie de achiziții publice. 
 o Consiliul Român pentru Clădiri Verzi promovează un program pentru clădirile ecologice 
 cu scutire de impozit; cererile sunt trimise direct la Bruxelles. Programul a mers bine în 
 Vestul României(de exemplu, Alba Iulia). 
 o Marile companii cu bugete pentru responsabilitatea socială corporativă sprijină EE/ER în 
 clădirile publice prin instalarea de panouri fotovoltaice solare; energia produsă este 
-utilizată în orele de funcționare ale clădirii.  
+utilizată în orele de funcționare ale clădirii. 
 o Din cauza lipsei de date, există riscul ca strategia de renovare să ajungă să fie doar o 
 listă de opțiuni. Cea mai dificilă sarcină este de a găsi o modelare mai aproape de 
 realitate. În mod ideal, o strategie de EE ar trebui să fie susținută de un program dedicat 
 al UE pentru România. 
- 
+
 2. 15 mai 2019, București – Ministere de resort (Biroul BM) 
- 
+
 o Este necesară o bază de date centralizată. Multe ministere dețin o serie de date, dar 
-acestea nu sunt centralizate.  
+acestea nu sunt centralizate. 
 o Din cauza lipsei de date, autoritatea de reglementare în domeniul energiei (ANRE) 
-raportează puține date despre EE în clădiri și, prin urmare, despre un potențial succes  
+raportează puține date despre EE în clădiri și, prin urmare, despre un potențial succes 
 o Întrucât majoritatea ministerelor gestionează un fond de clădiri semnificativ (de 
 exemplu, Ministerul Justiției are 235 de unități), acestea ar trebui să răspundă pentru 
 aceste active și să adune informații pentru a contribui la baza de date centralizată a 
@@ -5828,11 +5828,11 @@ o Banca Mondială ar trebui să ofere un model de tip de date care ar trebui col
 pentru a ajuta la standardizarea procesului. 
 o Ministerele nu au suficient personal sau personalul existent nu are capacitatea tehnică 
 necesară. Oamenii sunt supraîncărcați cu responsabilități suplimentare pentru 
-respectarea Legii nr. 121/2014 privind  eficiența energetică , cu modificările și
+respectarea Legii nr. 121/2014 privind eficiența energetică , cu modificările și
 
 ## Pagina PDF 103
 
-102  
+102 
 completările ulteriuoare, în temeiul căreia trebuie raportate economiile de energie 
 către MLPDA. 
 o Este nevoie de o entitate la nivel național care să preia conducerea în procesul de 
@@ -5871,14 +5871,14 @@ opțiune posibilă ar putea fi utilizarea unui Fond pentru sărăcie pentru a co
 proiecte de renovare pentru persoanele cu venituri mici (nu numai în cazul clădirilor 
 multifamiliale). O altă opțiune ar putea fi acoperirea unei cote de 20% din cofinanțarea 
 care revine acestor persoane prin scheme guvernamentale, deși nu este clar cum ar 
-putea funcționa un astfel de acord financiar și cine ar trebui să fie părțile semnatare.  
+putea funcționa un astfel de acord financiar și cine ar trebui să fie părțile semnatare. 
 o Este nevoie de o mai bună coordonare între instituții și programele existente, cum ar fi 
 îmbunătățirea accesului la energie a oamenilor săraci sau susținerea instalării panourilor 
 solare și altele asemenea. 
 o Este necesară o proiecție financiară pentru strategiile guvernamentale de cofinanțare 
 referitoare la EE/renovare, dar MFP nu știe care ar fi suma necesară. 
- 
-3. 15 mai 2019 – Agențiile guvernamentale (Biroul BM)  
+
+3. 15 mai 2019 – Agențiile guvernamentale (Biroul BM) 
 o Colectarea de date este problema principală cu care se confruntă administrația publică, 
 iar lipsa agregării datelor este principalul motiv pentru care o parte din strategii nu sunt 
 puse în aplicare corect și în mod sistematic. De exemplu, Departamentul Dezvoltare 
@@ -5887,22 +5887,22 @@ obiectivelor și de implementare a Strategiei de Dezvoltare Durabilă 2030. Mini
 
 ## Pagina PDF 104
 
-103  
+103 
 nu au un sistem adecvat de raportare, deoarece Institutul Național de Statistică (INS) 
 nu le oferă chestionare adecvate. SGG dorește să îmbunătățească coordonarea între 
-instituții, plasând în fiecare minister doi experți responsabili cu raportarea.  
+instituții, plasând în fiecare minister doi experți responsabili cu raportarea. 
 o Ministerele au puncte-de-date pentru colectarea datelor și raportarea de mai multe 
 date, dar există probleme legate de agregarea datelor. Ar trebui să existe o singură 
 structură la nivelul ministerului pentru colectarea, verificarea și agregarea datelor. SGG 
 și-a asumat rolul de integrator pentru strategii. Impactul strategiilor trebuie monitorizat 
-atât la nivel național, cât și la nivel local.  
+atât la nivel național, cât și la nivel local. 
 o INS are informații generale despre locuințe, dar nu au protocolul pentru a dezvolta 
 indicatorii relevanți. Baza de date privind locuințele ar trebui realizată în GIS pentru a 
 arăta nivelul de renovare realizat. 
 o Deoarece autoritățile locale și investitorii privați nu raportează acțiunile de EE și se 
 raportează doar datele de la autoritățile publice privind EE la ANRE, cifrele reale sunt 
 mai mari decât cele înregistrate; prin urmare, agenția efectuează o raportare parțială 
-către CE  
+către CE 
 o Principalele două cauze ale calității reduse a lucrărilor de renovare a clădirilor sunt 
 nerespectarea legislației în domeniu de către companiile de construcții și calitatea 
 redusă a materialelor/echipamentelor pe care acestea le folosesc. 
@@ -5913,8 +5913,8 @@ moduri: 1) dacă anveloparea termică este implementată conform proiectului; ș
 sunt utilizate materiale adecvate pentru lucrările de renovare termică. Cu toate 
 acestea, din cauza personalului limitat, ISC efectuează numai verificări aleatorii. 
 Capacitatea instituțională limitată împiedică ISC să asigure asumarea responsabilității 
-procesului de verificare și să elaboreze indicatori.  
-o Legea nr. 10/1995, republicată, cu modificările și completările ulterioare,  impune 
+procesului de verificare și să elaboreze indicatori. 
+o Legea nr. 10/1995, republicată, cu modificările și completările ulterioare, impune 
 unele norme de construcție, precum rezistența mecanică, securitatea clădirilor, 
 protecția împotriva zgomotului, siguranță în exploatare, protecție al incendiu. Ar trebui 
 să existe o instituție care să verifice cerințele pentru fiecare din aceste norme, iar astfel 
@@ -5942,14 +5942,14 @@ profit care efectuează în paralel unele verificări similare.
 
 ## Pagina PDF 105
 
-104  
+104 
 o În prezent, ISC poate monitoriza doar calitatea lucrărilor și nu are nicio influență asupra 
 punerii în aplicare a măsurilor de EE. Legea ar trebui modificată pentru a impune 
 beneficiarilor să elaboreze CPE după punerea în aplicare a măsurii de EE pentru a vedea 
-ce s-a obținut.  
+ce s-a obținut. 
 o Conform legii, 10% din CPE ar trebui să fie verificate de ISC. Cu toate acestea, nu este 
 clar dacă acest lucru se întâmplă, deoarece nu există o bază de date agregată cu toate 
-certificatele sau informații exacte cu privire la numărul lor total.  
+certificatele sau informații exacte cu privire la numărul lor total. 
 o MLPDA centralizează datele privind EE colectate de la AL și le raportează la ANRE, care 
 le transmite mai departe la CE. Raportarea nu poate fi făcută direct la ANRE, deoarece 
 agenția nu are competență jurisdicțională asupra autorităților locale (iar MLPDA are o 
@@ -5962,7 +5962,7 @@ ce autoritățile locale nu au capacitatea de a evalua economiile de energie, es
 de cuantificat datele pe care acestea le raportează. 
 o Procesul de obținere a autorizațiilor de construcție și reabilitare ar trebui să fie 
 simplificat, deoarece acesta poate dura câțiva ani în prezent (chiar mai mult pentru 
-clădirile istorice).   
+clădirile istorice). 
 o ANRE a înființat un grup de lucru pentru promovarea Companiei de servicii energetice 
 (ESCO). Există mai multe discrepanțe legislative, deoarece legea acoperă iluminatul 
 stradal, dar nu și cel al clădirilor. ANRE încearcă să găsească modalități de a vedea dacă 
@@ -5974,7 +5974,7 @@ din reprezentanți din toate ministerele. Un pilon al strategiei ar trebui să a
 coordonarea și modificările legislative pentru a simplifica unele dintre activități. SGG 
 s-ar putea implica prin intermediul Unității pentru Strategie pentru a accelera acest 
 proces. 
- 
+
 4. 16 mai 2019 – Asociații de întreprinderi (Biroul BM) 
 o Două baze de date au fost dezvoltate în ultimii câțiva ani. Una a fost realizată de URBAN-
 INCERC, iar la acea dată, acesta a solicitat Registrul Clădirilor, dar datele nu au putut 
@@ -5986,7 +5986,7 @@ utilizate de către agențiile de mediu, dar nu pot fi adăugate noi intrări la
 o Obținerea CPE este un proces relativ ușor, iar certificatul poate fi obținut prin email. 
 Deoarece informațiile nu sunt exacte în mare parte, datele referitoare la CPE nu sunt 
 publicate, deși conform legii, clădirile publice trebuie să afișeze informațiile energetice 
-într-un loc public/vizibil.  
+într-un loc public/vizibil. 
 o Auditorii energetici pentru clădiri trebuie să trimită datele referitoare la CPE în 30 zile, 
 dar nu au un model/format electronic oficial. O nouă metodologie cu un nou model este 
 în curs de dezvoltare și ar trebui să fie gata în 1-2 ani. În prezent, se presupune că există 
@@ -5997,7 +5997,7 @@ autorităților locale să raporteze datele privind EE.
 
 ## Pagina PDF 106
 
-105  
+105 
 o „La nivelul MLPDA există doar câteva persoane care se ocupă cu renovarea clădirilor/EE, 
 ceea ce este departe de a fi suficient. 
 o Mulți membrii ai personalului din administrația centrală nu au pregătire sau cunoștințe 
@@ -6010,11 +6010,11 @@ derulate, oamenii se așteaptă ca renovarea să fie gratuită (până la 100% g
 o În același timp, există cazuri în care oamenii ar dori să contribuie financiar, dar nu pot. 
 De exemplu, 100 de clădiri din Ploiești sunt gata să plătească pentru lucrările de 
 renovare, cu condiția să primească un anumit sprijin prin obținerea proiectului și a 
-autorizațiilor în mod gratuit.  
+autorizațiilor în mod gratuit. 
 o Există un istoric redus privind EE la nivel instituțional, în ciuda multor lucruri care s-au 
-făcut și sumelor cheltuite în acest scop.  
+făcut și sumelor cheltuite în acest scop. 
 o În prezent, Programul Casa Verde nu este activ. Nu există niciun program care să se 
-adreseze locuințelor unifamiliale.  
+adreseze locuințelor unifamiliale. 
 o Decizia Curții Europene de Justiție indică faptul că există o amortizare a EE a clădirilor 
 (în Italia, Germania). Cu toate acestea, dacă acest lucru s-ar aplica vreodată în 
 România, ar fi greu de dovedit că a scăzut consumul energetic într-adevăr cu 50%, 
@@ -6052,7 +6052,7 @@ termoficare), a existat o lipsă de conștientizare la nivelul AL.
 
 ## Pagina PDF 107
 
-106  
+106 
 o Există un potențial mare pentru companiile de servicii energetice în domeniul clădirilor 
 publice, dar acest lucru necesită un cadru legal pentru CPEn. Legislația ar trebui să se 
 concentreze pe îmbunătățirea capacității instituționale a companiilor de servicii 
@@ -6068,7 +6068,7 @@ elementelor extrabilanţiere (adică a celor necontorizate ca datorii).
 o Noua strategie ar trebui să ia în considerare siguranța la incendiu a locuințelor 
 unifamiliale (două treimi dintre români locuiesc în locuințe unifamiliale) astfel încât să 
 permită reducerea sărăciei energetice și a asigurării sectorului public cu personalul 
-necesar.  
+necesar. 
 o Renovarea clădirilor rezidențiale are legătură cu termoficarea. Valorile medii ale 
 consumului de energie raportate nu sunt corecte deoarece mai multe sisteme de 
 termoficare au fost închise și multe apartamente nu sunt încălzite în mod adecvat, 
@@ -6077,14 +6077,14 @@ promovează EE în sistemul de termoficare, România ar trebui să aprobe recone
 la rețeaua centralizată de termoficare, alături de CPEn și distribuția verticală (care să 
 permită debranșarea celor care nu plătesc facturile la căldură fără a-i afecta pe 
 ceilalți). 
- 
+
 5. 16 mai 2019 – Asociația Municipiilor și Asociația Orașelor din România (Biroul BM) 
 o Organizația „Orașe Energie în România” (OER) dezvoltă strategia în materie de clădiri 
 (Clădirile noastre) pentru șase orașe de dimensiuni medii: Sibiu, Bacău, Satu Mare, 
 Târgoviște, Mizil și Bistrița. Proiectul este implementat în parteneriat cu Institutul 
 European pentru Performanța Clădirilor și cu sprijin financiar din partea Ministerul de 
 Mediu german. Strategiile trebuie finalizate până în 2020 și vor acoperi perioada de timp 
-2020- 2030.  
+2020- 2030. 
 o OER monitorizează consumul de energie din 100 de clădiri publice din Brașov pe baza 
 datelor din facturile de energie și de la administratorii energetici ai clădirilor. Datele 
 din CPE sunt supraestimate, iar cifrele raportate nu reflectă realitatea de la fața locului. 
@@ -6107,11 +6107,11 @@ sectorului 3.
 
 ## Pagina PDF 108
 
-107  
+107 
 o Datele colectate din CPE arată că reabilitarea a peste 300 de clădiri multifamiliale au 
-arătat ca rezultat economii de energie de 44% și reducerea emisiilor de CO2 cu 55%.  
+arătat ca rezultat economii de energie de 44% și reducerea emisiilor de CO2 cu 55%. 
 o Închiderea proiectelor de reabilitare în domeniul EE de către Sectorul 1 se va produce 
-în curând și se va concentra pe modernizarea ascensoarelor din 901 de CMF-uri.  
+în curând și se va concentra pe modernizarea ascensoarelor din 901 de CMF-uri. 
 o Sectorul 1 are un proiect pilot de renovare pentru locuințe unifamiliale, ca parte a unui 
 program pentru 5.000 de locuințe. Proiectul pilot de 25-30 de unități este pus în aplicare 
 cu fonduri de la Fundația Ashoka. Auditurile energetice trebuie efectuate înainte de 
@@ -6124,34 +6124,34 @@ de locuințe reabilitează de obicei fațada clădirii.
 o Achizițiile publice reprezintă un proces dificil și de lungă durată, cu 2-3 ani petrecuți 
 cu licitația. Problemele principale sunt legate de metodologii și de lipsa contractanților 
 (mulți nu sunt interesați de lucrările de EE). Majoritatea contractanților sunt companii 
-românești, existând și unele firme străine, inclusiv din Vietnam și China.  
+românești, existând și unele firme străine, inclusiv din Vietnam și China. 
 o Banca Europeană pentru Reconstrucție și Dezvoltare (BERD) are câteva programe de 
 reabilitare, cu cofinanțare. Cu toate acestea, orașele mici nu pot efectua prea multe 
 lucrări de reabilitare din cauza lipsei de programe pentru care s-ar putea califica. 
 o Sectorul 1 consultă cetățenii în problemele majore de politică. De exemplu, uneori 
 sectorul desfășoară consultări cu 800 de Asociații de proprietari la primăria sectorului. 
 Ședințele pentru punerea în aplicare a proiectelor au loc pe șantierele respectivelor 
-proiecte. Sectorul 1 are 10 angajați care se ocupă de reabilitarea clădirilor.  
+proiecte. Sectorul 1 are 10 angajați care se ocupă de reabilitarea clădirilor. 
 o Există 800.000 de metri pătrați de acoperiș-terasă în clădirile rezidențiale din S1 care 
 nu sunt utilizate. Administrația sectorului a solicitat ANRE să modifice legea pentru a 
 permite Asociațiilor de proprietari să instaleze panouri fotovoltaice solare (capacitate 
 instalată de 5kV) și să furnizeze ER produsă, clădirilor publice. Veniturile ar trebui să 
 meargă la Asociațiile de proprietari, care ar trebui să decidă cum să utilizeze banii (de 
 exemplu, pentru a acoperi cheltuielile comune). Cadrul legislativ actual nu permite 
-Asociațiilor de proprietari să vândă energie electrică Sistemului Energetic Național.  
+Asociațiilor de proprietari să vândă energie electrică Sistemului Energetic Național. 
 o OER a invitat BM să participe la un eveniment în legătură cu pregătirea strategiilor 
 pentru cele șase orașe organizat la Brașov la începutul lunii iulie. 
- 
- 
+
+
 6. 16 mai 2019 – Aspecte legate de implicarea băncilor/instituțiilor financiare 
 internaționale (IFI) (Biroul BM) 
 o Există o guvernanță redusă și un sistem de transparență opac care gravitează în jurul 
-renovării clădirilor.  
+renovării clădirilor. 
 o Multe instituții de finanțare nu găsesc atractiv să acorde împrumuturi României, 
 deoarece este o țară UE. În plus, există o lipsă de înțelegere tehnică la cel mai înalt 
-nivel.  
+nivel. 
 o Programul de renovare în temeiul OUG nr. 69/2010 (cu 0% dobândă) a fost greu de 
-accesat.  
+accesat. 
 o Clienții care solicită împrumuturi pentru proiecte de EE trebuie să furnizeze CPE. Cinci 
 la sută din CPE nu sunt acceptate de bănci și trebuie verificate din nou. Clienții cu 
 certificat energetic în clasa A obțin împrumuturi mai ieftine. Cu toate acestea, Guvernul 
@@ -6162,7 +6162,7 @@ pentru un apartament de 100 m2, proprietarul plătește 12 EUR/lună renovarea �
 
 ## Pagina PDF 109
 
-108  
+108 
 economisește 30 EUR/lună la consumul energetic, sau, în alte cazuri, oamenii plătesc 
 pentru renovare în jur de 20 EUR lunar (pe o perioadă de 10 ani). 
 o CEC este o bancă comercială deținută de stat, cu o rețea extinsă în toată țara, inclusiv 
@@ -6171,7 +6171,7 @@ parte a creditelor este acordată agriculturii și IMM-urilor pentru a cofinanț
 UE. De obicei, investițiile au o perioadă de grație de un an care se prelungește la 3 ani 
 pentru proiectele UE. CEC a derulat diverse programe de creditare pentru BEI și BERD. 
 Cu toate acestea, este dificil de cuantificat rentabilitatea acestor programe. CEC nu 
-poate fi comparată cu banca germană de stat KfW.  
+poate fi comparată cu banca germană de stat KfW. 
 o Dacă este necesar, CEC are capacitatea de a adapta un produs pentru renovarea în 
 materie de EE a clădirii, cu condiția să existe o modalitate de a plăti împrumutul integral 
 de către Asociația de proprietari, deoarece banca nu își poate asuma riscul financiar și 
@@ -6192,9 +6192,9 @@ de cinci ori fondurile acordate pentru acest tip de finanțare. Pentru programul
 Facilitatea de Finanțare a Economiei Verzi (GEFF) din România, BERD a colaborat cu 
 UniCredit și Banca Transilvania în calitate de parteneri. 
 o Strategia viitoare ar trebui să includă optimizarea costurilor și să crească standardele 
-minime bazate pe contribuții.  
- 
-7. 17 mai 2019 – Sectorul 5 București (Primăria sectorului 5)  
+minime bazate pe contribuții. 
+
+7. 17 mai 2019 – Sectorul 5 București (Primăria sectorului 5) 
 o Administrația sectorului 5 (S5) este responsabilă cu reabilitarea clădirilor rezidențiale și 
 publice din sector. Există 2.000 de clădiri multifamiliale, dintre care 385 au fost 
 reabilitate, 143 sunt supuse reabilitării și 399 așteaptă renovări. Sectorul folosește bani 
@@ -6216,7 +6216,7 @@ Asociațiile de proprietari (10%) a fost acoperită de AL. Acum există probleme
 
 ## Pagina PDF 110
 
-109  
+109 
 cota Asociației de proprietari poate fi acoperită de AL doar în anumite condiții 
 (beneficiarii sunt familii cu venituri mici, au dizabilități). 
 o Există un program de investiții care acoperă 55 de școli, dintre care 30 au o componentă 
@@ -6235,7 +6235,7 @@ recepția finală a lucrărilor.
 o Costul de reabilitare pentru un apartament cu două camere de 50-60 m2 este de 50 
 lei/lună pe 10 ani, din care 5 ani este perioada de grație. Cadrul legal prevedea un cost 
 de investiție standard de 66 EUR/m2, dar costul real variază, de exemplu, în cazul 
-clădirilor cu 10 etaje, costul este mai mare.  
+clădirilor cu 10 etaje, costul este mai mare. 
 o Administrația sectorului este responsabilă pentru proiecte și lucrări, întrucât Asociațiile 
 de proprietari legal nu se pot implica în procedura de achiziții publice. Asociațiile de 
 proprietari conferă împuterniciri administrației orașului/sectorului/primarului să le 
@@ -6258,33 +6258,33 @@ o Sectorul 5 are cea mai mare concentrare de oameni săraci din București, cu 1
 adună grupuri vulnerabile. Administrația sectorului sprijină familiile sărace prin: 1) 
 acordarea de subvenții dacă îndeplinesc o activitate comunitară; 2) acordarea de 
 ajutoare pentru plata chiriei; și 3) prin plata chiriei pentru orfani (cu vârsta peste 18 ani 
-care nu mai locuiesc în centrele sociale).  
+care nu mai locuiesc în centrele sociale). 
 o Recent, consiliul sectorului 5 a votat pentru acoperirea costurilor de renovare de la 
-bugetul local pentru persoanele care câștigă mai puțin decât salariul minim.   
+bugetul local pentru persoanele care câștigă mai puțin decât salariul minim. 
 o Există 1.300 de cereri pentru locuințe sociale în sector - această problemă este 
 gestionată de Primăria București.
 
 ## Pagina PDF 111
 
-110  
+110 
 Puncte-cheie în discuții: Consultarea părților interesate – iunie 2019 
 Contextul strategiei, concluzii principale ale analizei decalajelor, obiective naționale 
 pentru îmbunătățirea EE a clădirilor 
 • 
 În contextul strategiei, ar fi important să se includă și să se țină seama de toate practicile 
-cele mai bune existente la nivelul municipalității.  
+cele mai bune existente la nivelul municipalității. 
 • 
 Datele privind consumul de energie trebuie verificate de două ori. S-ar putea adăuga alte 
 date, cum ar fi date de la furnizorii de energie electrică, mai multe informații despre 
 datele privind consumurile energetice ale clădirilor de la furnizorii de electricitate și 
-gaz.  
+gaz. 
 • 
 Evoluția în atingerea obiectivelor pentru 2020 nu trebuie supraestimată. Țara poate fi pe 
-cale să îndeplinească aceste obiective, dar încă nu le-a atins.  
+cale să îndeplinească aceste obiective, dar încă nu le-a atins. 
 • 
 S-ar putea elabora în continuare aspectele legate de sistemul de termoficare. 
 Fondul construit național – situația actuală, posibilități de evoluție a renovării parcului de 
-clădiri rezidențiale și nerezidențiale, publice și private, analiza activităților de renovare  
+clădiri rezidențiale și nerezidențiale, publice și private, analiza activităților de renovare 
 • Părțile interesate își exprimă îngrijorarea cu privire la provocarea de a crea un sistem de 
 colectare de date durabil și fiabil pentru fondul de clădiri, care este considerat o condiție 
 necesară pentru a avea un mecanism de monitorizare robust și ținte realiste. Pe cât 
@@ -6292,26 +6292,26 @@ posibil, datele ar trebui să fie extrase sau realizate în concordanță cu baz
 existentă în Registrul Național al Clădirilor (cadastru). 
 • În general, ar trebui desemnată o instituție specifică care să aibă un mandat clar privind 
 colectarea datelor. 
-• Părțile interesate au recomandat confirmarea datelor înainte de a trece la analiză.  
+• Părțile interesate au recomandat confirmarea datelor înainte de a trece la analiză. 
 • Pentru clădirile de referință (CMF-uri și altele asemenea) ar fi important să se confirme 
 anul construcției. Unele clădiri vechi sunt mai afectate de riscurile seismice, deși anul 
-construcției nu este singurul element de luat în considerare.  
+construcției nu este singurul element de luat în considerare. 
 • În ceea ce privește pachetele de renovare, părțile interesate au făcut următoarele 
 observații/ recomandări: (i) dubla verificare a dimensiunii clădirilor. Ar putea fi luată în 
 considerare și răcirea (în unele dintre zonele climatice); (ii) poate fi util să se adauge un 
 alt pachet mai ambițios pentru termoizolare. De asemenea, ar fi mai bine să se omită din 
 descriere denumirea unui material specific. 
 • Renovarea și strategia pe termen lung ar trebui să fie mai strâns legate de planificarea 
-urbană. Trebuie să se țină cont de intervențiile aplicate în etape.  
+urbană. Trebuie să se țină cont de intervențiile aplicate în etape. 
 • Este important ca strategia să se încadreze în ritmul de renovare din perspectiva 
-obiectivelor finale privind consumul energetic.  
+obiectivelor finale privind consumul energetic. 
 • Când ne referim la opțiunea de acoperire a necesarului de finanțare, este important să 
 precizăm că bugetul de stat consolidat acoperă doar o parte din necesarul de finanțare. 
-Renovarea va trebui finanțată și din alte surse.  
+Renovarea va trebui finanțată și din alte surse. 
 • Impactul financiar trebuie explicat pentru fiecare categorie de clădiri. Costul mediu 
-optim care are sens din acest punct de vedere.  
+optim care are sens din acest punct de vedere. 
 • Partea interesată a recomandat să se selecteze un scenariu cu un ritm ambițios de 
-renovare în profunzime.  
+renovare în profunzime. 
 • Este important să se includă și alte forme de impact indirect al renovării clădirilor (cum 
 ar fi sănătatea, confortul acustic și altele asemenea). 
 • Trebuie să se țină seama nu numai de creșterea performanței structurale și energetice a 
@@ -6320,10 +6320,10 @@ a contextului urban din care fac parte.
 
 ## Pagina PDF 112
 
-111  
+111 
 • Strategia trebuie să permită, pe lângă soluțiile clasice (termosistem, tâmplărie, echipare 
 tehnică), intervenții care să ducă la creșterea calității spațiului locativ, prin soluții 
-alternative și inovatoare.  
+alternative și inovatoare. 
 • Prelungirea duratei de viață a unor clădiri existente trebuie dublată de măsuri care să 
 genereze viață urbană de calitate făcând utilizarea acestor clădiri atractivă și 
 funcțională. 
@@ -6335,23 +6335,23 @@ intervenții, în vederea stabilirii unei ordini corecte a acestora în cazul re
 • Să cuprindă și să promoveze exemplele de bune practici existente, pe care să le analizeze 
 din perspectiva suportabilității și sustenabilității, pentru a oferi modele de optimizare 
 pentru autoritățile locale. 
- 
-Obiectivele, indicatorii, politicile și măsurile strategiei  
+
+Obiectivele, indicatorii, politicile și măsurile strategiei 
 • 
 Consumul de energie nu este doar o modalitate de măsurare a obiectivelor și țintelor. 
 Poate depinde prea mult de comportamentul utilizatorului. S-ar putea să existe unele 
 clădiri în zonele rurale care nu au consumuri energetice mari pentru că nu și le pot 
 permite, dar acestea ar necesita în continuare o renovare. Necesitatea de a găsi un 
-mecanism care să răspundă nevoilor grupurilor vulnerabile.   
+mecanism care să răspundă nevoilor grupurilor vulnerabile. 
 • 
 S-a sugerat revizuirea nivelului pentru clasa A, întrucât nivelul propus nu este foarte 
 ambițios, mai ales dacă este proiectat pentru 2050. Cu toate acestea, s-a observat că 
-sistemul se va schimba în timp și clasificarea va fi adecvată scopului.  
+sistemul se va schimba în timp și clasificarea va fi adecvată scopului. 
 • 
 Deși părțile interesate s-au armonizat în promovarea unei utilizări mai bune a CPE, au 
 existat îngrijorări serioase cu privire la faptul că certificatele nu sunt consecvente în 
-materie de calitate și fiabilitate.  
- 
+materie de calitate și fiabilitate. 
+
 Implementarea mecanismelor instituționale, organizaționale și financiare 
 • 
 Părțile interesate au recomandat să se depășească consolidarea programelor existente, 
@@ -6361,12 +6361,12 @@ Diferența de consum energetic (măsurat înainte și după renovare) ar putea f
 drept un prag de declanșare pentru grant/plată, la proprietari. 
 • 
 Trebuie creat un sistem național consolidat pentru monitorizarea implementării 
-programelor și aplicat la toate programele.  
+programelor și aplicat la toate programele. 
 • 
 Companiile de servicii energetice ar trebui să joace un rol mai important decât în 
 prezent. Acestea ar trebui incluse în strategie. România dezvoltă un cadru pentru 
 Companiile de servicii energetice din 2014. Un grup de lucru a fost creat pentru a finaliza 
-acest cadru, având în vedere potențialul mare de renovare prezentat de clădirile publice.  
+acest cadru, având în vedere potențialul mare de renovare prezentat de clădirile publice. 
 • 
 Standardele de performanță energetică ar trebui să fie mai elaborate. 
 • 
@@ -6384,30 +6384,30 @@ ani după renovare.
 
 ## Pagina PDF 113
 
-112  
+112 
 • 
 Bazele de date ale programelor ar trebui stocate și partajate într-o manieră sigură și 
 fiabilă. Ministerul Comunicațiilor ar putea susține acest lucru prin utilizarea sistemelor 
 de stocare și securitate cibernetică existente. Este necesar să existe o strategie clară 
-pentru utilizarea tehnologiei GIS pentru astfel de baze de date.  
+pentru utilizarea tehnologiei GIS pentru astfel de baze de date. 
 • 
 În trecut, părțile interesate și-au exprimat îngrijorarea referitoare la experiența 
 publicului larg cu privire la renovarea pentru soluționarea riscului seismice și 
 neîncrederea pe care aceasta a creat-o în rândul oamenilor. Impresia este încă foarte 
 negativă și, în general, împotriva programelor de renovare. Ar fi important să se deruleze 
 un sondaj și un program de informare pentru a se asigura că oamenii sunt de acord cu 
-renovarea pentru reducerea consumului energetic.  
+renovarea pentru reducerea consumului energetic. 
 • 
 A se evidenția mai mulți creditori atunci când în strategie se discută opțiunile de 
-finanțare/ debitorii/sursele financiare.  
+finanțare/ debitorii/sursele financiare. 
 • 
 Un eveniment de consultare care implică funcționari la nivel înalt ar putea sprijini 
 creșterea gradului de conștientizare cu privire la strategie și crește probabilitatea 
-implementării acesteia cu succes.  
+implementării acesteia cu succes. 
 • 
 Municipalitățile și-au exprimat îngrijorarea cu privire la reducerea contribuției grantului 
-pentru sprijinirea pachetelor de renovare.  
- 
+pentru sprijinirea pachetelor de renovare. 
+
 Puncte-cheie ale discuțiilor: consultarea părților interesate – septembrie 2019 
 Pachete de renovare, optimizarea costurilor și mecanismele declanșatoare 
 • 
@@ -6431,16 +6431,16 @@ Pachetele de renovare trebuie să fie accesibile, având în vedere puterea de
 cumpărare din România. 
 • 
 Având în vedere că România este predispusă la cutremure, orice program de renovare 
-a EE ar trebui să fie realizat împreună cu consolidarea pentru a rezista la seisme.  
+a EE ar trebui să fie realizat împreună cu consolidarea pentru a rezista la seisme. 
 • 
 Pentru clădirile istorice, sunt necesare soluții inovatoare. Costurile pentru o astfel 
 de categorie de clădiri vor fi mult mai mari decât cele estimate pentru clădirile din 
-alte categorii.  
+alte categorii. 
 • 
 Pentru a se asigura că utilizatorii urmează programele de renovare, aceștia trebuie 
 educați cu privire la îmbunătățirile aduse de EE și beneficiile asociate. Este necesară 
 dezvoltarea în continuare a pieței muncii, precum și a serviciilor de proiectare, 
-arhitectură și inginerie.  
+arhitectură și inginerie. 
 • 
 Praguri declanșatoare pentru locuințele unifamiliale (LUF): a se adăuga posibilitatea 
 de a face parte din programele dezvoltate de municipalități. Municipalitățile au 
@@ -6456,26 +6456,26 @@ pentru clădirile cu cele mai slabe performanțe. A se lua în considerare trans
 
 ## Pagina PDF 114
 
-113  
+113 
 părți din bugetul de stat de la programele sociale la sărăcia energetică. Clădiri 
 publice/clădiri educaționale. 
 • 
 Pentru școli/universități: sistemele de ventilare mecanică cu recuperarea căldurii ar 
 trebui considerate ca măsuri cheie, iar sistemele de umbrire trebuie luate în 
-considerare (incluse ca măsuri complementare).  
+considerare (incluse ca măsuri complementare). 
 • 
 În cazul clădirilor de birouri trebuie făcută diferențierea între cele cu destinație 
-publică și cele cu destinație privată. Pragurile de declanșare pot fi diferite.  
+publică și cele cu destinație privată. Pragurile de declanșare pot fi diferite. 
 • 
 Construcțiile cu statut de monumente istorice/naționale ar necesita pachete și 
-programe speciale.  
+programe speciale. 
 • 
 Trebuie să se includă aspecte legate de sistemul de răcire. Ca sisteme alternative, 
 se iau în considerare dispozitivele de ventilare de fațadă și micro-ventilarea. 
 • 
 Este necesar un inventar al fondului de clădiri. Baza de date trebuie să fie 
-centralizată.  
- 
+centralizată. 
+
 Scenarii de renovare 
 • 
 Scenariile propuse par adecvate, dar implementarea lor va necesita monitorizare și 
@@ -6484,20 +6484,20 @@ vor trebui readaptate în timp, dacă ritmul de implementare nu este satisfăcă
 Pentru a confirma selecția scenariului, trebuie să se evalueze beneficiile pentru 
 sănătate: bolile respiratorii. Ar trebui să se acorde prioritate ventilării naturale în 
 CMF-uri, deși este posibil ca aceasta să nu fie suficientă. Trebuie să se aibă în vedere 
-și ventilarea mecanică. Doar ventilarea naturală poate scădea confortul.  
+și ventilarea mecanică. Doar ventilarea naturală poate scădea confortul. 
 • 
 Scenariul 1 este probabil cel mai ușor de implementat. Scenariul 2 ar fi ideal, dar 
 există îndoieli bazate pe performanța anterioară. Scenariul 3 ar necesita un nivel de 
 coordonare și cheltuieli care sunt îndoielnice în această etapă. 
 • 
 Deoarece România este o țară cu risc seismic ridicat, este necesar să se adauge 
-costurile asociate consolidării pentru a soluționa problemele în caz de seism.  
+costurile asociate consolidării pentru a soluționa problemele în caz de seism. 
 • 
 Necesitatea consolidării pieței pentru a se asigura implementarea. Piața este 
 subdezvoltată pentru o astfel de provocare. Ar trebui să fie incluse unele detalii cu 
 privire la necesarul de forță de muncă/lucrători pentru a avea o idee schematică cu 
 privire la persoanele care urmează să fie implicate în implementare. 
- 
+
 Finanțarea 
 • 
 În cazul LUF-urilor, locuința este de obicei folosită ca garanție. Pentru proprietar, 
@@ -6507,21 +6507,21 @@ diferite.
 • 
 Influența ridicată preconizată nu poate fi realizată datorită dependenței de sumele 
 rambursabile care pot fi prea mari. Împărțirea de 60% și 40% poate fi dificilă pentru 
-municipalități. Alte orașe au probleme cu cofinanțarea.  
- 
+municipalități. Alte orașe au probleme cu cofinanțarea. 
+
 Alte probleme 
 • 
 Clădirile cu cele mai slabe performanțe: proprietarii locuințelor unifamiliale nu sunt 
 doar persoane vulnerabile, iar 30% persoane vulnerabile în locuințele multifamiliale 
-poate fi un procent prea mare.   
+poate fi un procent prea mare. 
 • 
-Sărăcia energetică  = necesitatea de a aborda problemele sistemului de termoficare 
-– aceste probleme trebuie corelate.  
+Sărăcia energetică = necesitatea de a aborda problemele sistemului de termoficare 
+– aceste probleme trebuie corelate. 
 • 
 Absența contractelor de performanță energetică pe termen lung limitează angajarea 
 pe termen lung a companiilor private și finanțarea pe termen lung. 
 • 
-Indicatorii trebuie să fie realiști și practici.  
+Indicatorii trebuie să fie realiști și practici. 
 • 
 Planurile de acțiune trebuie să fie detaliate pentru a se asigura o implementare 
 adecvată.

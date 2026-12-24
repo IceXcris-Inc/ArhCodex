@@ -93,11 +93,11 @@ Sala de sport scolara nivel competitional SCOST-01/MDRT
 
 a
 
-| 2. [ Centru cultural COST-02/MDRT
+/ 2. [ Centru cultural COST-02/MDRT
 Bloc de locuinte pentru tineri COST-03/MDRT
 
 Reabilitare termica anvelopa bloc de
-5. | Modernizare drum comunal clasa tehnica V | SCOST-05/MDRT
+5. / Modernizare drum comunal clasa tehnica V / SCOST-05/MDRT
 Reabilitare drum forestier principal SCOST-01/MMP
 
 fe Ministerul Mediului si Padurilor a Reabilitare drum forestier secundar SCOST-02/MMP.
@@ -110,8 +110,8 @@ SCOSTOIMESCTS
 SCOST-OAMEACTS
 SCOSTOSMEGCTS
 
-Ministerul Sanatati | 1. [| Spital regional de urgent SCOST—01/MS
-| 2. | Spital judetean de urgenta SCOST-02/MS
+Ministerul Sanatati / 1. [/ Spital regional de urgent SCOST—01/MS
+/ 2. / Spital judetean de urgenta SCOST-02/MS
 
 Reabilitare drum forestier magistral SCOST-03/MMP_
 
@@ -129,7 +129,7 @@ ANEXA Nr. 2.1
 MINISTERUL DEZVOLTARII REGIONALE eer Cou Indicativ:
 $1 TURISMULUI SCOST—O1/MDRT
 STANDARD DE COST
-|. Preambul
+/. Preambul
 
 Standardul de cost constituie document de referinta, cu rol de ghidare in promovarea obiectivelor de investitii finantate din
 fonduri publice.
@@ -272,7 +272,7 @@ Normativ pentru proiectarea structurilor de fundare directa
 
 ## Pagina PDF 4
 
-MONITORUL OFICIAL AL ROMANIEI, PARTEA |, Nr. 311/12.V.2010
+MONITORUL OFICIAL AL ROMANIEI, PARTEA /, Nr. 311/12.V.2010
 
 11.4. Planuri si sectiuni caracteristice*)
 
@@ -293,7 +293,7 @@ ala
 IV. Cost investitie de baza
 IV.1. Cost total
 
-Lox | Capitolul/Subcapitolele de cheltuieli
+Lox / Capitolul/Subcapitolele de cheltuieli
 
 4. Cheltuieli pentru investitia de baza,
 din care:
@@ -407,7 +407,7 @@ CENTRU CULTURAL
 MINISTERUL DEZVOLTARII REGIONALE. Indicativ:
 $1 TURISMULUI SCOST—02/MDRT
 STANDARD DE COST
-|. Preambul
+/. Preambul
 
 Standardul de cost constituie document de referinta, cu rol de ghidare in promovarea obiectivelor de investitii finantate din
 fonduri publice.
@@ -487,7 +487,7 @@ tip dala si sarpanta din grinzi cu zabrele din lemn.
 
 ## Pagina PDF 7
 
-8 MONITORUL OFICIAL AL ROMANIEI, PARTEA |, Nr. 311/12.V.2010
+8 MONITORUL OFICIAL AL ROMANIEI, PARTEA /, Nr. 311/12.V.2010
 
 II.3. Caracteristici esentiale de calcul
 
@@ -524,7 +524,7 @@ c
 Clasa de performanta energetica MC 001/3—2006 -
 nv=
 
-Metodologia de calcul al performantei energetice a cladirilor | oe |
+Metodologia de calcul al performantei energetice a cladirilor / oe /
 Presiunea conventionala a terenului de fundare
 
 NP 1142/2004 = 200 kPa
@@ -538,7 +538,7 @@ a8
 
 ## Pagina PDF 8
 
-MONITORUL OFICIAL AL ROMANIEI, PARTEA |, Nr. 311/12.V.2010 9
+MONITORUL OFICIAL AL ROMANIEI, PARTEA /, Nr. 311/12.V.2010 9
 Sectiune transversala
 
 IV. Cost investitie de baza
@@ -552,7 +552,7 @@ Cost total
 Capitolul/Subcapitolele de cheltuieli
 
 Constructii si instalatii (C+!) 3.046.427 725.340
-754.269 | 179.588
+754.269 / 179.588
 Structura de rezistenta 1.569.532 373.698
 
 fara [insta SSCSCSCS~C~SCSCSCSCSYCC BY T7B_OB
@@ -560,11 +560,11 @@ Montaj utilaje tehnologice 155.801 37.095
 
 658.055 156.680
 
-[45 | Botan) 380977
-[48 Acwerecoporle—SOSCSCSCSCSCSSCSY S|
+[45 / Botan) 380977
+[48 Acwerecoporle—SOSCSCSCSCSCSSCSY S/
 1.009.824
 
-Investitie de baza — cost total [ 4.241.260 |
+Investitie de baza — cost total [ 4.241.260 /
 
 *) 1 euro = 4,20 lei (curs luat in calcul la fundamentarea bugetului pentru anul 2010).
 
@@ -665,8 +665,8 @@ se justifica distinct in documentatia pentru aprobarea indicatorilor tehnico-eco
 ANEXA Wr. 2.3
 MINISTERUL DEZVOLTARII REGIONALE BLOC DE LOCUINTE PENTRU TINERI Indicativ:
 ‘$1 TURISMULUI SCOST—03/MDRT
-STANDARD DE COST |
-|. Preambul
+STANDARD DE COST /
+/. Preambul
 
 Standardul de cost constituie document de referinta, cu rol de ghidare in promovarea obiectivelor de investitii finantate din
 fonduri publice.
@@ -797,12 +797,12 @@ Categorii de lucrari
 4. Cheltuieli pentru investitia de baza,
 din care:
 
-fatt_[Atitecture 0886 700.880 |
+fatt_[Atitecture 0886 700.880 /
 
 eS
 [44 [ Utiai ard mont) siechipamente devenspet———SSSCSC*d SC
 [45 _[ Dotan a
-[46._[Acivenecoporte SSCS SP |
+[46._[Acivenecoporte SSCS SP /
 
 Investitie de baz4 — cost total
 
@@ -825,7 +825,7 @@ camere ‘Acd m2/apartament euro mpeg pe unitate locativa
 
 ## Pagina PDF 12
 
-MONITORUL OFICIAL AL ROMANIEI, PARTEA |, Nr. 311/12.V.2010 13
+MONITORUL OFICIAL AL ROMANIEI, PARTEA /, Nr. 311/12.V.2010 13
 Precizare
 
 La stabilirea costului total s-au luat in calcul:
@@ -889,7 +889,7 @@ $1 TURISMULUI BLOC DE LOCUINTE SCOST-04/MDRT
 
 STANDARD DE COST
 
-|. Preambul
+/. Preambul
 
 Standardul de cost constituie document de referinta, cu rol de ghidare in promovarea obiectivelor de investitii finantate din
 fonduri publice.
@@ -908,7 +908,7 @@ ianuarie 2010.
 
 ## Pagina PDF 13
 
-14 MONITORUL OFICIAL AL ROMANIEI, PARTEA |, Nr. 311/12.V.2010
+14 MONITORUL OFICIAL AL ROMANIEI, PARTEA /, Nr. 311/12.V.2010
 
 Il. Domeniu de aplicare
 
@@ -970,7 +970,7 @@ Il.3. Lucrari de interventii asupra anvelopei cladirii
 Pereti exteriori de la cota 0,00 pana lal Termosistem cu polistiren expandat
 FATADE cota superioara a aticului ignifugat PEX cu grosimea de 10 cm
 
-Soclu de la cota +0,00 pana la— 0,50 mj Termosistem cu  polistiren extrudat
+Soclu de la cota +0,00 pana la— 0,50 mj Termosistem cu polistiren extrudat
 sub CTS ignifugat XPS cu grosimea de 8 cm
 
 Termoizolatie din placi din polistirer
@@ -978,12 +978,12 @@ TERASA expandat ignifugat cu grosimea de 16
 gi refacerea hidroizolatiei
 TAMPLARIE Tamplarie PVC pentacamerala cu clapetel
 autoreglante
-PLANSEU PESTE SUBSOL Termoizolatie din placi din polistiren|
+PLANSEU PESTE SUBSOL Termoizolatie din placi din polistiren/
 expandat ignifugat cu grosimea de 8 cm
 
 ## Pagina PDF 14
 
-MONITORUL OFICIAL AL ROMANIEI, PARTEA |, Nr. 311/12.V.2010 15
+MONITORUL OFICIAL AL ROMANIEI, PARTEA /, Nr. 311/12.V.2010 15
 
 Denumire/Nivel de performanta
 
@@ -1020,7 +1020,7 @@ lV. Cost investitie de baza
 \V.1, Cost total
 
 P 118/1999
-Normativ de siguranté la foc a | Grad de rezistenta la foc — II
+Normativ de siguranté la foc a / Grad de rezistenta la foc — II
 constructiilor
 
 Tabel IV.1.1 (valori informative)
@@ -1036,7 +1036,7 @@ Capitolul/Subcapitolele de cheltuieli
 
 din care:
 
-Arhitectura: |
+Arhitectura: /
 Perete parte vitrata 77.280
 42.034
 
@@ -1069,7 +1069,7 @@ Investitie de baz4 — cost total
 
 ## Pagina PDF 15
 
-16 MONITORUL OFICIAL AL ROMANIEI, PARTEA |, Nr. 311/12.V.2010
+16 MONITORUL OFICIAL AL ROMANIEI, PARTEA /, Nr. 311/12.V.2010
 
 Tabel IV.1.2 (valori informative)
 
@@ -1105,7 +1105,7 @@ lem ay euro" may,
 
 Investitie de bazA — cost unitar, 231
 din care:
-Constructii + instalatii (C+1) 231 | 5
+Constructii + instalatii (C+1) 231 / 5
 
 *) 1 euro = 4,20 lei (curs luat in calcul la fundamentarea bugetului pentru anul 2010).
 
@@ -1145,7 +1145,7 @@ Planseu peste subsol
 
 ## Pagina PDF 16
 
-MONITORUL OFICIAL AL ROMANIEI, PARTEA |, Nr. 311/12.V.2010 17
+MONITORUL OFICIAL AL ROMANIEI, PARTEA /, Nr. 311/12.V.2010 17
 
 2. Pentru eficientizarea cheltuielilor din fonduri publice, pentru urmatoarele capitole/subcapitole de cheltuieli necuprinse
 in standardul de cost se iau in considerare urmatoarele niveluri maximale de cheltuieli, exprimate in procent, astfel:
@@ -1176,7 +1176,7 @@ MINISTERUL DEZVOLTARII REGIONALE CLASA TEHNICA V Indicativ:
 $1 TURISMULUI SCOST-05/MDRT
 STANDARD DE COST
 
-|. Preambul
+/. Preambul
 
 Standardul de cost constituie document de referinta, cu rol de ghidare in promovarea obiectivelor de investitii finantate din
 fonduri publice.
@@ -1241,7 +1241,7 @@ Pentru drumuri de clasa tehnica V vor fi asigurate:
 
 ## Pagina PDF 17
 
-18 MONITORUL OFICIAL AL ROMANIEI, PARTEA |, Nr. 311/12.V.2010
+18 MONITORUL OFICIAL AL ROMANIEI, PARTEA /, Nr. 311/12.V.2010
 
 Sistem rutier propus:
 — 4m uzura din BA16;
@@ -1280,12 +1280,12 @@ Capitolul/Subcapitolele de cheltuieli
 
 din care:
 SeHSTe] 666.880
-3.408,707 | __ 811.835
+3.408,707 / __ 811.835
 
 [senee SSS 35.145
 Montgaj utilaje tehnologice
 
-[|
+[/
 Utilaje, echipamente tehnologice gi functionale cu montaj
 Utilaje fara montaj si echipamente de transport
 Dotari
@@ -1297,7 +1297,7 @@ Investitie de baz — cost total 866.980
 
 ## Pagina PDF 18
 
-MONITORUL OFICIAL AL ROMANIEI, PARTEA |, Nr. 311/12.V.2010 19
+MONITORUL OFICIAL AL ROMANIEI, PARTEA /, Nr. 311/12.V.2010 19
 Precizare
 La stabilirea costului total s-au luat in calcul:
 — pentru materiale, utilaje si transport: preturile la nivelul luni ianuarie 2010;
@@ -1356,9 +1356,9 @@ REABILITARE DRUM FORESTIER PRINCIPAL Indicativ:
 
 MINISTERUL MEDIULUI $I PADURILOR SCOST_O1/MMP
 
-STANDARD DE COST |
+STANDARD DE COST /
 
-|. Preambul
+/. Preambul
 
 Standardul de cost constituie document de referinta, cu rol de ghidare in promovarea obiectivelor de investitii finantate din
 fonduri publice.
@@ -1377,7 +1377,7 @@ ianuarie 2010.
 
 ## Pagina PDF 19
 
-20 MONITORUL OFICIAL AL ROMANIEI, PARTEA |, Nr. 311/12.V.2010
+20 MONITORUL OFICIAL AL ROMANIEI, PARTEA /, Nr. 311/12.V.2010
 
 Il. Domeniu de aplicare
 
@@ -1432,7 +1432,7 @@ Caracteristica esentiala Categoria de drum Clasa de importanta Act normativ
 
 Dimensionare: ic” PD 67180 — reactualizat
 convoi de calcul Drum tehnologic*) A10 — S30 {p08
-| Zona climatice Zona
+/ Zona climatice Zona
 
 *) Conform Codului silvic.
 
@@ -1449,7 +1449,7 @@ MONITORUL OFICIAL AL ROMANIEI, PARTEAI, Nr. 311/12.V.2010 24
 111.5. Caracteristicile tehnice ale terenului de amplasament
 
 in functie de substratul litologic gi de structura orografica, la nivelul tarii se disting 3 mari zone:
-— zona | — partea estica a Carpatilor Orientali, constituita din roci sedimentare;
+— zona / — partea estica a Carpatilor Orientali, constituita din roci sedimentare;
 — zona II — muntii Apuseni si partea vestica si de nord a Carpatilor Occidentali, constituita din roci magmatice;
 — zona Ill — Carpatii Meridionali, Muntii Banatului, constituiti din roci metamorfice.
 
@@ -1467,7 +1467,7 @@ longitudinale relativ mici, iar cursurile de apa au un caracter permanent, cu al
 
 In cea de a treia zona de munte caracteristicile fizico-mecanice ale formatiunilor difera in functie de natura rocilor de baza.
 Aceste formatiuni sunt acoperite de argile nisipoase cu fragmente de roca cu grosimi variabile, in functie de panta transversala.
-Astfel, deluviul are grosimi mari in zona | si scade catre zonele II si Ill.
+Astfel, deluviul are grosimi mari in zona / si scade catre zonele II si Ill.
 
 Pantele longitudinale si transversale ale versantilor sunt in general accentuate.
 
@@ -1484,7 +1484,7 @@ IV. Cost investitie de baza
 
 Cost unitar
 
-IV.1. Zona | — partea estica a Carpatilor Orientali— sedimentar
+IV.1. Zona / — partea estica a Carpatilor Orientali— sedimentar
 Tabel nr. IV.1
 
 Costuri unitare — munte Costuri unitare — deal inalt
@@ -1507,7 +1507,7 @@ de baza — cost unitar 410.004 97.620
 
 *) 1 euro = 4,20 lei (curs luat in calcul la fundamentarea bugetului pentru anul 2010).
 
-|V.2. Zona ll — partea vestica a Carpatilor Occidentall $i muntii Apuseni — predominant magmatic
+/V.2. Zona ll — partea vestica a Carpatilor Occidentall $i muntii Apuseni — predominant magmatic
 
 Tabel nr. IV.2
 
@@ -1522,7 +1522,7 @@ Sistemul rutier
 
 ## Pagina PDF 21
 
-22 MONITORUL OFICIAL AL ROMANIEI, PARTEA |, Nr. 311/12.V.2010
+22 MONITORUL OFICIAL AL ROMANIEI, PARTEA /, Nr. 311/12.V.2010
 
 Costuri unitare — munte Costuri unitare — deal inalt
 (exclusiv TVA) (exclusiv TVA)
@@ -1533,10 +1533,10 @@ Categorii de lucrari
 
 montaj
 
-[44 | Viaje tard monta gi echipamento de venspot | _—_]
+[44 / Viaje tard monta gi echipamento de venspot / _—_]
 
 Sr a
-| aes.c24 | ~tio.r20_[~s00s7a [22005 _|
+/ aes.c24 / ~tio.r20_[~s00s7a [22005 _/
 
 iInvestitie de baza — cost unitar
 *) 1 euro = 4,20 lei (curs luat in calcul la fundamentarea bugetului pentru anul 2010)
@@ -1557,7 +1557,7 @@ a
 
 4.1.3, Poduri, podete
 
-42, | Monta) utlajetehnologice es ee
+42, / Monta) utlajetehnologice es ee
 Utilaje, echipamente tehnologice si functionale cu
 montaj
 
@@ -1603,7 +1603,7 @@ aprobata prin Hotararea Guvernului nr. 28/2008:
 
 ## Pagina PDF 22
 
-MONITORUL OFICIAL AL ROMANIEI, PARTEA |, Nr. 311/12.V.2010 23
+MONITORUL OFICIAL AL ROMANIEI, PARTEA /, Nr. 311/12.V.2010 23
 
 2. Pentru eficientizarea cheltuielilor din fonduri publice, pentru urmatoarele capitole/subcapitole de cheltuieli necuprinse
 in standardul de cost se iau in considerare urmatoarele niveluri maximale de cheltuieli, exprimate in procente, astfel:
@@ -1629,7 +1629,7 @@ MINISTERUL MEDIULUI $1 PADURILOR. SCOST_02/MMP
 
 STANDARD DE COST
 
-|. Preambul
+/. Preambul
 
 Standardul de cost constituie document de referinta, cu rol de ghidare in promovarea obiectivelor de investitii finantate din
 fonduri publice.
@@ -1732,7 +1732,7 @@ Sectiune transversala
 
 In functie de substratul litologic si structura orografica, la nivelul tarii se disting 3 mari zone:
 
-— zona | — partea estica a Carpatilor Orientali, constituita din roci sedimentare;
+— zona / — partea estica a Carpatilor Orientali, constituita din roci sedimentare;
 
 — zona II — muntii Apuseni si partea vestica si de nord a Carpatilor Occidentali, constituita din roci magmatice;
 
@@ -1753,13 +1753,13 @@ longitudinale relativ mici, iar cursurile de apa au un caracter permanent, cu al
 
 in cea de a treia zona de munte caracteristicile fizico-mecanice ale formatiunilor difera in functie de natura rocilor de baza.
 Aceste formatiuni sunt acoperite de argile nisipoase cu fragmente de roca cu grosimi variabile, in functie de panta transversala.
-Astfel, deluviul are grosimi mari in zona | si scade catre zonele II si III.
+Astfel, deluviul are grosimi mari in zona / si scade catre zonele II si III.
 
 Pantele longitudinale si transversale ale versantilor sunt in general accentuate.
 
 ## Pagina PDF 24
 
-MONITORUL OFICIAL AL ROMANIEI, PARTEA |, Nr. 311/12.V.2010 25
+MONITORUL OFICIAL AL ROMANIEI, PARTEA /, Nr. 311/12.V.2010 25
 
 Regimul hidrologic de tip torential al apelor de suprafata este pus in evidenta atat de prezenta albiilor in forma de V, cat
 si de numeroasele conuri de dejectie ce se gasesc la baza pantelor. Din cauza pantelor accentuate si a cantitatilor mari de
@@ -1768,11 +1768,11 @@ teren, in aceasta zona se impune executarea unui numar mai mare de lucrari de ar
 
 IV. Cost investitie de baza
 Cost unitar
-IV.1. Zona | — partea estica a Carpatilor Orientali— sedimentar
+IV.1. Zona / — partea estica a Carpatilor Orientali— sedimentar
 
 Tabel nr. IV.1
 
-Costuri unitare—munte | Costuri unitare — deal inalt_ | Costuri unitare — ses colinar
+Costuri unitare—munte / Costuri unitare — deal inalt_ / Costuri unitare — ses colinar
 (exclusiv TVA) (exclusiv TVA) (exclusiv TVA)
 
 Active necorporale
@@ -1784,7 +1784,7 @@ Investitie de baza — cost unitar
 
 Tabel nr. IV.2
 
-Costuri unitare —munte | Costuri unitare — deal inait | Costuri unitare — ses colinar
+Costuri unitare —munte / Costuri unitare — deal inait / Costuri unitare — ses colinar
 (exclusiv TVA) (exclusiv TVA) (exclusiv TVA)
 
 euro*)/km_
@@ -1801,13 +1801,13 @@ a
 
 a
 
-f = [ = |
-geaces =| — [|
+f = [ = /
+geaces =/ — [/
 functionale cu montaj
 
-| — [ = |
+/ — [ = /
 
-[| — | — |
+[/ — / — /
 
 Utilaje fara montaj si echipamente d
 transport
@@ -1824,22 +1824,22 @@ Investitie de bazé — cost unitar
 IV.3. Zona Ill — Carpatii Meridionali si Muntii Banatului — roci metamorfice
 Tabel nr. 1V.3
 
-Costuri unitare — munte Costuri unitare — dealinalt | Costuri unitare — ses colinar
+Costuri unitare — munte Costuri unitare — dealinalt / Costuri unitare — ses colinar
 (exclusiv TVA) (exclusiv TVA) (exclusiv TVA)
 
 Categorii de lucrari
 
-71480 65000 | 224864 | 53570
+71480 65000 / 224864 / 53570
 a
 a
 NL
-[ Montajutlaje tehnowgice | — | — | — | — | — | —
+[ Montajutlaje tehnowgice / — / — / — / — / — / —
 Eel
 functionale cu montaj
 
 Po — J — fo = J = fp = =
 
-| — {| — [ — f — [ = TT -
+/ — {/ — [ — f — [ = TT -
 
 Utilaje fara montaj si echipamente
 de transport
@@ -1904,14 +1904,14 @@ se justificd distinct in documentatia pentru aprobarea indicatorilor tehnico-eco
 
 ## Pagina PDF 26
 
-MONITORUL OFICIAL AL ROMANIEI, PARTEA |, Nr. 311/12.V.2010
+MONITORUL OFICIAL AL ROMANIEI, PARTEA /, Nr. 311/12.V.2010
 
 REABILITARE DRUM FORESTIER MAGISTRAL Indicativ:
 MINISTERUL MEDIULUI SCOST-01/MMP_
 
-| STANDARD DE COST
+/ STANDARD DE COST
 
-|. Preambul
+/. Preambul
 
 Standardul de cost constituie document de referinta, cu rol de ghidare in promovarea obiectivelor de investitii finantate din
 fonduri publice.
@@ -2009,7 +2009,7 @@ IIS. Caracteristicile tehnice ale terenului de amplasament
 
 In functie de substratul litologic si structura orografica, la nivelul tari se disting 3 mari zone:
 
-— zona | — partea estica a Carpatilor Orientali, constituita din roci sedimentare;
+— zona / — partea estica a Carpatilor Orientali, constituita din roci sedimentare;
 
 — zona Il — muntii Apuseni si partea vestica si de nord a Carpatilor Occidentali, constituita din roci magmatice;
 
@@ -2030,7 +2030,7 @@ longitudinale relativ mici, iar cursurile de apa au un caracter permanent, cu al
 
 In cea de-a treia zona de munte caracteristicile fizico-mecanice ale formatiunilor difera in functie de natura rocilor de baz.
 Aceste formatiuni sunt acoperite de argile nisipoase cu fragmente de roca cu grosimi variabile, in functie de panta transversala.
-Astfel, deluviul are grosimi mari in zona | si scade catre zonele II si Ill.
+Astfel, deluviul are grosimi mari in zona / si scade catre zonele II si Ill.
 
 Pantele longitudinale si transversale ale versantilor sunt in general accentuate.
 
@@ -2045,13 +2045,13 @@ din albiile paraielor din zona.
 
 ## Pagina PDF 28
 
-MONITORUL OFICIAL AL ROMANIEI, PARTEA |, Nr. 311/12.V.2010 29
+MONITORUL OFICIAL AL ROMANIEI, PARTEA /, Nr. 311/12.V.2010 29
 
 lV. Cost investitie de baza
 Cost unitar
-\V.1, Zona | — partea estica a Carpatilor Orientali— sedimentar
+\V.1, Zona / — partea estica a Carpatilor Orientali— sedimentar
 
-|e | near
+/e / near
 
 4. Cheltuieli pentru investitia de baza
 
@@ -2099,7 +2099,7 @@ Lucrari de arta
 Poduri, podete
 Montaj utilaje tehnologice
 
-Utilaje, echipamente tehnologice si functionale cu montaj | — |[ — |
+Utilaje, echipamente tehnologice si functionale cu montaj / — /[ — /
 
 Categorii de lucrari
 
@@ -2123,7 +2123,7 @@ din care:
 
 [aa [tvtime 88
 
-| 4.1.1,__| Sistemul rutier ee
+/ 4.1.1,__/ Sistemul rutier ee
 
 ## Pagina PDF 29
 
@@ -2133,7 +2133,7 @@ Costuri unitar wunte
 Lucrari de arta
 Montaj utilaje tehnologice
 
-Utilaje, echipamente tehnologice si functionale cu montaj [| -— |
+Utilaje, echipamente tehnologice si functionale cu montaj [/ -— /
 
 Utilaje fara montaj si echipamente de transport
 
@@ -2194,15 +2194,15 @@ se justifica distinct in documentatia pentru aprobarea indicatorilor tehnico-eco
 
 ## Pagina PDF 30
 
-MONITORUL OFICIAL AL ROMANIEI, PARTEA |, Nr. 311/12.V.2010 31
+MONITORUL OFICIAL AL ROMANIEI, PARTEA /, Nr. 311/12.V.2010 31
 
-DRUM FORESTIER SECUNDAR | Indicativ:
+DRUM FORESTIER SECUNDAR / Indicativ:
 
 MINISTERUL MEDIULUI $I PADURILOR SCOST-04/MMP
 
-STANDARD DE COST |
+STANDARD DE COST /
 
-|. Preambul
+/. Preambul
 
 Standardul de cost constituie document de referinta, cu rol de ghidare in promovarea obiectivelor de investitii finantate din
 fonduri publice.
@@ -2304,7 +2304,7 @@ PD 67/80 — reactualizat
 
 ## Pagina PDF 31
 
-32 MONITORUL OFICIAL AL ROMANIEI, PARTEA |, Nr. 311/12.V.2010
+32 MONITORUL OFICIAL AL ROMANIEI, PARTEA /, Nr. 311/12.V.2010
 
 i caracteristice1)
 
@@ -2318,7 +2318,7 @@ llI.5. Caracteristicile tehnice ale terenului de amplasament
 
 In functie de substratul litologic si structura orografica, la nivelul tarii se disting 3 mari zone:
 
-— zona | — partea estica a Carpatilor Orientali, constituita din roci sedimentare;
+— zona / — partea estica a Carpatilor Orientali, constituita din roci sedimentare;
 
 — zona Ii — muntii Apuseni si partea vestica si de nord a Carpatilor Occidentali, constituita din roci magmatice;
 
@@ -2339,7 +2339,7 @@ longitudinale relativ mici, iar cursurile de apa au un caracter permanent, cu al
 
 In cea de-a treia zona de munte caracteristicile fizico-mecanice ale formatiunilor difera in functie de natura rocilor de baza.
 Aceste formatiuni sunt acoperite de argile nisipoase cu fragmente de roca cu grosimi variabile, in functie de panta transversala.
-Astfel, deluviul are grosimi mari in zona | si scade catre zonele II si III.
+Astfel, deluviul are grosimi mari in zona / si scade catre zonele II si III.
 
 Pantele longitudinale si transversale ale versantilor sunt in general accentuate.
 
@@ -2350,11 +2350,11 @@ teren, in aceasta zona se impune executarea unui numar mai mare de lucrari de ar
 
 IV. Cost investitie de baza
 Cost unitar
-\V.1. Zona | — partea esticd a Carpatilor Orientali — sedimentar
+\V.1. Zona / — partea esticd a Carpatilor Orientali — sedimentar
 
 Tabel nr. IV.1
 
-Costuri unitare — munte Costuri unitare — deal inalt | Costuri unitare — ses colinar
+Costuri unitare — munte Costuri unitare — deal inalt / Costuri unitare — ses colinar
 (exclusiv TVA) (exclusiv TVA) (exclusiv TVA)
 
 Categorii de lucrari
@@ -2367,7 +2367,7 @@ Categorii de lucrari
 
 Utilaje, echipamente tehnologice si
 functionale cu montaj
-[ Active necorporale |
+[ Active necorporale /
 
 Utilaje fara montaj si echipamente
 de transport
@@ -2382,12 +2382,12 @@ Investitie de baza — cost unitar
 
 ## Pagina PDF 32
 
-MONITORUL OFICIAL AL ROMANIEI, PARTEA |, Nr. 311/12.V.2010 33
+MONITORUL OFICIAL AL ROMANIEI, PARTEA /, Nr. 311/12.V.2010 33
 
 \V.2. Zona Il — partea vestica a Carpatilor Orientali si muntii Apuseni — predominant magmatic
 Tabel nr. lV.2
 
-Costuri unitare — munte Costuri unitare — deal inalt | Costuri unitare — ses colinar
+Costuri unitare — munte Costuri unitare — deal inalt / Costuri unitare — ses colinar
 (exclusiv TVA) (exclusiv TVA) (exclusiv TVA)
 
 Categorii de lucrari
@@ -2402,7 +2402,7 @@ a
 =
 Y — id
 —
-[ 361200 |
+[ 361200 /
 
 248.136
 
@@ -2416,9 +2416,9 @@ a
 
 a
 
-[| — [ = |
+[/ — [ = /
 
-43. | Utilaje, echipamente tehnologice si | - | - |
+43. / Utilaje, echipamente tehnologice si / - / - /
 functionale cu montaj
 
 a fee
@@ -2426,7 +2426,7 @@ de transport
 
 (45. [Dota
 
-[46 | | — | — |
+[46 / / — / — /
 
 Active necorporale
 
@@ -2440,7 +2440,7 @@ Investitie de baza — cost unitar
 IV.3. Zona Ill — Carpatii Meridionali si Muntii Banatului — roci metamorfice
 Tabel nr. IV.3
 
-Costuri unitare — munte Costuri unitare — deal inait_ | Costuri unitare — ses colinar
+Costuri unitare — munte Costuri unitare — deal inait_ / Costuri unitare — ses colinar
 (exclusiv TVA) (exclusiv TVA) (exclusiv TVA)
 
 a
@@ -2456,12 +2456,12 @@ a ee ee
 
 a es
 
-Pp = [| = | = f= fT =
+Pp = [/ = / = f= fT =
 functionale cu montaj
 
 ee ee ee ee ee
 
-| — | — [ ~— [ — TT — |
+/ — / — [ ~— [ — TT — /
 
 44. Utilaje fara montaj si echipamente
 de transport
@@ -2486,7 +2486,7 @@ accidentele de munca gi boli profesionale, republicata;
 
 ## Pagina PDF 33
 
-34 MONITORUL OFICIAL AL ROMANIEI, PARTEA |, Nr. 311/12.V.2010
+34 MONITORUL OFICIAL AL ROMANIEI, PARTEA /, Nr. 311/12.V.2010
 
 — pentru cheltuieli indirecte si profit: procentul de 10% si, respectiv, de 5%;
 — pentru distanta de transport materiale cca 25-30 km.
@@ -2529,7 +2529,7 @@ MINISTERUL EDUCATIEI, CERCETARII, CU 8 SALI DE CLASA Indicativ:
 TINERETULUI $I SPORTULUI SCOST-01/MEdCTS
 STANDARD DE COST
 
-|. Preambul
+/. Preambul
 
 Standardul de cost constituie document de referinta, cu rol de ghidare in promovarea obiectivelor de investitii finantate din
 fonduri publice.
@@ -2629,10 +2629,10 @@ regulamente privind calitatea in constructii, cu modificarile si
 
 — 9.
 
-= he a |
+= he a /
 q
 
-|
+/
 
 Bagg pa hh tbh: aa
 iG} [ta] (eo) sez
@@ -2641,7 +2641,7 @@ iG} [ta] (eo) sez
 
 ## Pagina PDF 35
 
-MONITORUL OFICIAL AL ROMANIEI, PARTEA |, Nr. 311/12.V.2010
+MONITORUL OFICIAL AL ROMANIEI, PARTEA /, Nr. 311/12.V.2010
 
 36
 
@@ -2671,13 +2671,13 @@ Cost total
 
 faa amiecura SiS 892
 
-(4.1.2. | Structura de rezistenta 570.200 135.762
+(4.1.2. / Structura de rezistenta 570.200 135.762
 EL
 
 il i
-[ 4.3. | Utilaje, echipamente tehnologice si functionale cu montaj 42.361 10.086
+[ 4.3. / Utilaje, echipamente tehnologice si functionale cu montaj 42.361 10.086
 
-4 Utilaje fara montaj si echipamente de transport f -—- [| —- |
+4 Utilaje fara montaj si echipamente de transport f -—- [/ —- /
 4 i 13.623
 
 Capitolul/Subcapitolele de cheltuieli
@@ -2761,7 +2761,7 @@ Nr 2.14
 MINISTERUL EDUCATIEI, CERCETARII, GRADINITA CU 4 SALI DE GRUPA Indicativ:
 TINERETULUI $I SPORTULUI SCOST-02/MEdCTS
 STANDARD DE COST
-|. Preambul
+/. Preambul
 
 Standardul de cost constituie document de referinta, cu rol de ghidare in promovarea obiectivelor de investitii finantate din
 fonduri publice.
@@ -2841,7 +2841,7 @@ acoperisul este tip terasa necirculabila;
 
 ## Pagina PDF 38
 
-MONITORUL OFICIAL AL ROMANIEI, PARTEA |, Nr. 311/12.V.2010 39
+MONITORUL OFICIAL AL ROMANIEI, PARTEA /, Nr. 311/12.V.2010 39
 
 — pardoseli cu strat de uzura din PVC de trafic intens, gresie pe holuri si spatii umede;
 —util : energie electrica si apa prin racord la reteaua publica, incalzirea cu centrala termica proprie.
@@ -2889,7 +2889,7 @@ Plan parter
 
 ## Pagina PDF 39
 
-40 MONITORUL OFICIAL AL ROMANIEI, PARTEA |, Nr. 311/12.V.2010
+40 MONITORUL OFICIAL AL ROMANIEI, PARTEA /, Nr. 311/12.V.2010
 
 ectil
 
@@ -2916,8 +2916,8 @@ din care:
 
 7.020.286
 489.737
-357.101 | 85028
-7a447_| 41287
+357.101 / 85028
+7a447_/ 41287
 
 2.071 493
 11.415 2.718
@@ -2933,7 +2933,7 @@ Utilaje fara montaj si echipamente de transport
 Dotari 43.340 10.319
 
 Active necorporale
-Toran | 256455 _|
+Toran / 256455 _/
 
 Investitie de baza — cost total
 
@@ -2956,7 +2956,7 @@ accidente de munca si boli profesionale, republicata;
 
 ## Pagina PDF 40
 
-MONITORUL OFICIAL AL ROMANIEI, PARTEA |, Nr. 311/12.V.2010 4
+MONITORUL OFICIAL AL ROMANIEI, PARTEA /, Nr. 311/12.V.2010 4
 
 \V.2. Cost unitar
 
@@ -2972,7 +2972,7 @@ leifmpca
 Investitie de baza — cost unitar,
 din care:
 
-Constructii si instalatii (C+1) | seco | 395
+Constructii si instalatii (C+1) / seco / 395
 
 1.751
 
@@ -3013,8 +3013,8 @@ se justifica distinct in documentatia pentru aprobarea indicatorilor tehnico-eco
 ANEXA Nr. 2.12
 MINISTERUL EDUCATIEI, CERCETARII, CAMIN STUDENTESC Indicativ:
 TINERETULUI SI SPORTULUI SCOST-03/MEdCTS
-‘STANDARD DE COST |
-|. Preambul
+‘STANDARD DE COST /
+/. Preambul
 
 Standardul de cost constituie document de referinta, cu rol de ghidare in promovarea obiectivelor de investitii finantate din
 fonduri publice.
@@ -3049,7 +3049,7 @@ constructii.
 
 ## Pagina PDF 41
 
-42 MONITORUL OFICIAL AL ROMANIEI, PARTEA |, Nr. 311/12.V.2010
+42 MONITORUL OFICIAL AL ROMANIEI, PARTEA /, Nr. 311/12.V.2010
 
 lll. Obiectiv de referinta
 
@@ -3144,23 +3144,23 @@ Peony = 200 kPa
 
 ## Pagina PDF 42
 
-MONITORUL OFICIAL AL ROMANIEI, PARTEA |, Nr. 311/12.V.2010
+MONITORUL OFICIAL AL ROMANIEI, PARTEA /, Nr. 311/12.V.2010
 
 lll.4. Planuri si sectiuni caracteristice*)
 
 Plan parter
-dasalscan LOE IT OO° GOP ToO2® a |
+dasalscan LOE IT OO° GOP ToO2® a /
 3
 3 =H
-" Bee 17 00% | Isa 00m c sy bOny y TF 00m
+" Bee 17 00% / Isa 00m c sy bOny y TF 00m
 oi rs a= °17.00%p BS a
-a 2 || | is oe
+a 2 // / is oe
 “a Sie wis BOXA
 6
 Rue
 LZ) S Za 5
 Oo ra = oS 7 300] © _
-TRATOREDANERA 1 CAMERA 2 CAweRA 3 | BS37,
+TRATOREDANERA 1 CAMERA 2 CAweRA 3 / BS37,
 1% y Col
 3
 [e) Q¢ i
@@ -3179,7 +3179,7 @@ etaj
 4, Cheltuieli pentru investitia de baza,
 din care:
 
-1.430.815 | 840.670
+1.430.815 / 840.670
 
 MONITORUL OFICIAL AL ROMANIEI, PARTEA I, Nr. 311/12.V.2010
 Sectiune transversal
@@ -3297,7 +3297,7 @@ MINISTERUL SANATATII SCOST-01/MS
 
 STANDARD DE COST
 
-|. Preambul
+/. Preambul
 
 Standardul de cost constituie document de referinta, cu rol de ghidare in promovarea obiectivelor de investitii finantate din
 fonduri publice.
@@ -3369,9 +3369,9 @@ a posibilitate de variatie sporita;
 
 = conceptie statica si de dotare tehnica simpla si clara.
 
-Cladirea spitalului va fi prevazuta cu heliport, constructia-fundament necesara suprafetei de aterizare constand din profile |,
+Cladirea spitalului va fi prevazuta cu heliport, constructia-fundament necesara suprafetei de aterizare constand din profile /,
 iesite In consola (conform cerintelor statice). Pentru siguranta impotriva caderii, heliportul va fi imprejmuit cu o plasa de otel.
-Profilele | vor fi executate conic, iar la partea frontala vor fi fixate in placa de beton.
+Profilele / vor fi executate conic, iar la partea frontala vor fi fixate in placa de beton.
 
 In proiectarea cladirii s-au avut in vedere urmatoarele principii referitoare la structura de spital:
 
@@ -3401,7 +3401,7 @@ si ingrijirile medicale definitive pacientilor aflati in stare critica):
 3. departamentul de radiologie, imagistica si explorari functionale;
 
 4. servicii tehnico-gospodaresti: spalatorie centrala, depozit deseuri, bucatarie centrala, depozit central materiale, coloana
-ascensoare de serviciu, camera sistemului de management al cladirii (BMS), camera sistemelor si circuitelor |.T., centrala gaze
+ascensoare de serviciu, camera sistemului de management al cladirii (BMS), camera sistemelor si circuitelor /.T., centrala gaze
 medicale (aer comprimat, vacuum, N20, COz), camera tablou electric, central termica, camera instalatie de ventilatie si aer
 conditionat, camere tehnice si de intretinere a cladirii;
 
@@ -3424,7 +3424,7 @@ anexat, sterilizare centrala, vestiare centrale si grupuri sanitare personale, s
 
 ## Pagina PDF 46
 
-MONITORUL OFICIAL AL ROMANIEI, PARTEA |, Nr. 311/12.V.2010 47
+MONITORUL OFICIAL AL ROMANIEI, PARTEA /, Nr. 311/12.V.2010 47
 
 Nr. paturi: 786 paturi
 
@@ -3541,7 +3541,7 @@ euro*)
 
 4. Cheltuieli pentru investitia de baza,
 din care:
-1 Constructii si instalatii (C+!) 402.968.362 | 95.944.848
+1 Constructii si instalatii (C+!) 402.968.362 / 95.944.848
 108.801.4568
 
 Structura de rezistenta 161.187.344
@@ -3559,13 +3559,13 @@ Utilaje fara montaj si echipamente de transport
 
 24.926.872
 
-Dotari 129.464.429 | 30.824.864
+Dotari 129.464.429 / 30.824.864
 
 Active necorporale
 
 de baza — cost total
 
-637.125.653 | 151.696.584
+637.125.653 / 151.696.584
 
 *) 1 euro = 4,20 lei (curs luat in calcul la fundamentarea bugetului pentru anul 2010)
 
@@ -3613,7 +3613,7 @@ aprobata prin Hotararea Guvernului nr. 28/2008:
 
 ## Pagina PDF 50
 
-MONITORUL OFICIAL AL ROMANIEI, PARTEA |, Nr. 311/12.V.2010 51
+MONITORUL OFICIAL AL ROMANIEI, PARTEA /, Nr. 311/12.V.2010 51
 
 2. Pentru eficientizarea cheltuielilor din fonduri publice, pentru urmatoarele capitole/subcapitole de cheltuieli necuprinse
 in standardul de cost se iau in considerare urmatoarele niveluri maximale de cheltuieli, exprimate in procente, astfel:
@@ -3642,7 +3642,7 @@ MINISTERUL SANATATII SCOST-01/MS
 
 STANDARD DE COST
 
-|. Preambul
+/. Preambul
 
 Standardul de cost constituie document de referinta, cu rol de ghidare in promovarea obiectivelor de investitii finantate din
 fonduri publice.
@@ -3704,13 +3704,13 @@ Avantajele sunt urmatoarele:
 
 a conceptie statica si de dotare tehnica simpla.
 
-Cladirea spitalului este prevazuta cu heliport, constructia-fundament necesara suprafetei de aterizare constAnd din profile |,
+Cladirea spitalului este prevazuta cu heliport, constructia-fundament necesara suprafetei de aterizare constAnd din profile /,
 iesite in consola (conform cerintelor statice). Pentru siguranta impotriva caderii, heliportul va fi imprejmuit cu o plasa de otel.
-Profilele | vor fi executate conic, iar la partea frontala vor fi fixate in placa de beton.
+Profilele / vor fi executate conic, iar la partea frontala vor fi fixate in placa de beton.
 
 ## Pagina PDF 51
 
-52 MONITORUL OFICIAL AL ROMANIEI, PARTEA |, Nr. 311/12.V.2010
+52 MONITORUL OFICIAL AL ROMANIEI, PARTEA /, Nr. 311/12.V.2010
 
 In proiectarea cladirii s-au avut in vedere urmatoarele principii referitoare la structura de spital:
 
@@ -3740,7 +3740,7 @@ si ingrijirile medicale definitive pacientilor aflati in stare critica):
 3. departamentul de radiologie, imagistica si explorari functionale;
 
 4. servicii tehnico-gospodaresti: spalatorie centrala, depozit deseuri, bucatarie centrala, depozit central materiale, coloana
-ascensoare de serviciu, camera sistemului de management al cladirii (BMS), camera sistemelor si circuitelor |.T., central gaze
+ascensoare de serviciu, camera sistemului de management al cladirii (BMS), camera sistemelor si circuitelor /.T., central gaze
 medicale (aer comprimat, vacuum, NO, CO2), camera tablou electric, central termica, camera instalatie de ventilatie si aer
 conditionat, camere tehnice si de intretinere a cladirii;
 
@@ -3783,7 +3783,7 @@ Pentru pozitionarea planseului pe stalpii interiori s-a prevazut introducerea pr
 elemente perforate (barne de planseu gi ciuperci de otel tip Geilinger). La marginile libere ale
 planseelor (fatada si curte interioara) au fost ordonate grinzi parapet de beton armat.
 
-Raster constructie: | — 7,50 x 7,50 mca regula;
+Raster constructie: / — 7,50 x 7,50 mca regula;
 
 — campuri margine 7,70 m;
 — axe intermediare (deschideri) 3,75 m.
@@ -3793,7 +3793,7 @@ pentru asigurarea reducerii diferentelor de asezare si garantarea sigurantei max
 seism. Grosime placi 40 cm pana la 90 cm (in functie de incarcare si subsol). Grosime radier
 d=1/8 din deschiderea cea mai mare.
 
-Elemente sustinere: | — verticale — stalpi beton armat cu sectiunea de 40/40 cm.
+Elemente sustinere: / — verticale — stalpi beton armat cu sectiunea de 40/40 cm.
 
 Ill.3. Caracteristici esentiale de calcul
 
@@ -3807,7 +3807,7 @@ Cod de proiectare seismica
 
 ## Pagina PDF 52
 
-MONITORUL OFICIAL AL ROMANIEI, PARTEA |, Nr. 311/12.V.2010 53
+MONITORUL OFICIAL AL ROMANIEI, PARTEA /, Nr. 311/12.V.2010 53
 
 Clasa/Nivel de performanta
 
@@ -3846,7 +3846,7 @@ ats atm
 
 ## Pagina PDF 53
 
-54 MONITORUL OFICIAL AL ROMANIEI, PARTEA |, Nr. 311/12.V.2010
+54 MONITORUL OFICIAL AL ROMANIEI, PARTEA /, Nr. 311/12.V.2010
 
 IV. Cost investitie de baza
 \V.1. Cost total
@@ -3858,13 +3858,13 @@ Capitolul/Subcapitolul de cheltuieli
 
 Constructi si instalatii (C+1)
 Arhitectura
-[instal SCSCSCSCSCSCSCSCSCSCSCSCS C8 88G.ZI | T7.BHBLBTS |
+[instal SCSCSCSCSCSCSCSCSCSCSCSCS C8 88G.ZI / T7.BHBLBTS /
 
 [ Monta ug Wehneogies
 BMETTS
 [aa [Ui ra onal sechipamente devranspon
 TS6ETTS
-Active necorporale | —- [| = |
+Active necorporale / —- [/ = /
 
 Investitie de baz4 — cost total
 
@@ -3944,8 +3944,8 @@ CANALE DE IRIGATII
 
 MINISTERUL AGRICULTURII IMPERMEABILIZARE Indicativ:
 $1 DEZVOLTARI! RURALE SCOST-01/MADR
-STANDARD DE COST |
-|. Preambul
+STANDARD DE COST /
+/. Preambul
 
 Standardul de cost constituie document de referintd, cu rol de ghidare in promovarea obiectivelor de investitii finantate din
 fonduri publice.
@@ -3982,7 +3982,7 @@ imilare din punct de vedere tehnic obiectivului
 
 ## Pagina PDF 55
 
-56 MONITORUL OFICIAL AL ROMANIEI, PARTEA |, Nr. 311/12.V.2010
+56 MONITORUL OFICIAL AL ROMANIEI, PARTEA /, Nr. 311/12.V.2010
 
 lll. Obiectiv de referinta
 \IL.1. Prezentare generala
@@ -4058,13 +4058,13 @@ In nota sunt prezentate caracteristicile unitare ale pereului din dale din beton
 me kg
 
 Date de col befon arma Soe wore) =f = pow p=]
-Dall Plang Peon simp Pe [= |» |e | oor’ |» |
+Dall Plang Peon simp Pe [= /» /e / oor’ /» /
 
 NOTA
 
 PST TLE
 
-| oaapansbetnamat | | oaapansbetnamat | beton armat
+/ oaapansbetnamat / / oaapansbetnamat / beton armat
 
 ## Pagina PDF 56
 
@@ -4128,7 +4128,7 @@ Cod 766 (11,13 - 15) 05, Pane de object RPC OO
 
 Dale 6 cm
 
-| Dale 6 cm_
+/ Dale 6 cm_
 a Folie 0,8mm
 
 b=min0,5m
@@ -4137,7 +4137,7 @@ b=min0,5m
 
 ## Pagina PDF 57
 
-58 MONITORUL OFICIAL AL ROMANIEI, PARTEA |, Nr. 311/12.V.2010
+58 MONITORUL OFICIAL AL ROMANIEI, PARTEA /, Nr. 311/12.V.2010
 Canal secundar CS
 
 lll, CAPTUSELI DIN BETON SIMPLU HIDROTEHNIC C12/15 DE 10 cm GROSIME,
@@ -4151,7 +4151,7 @@ b. Cu ciment Pa 354cenusa de termocentrala, marca beton BH 200-CT-P4-G100
 Cod 766 (11,13 — 16) 07, Parte de obiect RP(C+H) 00
 
 Beton
-simplu  __}
+simplu __}
 C12/15
 
 Beton
@@ -4179,7 +4179,7 @@ Cost total
 din care:
 Constructii si instalatii (C+1) 660.441 157.248
 Impermeabilizare dale mari 660.441 157.248
-Montaj utilaje tehnologice | - [| - |
+Montaj utilaje tehnologice / - [/ - /
 
 Capitolul/Subcapitolul de cheltuieli
 
@@ -4191,7 +4191,7 @@ Investitie de baza — cost total 660.441 157.248
 
 ## Pagina PDF 58
 
-MONITORUL OFICIAL AL ROMANIEI, PARTEA |, Nr. 311/12.V.2010 59
+MONITORUL OFICIAL AL ROMANIEI, PARTEA /, Nr. 311/12.V.2010 59
 1V.1.2. Canal distributie CD
 
 Tabel IV.1.2 (valori informative)

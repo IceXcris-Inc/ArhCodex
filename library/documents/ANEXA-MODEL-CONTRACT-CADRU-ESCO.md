@@ -24,7 +24,7 @@ CAEN oe...
 prin Ordin al ministrului energiei, conform prevederilor art. 3 alin. (2) din Hotararea
 Guvernului nr. 1329/2023 pentru aprobarea_unor masuri necesare derulérii
 activitatii societatilor prestatoare de servicii de proiectare $i performanta
-energetica, publicata in Monitorul oficial al Romaniei, Partea |, nr. 1192 din 29
+energetica, publicata in Monitorul oficial al Romaniei, Partea /, nr. 1192 din 29
 decembrie 2023,reprezentata de [Dl/Dna] [*], in. calitate de [*],in calitate de
 furnizor al serviciilor de eficienta energetica ce vor fi implementate in baza
 prezentului Contract, denumit in continuare ,,Contractor“,
@@ -902,14 +902,14 @@ Economii garantate
 
 * Suma totala neta a
 Vector de Energie Perioada ‘de costurilor “ referinté
-Referinga* Perioada de Referinta* |
+Referinga* Perioada de Referinta* /
 Energie termica: [] MWh [*] RON
-Gaze naturale: |] MWh | [°] RON |
+Gaze naturale: /] MWh / [°] RON /
 Energie electrica: [*] MWh [*] RON
 Energie reactiva: []MVArh [*] RON
-| Nivelul de Referintaé: |... MWh | [*] RON
+/ Nivelul de Referintaé: /... MWh / [*] RON
 (energie activa)
-| Reducere de CO2 |
+/ Reducere de CO2 /
 
 * raportat la fiecare an contractual
 
@@ -1146,7 +1146,7 @@ a masurilor de crestere a eficientei energetice;
 e implementarea masurilor de crestere a eficientei energetice incluse in
 
 Oferta finala;
- participare la receptia la terminarea lucrarilor, alaturi de Beneficiar;
+participare la receptia la terminarea lucrarilor, alaturi de Beneficiar;
 i) furnizarea serviciilor de crestere a performantei energetice a obiectivelor;
 gestionarea eficientei energetice a obiectivelor, in termenii prevazuti in Contract;
 j) mentenanta preventiva $i corectiva a activelor aferente Contractului, in
@@ -1162,7 +1162,7 @@ t) monitorizarea si masurarea performantei. energetice obtinute; intocmirea
 anuala a rapoartelor de masurare si de verificare, in conformitate cu prevederile
 prezentului contract;
 
-m)  obtinerea certificatului_ de performanta energetica, dupa  aplicarea
+m) obtinerea certificatului_ de performanta energetica, dupa aplicarea
 interventiilor si masurilor de eficienté energetica si de crestere a performantei
 energetice a cladirilor;
 
@@ -1857,7 +1857,7 @@ garantia tehnica.
 (3) Rezilierea in timpul derularii fazelor de proiectare sau construire/executie nu
 atrage niciun fel de obligatii ale Beneficiarului fata. de Contractor, dar obliga
 Contractorul sa aduca la starea initial obiectivele afectate de lucrari, pe cheltuiala
-sa, conform  solicitarii Beneficiarului; in acest caz, Contratorul va achita
+sa, conform solicitarii Beneficiarului; in acest caz, Contratorul va achita
 Beneficiarului o despagubire in valoare egala cu contributia U.A.T. pana la data
 rezilierii.
 
@@ -2120,7 +2120,7 @@ pierderi sau daune pe care Beneficiarul le sufera, ca rezultatal performantei sl
 sau nerealizarea performantelor de catre Contractor in cadrul CPEn.
 
 (2) Categoriile de despagubiri pe care Beneficiarul le poate solicita:
-a)  deces sau vatamare corporala;
+a) deces sau vatamare corporala;
 
 b) pierderea sau deteriorarea proprietatii;
 
@@ -2361,7 +2361,7 @@ termenele de furnizare a serviciilor.
 
 ## Pagina PDF 41
 
-(3) Partile pot — transmite informatii  consultantilor lor, auditorilor,
+(3) Partile pot — transmite informatii consultantilor lor, auditorilor,
 subcontractantilor si furnizorilor care sunt obligati si-pastreze secretul, precum si
 informatiile pe care sunt obligati din punct de vedere legal sA.le transmita, ce sunt
 necesare pentru a obtine o autorizatie administrativa sau sunt necesare pentru
