@@ -11686,6 +11686,227 @@
       "assets": []
     },
     {
+      "id": "MC-001-6-2013-VOL1",
+      "title": "Mc 001/6-2013 — Parametrii climatici necesari determinării performanței energetice a clădirilor — Vol. 1 — Metodologie Cap. I–VI (p. 1–68)",
+      "category": "Normative",
+      "domain": "Performanță energetică clădiri și parametri climatici (MDLPA)",
+      "edition": "Sursă oficială digitală nativă MDLPA (M.Of. 561 bis/2013, Vol. 1 — Metodologie Cap. I–VI (p. 1–68))",
+      "legal_status": "Reglementare tehnică oficială (Ordin MDRAP nr. 2.210/2013)",
+      "legal_checked_at": "2026-12-25",
+      "integrity": "complet",
+      "path": "documents/MC-001-6-2013-VOL1.md",
+      "sha256": "b5e4f746f3e6cc47f77c5fd747a14764aacc26c67d8158cb056441c1dc0529d5",
+      "source_url": "https://www.mdlpa.ro/userfiles/reglementari/Domeniul_XXVII/27_11_MC_001_6_2013.pdf",
+      "redistribution": "approved",
+      "rights_evidence": "Art. 9 lit. b) din Legea 8/1996; reglementare tehnică oficială publică (Ordin MDRAP nr. 2.210/26.06.2013, M.Of. nr. 561 și 561 bis/04.09.2013). Pregătit pentru recepție owner la 25.12.2026 (Admin #49).",
+      "assets": [
+        {
+          "path": "documents/MC-001-6-2013-VOL1/p12.png",
+          "sha256": "f763b98c403caa338b43c93b65d740911ef7fe36fa8380e38f648f41366f59c6",
+          "rights_evidence": "Art. 9 lit. b) din Legea 8/1996; reglementare tehnică oficială publică (Ordin MDRAP nr. 2.210/26.06.2013, M.Of. nr. 561 și 561 bis/04.09.2013). Pregătit pentru recepție owner la 25.12.2026 (Admin #49)."
+        },
+        {
+          "path": "documents/MC-001-6-2013-VOL1/p58.png",
+          "sha256": "e63dc2d4cce434d4932446648919a161a9c3ba8c12ae7d099b5e6349ab022e86",
+          "rights_evidence": "Art. 9 lit. b) din Legea 8/1996; reglementare tehnică oficială publică (Ordin MDRAP nr. 2.210/26.06.2013, M.Of. nr. 561 și 561 bis/04.09.2013). Pregătit pentru recepție owner la 25.12.2026 (Admin #49)."
+        },
+        {
+          "path": "documents/MC-001-6-2013-VOL1/p59.png",
+          "sha256": "a31c833b293ddf6f08b00faabd9185f4174a7b806798ddbdc1874fc8e2e953d1",
+          "rights_evidence": "Art. 9 lit. b) din Legea 8/1996; reglementare tehnică oficială publică (Ordin MDRAP nr. 2.210/26.06.2013, M.Of. nr. 561 și 561 bis/04.09.2013). Pregătit pentru recepție owner la 25.12.2026 (Admin #49)."
+        },
+        {
+          "path": "documents/MC-001-6-2013-VOL1/p60.png",
+          "sha256": "259ee337067a51384d08ac06dbf459cc167e7791dd34d1c4eb53b7c123c666b0",
+          "rights_evidence": "Art. 9 lit. b) din Legea 8/1996; reglementare tehnică oficială publică (Ordin MDRAP nr. 2.210/26.06.2013, M.Of. nr. 561 și 561 bis/04.09.2013). Pregătit pentru recepție owner la 25.12.2026 (Admin #49)."
+        },
+        {
+          "path": "documents/MC-001-6-2013-VOL1/p61.png",
+          "sha256": "5345dca4d3da1a7498575ab7fdfdf8f58dffbfe009931df4b5dea1e72b2006a4",
+          "rights_evidence": "Art. 9 lit. b) din Legea 8/1996; reglementare tehnică oficială publică (Ordin MDRAP nr. 2.210/26.06.2013, M.Of. nr. 561 și 561 bis/04.09.2013). Pregătit pentru recepție owner la 25.12.2026 (Admin #49)."
+        },
+        {
+          "path": "documents/MC-001-6-2013-VOL1/p62.png",
+          "sha256": "20d75a59c8c5be980de9db3b6be4dc08f538177aafb4289d4838ce1ed3f2c460",
+          "rights_evidence": "Art. 9 lit. b) din Legea 8/1996; reglementare tehnică oficială publică (Ordin MDRAP nr. 2.210/26.06.2013, M.Of. nr. 561 și 561 bis/04.09.2013). Pregătit pentru recepție owner la 25.12.2026 (Admin #49)."
+        },
+        {
+          "path": "documents/MC-001-6-2013-VOL1/p63.png",
+          "sha256": "8d2b000d320b1a237c221f9af07d87747af7597a956f244213961f506bb6d6c5",
+          "rights_evidence": "Art. 9 lit. b) din Legea 8/1996; reglementare tehnică oficială publică (Ordin MDRAP nr. 2.210/26.06.2013, M.Of. nr. 561 și 561 bis/04.09.2013). Pregătit pentru recepție owner la 25.12.2026 (Admin #49)."
+        },
+        {
+          "path": "documents/MC-001-6-2013-VOL1/p64.png",
+          "sha256": "c3912eb3a999c851526211a7a2dda6572b9939098fb919b1adc8cc01dddf14e6",
+          "rights_evidence": "Art. 9 lit. b) din Legea 8/1996; reglementare tehnică oficială publică (Ordin MDRAP nr. 2.210/26.06.2013, M.Of. nr. 561 și 561 bis/04.09.2013). Pregătit pentru recepție owner la 25.12.2026 (Admin #49)."
+        },
+        {
+          "path": "documents/MC-001-6-2013-VOL1/p65.png",
+          "sha256": "4d3819d13257ab1d0df444029da64522ad9b8d831d2f416f05f29d3579037f2f",
+          "rights_evidence": "Art. 9 lit. b) din Legea 8/1996; reglementare tehnică oficială publică (Ordin MDRAP nr. 2.210/26.06.2013, M.Of. nr. 561 și 561 bis/04.09.2013). Pregătit pentru recepție owner la 25.12.2026 (Admin #49)."
+        },
+        {
+          "path": "documents/MC-001-6-2013-VOL1/p66.png",
+          "sha256": "c40a1c40e53ceefc82adf7991169eee97192e28269e5643c1643a348d44f0677",
+          "rights_evidence": "Art. 9 lit. b) din Legea 8/1996; reglementare tehnică oficială publică (Ordin MDRAP nr. 2.210/26.06.2013, M.Of. nr. 561 și 561 bis/04.09.2013). Pregătit pentru recepție owner la 25.12.2026 (Admin #49)."
+        },
+        {
+          "path": "documents/MC-001-6-2013-VOL1/p67.png",
+          "sha256": "001c52c15d6824b58cb767ac79c9468bf6eb1c8002ba4e40813c621e2104017c",
+          "rights_evidence": "Art. 9 lit. b) din Legea 8/1996; reglementare tehnică oficială publică (Ordin MDRAP nr. 2.210/26.06.2013, M.Of. nr. 561 și 561 bis/04.09.2013). Pregătit pentru recepție owner la 25.12.2026 (Admin #49)."
+        },
+        {
+          "path": "documents/MC-001-6-2013-VOL1/p68.png",
+          "sha256": "b11a6ae7569f31db4db7f5132ed50e5c4b272c4bb90edbb03cdd1bb8ea72ab87",
+          "rights_evidence": "Art. 9 lit. b) din Legea 8/1996; reglementare tehnică oficială publică (Ordin MDRAP nr. 2.210/26.06.2013, M.Of. nr. 561 și 561 bis/04.09.2013). Pregătit pentru recepție owner la 25.12.2026 (Admin #49)."
+        }
+      ]
+    },
+    {
+      "id": "MC-001-6-2013-VOL10",
+      "title": "Mc 001/6-2013 — Parametrii climatici necesari determinării performanței energetice a clădirilor — Vol. 10 — Date climatice și tabele Timișoara (p. 2333–2615)",
+      "category": "Normative",
+      "domain": "Performanță energetică clădiri și parametri climatici (MDLPA)",
+      "edition": "Sursă oficială digitală nativă MDLPA (M.Of. 561 bis/2013, Vol. 10 — Date climatice și tabele Timișoara (p. 2333–2615))",
+      "legal_status": "Reglementare tehnică oficială (Ordin MDRAP nr. 2.210/2013)",
+      "legal_checked_at": "2026-12-25",
+      "integrity": "complet",
+      "path": "documents/MC-001-6-2013-VOL10.md",
+      "sha256": "d9fbc26446146aee4730bee022c21b4618768cfe031df9a21aff7b26d85103a9",
+      "source_url": "https://www.mdlpa.ro/userfiles/reglementari/Domeniul_XXVII/27_11_MC_001_6_2013.pdf",
+      "redistribution": "approved",
+      "rights_evidence": "Art. 9 lit. b) din Legea 8/1996; reglementare tehnică oficială publică (Ordin MDRAP nr. 2.210/26.06.2013, M.Of. nr. 561 și 561 bis/04.09.2013). Pregătit pentru recepție owner la 25.12.2026 (Admin #49).",
+      "assets": []
+    },
+    {
+      "id": "MC-001-6-2013-VOL2",
+      "title": "Mc 001/6-2013 — Parametrii climatici necesari determinării performanței energetice a clădirilor — Vol. 2 — Date climatice și tabele București (p. 69–351)",
+      "category": "Normative",
+      "domain": "Performanță energetică clădiri și parametri climatici (MDLPA)",
+      "edition": "Sursă oficială digitală nativă MDLPA (M.Of. 561 bis/2013, Vol. 2 — Date climatice și tabele București (p. 69–351))",
+      "legal_status": "Reglementare tehnică oficială (Ordin MDRAP nr. 2.210/2013)",
+      "legal_checked_at": "2026-12-25",
+      "integrity": "complet",
+      "path": "documents/MC-001-6-2013-VOL2.md",
+      "sha256": "e5c8e9a7eed09e675bec0de76bce0139f686b0b73710fe8b49843944029b20c7",
+      "source_url": "https://www.mdlpa.ro/userfiles/reglementari/Domeniul_XXVII/27_11_MC_001_6_2013.pdf",
+      "redistribution": "approved",
+      "rights_evidence": "Art. 9 lit. b) din Legea 8/1996; reglementare tehnică oficială publică (Ordin MDRAP nr. 2.210/26.06.2013, M.Of. nr. 561 și 561 bis/04.09.2013). Pregătit pentru recepție owner la 25.12.2026 (Admin #49).",
+      "assets": []
+    },
+    {
+      "id": "MC-001-6-2013-VOL3",
+      "title": "Mc 001/6-2013 — Parametrii climatici necesari determinării performanței energetice a clădirilor — Vol. 3 — Date climatice și tabele Brașov (p. 352–634)",
+      "category": "Normative",
+      "domain": "Performanță energetică clădiri și parametri climatici (MDLPA)",
+      "edition": "Sursă oficială digitală nativă MDLPA (M.Of. 561 bis/2013, Vol. 3 — Date climatice și tabele Brașov (p. 352–634))",
+      "legal_status": "Reglementare tehnică oficială (Ordin MDRAP nr. 2.210/2013)",
+      "legal_checked_at": "2026-12-25",
+      "integrity": "complet",
+      "path": "documents/MC-001-6-2013-VOL3.md",
+      "sha256": "574df9f1b51271bcabc81644516c67408951853516e85fc7a4830894062038ca",
+      "source_url": "https://www.mdlpa.ro/userfiles/reglementari/Domeniul_XXVII/27_11_MC_001_6_2013.pdf",
+      "redistribution": "approved",
+      "rights_evidence": "Art. 9 lit. b) din Legea 8/1996; reglementare tehnică oficială publică (Ordin MDRAP nr. 2.210/26.06.2013, M.Of. nr. 561 și 561 bis/04.09.2013). Pregătit pentru recepție owner la 25.12.2026 (Admin #49).",
+      "assets": []
+    },
+    {
+      "id": "MC-001-6-2013-VOL4",
+      "title": "Mc 001/6-2013 — Parametrii climatici necesari determinării performanței energetice a clădirilor — Vol. 4 — Date climatice și tabele Cluj-Napoca (p. 635–917)",
+      "category": "Normative",
+      "domain": "Performanță energetică clădiri și parametri climatici (MDLPA)",
+      "edition": "Sursă oficială digitală nativă MDLPA (M.Of. 561 bis/2013, Vol. 4 — Date climatice și tabele Cluj-Napoca (p. 635–917))",
+      "legal_status": "Reglementare tehnică oficială (Ordin MDRAP nr. 2.210/2013)",
+      "legal_checked_at": "2026-12-25",
+      "integrity": "complet",
+      "path": "documents/MC-001-6-2013-VOL4.md",
+      "sha256": "be2dcc3f4bc5fcb1606d9d6cecfeeedadeb191a9342e632e4858cb879f17013e",
+      "source_url": "https://www.mdlpa.ro/userfiles/reglementari/Domeniul_XXVII/27_11_MC_001_6_2013.pdf",
+      "redistribution": "approved",
+      "rights_evidence": "Art. 9 lit. b) din Legea 8/1996; reglementare tehnică oficială publică (Ordin MDRAP nr. 2.210/26.06.2013, M.Of. nr. 561 și 561 bis/04.09.2013). Pregătit pentru recepție owner la 25.12.2026 (Admin #49).",
+      "assets": []
+    },
+    {
+      "id": "MC-001-6-2013-VOL5",
+      "title": "Mc 001/6-2013 — Parametrii climatici necesari determinării performanței energetice a clădirilor — Vol. 5 — Date climatice și tabele Constanța (p. 918–1200)",
+      "category": "Normative",
+      "domain": "Performanță energetică clădiri și parametri climatici (MDLPA)",
+      "edition": "Sursă oficială digitală nativă MDLPA (M.Of. 561 bis/2013, Vol. 5 — Date climatice și tabele Constanța (p. 918–1200))",
+      "legal_status": "Reglementare tehnică oficială (Ordin MDRAP nr. 2.210/2013)",
+      "legal_checked_at": "2026-12-25",
+      "integrity": "complet",
+      "path": "documents/MC-001-6-2013-VOL5.md",
+      "sha256": "736b5d3f87407268c9cc30644937761ae1d357430485500788046c83bfd8f869",
+      "source_url": "https://www.mdlpa.ro/userfiles/reglementari/Domeniul_XXVII/27_11_MC_001_6_2013.pdf",
+      "redistribution": "approved",
+      "rights_evidence": "Art. 9 lit. b) din Legea 8/1996; reglementare tehnică oficială publică (Ordin MDRAP nr. 2.210/26.06.2013, M.Of. nr. 561 și 561 bis/04.09.2013). Pregătit pentru recepție owner la 25.12.2026 (Admin #49).",
+      "assets": []
+    },
+    {
+      "id": "MC-001-6-2013-VOL6",
+      "title": "Mc 001/6-2013 — Parametrii climatici necesari determinării performanței energetice a clădirilor — Vol. 6 — Date climatice și tabele Craiova (p. 1201–1483)",
+      "category": "Normative",
+      "domain": "Performanță energetică clădiri și parametri climatici (MDLPA)",
+      "edition": "Sursă oficială digitală nativă MDLPA (M.Of. 561 bis/2013, Vol. 6 — Date climatice și tabele Craiova (p. 1201–1483))",
+      "legal_status": "Reglementare tehnică oficială (Ordin MDRAP nr. 2.210/2013)",
+      "legal_checked_at": "2026-12-25",
+      "integrity": "complet",
+      "path": "documents/MC-001-6-2013-VOL6.md",
+      "sha256": "087851f7ec3fa005bdea74fd2cd55b4c6aa177edc4ce52c5d9ed09265eeb9497",
+      "source_url": "https://www.mdlpa.ro/userfiles/reglementari/Domeniul_XXVII/27_11_MC_001_6_2013.pdf",
+      "redistribution": "approved",
+      "rights_evidence": "Art. 9 lit. b) din Legea 8/1996; reglementare tehnică oficială publică (Ordin MDRAP nr. 2.210/26.06.2013, M.Of. nr. 561 și 561 bis/04.09.2013). Pregătit pentru recepție owner la 25.12.2026 (Admin #49).",
+      "assets": []
+    },
+    {
+      "id": "MC-001-6-2013-VOL7",
+      "title": "Mc 001/6-2013 — Parametrii climatici necesari determinării performanței energetice a clădirilor — Vol. 7 — Date climatice și tabele Deva (p. 1484–1766)",
+      "category": "Normative",
+      "domain": "Performanță energetică clădiri și parametri climatici (MDLPA)",
+      "edition": "Sursă oficială digitală nativă MDLPA (M.Of. 561 bis/2013, Vol. 7 — Date climatice și tabele Deva (p. 1484–1766))",
+      "legal_status": "Reglementare tehnică oficială (Ordin MDRAP nr. 2.210/2013)",
+      "legal_checked_at": "2026-12-25",
+      "integrity": "complet",
+      "path": "documents/MC-001-6-2013-VOL7.md",
+      "sha256": "62c21e378eca935db41d592500338a0b1a657ff21204624fff65ec12e37ceca3",
+      "source_url": "https://www.mdlpa.ro/userfiles/reglementari/Domeniul_XXVII/27_11_MC_001_6_2013.pdf",
+      "redistribution": "approved",
+      "rights_evidence": "Art. 9 lit. b) din Legea 8/1996; reglementare tehnică oficială publică (Ordin MDRAP nr. 2.210/26.06.2013, M.Of. nr. 561 și 561 bis/04.09.2013). Pregătit pentru recepție owner la 25.12.2026 (Admin #49).",
+      "assets": []
+    },
+    {
+      "id": "MC-001-6-2013-VOL8",
+      "title": "Mc 001/6-2013 — Parametrii climatici necesari determinării performanței energetice a clădirilor — Vol. 8 — Date climatice și tabele Galați (p. 1767–2049)",
+      "category": "Normative",
+      "domain": "Performanță energetică clădiri și parametri climatici (MDLPA)",
+      "edition": "Sursă oficială digitală nativă MDLPA (M.Of. 561 bis/2013, Vol. 8 — Date climatice și tabele Galați (p. 1767–2049))",
+      "legal_status": "Reglementare tehnică oficială (Ordin MDRAP nr. 2.210/2013)",
+      "legal_checked_at": "2026-12-25",
+      "integrity": "complet",
+      "path": "documents/MC-001-6-2013-VOL8.md",
+      "sha256": "a1e88618a0fbeb0256d42e4b53169aff496cded5b1b1214ca388ddadcdf4843d",
+      "source_url": "https://www.mdlpa.ro/userfiles/reglementari/Domeniul_XXVII/27_11_MC_001_6_2013.pdf",
+      "redistribution": "approved",
+      "rights_evidence": "Art. 9 lit. b) din Legea 8/1996; reglementare tehnică oficială publică (Ordin MDRAP nr. 2.210/26.06.2013, M.Of. nr. 561 și 561 bis/04.09.2013). Pregătit pentru recepție owner la 25.12.2026 (Admin #49).",
+      "assets": []
+    },
+    {
+      "id": "MC-001-6-2013-VOL9",
+      "title": "Mc 001/6-2013 — Parametrii climatici necesari determinării performanței energetice a clădirilor — Vol. 9 — Date climatice și tabele Iași (p. 2050–2332)",
+      "category": "Normative",
+      "domain": "Performanță energetică clădiri și parametri climatici (MDLPA)",
+      "edition": "Sursă oficială digitală nativă MDLPA (M.Of. 561 bis/2013, Vol. 9 — Date climatice și tabele Iași (p. 2050–2332))",
+      "legal_status": "Reglementare tehnică oficială (Ordin MDRAP nr. 2.210/2013)",
+      "legal_checked_at": "2026-12-25",
+      "integrity": "complet",
+      "path": "documents/MC-001-6-2013-VOL9.md",
+      "sha256": "8a794633837432d612fac08b17d0db96b042cff8175613fb4fab419b7d4bf9ac",
+      "source_url": "https://www.mdlpa.ro/userfiles/reglementari/Domeniul_XXVII/27_11_MC_001_6_2013.pdf",
+      "redistribution": "approved",
+      "rights_evidence": "Art. 9 lit. b) din Legea 8/1996; reglementare tehnică oficială publică (Ordin MDRAP nr. 2.210/26.06.2013, M.Of. nr. 561 și 561 bis/04.09.2013). Pregătit pentru recepție owner la 25.12.2026 (Admin #49).",
+      "assets": []
+    },
+    {
       "id": "MDLPA-365-67CEE96AB45B8532761620",
       "title": "MDLPA P 118-2025 Normativ securitate la incendiu (DOCX oficial)",
       "category": "Normative",
