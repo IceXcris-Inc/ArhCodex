@@ -1,14 +1,16 @@
 name: ci
-# This public project never evaluates an external pull request on the VPS pool.
+# This repository is public, so its jobs run only on GitHub-hosted runners, never on the organization's own machines.
 # Organization branches are tested on push; maintainers can promote an external patch onto a trusted branch.
+# pages.yml calls this workflow before it publishes the site.
 on:
   push:
+  workflow_call:
 permissions:
   contents: read
 jobs:
   ci:
     if: github.repository == 'IceXcris-Inc/ArhCodex'
-    runs-on: [self-hosted, icexcris-ci, icexcris-vps]
+    runs-on: ubuntu-latest
     container:
       image: python:3.12-slim-bookworm@sha256:44cf1793efa7c7a476bb0f2cff81443f4a072c90c1cb127e2924933daa3e8c64
     timeout-minutes: 15
@@ -16,25 +18,23 @@ jobs:
       run:
         shell: bash
     steps:
-      - name: Verify VPS and install tools in the ephemeral container
+      - name: Install tools in the ephemeral container
         run: |
           set -euo pipefail
-          case "$RUNNER_NAME" in icexcris-vps-01|icexcris-vps-02|icexcris-vps-03) ;; *) exit 1 ;; esac
-          printf 'Running ordinary CI on %s\n' "$RUNNER_NAME"
           apt-get update -qq
           apt-get install -y --no-install-recommends git ca-certificates curl xz-utils jq
           curl -fsSLo /tmp/node.tar.xz https://nodejs.org/dist/v24.18.0/node-v24.18.0-linux-x64.tar.xz
           echo '55aa7153f9d88f28d765fcdad5ae6945b5c0f98a36881703817e4c450fa76742  /tmp/node.tar.xz' | sha256sum -c -
           tar -xJf /tmp/node.tar.xz -C /opt
           echo /opt/node-v24.18.0-linux-x64/bin >> "$GITHUB_PATH"
-          # Runners keep the workspace between jobs. A leftover sparse setting survives actions/checkout and hides files.
-          if [ -f .git/config ]; then git config --file .git/config --unset-all core.sparseCheckout || true; fi
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:
           ref: ${{ github.sha }}
           persist-credentials: false
       - run: |
           set -euo pipefail
+          # The job container runs as root; a runner may own the workspace as another user.
+          git config --global --add safe.directory "$GITHUB_WORKSPACE"
           test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
           node --version | grep -Fxq v24.18.0
           python3 -m pip install -r requirements-web.txt

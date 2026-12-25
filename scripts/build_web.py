@@ -31,6 +31,13 @@ CREDENTIAL = re.compile(
     rb"|(?:AKIA|ASIA)[A-Z0-9]{16}|sk-(?:proj-|svcacct-)?[A-Za-z0-9_-]{32,})(?![A-Za-z0-9_-])"
 )
 
+# Fields, names and folders that exist only in private working material.
+# shortcut: finds copied private records and manifests, not reworded text; editorial approval stays necessary.
+PRIVATE = re.compile(
+    rb"^(?:ultima_verificare|cuvinte_cheie|integritate):"
+    rb'|"(?:distribution|publication)_authorized"|"independent_qa"'
+    rb"|ArhCodex-Admin|(?:publication-reviews|import-reviews|Publication-Candidates)/", re.M)
+
 def sha(data):
     return hashlib.sha256(data).hexdigest()
 
@@ -92,6 +99,8 @@ def build(output):
         files[name] = data
     add_readers(files, docs)
     files = dict(sorted(files.items()))
+    for name, data in files.items():
+        require(PRIVATE.search(name.encode() + b"\n" + data) is None, f"Private working material in public file: {name}")
     with zipfile.ZipFile(output, "x", compression=zipfile.ZIP_DEFLATED) as z:
         for name, data in files.items():
             info = zipfile.ZipInfo(name, (1980, 1, 1, 0, 0, 0))
