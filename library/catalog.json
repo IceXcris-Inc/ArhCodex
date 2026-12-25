@@ -6027,11 +6027,17 @@
       "legal_checked_at": "2026-12-24",
       "integrity": "complet",
       "path": "documents/GP-046-1999.md",
-      "sha256": "330e8d2b9915e5c7ad49710571aa1b4ed0439dc914e79dfe5faee4b76c49994e",
+      "sha256": "44cbc3d27e5c1b9c17763a2fe5a579c920e8df6d3bf7c8f75adc3607cb116c9d",
       "source_url": "https://www.mdlpa.ro/userfiles/reglementari/Domeniul_XXVI/26_30_36_GP_046_1999.pdf",
       "redistribution": "approved",
       "rights_evidence": "Art. 9 lit. b) din Legea 8/1996; reglementare tehnică oficială. Publicare aprobată de proprietar la 23.12.2026 (Admin #49).",
-      "assets": []
+      "assets": [
+        {
+          "path": "documents/GP-046-1999/source.pdf",
+          "sha256": "ae3d03f9a4fe0c7c7f481c8b99148b3b966899aaa8f29d66fd96b1df5d80de4a",
+          "rights_evidence": "PDF oficial MDLPA, indicativ GP 046-99, preluat din URL-ul oficial indicat în catalog. Reproducerea exactă a documentului a fost aprobată de proprietar la 23.12.2026 (Admin #49)."
+        }
+      ]
     },
     {
       "id": "GP-051-2000",
