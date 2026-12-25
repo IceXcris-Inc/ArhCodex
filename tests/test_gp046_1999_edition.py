@@ -46,6 +46,15 @@ class TestGp0461999Edition(unittest.TestCase):
         pages = re.findall(r"(?m)^## PDF p\. (\d+)$", text)
         self.assertEqual(pages, [str(n) for n in range(1, 49)])
 
+    def test_appendix_1_reference_list_page_31_is_complete_and_ordered(self):
+        text = (ROOT / "library" / "documents" / "GP-046-1999.md").read_text(encoding="utf-8")
+        page = text.split("## PDF p. 31\n", 1)[1].split("## PDF p. 32\n", 1)[0]
+        numbers = [int(x) for x in re.findall(r"(?m)^- \*\*(\d+)\. (?:STAS|SR)", page)]
+        self.assertEqual(numbers, list(range(23, 46)) + list(range(48, 87)))
+        self.assertIn("inclusiv saltul de la 45 la 48", page)
+        self.assertIn("STAS 10028/1-88", page)
+        self.assertIn("SR 13353-1", page)
+
     def test_ocr_review_warning_is_explicit(self):
         cat = json.loads(CATALOG_PATH.read_text(encoding="utf-8"))
         docs = {d["id"]: d for d in (cat if isinstance(cat, list) else cat["documents"])}
