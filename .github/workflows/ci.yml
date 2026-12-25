@@ -35,6 +35,8 @@ jobs:
           persist-credentials: false
       - run: |
           set -euo pipefail
+          # The job container runs as root; a runner may own the workspace as another user.
+          git config --global --add safe.directory "$GITHUB_WORKSPACE"
           test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
           node --version | grep -Fxq v24.18.0
           python3 -m pip install -r requirements-web.txt
