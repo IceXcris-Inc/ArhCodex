@@ -11695,11 +11695,16 @@
       "legal_checked_at": "2026-12-25",
       "integrity": "complet",
       "path": "documents/MC-001-6-2013-VOL1.md",
-      "sha256": "0b98f738459849153ee2d4a8cd802d0a49b1ab99ab1f3f6e2028bd444c4d806f",
+      "sha256": "5cf4f4bb4c1562d91dcb0d6056ab7015f6646fd38960b4dd2e4b69e8a6033947",
       "source_url": "https://www.mdlpa.ro/userfiles/reglementari/Domeniul_XXVII/27_11_MC_001_6_2013.pdf",
       "redistribution": "approved",
       "rights_evidence": "Art. 9 lit. b) din Legea 8/1996; reglementare tehnică oficială publică (Ordin MDRAP nr. 2.210/26.06.2013, M.Of. nr. 561 și 561 bis/04.09.2013). Pregătit pentru recepție owner la 25.12.2026 (Admin #49).",
       "assets": [
+        {
+          "path": "documents/MC-001-6-2013-VOL1/p07.png",
+          "sha256": "f5868da32a1b50b14abfd6c4ae39ee93b8472ff7f97c2da952c58b7d97ddab9d",
+          "rights_evidence": "Art. 9 lit. b) din Legea 8/1996; reglementare tehnică oficială publică (Ordin MDRAP nr. 2.210/26.06.2013, M.Of. nr. 561 și 561 bis/04.09.2013). Pregătit pentru recepție owner la 25.12.2026 (Admin #49)."
+        },
         {
           "path": "documents/MC-001-6-2013-VOL1/p12.png",
           "sha256": "f763b98c403caa338b43c93b65d740911ef7fe36fa8380e38f648f41366f59c6",
