@@ -1,0 +1,37 @@
+import hashlib
+import json
+import pathlib
+import unittest
+
+ROOT = pathlib.Path(__file__).resolve().parent.parent
+CATALOG_PATH = ROOT / "library" / "catalog.json"
+
+
+class TestGp0461999Edition(unittest.TestCase):
+    def test_gp046_1999_identity_and_clean_ocr(self):
+        cat = json.loads(CATALOG_PATH.read_text(encoding="utf-8"))
+        docs = {d["id"]: d for d in (cat if isinstance(cat, list) else cat["documents"])}
+
+        self.assertIn("GP-046-1999", docs)
+        self.assertNotIn("GP-046-1998", docs, "GP-046-1998 must not alias the GP 046-99 (1999) PDF")
+
+        entry = docs["GP-046-1999"]
+        self.assertEqual(
+            entry["source_url"],
+            "https://www.mdlpa.ro/userfiles/reglementari/Domeniul_XXVI/26_30_36_GP_046_1999.pdf",
+        )
+        md_path = ROOT / "library" / entry["path"]
+        raw = md_path.read_bytes()
+        self.assertEqual(hashlib.sha256(raw).hexdigest(), entry["sha256"])
+        self.assertNotIn(b"\r\n", raw, "GP-046-1999.md must use LF line endings")
+
+        text = raw.decode("utf-8")
+        head = "\n".join(text.splitlines()[:35])
+        self.assertIn("INDICATIV GP 046 - 99", head)
+        self.assertIn("GHID DE PROIECTARE ȘI EXECUȚIE", head)
+        self.assertNotIn("GHIO DE PROIECTARE $1 EXE UTIE", head)
+        self.assertIn("ae3d03f9a4fe0c7c7f481c8b99148b3b966899aaa8f29d66fd96b1df5d80de4a", head)
+
+
+if __name__ == "__main__":
+    unittest.main()
