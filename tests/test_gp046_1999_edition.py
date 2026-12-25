@@ -59,6 +59,7 @@ class TestGp0461999Edition(unittest.TestCase):
         text = (ROOT / "library" / entry["path"]).read_text(encoding="utf-8")
         self.assertIn("Atenționare OCR", text)
         self.assertIn("PDF-ul oficial", text)
+        self.assertFalse(re.search(r"(?m)^\s*\|.*\|\s*$", text), "OCR pipe art must not be parsed as a Markdown table")
 
 
 if __name__ == "__main__":
