@@ -21801,32 +21801,514 @@
       "title": "Ghid de bune practici privind măsuri de adaptare aplicabile clădirilor existente și clădirilor noi, situate în zone inundabile",
       "category": "Ghiduri",
       "domain": "Protecție la inundații",
-      "edition": "Sursă digitală nativă (DIGITAL_80p, RTC-11-2022.pdf)",
+      "edition": "Ordinul MDLPA nr. 2222/13.10.2023 (M.Of. Partea I, nr. 949 și nr. 949 bis din 20.10.2023)",
       "legal_status": "Reproducere din sursă digitală oficială cu rol consultativ. Verificați modificările ulterioare.",
       "legal_checked_at": "2026-12-24",
       "integrity": "complet",
       "path": "documents/RTC-11-2022.md",
-      "sha256": "46b509efc119dd26412c8d2414ded0958978cecad50b0e15972ccd3765c36136",
-      "source_url": "https://inundatii.ro",
+      "sha256": "a71d26fa0c5a32f8ab654c93e41ccb1abd5b1c5e426e415663d5d870af50f1af",
+      "source_url": "https://www.mdlpa.ro/uploads/articole/attachments/654a002f8456f024781137.docx",
       "redistribution": "approved",
       "rights_evidence": "Art. 9 lit. b) din Legea 8/1996; act normativ / reglementare tehnică oficială. Publicare aprobată de proprietar la 23.12.2026 (Admin #49).",
-      "assets": []
+      "assets": [
+        {
+          "path": "documents/RTC-11-2022/image1.jpeg",
+          "sha256": "ff15fd17357c430753cfdff6245244ecfaa92d7e1c3fedc4ff7477f10631d3ac",
+          "rights_evidence": "Imagine integrată în documentul oficial MDLPA RTC-11-2022 (RTC-11-2022-original.docx); reproducere a anexei/ilustrației documentului. Publicarea pachetului exact aprobată de proprietar la 23.12.2026 (Admin #49)."
+        },
+        {
+          "path": "documents/RTC-11-2022/image2.jpeg",
+          "sha256": "be347321028a466080499dcc00e4e14b964182055a6cc006604e82b80589e456",
+          "rights_evidence": "Imagine integrată în documentul oficial MDLPA RTC-11-2022 (RTC-11-2022-original.docx); reproducere a anexei/ilustrației documentului. Publicarea pachetului exact aprobată de proprietar la 23.12.2026 (Admin #49)."
+        },
+        {
+          "path": "documents/RTC-11-2022/image3.jpeg",
+          "sha256": "809d78c3707f821483cfe650457faa3eb7cae7ccaae703aa1d243f9674d623fb",
+          "rights_evidence": "Imagine integrată în documentul oficial MDLPA RTC-11-2022 (RTC-11-2022-original.docx); reproducere a anexei/ilustrației documentului. Publicarea pachetului exact aprobată de proprietar la 23.12.2026 (Admin #49)."
+        },
+        {
+          "path": "documents/RTC-11-2022/image4.jpeg",
+          "sha256": "f70753a62df50c4dfe601d0df515daefa66cc1b1d67d9f24ab48f2ba132df2ed",
+          "rights_evidence": "Imagine integrată în documentul oficial MDLPA RTC-11-2022 (RTC-11-2022-original.docx); reproducere a anexei/ilustrației documentului. Publicarea pachetului exact aprobată de proprietar la 23.12.2026 (Admin #49)."
+        },
+        {
+          "path": "documents/RTC-11-2022/image5.jpeg",
+          "sha256": "717eacd5e206a0ce8c83ce0a3b05ffca7a8f9e7d97f4d13f27745e98a585d04c",
+          "rights_evidence": "Imagine integrată în documentul oficial MDLPA RTC-11-2022 (RTC-11-2022-original.docx); reproducere a anexei/ilustrației documentului. Publicarea pachetului exact aprobată de proprietar la 23.12.2026 (Admin #49)."
+        },
+        {
+          "path": "documents/RTC-11-2022/image6.jpeg",
+          "sha256": "8d1b1c8f5fed6e09e4a5469beab9c00edacb20534ff5620589afc08b2803a69a",
+          "rights_evidence": "Imagine integrată în documentul oficial MDLPA RTC-11-2022 (RTC-11-2022-original.docx); reproducere a anexei/ilustrației documentului. Publicarea pachetului exact aprobată de proprietar la 23.12.2026 (Admin #49)."
+        },
+        {
+          "path": "documents/RTC-11-2022/image7.jpeg",
+          "sha256": "4e6891465ca3f39a34fba35a26fa11ca34695e6b0ae1f8e2b78d424ae9e5fa9e",
+          "rights_evidence": "Imagine integrată în documentul oficial MDLPA RTC-11-2022 (RTC-11-2022-original.docx); reproducere a anexei/ilustrației documentului. Publicarea pachetului exact aprobată de proprietar la 23.12.2026 (Admin #49)."
+        },
+        {
+          "path": "documents/RTC-11-2022/image8.jpeg",
+          "sha256": "e0002b2f3dba8de8ddb17bcbb7b7ed8b53000660514b0420baae5d1dc7d853b3",
+          "rights_evidence": "Imagine integrată în documentul oficial MDLPA RTC-11-2022 (RTC-11-2022-original.docx); reproducere a anexei/ilustrației documentului. Publicarea pachetului exact aprobată de proprietar la 23.12.2026 (Admin #49)."
+        },
+        {
+          "path": "documents/RTC-11-2022/image9.jpeg",
+          "sha256": "ff562c130476326dc4615316eb28088d6ff7218e01e8771d0c8763c9f4f4bd68",
+          "rights_evidence": "Imagine integrată în documentul oficial MDLPA RTC-11-2022 (RTC-11-2022-original.docx); reproducere a anexei/ilustrației documentului. Publicarea pachetului exact aprobată de proprietar la 23.12.2026 (Admin #49)."
+        },
+        {
+          "path": "documents/RTC-11-2022/image10.jpeg",
+          "sha256": "9b7d53f0e830fbbd6cdf429c52ac63705780e24dfc2e1e900deb098dafcfaeb9",
+          "rights_evidence": "Imagine integrată în documentul oficial MDLPA RTC-11-2022 (RTC-11-2022-original.docx); reproducere a anexei/ilustrației documentului. Publicarea pachetului exact aprobată de proprietar la 23.12.2026 (Admin #49)."
+        },
+        {
+          "path": "documents/RTC-11-2022/image11.jpeg",
+          "sha256": "58581d84e745703e6e2a73e1db336ebab488e03e1cfe98444d86b9e0a337bdf2",
+          "rights_evidence": "Imagine integrată în documentul oficial MDLPA RTC-11-2022 (RTC-11-2022-original.docx); reproducere a anexei/ilustrației documentului. Publicarea pachetului exact aprobată de proprietar la 23.12.2026 (Admin #49)."
+        },
+        {
+          "path": "documents/RTC-11-2022/image12.jpeg",
+          "sha256": "b78947472f98812763ed548697d75ba017aa92e960ffa499fd4993ac443c4844",
+          "rights_evidence": "Imagine integrată în documentul oficial MDLPA RTC-11-2022 (RTC-11-2022-original.docx); reproducere a anexei/ilustrației documentului. Publicarea pachetului exact aprobată de proprietar la 23.12.2026 (Admin #49)."
+        },
+        {
+          "path": "documents/RTC-11-2022/image13.jpeg",
+          "sha256": "0a9555d0c44b7df416769f3a7e64fff38fb1471913c9ba02401e3de5979d1701",
+          "rights_evidence": "Imagine integrată în documentul oficial MDLPA RTC-11-2022 (RTC-11-2022-original.docx); reproducere a anexei/ilustrației documentului. Publicarea pachetului exact aprobată de proprietar la 23.12.2026 (Admin #49)."
+        },
+        {
+          "path": "documents/RTC-11-2022/image14.jpeg",
+          "sha256": "4080454db6343f1c9294ceda870c924e06c3cd6a709b6ac56f920ebcc5378d66",
+          "rights_evidence": "Imagine integrată în documentul oficial MDLPA RTC-11-2022 (RTC-11-2022-original.docx); reproducere a anexei/ilustrației documentului. Publicarea pachetului exact aprobată de proprietar la 23.12.2026 (Admin #49)."
+        },
+        {
+          "path": "documents/RTC-11-2022/image15.jpeg",
+          "sha256": "b94661f2469c3638377362fd86d073c414ad361af5651aae99b098898fadcf21",
+          "rights_evidence": "Imagine integrată în documentul oficial MDLPA RTC-11-2022 (RTC-11-2022-original.docx); reproducere a anexei/ilustrației documentului. Publicarea pachetului exact aprobată de proprietar la 23.12.2026 (Admin #49)."
+        },
+        {
+          "path": "documents/RTC-11-2022/image16.jpeg",
+          "sha256": "bd91f7b8dcad68cdaf1b9bc645409e167107ce14d80e29c688abfa32902a1a94",
+          "rights_evidence": "Imagine integrată în documentul oficial MDLPA RTC-11-2022 (RTC-11-2022-original.docx); reproducere a anexei/ilustrației documentului. Publicarea pachetului exact aprobată de proprietar la 23.12.2026 (Admin #49)."
+        },
+        {
+          "path": "documents/RTC-11-2022/image17.jpeg",
+          "sha256": "27c3961097deb3a05d2466c15815765a221fc55da6b764c82398340d9cfa52cb",
+          "rights_evidence": "Imagine integrată în documentul oficial MDLPA RTC-11-2022 (RTC-11-2022-original.docx); reproducere a anexei/ilustrației documentului. Publicarea pachetului exact aprobată de proprietar la 23.12.2026 (Admin #49)."
+        },
+        {
+          "path": "documents/RTC-11-2022/image18.jpeg",
+          "sha256": "b9c1838da6321f5b25b7e81637fbb3dea887785d0b88cb3562c249046f637a1b",
+          "rights_evidence": "Imagine integrată în documentul oficial MDLPA RTC-11-2022 (RTC-11-2022-original.docx); reproducere a anexei/ilustrației documentului. Publicarea pachetului exact aprobată de proprietar la 23.12.2026 (Admin #49)."
+        },
+        {
+          "path": "documents/RTC-11-2022/image19.jpeg",
+          "sha256": "ef87fc03b4a13731b9951d4b8c42a85d565eac6d6cc56f1e0c2ebf580b65d76a",
+          "rights_evidence": "Imagine integrată în documentul oficial MDLPA RTC-11-2022 (RTC-11-2022-original.docx); reproducere a anexei/ilustrației documentului. Publicarea pachetului exact aprobată de proprietar la 23.12.2026 (Admin #49)."
+        },
+        {
+          "path": "documents/RTC-11-2022/image20.jpeg",
+          "sha256": "c5ef609d934f3e125a80b8e46612bd169558ea9e709fcf7e6014bfa9e8630806",
+          "rights_evidence": "Imagine integrată în documentul oficial MDLPA RTC-11-2022 (RTC-11-2022-original.docx); reproducere a anexei/ilustrației documentului. Publicarea pachetului exact aprobată de proprietar la 23.12.2026 (Admin #49)."
+        },
+        {
+          "path": "documents/RTC-11-2022/image21.jpeg",
+          "sha256": "ebadced691defe8c9a0bd8adb24aa04f5cd710aca08096fc862cec08c710d06b",
+          "rights_evidence": "Imagine integrată în documentul oficial MDLPA RTC-11-2022 (RTC-11-2022-original.docx); reproducere a anexei/ilustrației documentului. Publicarea pachetului exact aprobată de proprietar la 23.12.2026 (Admin #49)."
+        },
+        {
+          "path": "documents/RTC-11-2022/image22.jpeg",
+          "sha256": "247af4788269000806bdf10386a660af16c728ea0f965e1b4694b9ade3d63b45",
+          "rights_evidence": "Imagine integrată în documentul oficial MDLPA RTC-11-2022 (RTC-11-2022-original.docx); reproducere a anexei/ilustrației documentului. Publicarea pachetului exact aprobată de proprietar la 23.12.2026 (Admin #49)."
+        },
+        {
+          "path": "documents/RTC-11-2022/image23.jpeg",
+          "sha256": "ebb77960917f842754c337b0498b4613379d62c55e34786677799fff0ce8df53",
+          "rights_evidence": "Imagine integrată în documentul oficial MDLPA RTC-11-2022 (RTC-11-2022-original.docx); reproducere a anexei/ilustrației documentului. Publicarea pachetului exact aprobată de proprietar la 23.12.2026 (Admin #49)."
+        },
+        {
+          "path": "documents/RTC-11-2022/image24.jpeg",
+          "sha256": "07940701217ba6c1b85e97cecee39e95a4db76fd648a2137ea8183870c51d063",
+          "rights_evidence": "Imagine integrată în documentul oficial MDLPA RTC-11-2022 (RTC-11-2022-original.docx); reproducere a anexei/ilustrației documentului. Publicarea pachetului exact aprobată de proprietar la 23.12.2026 (Admin #49)."
+        },
+        {
+          "path": "documents/RTC-11-2022/image25.jpeg",
+          "sha256": "cae7b307b99aa7498ef0dd37cbc5c3f6eff8c2e2fa0ba1117b085a0d47ef7d07",
+          "rights_evidence": "Imagine integrată în documentul oficial MDLPA RTC-11-2022 (RTC-11-2022-original.docx); reproducere a anexei/ilustrației documentului. Publicarea pachetului exact aprobată de proprietar la 23.12.2026 (Admin #49)."
+        },
+        {
+          "path": "documents/RTC-11-2022/image26.jpeg",
+          "sha256": "c76308620630ed98565bd9d61f523736c2e6231b0bd840f8bb7fbf39fad0bc8c",
+          "rights_evidence": "Imagine integrată în documentul oficial MDLPA RTC-11-2022 (RTC-11-2022-original.docx); reproducere a anexei/ilustrației documentului. Publicarea pachetului exact aprobată de proprietar la 23.12.2026 (Admin #49)."
+        },
+        {
+          "path": "documents/RTC-11-2022/image27.jpeg",
+          "sha256": "7584647ba78a0b247674164ff667d86fdaa60067986f38c6e5ef9625e758d194",
+          "rights_evidence": "Imagine integrată în documentul oficial MDLPA RTC-11-2022 (RTC-11-2022-original.docx); reproducere a anexei/ilustrației documentului. Publicarea pachetului exact aprobată de proprietar la 23.12.2026 (Admin #49)."
+        },
+        {
+          "path": "documents/RTC-11-2022/image28.jpeg",
+          "sha256": "0abe1daa49c7be60786b1aaadb66afb582cb890450ba089f7cf7bc95d2092235",
+          "rights_evidence": "Imagine integrată în documentul oficial MDLPA RTC-11-2022 (RTC-11-2022-original.docx); reproducere a anexei/ilustrației documentului. Publicarea pachetului exact aprobată de proprietar la 23.12.2026 (Admin #49)."
+        },
+        {
+          "path": "documents/RTC-11-2022/image29.jpeg",
+          "sha256": "5c82789e61f665b62b1c88953a8a332e5a1d9814719c929a79a8820a43dc9e48",
+          "rights_evidence": "Imagine integrată în documentul oficial MDLPA RTC-11-2022 (RTC-11-2022-original.docx); reproducere a anexei/ilustrației documentului. Publicarea pachetului exact aprobată de proprietar la 23.12.2026 (Admin #49)."
+        },
+        {
+          "path": "documents/RTC-11-2022/image30.jpeg",
+          "sha256": "fde82f4d563ac5d46eb867bef6008a9526d327647692ce8752af4d03032b7cdc",
+          "rights_evidence": "Imagine integrată în documentul oficial MDLPA RTC-11-2022 (RTC-11-2022-original.docx); reproducere a anexei/ilustrației documentului. Publicarea pachetului exact aprobată de proprietar la 23.12.2026 (Admin #49)."
+        },
+        {
+          "path": "documents/RTC-11-2022/image31.jpeg",
+          "sha256": "b3e17aeda6e1e6f1c3bc1c12acb9ae101482c9f5f03c5accd74100acbcc974f0",
+          "rights_evidence": "Imagine integrată în documentul oficial MDLPA RTC-11-2022 (RTC-11-2022-original.docx); reproducere a anexei/ilustrației documentului. Publicarea pachetului exact aprobată de proprietar la 23.12.2026 (Admin #49)."
+        },
+        {
+          "path": "documents/RTC-11-2022/image32.jpeg",
+          "sha256": "f5087516e6f855aa866b00d623107b206c23b4986a216642c13dba6ecb8f3992",
+          "rights_evidence": "Imagine integrată în documentul oficial MDLPA RTC-11-2022 (RTC-11-2022-original.docx); reproducere a anexei/ilustrației documentului. Publicarea pachetului exact aprobată de proprietar la 23.12.2026 (Admin #49)."
+        },
+        {
+          "path": "documents/RTC-11-2022/image33.jpeg",
+          "sha256": "60246ae6adaef4117aaf7662e7ea90942355c2bc339bdea761f610896c81b678",
+          "rights_evidence": "Imagine integrată în documentul oficial MDLPA RTC-11-2022 (RTC-11-2022-original.docx); reproducere a anexei/ilustrației documentului. Publicarea pachetului exact aprobată de proprietar la 23.12.2026 (Admin #49)."
+        },
+        {
+          "path": "documents/RTC-11-2022/image34.jpeg",
+          "sha256": "6b9afa7fb2df40fdc0554b36dcd8cb638d56aa0247ca30f8dd5db5596c7766ac",
+          "rights_evidence": "Imagine integrată în documentul oficial MDLPA RTC-11-2022 (RTC-11-2022-original.docx); reproducere a anexei/ilustrației documentului. Publicarea pachetului exact aprobată de proprietar la 23.12.2026 (Admin #49)."
+        },
+        {
+          "path": "documents/RTC-11-2022/image35.jpeg",
+          "sha256": "8c95ac8377b437010072ba99da6bc5e36b00f2958b9f2e05d52b326c5d528d3d",
+          "rights_evidence": "Imagine integrată în documentul oficial MDLPA RTC-11-2022 (RTC-11-2022-original.docx); reproducere a anexei/ilustrației documentului. Publicarea pachetului exact aprobată de proprietar la 23.12.2026 (Admin #49)."
+        },
+        {
+          "path": "documents/RTC-11-2022/image36.jpeg",
+          "sha256": "bbe74008e56cdefd6c792f74853ce0365dbbdafbeb58d561bd021f9c2d44a66a",
+          "rights_evidence": "Imagine integrată în documentul oficial MDLPA RTC-11-2022 (RTC-11-2022-original.docx); reproducere a anexei/ilustrației documentului. Publicarea pachetului exact aprobată de proprietar la 23.12.2026 (Admin #49)."
+        },
+        {
+          "path": "documents/RTC-11-2022/image37.jpeg",
+          "sha256": "71cb14f87776847f5c773ffd2c6e4547a02692bdbb1126240bf2f98db34e9907",
+          "rights_evidence": "Imagine integrată în documentul oficial MDLPA RTC-11-2022 (RTC-11-2022-original.docx); reproducere a anexei/ilustrației documentului. Publicarea pachetului exact aprobată de proprietar la 23.12.2026 (Admin #49)."
+        },
+        {
+          "path": "documents/RTC-11-2022/image38.jpeg",
+          "sha256": "cf11d9403b5435a7ed2da6657c4e74fe8b5274cb0d618125d415b2bf397bfda1",
+          "rights_evidence": "Imagine integrată în documentul oficial MDLPA RTC-11-2022 (RTC-11-2022-original.docx); reproducere a anexei/ilustrației documentului. Publicarea pachetului exact aprobată de proprietar la 23.12.2026 (Admin #49)."
+        },
+        {
+          "path": "documents/RTC-11-2022/image39.jpeg",
+          "sha256": "1438b58754f5b089872c21bee542528d9d4f66ed8bd53101d22e17974ba7deff",
+          "rights_evidence": "Imagine integrată în documentul oficial MDLPA RTC-11-2022 (RTC-11-2022-original.docx); reproducere a anexei/ilustrației documentului. Publicarea pachetului exact aprobată de proprietar la 23.12.2026 (Admin #49)."
+        },
+        {
+          "path": "documents/RTC-11-2022/image40.jpeg",
+          "sha256": "c7bb2699633faf9f068023e9b1c55037b2d980d9ec79135f399a7fb142e33568",
+          "rights_evidence": "Imagine integrată în documentul oficial MDLPA RTC-11-2022 (RTC-11-2022-original.docx); reproducere a anexei/ilustrației documentului. Publicarea pachetului exact aprobată de proprietar la 23.12.2026 (Admin #49)."
+        },
+        {
+          "path": "documents/RTC-11-2022/image41.jpeg",
+          "sha256": "4d435bd2665c7419ad63460e8c8a5cb37f2e3a8292e6ee8e12a91ef7be5b201f",
+          "rights_evidence": "Imagine integrată în documentul oficial MDLPA RTC-11-2022 (RTC-11-2022-original.docx); reproducere a anexei/ilustrației documentului. Publicarea pachetului exact aprobată de proprietar la 23.12.2026 (Admin #49)."
+        },
+        {
+          "path": "documents/RTC-11-2022/image42.jpeg",
+          "sha256": "fac67f4bb41e325be4bccdd105484e2292effaf08bf7a02af197b6d0568e374e",
+          "rights_evidence": "Imagine integrată în documentul oficial MDLPA RTC-11-2022 (RTC-11-2022-original.docx); reproducere a anexei/ilustrației documentului. Publicarea pachetului exact aprobată de proprietar la 23.12.2026 (Admin #49)."
+        }
+      ]
     },
     {
       "id": "RTC-12-2022",
       "title": "Ghid de bune practici privind măsuri de protecție aplicabile clădirilor existente și clădirilor noi, situate în zone inundabile",
       "category": "Ghiduri",
       "domain": "Protecție la inundații",
-      "edition": "Sursă digitală nativă (RTC-12-2022.pdf)",
+      "edition": "Ordinul MDLPA nr. 2220/13.10.2023 (M.Of. Partea I, nr. 971 și nr. 971 bis din 26.10.2023)",
       "legal_status": "Reproducere din sursă digitală oficială cu rol consultativ. Verificați modificările ulterioare.",
       "legal_checked_at": "2026-12-24",
       "integrity": "complet",
       "path": "documents/RTC-12-2022.md",
-      "sha256": "e6fb8f0499ca58d79b534ee97cb01fdc501ee640afea5b44b95f48540de67c28",
-      "source_url": "https://inundatii.ro",
+      "sha256": "f7f7770523c3156d9c58833de31643d8dd55f8bc227f2f06a925b2b5c1aac2f7",
+      "source_url": "https://www.mdlpa.ro/uploads/articole/attachments/654a005eba510588529351.docx",
       "redistribution": "approved",
       "rights_evidence": "Art. 9 lit. b) din Legea 8/1996; act normativ / reglementare tehnică oficială. Publicare aprobată de proprietar la 23.12.2026 (Admin #49).",
-      "assets": []
+      "assets": [
+        {
+          "path": "documents/RTC-12-2022/image1.jpeg",
+          "sha256": "9d03e7a310be73f4b25d5878e39e7a3ed83a21d65652c8f4a0b34d15f45dbcb0",
+          "rights_evidence": "Imagine integrată în documentul oficial MDLPA RTC-12-2022 (RTC-12-2022-original.docx); reproducere a anexei/ilustrației documentului. Publicarea pachetului exact aprobată de proprietar la 23.12.2026 (Admin #49)."
+        },
+        {
+          "path": "documents/RTC-12-2022/image2.jpeg",
+          "sha256": "07adc0a3e5216f12318d4043f051df262f845896b004ea1a9e0139d09d8f0bb1",
+          "rights_evidence": "Imagine integrată în documentul oficial MDLPA RTC-12-2022 (RTC-12-2022-original.docx); reproducere a anexei/ilustrației documentului. Publicarea pachetului exact aprobată de proprietar la 23.12.2026 (Admin #49)."
+        },
+        {
+          "path": "documents/RTC-12-2022/image3.jpeg",
+          "sha256": "5cf969ea4b1aa8a73eccf0381b25af6e7e5fbed74f26f0215899e42592a56dad",
+          "rights_evidence": "Imagine integrată în documentul oficial MDLPA RTC-12-2022 (RTC-12-2022-original.docx); reproducere a anexei/ilustrației documentului. Publicarea pachetului exact aprobată de proprietar la 23.12.2026 (Admin #49)."
+        },
+        {
+          "path": "documents/RTC-12-2022/image4.jpeg",
+          "sha256": "f800f1b412b4009ead68a74e36bfe8946402f7806a3f2077d9f8bb3c61269766",
+          "rights_evidence": "Imagine integrată în documentul oficial MDLPA RTC-12-2022 (RTC-12-2022-original.docx); reproducere a anexei/ilustrației documentului. Publicarea pachetului exact aprobată de proprietar la 23.12.2026 (Admin #49)."
+        },
+        {
+          "path": "documents/RTC-12-2022/image5.jpeg",
+          "sha256": "c03c779fa2aa50255441413539e28a636c9cccf5d0d0ca4096b3e5c13843fd99",
+          "rights_evidence": "Imagine integrată în documentul oficial MDLPA RTC-12-2022 (RTC-12-2022-original.docx); reproducere a anexei/ilustrației documentului. Publicarea pachetului exact aprobată de proprietar la 23.12.2026 (Admin #49)."
+        },
+        {
+          "path": "documents/RTC-12-2022/image6.jpeg",
+          "sha256": "012189f3c5ad627248f2275f63a1a181578ad83f340c12b9268a665fa95b41d7",
+          "rights_evidence": "Imagine integrată în documentul oficial MDLPA RTC-12-2022 (RTC-12-2022-original.docx); reproducere a anexei/ilustrației documentului. Publicarea pachetului exact aprobată de proprietar la 23.12.2026 (Admin #49)."
+        },
+        {
+          "path": "documents/RTC-12-2022/image7.jpeg",
+          "sha256": "d3699b4a0579ce68ee5b95a5116ad1819ed4cfbaf6c19ada6f2784227537dffc",
+          "rights_evidence": "Imagine integrată în documentul oficial MDLPA RTC-12-2022 (RTC-12-2022-original.docx); reproducere a anexei/ilustrației documentului. Publicarea pachetului exact aprobată de proprietar la 23.12.2026 (Admin #49)."
+        },
+        {
+          "path": "documents/RTC-12-2022/image8.jpeg",
+          "sha256": "a3f7bb2df73b5a6c51496d9e12e3a46a3189854424360d69ce3113878ef9ebd7",
+          "rights_evidence": "Imagine integrată în documentul oficial MDLPA RTC-12-2022 (RTC-12-2022-original.docx); reproducere a anexei/ilustrației documentului. Publicarea pachetului exact aprobată de proprietar la 23.12.2026 (Admin #49)."
+        },
+        {
+          "path": "documents/RTC-12-2022/image9.jpeg",
+          "sha256": "b94661f2469c3638377362fd86d073c414ad361af5651aae99b098898fadcf21",
+          "rights_evidence": "Imagine integrată în documentul oficial MDLPA RTC-12-2022 (RTC-12-2022-original.docx); reproducere a anexei/ilustrației documentului. Publicarea pachetului exact aprobată de proprietar la 23.12.2026 (Admin #49)."
+        },
+        {
+          "path": "documents/RTC-12-2022/image10.jpeg",
+          "sha256": "bd91f7b8dcad68cdaf1b9bc645409e167107ce14d80e29c688abfa32902a1a94",
+          "rights_evidence": "Imagine integrată în documentul oficial MDLPA RTC-12-2022 (RTC-12-2022-original.docx); reproducere a anexei/ilustrației documentului. Publicarea pachetului exact aprobată de proprietar la 23.12.2026 (Admin #49)."
+        },
+        {
+          "path": "documents/RTC-12-2022/image11.jpeg",
+          "sha256": "f789224ee1ac466b0ffe51636e9c1aef7a0050d5dc5227033c373c76525e7996",
+          "rights_evidence": "Imagine integrată în documentul oficial MDLPA RTC-12-2022 (RTC-12-2022-original.docx); reproducere a anexei/ilustrației documentului. Publicarea pachetului exact aprobată de proprietar la 23.12.2026 (Admin #49)."
+        },
+        {
+          "path": "documents/RTC-12-2022/image12.jpeg",
+          "sha256": "27c3961097deb3a05d2466c15815765a221fc55da6b764c82398340d9cfa52cb",
+          "rights_evidence": "Imagine integrată în documentul oficial MDLPA RTC-12-2022 (RTC-12-2022-original.docx); reproducere a anexei/ilustrației documentului. Publicarea pachetului exact aprobată de proprietar la 23.12.2026 (Admin #49)."
+        },
+        {
+          "path": "documents/RTC-12-2022/image13.jpeg",
+          "sha256": "85994160be525afd74ec38b4099f15da1ad44a7f12307cbe5a724f51d62fdc88",
+          "rights_evidence": "Imagine integrată în documentul oficial MDLPA RTC-12-2022 (RTC-12-2022-original.docx); reproducere a anexei/ilustrației documentului. Publicarea pachetului exact aprobată de proprietar la 23.12.2026 (Admin #49)."
+        },
+        {
+          "path": "documents/RTC-12-2022/image14.jpeg",
+          "sha256": "6bc4408e2ff5f62573c1974cf862a7d43d31dbcc16ad59b4604c04953a9249c6",
+          "rights_evidence": "Imagine integrată în documentul oficial MDLPA RTC-12-2022 (RTC-12-2022-original.docx); reproducere a anexei/ilustrației documentului. Publicarea pachetului exact aprobată de proprietar la 23.12.2026 (Admin #49)."
+        },
+        {
+          "path": "documents/RTC-12-2022/image15.jpeg",
+          "sha256": "4156672857e0bb18242bdc63124f345f8fc872d90fb6f78142e57c95a4f2b22d",
+          "rights_evidence": "Imagine integrată în documentul oficial MDLPA RTC-12-2022 (RTC-12-2022-original.docx); reproducere a anexei/ilustrației documentului. Publicarea pachetului exact aprobată de proprietar la 23.12.2026 (Admin #49)."
+        },
+        {
+          "path": "documents/RTC-12-2022/image16.jpeg",
+          "sha256": "fdce1c073aeea1effdd7daf3c2ecb1fe2098dd5d497cca91c7b423b657c6f790",
+          "rights_evidence": "Imagine integrată în documentul oficial MDLPA RTC-12-2022 (RTC-12-2022-original.docx); reproducere a anexei/ilustrației documentului. Publicarea pachetului exact aprobată de proprietar la 23.12.2026 (Admin #49)."
+        },
+        {
+          "path": "documents/RTC-12-2022/image17.jpeg",
+          "sha256": "b37371b9de2d28e8fa35dd76273609d013de54b6e635d1750b5b070d31e4a48a",
+          "rights_evidence": "Imagine integrată în documentul oficial MDLPA RTC-12-2022 (RTC-12-2022-original.docx); reproducere a anexei/ilustrației documentului. Publicarea pachetului exact aprobată de proprietar la 23.12.2026 (Admin #49)."
+        },
+        {
+          "path": "documents/RTC-12-2022/image18.jpeg",
+          "sha256": "884e91a22643e812b69f7573035b7a032227364af5b8253b9decaafd03863fff",
+          "rights_evidence": "Imagine integrată în documentul oficial MDLPA RTC-12-2022 (RTC-12-2022-original.docx); reproducere a anexei/ilustrației documentului. Publicarea pachetului exact aprobată de proprietar la 23.12.2026 (Admin #49)."
+        },
+        {
+          "path": "documents/RTC-12-2022/image19.jpeg",
+          "sha256": "363ded455b2534cf55e51049b93905c215453e39c0fac7b61d7451b65086c3f0",
+          "rights_evidence": "Imagine integrată în documentul oficial MDLPA RTC-12-2022 (RTC-12-2022-original.docx); reproducere a anexei/ilustrației documentului. Publicarea pachetului exact aprobată de proprietar la 23.12.2026 (Admin #49)."
+        },
+        {
+          "path": "documents/RTC-12-2022/image20.jpeg",
+          "sha256": "f7dad5f1d39796721da35be8e2bd350e668003ce7430dc836fc1404f553b4c51",
+          "rights_evidence": "Imagine integrată în documentul oficial MDLPA RTC-12-2022 (RTC-12-2022-original.docx); reproducere a anexei/ilustrației documentului. Publicarea pachetului exact aprobată de proprietar la 23.12.2026 (Admin #49)."
+        },
+        {
+          "path": "documents/RTC-12-2022/image21.jpeg",
+          "sha256": "b752f625cf7b7fa3ab2f5562fd24e06af9e71c7da31f9e0e51bb28f346fc82f6",
+          "rights_evidence": "Imagine integrată în documentul oficial MDLPA RTC-12-2022 (RTC-12-2022-original.docx); reproducere a anexei/ilustrației documentului. Publicarea pachetului exact aprobată de proprietar la 23.12.2026 (Admin #49)."
+        },
+        {
+          "path": "documents/RTC-12-2022/image22.jpeg",
+          "sha256": "0abe1daa49c7be60786b1aaadb66afb582cb890450ba089f7cf7bc95d2092235",
+          "rights_evidence": "Imagine integrată în documentul oficial MDLPA RTC-12-2022 (RTC-12-2022-original.docx); reproducere a anexei/ilustrației documentului. Publicarea pachetului exact aprobată de proprietar la 23.12.2026 (Admin #49)."
+        },
+        {
+          "path": "documents/RTC-12-2022/image23.jpeg",
+          "sha256": "5c82789e61f665b62b1c88953a8a332e5a1d9814719c929a79a8820a43dc9e48",
+          "rights_evidence": "Imagine integrată în documentul oficial MDLPA RTC-12-2022 (RTC-12-2022-original.docx); reproducere a anexei/ilustrației documentului. Publicarea pachetului exact aprobată de proprietar la 23.12.2026 (Admin #49)."
+        },
+        {
+          "path": "documents/RTC-12-2022/image24.jpeg",
+          "sha256": "fde82f4d563ac5d46eb867bef6008a9526d327647692ce8752af4d03032b7cdc",
+          "rights_evidence": "Imagine integrată în documentul oficial MDLPA RTC-12-2022 (RTC-12-2022-original.docx); reproducere a anexei/ilustrației documentului. Publicarea pachetului exact aprobată de proprietar la 23.12.2026 (Admin #49)."
+        },
+        {
+          "path": "documents/RTC-12-2022/image25.jpeg",
+          "sha256": "7c69e05f7f46ecba27dfdbe1690774ea794462ea8ef8c2afb1a90eb832dc9986",
+          "rights_evidence": "Imagine integrată în documentul oficial MDLPA RTC-12-2022 (RTC-12-2022-original.docx); reproducere a anexei/ilustrației documentului. Publicarea pachetului exact aprobată de proprietar la 23.12.2026 (Admin #49)."
+        },
+        {
+          "path": "documents/RTC-12-2022/image26.jpeg",
+          "sha256": "730bc2f318fb4fe77f203eb1fc4a60c4278867499bf5d0348d86b946458a3426",
+          "rights_evidence": "Imagine integrată în documentul oficial MDLPA RTC-12-2022 (RTC-12-2022-original.docx); reproducere a anexei/ilustrației documentului. Publicarea pachetului exact aprobată de proprietar la 23.12.2026 (Admin #49)."
+        },
+        {
+          "path": "documents/RTC-12-2022/image27.jpeg",
+          "sha256": "49f26e67aa9d11ee58749ee9b0c9c9acbc5b5d094a7bd1af667f73ec88fa9a18",
+          "rights_evidence": "Imagine integrată în documentul oficial MDLPA RTC-12-2022 (RTC-12-2022-original.docx); reproducere a anexei/ilustrației documentului. Publicarea pachetului exact aprobată de proprietar la 23.12.2026 (Admin #49)."
+        },
+        {
+          "path": "documents/RTC-12-2022/image28.jpeg",
+          "sha256": "7aae7be6c04b9bd6ac3007d9cf155ebd745f2796d3d2582ad4704b4e8e868917",
+          "rights_evidence": "Imagine integrată în documentul oficial MDLPA RTC-12-2022 (RTC-12-2022-original.docx); reproducere a anexei/ilustrației documentului. Publicarea pachetului exact aprobată de proprietar la 23.12.2026 (Admin #49)."
+        },
+        {
+          "path": "documents/RTC-12-2022/image29.jpeg",
+          "sha256": "a7243e42b2330ae9ae7aad07bcda8db85f8f9e146e161262565d288c040b2546",
+          "rights_evidence": "Imagine integrată în documentul oficial MDLPA RTC-12-2022 (RTC-12-2022-original.docx); reproducere a anexei/ilustrației documentului. Publicarea pachetului exact aprobată de proprietar la 23.12.2026 (Admin #49)."
+        },
+        {
+          "path": "documents/RTC-12-2022/image30.jpeg",
+          "sha256": "565337cf87fed8b27270d65d194c2204d5cc1e606862878cfeefeb560ddd2ed4",
+          "rights_evidence": "Imagine integrată în documentul oficial MDLPA RTC-12-2022 (RTC-12-2022-original.docx); reproducere a anexei/ilustrației documentului. Publicarea pachetului exact aprobată de proprietar la 23.12.2026 (Admin #49)."
+        },
+        {
+          "path": "documents/RTC-12-2022/image31.jpeg",
+          "sha256": "c9986d072d1c5e264503151c32a0bd8aeb530b4c43565e61f963b838c9d5305f",
+          "rights_evidence": "Imagine integrată în documentul oficial MDLPA RTC-12-2022 (RTC-12-2022-original.docx); reproducere a anexei/ilustrației documentului. Publicarea pachetului exact aprobată de proprietar la 23.12.2026 (Admin #49)."
+        },
+        {
+          "path": "documents/RTC-12-2022/image32.jpeg",
+          "sha256": "665c4d4e541d511557a777b937ae108815b246f71f1335ceabaa5e495a73faa6",
+          "rights_evidence": "Imagine integrată în documentul oficial MDLPA RTC-12-2022 (RTC-12-2022-original.docx); reproducere a anexei/ilustrației documentului. Publicarea pachetului exact aprobată de proprietar la 23.12.2026 (Admin #49)."
+        },
+        {
+          "path": "documents/RTC-12-2022/image33.jpeg",
+          "sha256": "7cda333f3b7e8d3cf25d5deda6e54d762cc16eb7d3a3e986445bd90376784233",
+          "rights_evidence": "Imagine integrată în documentul oficial MDLPA RTC-12-2022 (RTC-12-2022-original.docx); reproducere a anexei/ilustrației documentului. Publicarea pachetului exact aprobată de proprietar la 23.12.2026 (Admin #49)."
+        },
+        {
+          "path": "documents/RTC-12-2022/image34.jpeg",
+          "sha256": "51f83456cdf9623cbe5c1ab3af3180dac049e06e15380ec62e4652076c4cf1d4",
+          "rights_evidence": "Imagine integrată în documentul oficial MDLPA RTC-12-2022 (RTC-12-2022-original.docx); reproducere a anexei/ilustrației documentului. Publicarea pachetului exact aprobată de proprietar la 23.12.2026 (Admin #49)."
+        },
+        {
+          "path": "documents/RTC-12-2022/image35.png",
+          "sha256": "0e2e2f74ef01e1eacc0149f5543cea234bf7ed4a61287c2ea122cd6d516ae664",
+          "rights_evidence": "Imagine integrată în documentul oficial MDLPA RTC-12-2022 (RTC-12-2022-original.docx); reproducere a anexei/ilustrației documentului. Publicarea pachetului exact aprobată de proprietar la 23.12.2026 (Admin #49)."
+        },
+        {
+          "path": "documents/RTC-12-2022/image36.png",
+          "sha256": "788ae1f5e8b57f7e54402dd3aec16ef5644317f6f72a4b06cc513798728e38a3",
+          "rights_evidence": "Imagine integrată în documentul oficial MDLPA RTC-12-2022 (RTC-12-2022-original.docx); reproducere a anexei/ilustrației documentului. Publicarea pachetului exact aprobată de proprietar la 23.12.2026 (Admin #49)."
+        },
+        {
+          "path": "documents/RTC-12-2022/image37.jpeg",
+          "sha256": "37131c4385af06756ae89e86250af11effdecc66e8f759486abf2384791e4187",
+          "rights_evidence": "Imagine integrată în documentul oficial MDLPA RTC-12-2022 (RTC-12-2022-original.docx); reproducere a anexei/ilustrației documentului. Publicarea pachetului exact aprobată de proprietar la 23.12.2026 (Admin #49)."
+        },
+        {
+          "path": "documents/RTC-12-2022/image38.jpeg",
+          "sha256": "f74e1d0b648893bb69d2d784fab24167560deedbc322ec025d1a8e7d22c86790",
+          "rights_evidence": "Imagine integrată în documentul oficial MDLPA RTC-12-2022 (RTC-12-2022-original.docx); reproducere a anexei/ilustrației documentului. Publicarea pachetului exact aprobată de proprietar la 23.12.2026 (Admin #49)."
+        },
+        {
+          "path": "documents/RTC-12-2022/image39.jpeg",
+          "sha256": "402807a2cf92daf2dff8120bb3acb57578daeb7ec50c355974511c6a85b6eb15",
+          "rights_evidence": "Imagine integrată în documentul oficial MDLPA RTC-12-2022 (RTC-12-2022-original.docx); reproducere a anexei/ilustrației documentului. Publicarea pachetului exact aprobată de proprietar la 23.12.2026 (Admin #49)."
+        },
+        {
+          "path": "documents/RTC-12-2022/image40.jpeg",
+          "sha256": "b3002f1720e54d49644d3e4988a5b790fb123cee80f859d8635947c7b3e2ce87",
+          "rights_evidence": "Imagine integrată în documentul oficial MDLPA RTC-12-2022 (RTC-12-2022-original.docx); reproducere a anexei/ilustrației documentului. Publicarea pachetului exact aprobată de proprietar la 23.12.2026 (Admin #49)."
+        },
+        {
+          "path": "documents/RTC-12-2022/image41.jpeg",
+          "sha256": "4ceede52bb75f8104cbecef326d5c9869840c2c7bf6780bf11a4bc83daaa76ce",
+          "rights_evidence": "Imagine integrată în documentul oficial MDLPA RTC-12-2022 (RTC-12-2022-original.docx); reproducere a anexei/ilustrației documentului. Publicarea pachetului exact aprobată de proprietar la 23.12.2026 (Admin #49)."
+        },
+        {
+          "path": "documents/RTC-12-2022/image42.jpeg",
+          "sha256": "eeb4872412e8ebd081c12d5295084a2dcb30da7612734947deb8b8736259e125",
+          "rights_evidence": "Imagine integrată în documentul oficial MDLPA RTC-12-2022 (RTC-12-2022-original.docx); reproducere a anexei/ilustrației documentului. Publicarea pachetului exact aprobată de proprietar la 23.12.2026 (Admin #49)."
+        },
+        {
+          "path": "documents/RTC-12-2022/image43.jpeg",
+          "sha256": "1a39c680fc86a2bc3b375c433f13f5cd03f7c336cc24c99e52b9d25bf1bfb158",
+          "rights_evidence": "Imagine integrată în documentul oficial MDLPA RTC-12-2022 (RTC-12-2022-original.docx); reproducere a anexei/ilustrației documentului. Publicarea pachetului exact aprobată de proprietar la 23.12.2026 (Admin #49)."
+        },
+        {
+          "path": "documents/RTC-12-2022/image44.jpeg",
+          "sha256": "ccbb31287443b3374ca6dbb1071cfbacfb484c35b5df1b7b699a23da400efa19",
+          "rights_evidence": "Imagine integrată în documentul oficial MDLPA RTC-12-2022 (RTC-12-2022-original.docx); reproducere a anexei/ilustrației documentului. Publicarea pachetului exact aprobată de proprietar la 23.12.2026 (Admin #49)."
+        },
+        {
+          "path": "documents/RTC-12-2022/image45.jpeg",
+          "sha256": "db241ac559a936eabd5a5002332455825941312f13cc488ef9477236733ca24b",
+          "rights_evidence": "Imagine integrată în documentul oficial MDLPA RTC-12-2022 (RTC-12-2022-original.docx); reproducere a anexei/ilustrației documentului. Publicarea pachetului exact aprobată de proprietar la 23.12.2026 (Admin #49)."
+        },
+        {
+          "path": "documents/RTC-12-2022/image46.jpeg",
+          "sha256": "39d51fdd595c9c2297159874d8ddacf058d01da517bd3ee7bca819721e9b03fc",
+          "rights_evidence": "Imagine integrată în documentul oficial MDLPA RTC-12-2022 (RTC-12-2022-original.docx); reproducere a anexei/ilustrației documentului. Publicarea pachetului exact aprobată de proprietar la 23.12.2026 (Admin #49)."
+        },
+        {
+          "path": "documents/RTC-12-2022/image47.jpeg",
+          "sha256": "4c8a5e7d4bc160ebb7ed2c2e402347ecb6ba5e0075a98f17858f4779b4dc957e",
+          "rights_evidence": "Imagine integrată în documentul oficial MDLPA RTC-12-2022 (RTC-12-2022-original.docx); reproducere a anexei/ilustrației documentului. Publicarea pachetului exact aprobată de proprietar la 23.12.2026 (Admin #49)."
+        },
+        {
+          "path": "documents/RTC-12-2022/image48.jpeg",
+          "sha256": "ae24b9973097646e2fccaa48200f58584da83e563cb707d80daf8ee209a237e3",
+          "rights_evidence": "Imagine integrată în documentul oficial MDLPA RTC-12-2022 (RTC-12-2022-original.docx); reproducere a anexei/ilustrației documentului. Publicarea pachetului exact aprobată de proprietar la 23.12.2026 (Admin #49)."
+        },
+        {
+          "path": "documents/RTC-12-2022/image49.jpeg",
+          "sha256": "1c641d0c8105269fb95b94a1f0641dfeff6082d7d94b197030cc5893b445b41b",
+          "rights_evidence": "Imagine integrată în documentul oficial MDLPA RTC-12-2022 (RTC-12-2022-original.docx); reproducere a anexei/ilustrației documentului. Publicarea pachetului exact aprobată de proprietar la 23.12.2026 (Admin #49)."
+        },
+        {
+          "path": "documents/RTC-12-2022/image50.png",
+          "sha256": "ac5358ef5535401fa4f5484360a439591d8667e66b5a1c33487255c38c28bf33",
+          "rights_evidence": "Imagine integrată în documentul oficial MDLPA RTC-12-2022 (RTC-12-2022-original.docx); reproducere a anexei/ilustrației documentului. Publicarea pachetului exact aprobată de proprietar la 23.12.2026 (Admin #49)."
+        },
+        {
+          "path": "documents/RTC-12-2022/image51.png",
+          "sha256": "0de17c6486b38f6e45ed578f36d1ca5c835369ee9bbcc7c98c9d4b1d4a09edbf",
+          "rights_evidence": "Imagine integrată în documentul oficial MDLPA RTC-12-2022 (RTC-12-2022-original.docx); reproducere a anexei/ilustrației documentului. Publicarea pachetului exact aprobată de proprietar la 23.12.2026 (Admin #49)."
+        },
+        {
+          "path": "documents/RTC-12-2022/image52.png",
+          "sha256": "636ece5faf3fdd0f31ff2ae2c469a5a5d78a067c45228ac8afbf3ac854e571f0",
+          "rights_evidence": "Imagine integrată în documentul oficial MDLPA RTC-12-2022 (RTC-12-2022-original.docx); reproducere a anexei/ilustrației documentului. Publicarea pachetului exact aprobată de proprietar la 23.12.2026 (Admin #49)."
+        },
+        {
+          "path": "documents/RTC-12-2022/image53.png",
+          "sha256": "66bf4592cc3ff2c66484575324b36fa4c376e359556aab6a1cda68df5d494077",
+          "rights_evidence": "Imagine integrată în documentul oficial MDLPA RTC-12-2022 (RTC-12-2022-original.docx); reproducere a anexei/ilustrației documentului. Publicarea pachetului exact aprobată de proprietar la 23.12.2026 (Admin #49)."
+        },
+        {
+          "path": "documents/RTC-12-2022/image54.png",
+          "sha256": "52948d03cefff8d02b719affd51a4473600c9ff1511c71174b490d8cb694cc75",
+          "rights_evidence": "Imagine integrată în documentul oficial MDLPA RTC-12-2022 (RTC-12-2022-original.docx); reproducere a anexei/ilustrației documentului. Publicarea pachetului exact aprobată de proprietar la 23.12.2026 (Admin #49)."
+        }
+      ]
     },
     {
       "id": "RTC-13-2024",
