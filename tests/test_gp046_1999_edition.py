@@ -8,7 +8,7 @@ CATALOG_PATH = ROOT / "library" / "catalog.json"
 
 
 class TestGp0461999Edition(unittest.TestCase):
-    def test_gp046_1999_identity_and_clean_ocr(self):
+    def test_gp046_1999_identity_and_source_provenance(self):
         cat = json.loads(CATALOG_PATH.read_text(encoding="utf-8"))
         docs = {d["id"]: d for d in (cat if isinstance(cat, list) else cat["documents"])}
 
@@ -31,6 +31,16 @@ class TestGp0461999Edition(unittest.TestCase):
         self.assertIn("GHID DE PROIECTARE ȘI EXECUȚIE", head)
         self.assertNotIn("GHIO DE PROIECTARE $1 EXE UTIE", head)
         self.assertIn("ae3d03f9a4fe0c7c7f481c8b99148b3b966899aaa8f29d66fd96b1df5d80de4a", head)
+
+    def test_ocr_review_warning_is_explicit(self):
+        cat = json.loads(CATALOG_PATH.read_text(encoding="utf-8"))
+        docs = {d["id"]: d for d in (cat if isinstance(cat, list) else cat["documents"])}
+        entry = docs["GP-046-1999"]
+        self.assertIn("OCR", entry["edition"])
+        self.assertIn("nu a fost verificată vizual", entry["legal_status"])
+        text = (ROOT / "library" / entry["path"]).read_text(encoding="utf-8")
+        self.assertIn("Atenționare OCR", text)
+        self.assertIn("PDF-ul oficial", text)
 
 
 if __name__ == "__main__":
