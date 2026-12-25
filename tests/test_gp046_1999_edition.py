@@ -46,6 +46,19 @@ class TestGp0461999Edition(unittest.TestCase):
         pages = re.findall(r"(?m)^## PDF p\. (\d+)$", text)
         self.assertEqual(pages, [str(n) for n in range(1, 49)])
 
+    def test_table_of_contents_page_2_is_transcribed_and_complete(self):
+        text = (ROOT / "library" / "documents" / "GP-046-1999.md").read_text(encoding="utf-8")
+        page = text.split("## PDF p. 2\n", 1)[1].split("## PDF p. 3\n", 1)[0]
+        for expected in (
+            "Terminologie:** pag. 6", "Proiectarea căii de rulare:** pag. 16",
+            "Execuția liniilor de tramvai:** pag. 40", "Anexa 6.",
+            "Rosturile de montaj pentru linii provizorii cu joante: pag. 71",
+            "Recepția lucrărilor: pag. 55", "Tehnica securității muncii: pag. 57",
+            "Tabel comparativ privind diferitele sisteme constructive ce pot fi folosite la calea de rulare a tramvaiului: pag. 59",
+        ):
+            self.assertIn(expected, page)
+        self.assertEqual(len(re.findall(r"(?m)^  - ", page)), 30)
+
     def test_appendix_1_reference_list_page_31_is_complete_and_ordered(self):
         text = (ROOT / "library" / "documents" / "GP-046-1999.md").read_text(encoding="utf-8")
         page = text.split("## PDF p. 31\n", 1)[1].split("## PDF p. 32\n", 1)[0]
