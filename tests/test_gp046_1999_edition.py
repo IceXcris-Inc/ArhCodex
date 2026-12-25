@@ -33,22 +33,18 @@ class TestGp0461999Edition(unittest.TestCase):
         self.assertNotIn("GHIO DE PROIECTARE $1 EXE UTIE", head)
         self.assertIn("ae3d03f9a4fe0c7c7f481c8b99148b3b966899aaa8f29d66fd96b1df5d80de4a", head)
 
-    def test_official_pdf_facsimile_and_all_page_anchors_are_preserved(self):
+    def test_official_pdf_source_and_all_page_anchors_are_preserved(self):
         cat = json.loads(CATALOG_PATH.read_text(encoding="utf-8"))
         docs = {d["id"]: d for d in (cat if isinstance(cat, list) else cat["documents"])}
         entry = docs["GP-046-1999"]
-        assets = entry.get("assets", [])
-        self.assertEqual(len(assets), 1)
-        asset = assets[0]
-        self.assertEqual(asset["path"], "documents/GP-046-1999/source.pdf")
-        pdf_path = ROOT / "library" / asset["path"]
-        self.assertTrue(pdf_path.is_file())
-        self.assertEqual(hashlib.sha256(pdf_path.read_bytes()).hexdigest(), asset["sha256"])
-        self.assertEqual(asset["sha256"], "ae3d03f9a4fe0c7c7f481c8b99148b3b966899aaa8f29d66fd96b1df5d80de4a")
+        self.assertEqual(
+            entry["source_url"],
+            "https://www.mdlpa.ro/userfiles/reglementari/Domeniul_XXVI/26_30_36_GP_046_1999.pdf",
+        )
+        self.assertNotIn("assets", entry, "original PDF must remain outside plugin bundles")
         text = (ROOT / "library" / entry["path"]).read_text(encoding="utf-8")
         pages = re.findall(r"(?m)^## PDF p\. (\d+)$", text)
         self.assertEqual(pages, [str(n) for n in range(1, 49)])
-        self.assertIn("[Deschide documentul original, 48 pagini](GP-046-1999/source.pdf)", text)
 
     def test_ocr_review_warning_is_explicit(self):
         cat = json.loads(CATALOG_PATH.read_text(encoding="utf-8"))
