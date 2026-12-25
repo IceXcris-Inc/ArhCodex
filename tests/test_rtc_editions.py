@@ -36,6 +36,28 @@ class TestRtcOfficialEditions(unittest.TestCase):
             self.assertNotIn("RTC 12 - 2023", head)
             self.assertRegex(head, r"SHA-256 DOCX oficial:\*\*\s+`[0-9a-f]{64}`")
 
+    def test_official_docx_illustrations_are_preserved(self):
+        cat = json.loads(CATALOG_PATH.read_text(encoding="utf-8"))
+        docs = {d["id"]: d for d in (cat if isinstance(cat, list) else cat["documents"])}
+        expected_assets = {"RTC-11-2022": 42, "RTC-12-2022": 54}
+        for doc_id, expected_count in expected_assets.items():
+            entry = docs[doc_id]
+            md_path = ROOT / "library" / entry["path"]
+            text = md_path.read_text(encoding="utf-8")
+            assets = entry.get("assets", [])
+            self.assertEqual(len(assets), expected_count, f"{doc_id}: official DOCX drawings missing")
+            links = re.findall(r"!\[[^]]*\]\(" + re.escape(doc_id) + r"/[^)]+\)", text)
+            self.assertEqual(len(links), expected_count, f"{doc_id}: Markdown image links missing")
+            for asset in assets:
+                asset_path = ROOT / "library" / asset["path"]
+                self.assertTrue(asset_path.is_file(), f"{doc_id}: missing asset {asset_path}")
+                self.assertEqual(
+                    hashlib.sha256(asset_path.read_bytes()).hexdigest(),
+                    asset["sha256"],
+                    f"{doc_id}: asset hash mismatch for {asset_path}",
+                )
+                self.assertTrue(asset.get("rights_evidence"), f"{doc_id}: missing rights evidence")
+
 
 if __name__ == "__main__":
     unittest.main()
