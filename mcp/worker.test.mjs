@@ -41,10 +41,8 @@ test("figure links require explicit owner approval per asset",async()=>{
   const r=await call("get_figure",{id:d.id});
   assert.equal(r.total,1);
   assert.equal(r.figures[0].filename,source[0].path.split("/").pop());
-  const pending=await call("get_figure",{id:d.id,filename:source[1].path.split("/").pop()});
-  assert.equal(pending.found,false);
-  const missing=await call("get_figure",{id:d.id,filename:source[2].path.split("/").pop()});
-  assert.equal(missing.found,false);
+  await rejects("get_figure",{id:d.id,filename:source[1].path.split("/").pop()});
+  await rejects("get_figure",{id:d.id,filename:source[2].path.split("/").pop()});
  }finally{alterCatalog=null;}
 });
 test("only owner-approved figures are listed, paginated and linked exactly",async()=>{let n=0;for(const d of catalog.documents){const approved=(d.assets??[]).filter(a=>typeof a.rights_evidence==="string"&&/aprobat[ăa] de proprietar/i.test(a.rights_evidence));const x=await call("get_figure",{id:d.id});n+=x.total;assert.equal(x.total,approved.length,d.id);if(x.figures.length){const a=x.figures[0];assert.ok(/aprobat[ăa] de proprietar/i.test(approved[0].rights_evidence));const r=await call("get_figure",{id:d.id,filename:a.filename});assert.deepEqual(r.figure,a);assert.equal(createHash("sha256").update(await readFile(new URL(a.url.slice(base.length),root))).digest("hex"),a.sha256);}}assert.equal(n,catalog.documents.reduce((n,d)=>n+(d.assets??[]).filter(a=>typeof a.rights_evidence==="string"&&/aprobat[ăa] de proprietar/i.test(a.rights_evidence)).length,0));});
