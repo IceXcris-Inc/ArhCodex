@@ -4,13 +4,14 @@ Serviciu MCP public activ, Cloudflare Worker stateless, fără dependențe npm, 
 baze de date, secrete, acces privat ori operațiuni de scriere.
 Transport Streamable HTTP JSON-RPC la /mcp. Protocolul modern 2026-07-28 folosește `server/discover`, metadate per-request și headerele obligatorii `MCP-Protocol-Version`, `Mcp-Method` și `Mcp-Name` pentru apelurile de instrumente. Nu folosește handshake `initialize`, `ping` sau notificări client. Sunt păstrate compatibil versiunile legacy 2025-11-25, 2025-06-18 și 2025-03-26, inclusiv handshake-ul lor `initialize` și `ping`. Versiunea Worker: 0.2.0. Cele patru instrumente au fost testate prin ChatGPT și, pentru ArhCodex 3.0.7, prin Claude Code cu MCP configurat explicit. Aceste teste nu certifică toate versiunile clienților sau conectarea automată din director.
 Implementarea minimală evită o infrastructură suplimentară; nu pretinde
-conformitate cu extensii MCP neimplementate.
+conformitate cu extensii MCP neimplementate. Endpointul public acceptă CORS fără credențiale
+pentru clienți browser-based; preflight-ul `OPTIONS` permite exclusiv `POST` și headerele MCP necesare.
 
 ## Instrumente
 - search_documents: metadate din catalog, paginare și căutare fără diacritice.
 - read_document: text original exact, SHA-256 înainte de returnare, offset UTF-16,
   expresie literală opțională, limită 12.000 caractere.
-- get_figure: inventar, URL public și SHA-256 din catalog; returnează numai planșele cu dovadă explicită de aprobare pentru activul individual. Nu returnează imaginea binară și nu interpretează desenul.
+- get_figure: inventar, URL public și SHA-256 din catalog; returnează numai planșele cu dovadă explicită, necontradictorie, de aprobare pentru activul individual. Dovezile mixte sau în așteptare sunt excluse. Nu returnează imaginea binară și nu interpretează desenul.
 - get_document_status: ediție, statut documentat, data verificării și sursă.
 
 Exclusiv catalogul și fișierele publice aprobate, servite de GitHub Pages.
@@ -48,3 +49,9 @@ Fără binding endpointul returnează 404. Nu introduce credențiale în acest c
 - Autentificarea folosește GitHub OIDC și verificarea semnăturii `mcp-publisher`; nu există token permanent sau secret de Registry.
 - Workflow-ul nu rulează la push sau pull request și nu face deploy în Cloudflare.
 - Registry-ul MCP este încă în preview. Metadata este pregătită, dar nu a fost publicată. Publicarea va necesita declanșarea manuală separată după deploy și recepția QA.
+
+## Licență și limitare trafic
+
+Repository-ul nu declară o licență generală pentru codul MCP. Licențele corpusului și ale pluginurilor sunt distincte; această implementare nu acordă implicit drepturi de reutilizare asupra codului sau documentelor.
+
+Nu este activată o limitare per-client. Workers Free aplică o cotă de 100.000 de request-uri pe zi la nivelul planului, nu o cotă echitabilă per utilizator. Nu adăugăm un binding de rate limiting până când costul incremental și cheia de identificare echitabilă sunt confirmate; limitarea nativă Cloudflare este aproximativă per locație, iar IP-urile pot fi partajate de utilizatori legitimi.
