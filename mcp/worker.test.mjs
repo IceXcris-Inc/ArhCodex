@@ -187,7 +187,7 @@ test("Registry metadata is valid and publication is manual OIDC-only",async()=>{
  assert.match(workflow,/github-oidc/);
  assert.match(workflow,/id-token:\s*write/);
  assert.match(workflow,/mcp-publisher publish/);
- assert.match(workflow,/arhcodex-mcp\\.xcris22\\.workers\\.dev\\/health/);
+ assert.ok(workflow.includes("https://arhcodex-mcp.xcris22.workers.dev/health"));
  assert.match(workflow,/PUBLISH_VERSION/);
  assert.doesNotMatch(workflow,/(?:^|\n)\s*(?:push|pull_request):/);
  assert.doesNotMatch(workflow,/MCP_PUBLISHER_TOKEN|REGISTRY_TOKEN/);
