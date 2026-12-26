@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.icexcris-inc/arhcodex-romania",
+  "title": "ArhCodex România",
+  "description": "Read-only MCP for Romania's public architecture and construction document library.",
+  "version": "0.2.0",
+  "repository": {
+    "url": "https://github.com/IceXcris-Inc/ArhCodex",
+    "source": "github"
+  },
+  "websiteUrl": "https://icexcris-inc.github.io/ArhCodex/",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://arhcodex-mcp.xcris22.workers.dev/mcp"
+    }
+  ]
+}
