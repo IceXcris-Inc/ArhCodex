@@ -27,6 +27,22 @@ test("Romanian search and normalized indicative",async()=>{assert.equal((await c
 test("search accepts the way people write acts",async()=>{for(const [query,id] of [["Legea 50/1991","LEGE-50-1991"],["Legea nr. 50/1991","LEGE-50-1991"],["Hotărârea Guvernului nr. 907/2016","HG-907-2016"],["P118/3-2015","P-118-3-2015"]]){const r=await call("search_documents",{query});assert.ok(r.documents.some(d=>d.id===id),query);}assert.equal((await call("search_documents",{query:"Legea 9999/1991"})).total,0);});
 test("all approved texts returned exactly, with correct hashes",async()=>{for(const d of catalog.documents){const raw=await readFile(new URL(d.path,root));const x=await call("read_document",{id:d.id,max_chars:500});assert.equal(x.text,raw.toString("utf8").slice(0,500));assert.equal(x.document.sha256,createHash("sha256").update(raw).digest("hex"));assert.equal(x.next_offset,500);}});
 test("literal search and continuation",async()=>{const id="NP-051-2012";const a=await call("read_document",{id,query:"normativ",max_chars:500});assert.ok(a.text.toLowerCase().includes("normativ"));const b=await call("read_document",{id,offset:a.next_offset,max_chars:500});assert.equal(a.end_offset,b.offset);assert.equal((await call("read_document",{id,query:"[NOT A REAL PATTERN***"})).found,false);});
+test("figure links require explicit owner approval per asset",async()=>{
+ const copy=structuredClone(catalog);
+ const d=copy.documents.find(x=>x.id==="NP-051-2012");
+ const source=d.assets.slice(0,3);
+ d.assets=[
+  {...source[0],rights_evidence:"Publicare aprobată de proprietar la 26.12.2026."},
+  {...source[1],rights_evidence:"Distribuirea pachetului exact rămâne supusă revizuirii și aprobării."},
+  {...source[2],rights_evidence:undefined}
+ ];
+ alterCatalog=copy;
+ try{
+  const r=await call("get_figure",{id:d.id});
+  assert.equal(r.total,1);
+  assert.equal(r.figures[0].filename,source[0].path.split("/").pop());
+ }finally{alterCatalog=null;}
+});
 test("all planse approved, pagination and exact file link",async()=>{let n=0;for(const d of catalog.documents){const x=await call("get_figure",{id:d.id});n+=x.total;assert.equal(x.total,d.assets?.length??0);if(x.figures.length){const a=x.figures[0];const r=await call("get_figure",{id:d.id,filename:a.filename});assert.deepEqual(r.figure,a);assert.equal(createHash("sha256").update(await readFile(new URL(a.url.slice(base.length),root))).digest("hex"),a.sha256);}}assert.equal(n,catalog.documents.reduce((n,d)=>n+(d.assets?.length??0),0));});
 test("status preserves edition and check date",async()=>{for(const d of catalog.documents){const r=await call("get_document_status",{id:d.id});assert.equal(r.document.legal_status,d.legal_status);assert.equal(r.document.legal_checked_at,d.legal_checked_at);}});
 test("reject unknown ids, traversal, extra parameters, invalid numbers and arbitrary URL",async()=>{for(const a of [{id:"../private"},{id:"NP-999-9999"},{id:"NP-051-2012",url:"http://169.254.169.254"},{id:"NP-051-2012",max_chars:999999},{id:"NP-051-2012",offset:-1}])await rejects("read_document",a);await rejects("get_figure",{id:"NP-051-2012",filename:"../secret"});});
