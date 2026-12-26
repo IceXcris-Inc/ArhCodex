@@ -183,8 +183,8 @@ test("Registry metadata is valid and publication is manual OIDC-only",async()=>{
  assert.match(workflow,/workflow_dispatch:/);
  assert.match(workflow,/confirm_publication/);
  assert.match(workflow,/github-oidc/);
- assert.match(workflow,/id-token:\\s*write/);
+ assert.match(workflow,/id-token:\s*write/);
  assert.match(workflow,/mcp-publisher publish/);
- assert.doesNotMatch(workflow,/(?:^|\\n)\\s*(?:push|pull_request):/);
+ assert.doesNotMatch(workflow,/(?:^|\n)\s*(?:push|pull_request):/);
  assert.doesNotMatch(workflow,/MCP_PUBLISHER_TOKEN|REGISTRY_TOKEN/);
 });
