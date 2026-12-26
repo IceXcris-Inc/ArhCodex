@@ -57,7 +57,7 @@ const validateModernRequest=(request,m,id)=>{
  const caps=meta?.[CLIENT_CAPABILITIES_META];
  if(!meta||typeof meta!=="object"||Array.isArray(meta)||!caps||typeof caps!=="object"||Array.isArray(caps))return err(id,-32602,"Invalid request metadata: clientCapabilities must be an object",400);
  const accepted=(request.headers.get("Accept")??"").split(",").map(x=>x.split(";")[0].trim().toLowerCase());
- if(!accepted.includes("application/json")||!accepted.includes("text/event-stream"))return new Response("Not Acceptable",{status:406});
+ if(!accepted.includes("application/json")||!accepted.includes("text/event-stream"))return new Response("Not Acceptable",{status:406,headers:CORS_HEADERS});
  if(request.headers.get("Mcp-Method")!==m.method)return err(id,-32020,"Header mismatch: Mcp-Method does not match request method",400);
  let source;
  if(m.method==="tools/call"||m.method==="prompts/get")source=m.params?.name;
@@ -175,7 +175,7 @@ export default {async fetch(request,env={}){
  const modern=mode.modern;
  if(!hasId){
   if(modern)return err(null,-32600,"Client notifications are not supported over Streamable HTTP",400);
-  if(m.method.startsWith("notifications/"))return new Response(null,{status:202});
+  if(m.method.startsWith("notifications/"))return new Response(null,{status:202,headers:CORS_HEADERS});
   return err(null,-32600,"Request id required",400);
  }
  if(modern){
