@@ -19,7 +19,8 @@ globalThis.fetch=async (url,options)=>{
 };
 const req=async(method,params={},headers={})=>worker.fetch(new Request("https://example.workers.dev/mcp",{method:"POST",headers:{"Content-Type":"application/json","Accept":"application/json, text/event-stream",...headers},body:JSON.stringify({jsonrpc:"2.0",id:1,method,params})}));
 const MODERN_VERSION="2026-07-28";
-const hasApprovedAssetEvidence=e=>typeof e==="string"&&/(?:distribuire|publicare)[\s\S]{0,160}aprobat[ăa] de proprietar/i.test(e)&&!/(?:neaprobat(?:ă|a)?|aprobare[^.]{0,120}încă necesar[ăa]|distribuirea[^.]{0,160}rămâne supus[ăa] revizuirii și aprobării|pending approval)/i.test(e);
+const EVIDENCE_BLOCKED=/(?:neaprob[ăa]?|neaprobata|nu a fost aprobat[ăa]?|nu este aprobat[ăa]?|f[ăa]r[aă] aprobare|pending|în așteptare|in asteptare|aprobare[^.]{0,40}în așteptare|retras|retragere|revoc[ăa]t[ăa]?|anulat[ăa]?|anulare|rescind|distribuirea[^.]{0,160}rămâne supus[ăa] revizuirii și aprobării|aprobare[^.]{0,120}încă necesar[ăa]|pending approval)/i;
+const hasApprovedAssetEvidence=e=>{if(typeof e!=="string")return false;if(EVIDENCE_BLOCKED.test(e))return false;return /(?:distribuire|publicare)[\s\S]{0,160}aprobat[ăa] de proprietar/i.test(e);};
 const modernMeta=(version=MODERN_VERSION)=>({"io.modelcontextprotocol/protocolVersion":version,"io.modelcontextprotocol/clientCapabilities":{},"io.modelcontextprotocol/clientInfo":{name:"ArhCodex test",version:"1.0.0"}});
 const reqModern=(method,params={},headers={})=>{
  const meta=params._meta??modernMeta();
@@ -119,6 +120,29 @@ test("figure links require explicit owner approval per asset",async()=>{
  }finally{alterCatalog=null;}
 });
 test("only non-conflicting owner-approved figures are listed, paginated and linked exactly",async()=>{let n=0;for(const d of catalog.documents){const approved=(d.assets??[]).filter(a=>hasApprovedAssetEvidence(a.rights_evidence));const x=await call("get_figure",{id:d.id});n+=x.total;assert.equal(x.total,approved.length,d.id);if(x.figures.length){const a=x.figures[0];assert.ok(hasApprovedAssetEvidence(approved[0].rights_evidence));const r=await call("get_figure",{id:d.id,filename:a.filename});assert.deepEqual(r.figure,a);assert.equal(createHash("sha256").update(await readFile(new URL(a.url.slice(base.length),root))).digest("hex"),a.sha256);}}assert.equal(n,catalog.documents.reduce((n,d)=>n+(d.assets??[]).filter(a=>hasApprovedAssetEvidence(a.rights_evidence)).length,0));});
+test("explicit negation, pending, withdrawal, revocation and cancellation fail closed",async()=>{
+ const copy=structuredClone(catalog);
+ const d=copy.documents.find(x=>x.id==="NP-051-2012");
+ const base=d.assets[0];
+ d.assets=[
+  {...base,rights_evidence:"Distribuirea nu a fost aprobată de proprietar"},
+  {...base,rights_evidence:"Publicarea nu este aprobată de proprietar"},
+  {...base,rights_evidence:"Distribuire aprobată de proprietar, dar aprobarea a fost revocată"},
+  {...base,rights_evidence:"proprietarul a retras aprobarea"},
+  {...base,rights_evidence:"Distribuire aprobată de proprietar, pending approval"},
+  {...base,rights_evidence:"Distribuire aprobată de proprietar, aprobare în așteptare"},
+  {...base,rights_evidence:"Distribuire aprobată de proprietar, Fara aprobare"},
+  {...base,rights_evidence:"Publicare neaprobata de proprietar"},
+  {...base,rights_evidence:"Distribuirea nu a fost aprobată, dar aprobată de proprietar"},
+ ];
+ alterCatalog=copy;
+ try{
+  const r=await call("get_figure",{id:d.id});
+  assert.equal(r.total,0);
+  for(const a of d.assets)await rejects("get_figure",{id:d.id,filename:a.path.split("/").pop()});
+ }finally{alterCatalog=null;}
+});
+
 test("real contradictory catalog record is hidden",async()=>{
  await rejects("get_figure",{id:"LEGE-107-1996",filename:"311793_A99822204.jpg"});
 });
@@ -156,6 +180,25 @@ test("public MCP endpoint supports browser CORS preflight and cross-origin clien
   "Access-Control-Request-Headers":"authorization"
  }}));
  assert.equal(deniedHeader.status,403);
+});
+test("CORS accepts any canonical HTTPS origin plus HTTP loopback, without credentials",async()=>{
+ for(const origin of ["https://mcp.client.example","https://icexcris-inc.github.io","https://example.workers.dev","http://localhost","http://127.0.0.1","http://[::1]"]){
+  const r=await req("tools/list",{},{Origin:origin});
+  assert.equal(r.status,200,origin);
+  assert.equal(r.headers.get("Access-Control-Allow-Origin"),"*",origin);
+  assert.equal(r.headers.get("access-control-allow-credentials"),null,origin);
+  assert.ok((r.headers.get("access-control-allow-headers")?? "").toLowerCase().includes("mcp-name"),origin);
+ }
+});
+test("CORS rejects opaque, non-HTTPS and malformed origins",async()=>{
+ for(const origin of ["null","http://evil.example","http://localhost/","https://","htts://example.com","https://example.com/","https://example.com?x=1","HTTPS://EXAMPLE.COM","not-a-url"]){
+  const r=await req("tools/list",{},{Origin:origin});
+  assert.equal(r.status,403,origin);
+ }
+ const preflight=await worker.fetch(new Request("https://example.workers.dev/mcp",{method:"OPTIONS",headers:{Origin:"https://mcp.client.example","Access-Control-Request-Method":"POST","Access-Control-Request-Headers":"content-type"}}));
+ assert.equal(preflight.status,204);
+ assert.equal(preflight.headers.get("Access-Control-Allow-Origin"),"*");
+ assert.equal(preflight.headers.get("access-control-allow-credentials"),null);
 });
 test("origin, unsupported version, wrong methods, invalid requests",async()=>{const external=await req("tools/list",{},{"Origin":"https://evil.example"});assert.equal(external.status,200);assert.equal(external.headers.get("Access-Control-Allow-Origin"),"*");assert.equal((await req("tools/list",{},{"MCP-Protocol-Version":"2099-01-01"})).status,400);assert.equal((await worker.fetch(new Request("https://example.workers.dev/mcp"))).status,405);assert.equal((await worker.fetch(new Request("https://example.workers.dev/private"))).status,404);assert.equal((await req("tools/call",{name:"deploy",arguments:{}})).status,200);assert.equal((await worker.fetch(new Request("https://example.workers.dev/mcp",{method:"POST",headers:{"Content-Type":"application/json"},body:"x".repeat(17000)}))).status,400);});
 test("notification accepted, ping supported",async()=>{const r=await worker.fetch(new Request("https://example.workers.dev/mcp",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({jsonrpc:"2.0",method:"notifications/initialized"})}));assert.equal(r.status,202);assert.equal(r.headers.get("Access-Control-Allow-Origin"),"*");assert.deepEqual((await (await req("ping")).json()).result,{});});

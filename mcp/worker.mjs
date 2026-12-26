@@ -30,8 +30,8 @@ const ALLOWED_CORS_HEADERS = new Set(["accept","content-type","mcp-protocol-vers
 const validOrigin = value => {
  try {
   const u=new URL(value);
-  const loopback=u.protocol==="http:"&&["localhost","127.0.0.1","[::1]"].includes(u.hostname);
-  return u.origin===value&&(u.protocol==="https:"||loopback);
+  const loopback=u.protocol==="http:"&&u.hostname&&["localhost","127.0.0.1","[::1]"].includes(u.hostname);
+  return u.hostname&&u.origin===value&&(u.protocol==="https:"||loopback);
  }catch{return false;}
 };
 const json=(obj,status=200)=>Response.json(obj,{status,headers:{...CORS_HEADERS,"Cache-Control":"no-store","X-Content-Type-Options":"nosniff"}});
@@ -124,7 +124,18 @@ async function catalog(){
  return {docs,catalog_sha256:await digest(raw)};
 }
 const meta=d=>({id:d.id,title:d.title,category:d.category,domain:d.domain,edition:d.edition,legal_status:d.legal_status,legal_checked_at:d.legal_checked_at,source_url:d.source_url,url:BASE+d.path,sha256:d.sha256,integrity:d.integrity});
-const approvedAssetEvidence=evidence=>typeof evidence==="string"&&/(?:distribuire|publicare)[\s\S]{0,160}aprobat[ăa] de proprietar/i.test(evidence)&&!/(?:neaprobat(?:ă|a)?|aprobare[^.]{0,120}încă necesar[ăa]|distribuirea[^.]{0,160}rămâne supus[ăa] revizuirii și aprobării|pending approval)/i.test(evidence);
+// Fail-closed rights evidence: explicit negation, pending, withdrawal,
+// revocation or cancellation language invalidates the asset for good, even
+// when the phrase "aprobată de proprietar" is also present. \b is ASCII-only
+// in RegExp, so accented Romanian words are matched with explicit phrases
+// instead of word boundaries.
+const APPROVAL_OF_OWNER=/(?:distribuire|publicare)[\s\S]{0,160}aprobat[ăa] de proprietar/i;
+const EVIDENCE_BLOCKED=/(?:neaprob[ăa]?|neaprobata|nu a fost aprobat[ăa]?|nu este aprobat[ăa]?|f[ăa]r[aă] aprobare|pending|în așteptare|in asteptare|aprobare[^.]{0,40}în așteptare|retras|retragere|revoc[ăa]t[ăa]?|anulat[ăa]?|anulare|rescind|distribuirea[^.]{0,160}rămâne supus[ăa] revizuirii și aprobării|aprobare[^.]{0,120}încă necesar[ăa]|pending approval)/i;
+const approvedAssetEvidence=evidence=>{
+ if(typeof evidence!=="string")return false;
+ if(EVIDENCE_BLOCKED.test(evidence))return false;
+ return APPROVAL_OF_OWNER.test(evidence);
+};
 const assets=d=>(Array.isArray(d.assets)?d.assets:[]).filter(a=>a&&approvedAssetEvidence(a.rights_evidence)&&typeof a.path==="string"&&a.path.startsWith("documents/"+d.id+"/")&&/^[A-Za-z0-9_.-]+\.(png|jpe?g)$/i.test(a.path.split("/").pop())&&a.path.split("/").length===3&&SHA.test(a.sha256)).map(a=>({filename:a.path.split("/").pop(),url:BASE+a.path,sha256:a.sha256}));
 function startSafe(t,n){return n>0&&n<t.length&&/[\uDC00-\uDFFF]/.test(t[n])?n-1:n;}
 function endSafe(t,n){return n>0&&n<t.length&&/[\uDC00-\uDFFF]/.test(t[n])?n-1:n;}
