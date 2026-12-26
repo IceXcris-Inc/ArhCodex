@@ -169,3 +169,22 @@ test("large document byte ceiling is enforced for declared and streamed sizes",a
   }finally{globalThis.fetch=saved;}
  }
 });
+
+test("Registry metadata is valid and publication is manual OIDC-only",async()=>{
+ const server=JSON.parse(await readFile(new URL("../server.json",import.meta.url),"utf8"));
+ assert.equal(server.name,"io.github.icexcris-inc/arhcodex-romania");
+ assert.equal(server.version,"0.2.0");
+ assert.ok(server.description.length<=100);
+ assert.equal(server.repository.source,"github");
+ assert.equal(server.repository.url,"https://github.com/IceXcris-Inc/ArhCodex");
+ assert.equal(server.remotes[0].type,"streamable-http");
+ assert.equal(server.remotes[0].url,"https://arhcodex-mcp.xcris22.workers.dev/mcp");
+ const workflow=await readFile(new URL("../.github/workflows/publish-mcp.yml",import.meta.url),"utf8");
+ assert.match(workflow,/workflow_dispatch:/);
+ assert.match(workflow,/confirm_publication/);
+ assert.match(workflow,/github-oidc/);
+ assert.match(workflow,/id-token:\\s*write/);
+ assert.match(workflow,/mcp-publisher publish/);
+ assert.doesNotMatch(workflow,/(?:^|\\n)\\s*(?:push|pull_request):/);
+ assert.doesNotMatch(workflow,/MCP_PUBLISHER_TOKEN|REGISTRY_TOKEN/);
+});

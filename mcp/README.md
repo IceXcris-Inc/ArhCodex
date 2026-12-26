@@ -40,3 +40,11 @@ Dacă portalul solicită un challenge, configurează exclusiv valoarea exactă a
 de portal în binding-ul plain_text OPENAI_DOMAIN_CHALLENGE. Endpointul GET
 /.well-known/openai-apps-challenge returnează exact această valoare fără JSON.
 Fără binding endpointul returnează 404. Nu introduce credențiale în acest câmp.
+
+## MCP Registry
+
+- `server.json` pregătește listarea publică `io.github.icexcris-inc/arhcodex-romania`, versiunea 0.2.0.
+- Publicarea este exclusiv manuală prin `.github/workflows/publish-mcp.yml`, doar de pe `main`, cu confirmarea explicită `PUBLISH`.
+- Autentificarea folosește GitHub OIDC și verificarea semnăturii `mcp-publisher`; nu există token permanent sau secret de Registry.
+- Workflow-ul nu rulează la push sau pull request și nu face deploy în Cloudflare.
+- Registry-ul MCP este încă în preview. Metadata este pregătită, dar nu a fost publicată. Publicarea va necesita declanșarea manuală separată după deploy și recepția QA.

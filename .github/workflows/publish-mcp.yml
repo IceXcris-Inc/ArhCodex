@@ -1,0 +1,71 @@
+name: Publish ArhCodex MCP Registry entry
+
+on:
+  workflow_dispatch:
+    inputs:
+      version:
+        description: "Must match server.json"
+        required: true
+        default: "0.2.0"
+        type: string
+      confirm_publication:
+        description: "Explicitly authorize publication to the MCP Registry"
+        required: true
+        default: "NO"
+        type: choice
+        options:
+          - "NO"
+          - "PUBLISH"
+
+permissions:
+  contents: read
+  id-token: write
+
+concurrency:
+  group: arhcodex-mcp-registry-publish
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    if: ${{ github.ref == 'refs/heads/main' && inputs.confirm_publication == 'PUBLISH' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      MCP_PUBLISHER_VERSION: v1.8.1
+      PUBLISH_VERSION: ${{ inputs.version }}
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+
+      - name: Verify publication intent and metadata
+        shell: bash
+        run: |
+          set -euo pipefail
+          [[ "$PUBLISH_VERSION" =~ ^[0-9]+\.[0-9]+\.[0-9]+$ ]]
+          test "$(jq -r '.version' server.json)" = "$PUBLISH_VERSION"
+          test "$(jq -r '.name' server.json)" = "io.github.icexcris-inc/arhcodex-romania"
+          test "$(jq -r '.remotes[0].url' server.json)" = "https://arhcodex-mcp.xcris22.workers.dev/mcp"
+
+      - name: Install cosign
+        uses: sigstore/cosign-installer@6f9f17788090df1f26e669e9d70d6ae9567deba6
+
+      - name: Download and verify mcp-publisher
+        shell: bash
+        run: |
+          set -euo pipefail
+          archive="mcp-publisher_linux_amd64.tar.gz"
+          base="https://github.com/modelcontextprotocol/registry/releases/download/${MCP_PUBLISHER_VERSION}"
+          curl -fsSLO "${base}/${archive}"
+          curl -fsSLO "${base}/${archive}.sigstore.json"
+          cosign verify-blob "${archive}" \
+            --bundle "${archive}.sigstore.json" \
+            --certificate-identity "https://github.com/modelcontextprotocol/registry/.github/workflows/release.yml@refs/tags/${MCP_PUBLISHER_VERSION}" \
+            --certificate-oidc-issuer "https://token.actions.githubusercontent.com"
+          tar -xzf "${archive}" mcp-publisher
+          chmod +x ./mcp-publisher
+
+      - name: Authenticate with GitHub OIDC
+        run: ./mcp-publisher login github-oidc
+
+      - name: Publish to MCP Registry
+        run: ./mcp-publisher publish
