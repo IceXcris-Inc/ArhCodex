@@ -68,7 +68,7 @@ jobs:
           tar -xzf "${archive}" mcp-publisher
           chmod +x ./mcp-publisher
 
-      - name: Authenticate with GitHub OIDC
+      - name: Validate server.json\n        run: ./mcp-publisher validate\n\n      - name: Authenticate with GitHub OIDC
         run: ./mcp-publisher login github-oidc
 
       - name: Publish to MCP Registry

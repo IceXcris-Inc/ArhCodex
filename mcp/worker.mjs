@@ -116,7 +116,7 @@ async function catalog(){
  return {docs,catalog_sha256:await digest(raw)};
 }
 const meta=d=>({id:d.id,title:d.title,category:d.category,domain:d.domain,edition:d.edition,legal_status:d.legal_status,legal_checked_at:d.legal_checked_at,source_url:d.source_url,url:BASE+d.path,sha256:d.sha256,integrity:d.integrity});
-const approvedAssetEvidence=evidence=>typeof evidence==="string"&&/(?:distribuire|publicare)[\s\S]{0,160}aprobat[ăa] de proprietar/i.test(evidence)&&!/(?:aprobare[^.]{0,120}încă necesar[ăa]|distribuirea[^.]{0,160}rămâne supus[ăa] revizuirii și aprobării|pending approval)/i.test(evidence);
+const approvedAssetEvidence=evidence=>typeof evidence==="string"&&/(?:distribuire|publicare)[\s\S]{0,160}aprobat[ăa] de proprietar/i.test(evidence)&&!/(?:neaprobat(?:ă|a)?|aprobare[^.]{0,120}încă necesar[ăa]|distribuirea[^.]{0,160}rămâne supus[ăa] revizuirii și aprobării|pending approval)/i.test(evidence);
 const assets=d=>(Array.isArray(d.assets)?d.assets:[]).filter(a=>a&&approvedAssetEvidence(a.rights_evidence)&&typeof a.path==="string"&&a.path.startsWith("documents/"+d.id+"/")&&/^[A-Za-z0-9_.-]+\.(png|jpe?g)$/i.test(a.path.split("/").pop())&&a.path.split("/").length===3&&SHA.test(a.sha256)).map(a=>({filename:a.path.split("/").pop(),url:BASE+a.path,sha256:a.sha256}));
 function startSafe(t,n){return n>0&&n<t.length&&/[\uDC00-\uDFFF]/.test(t[n])?n-1:n;}
 function endSafe(t,n){return n>0&&n<t.length&&/[\uDC00-\uDFFF]/.test(t[n])?n-1:n;}

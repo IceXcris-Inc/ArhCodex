@@ -46,7 +46,7 @@ Fără binding endpointul returnează 404. Nu introduce credențiale în acest c
 
 - `server.json` pregătește listarea publică `io.github.icexcris-inc/arhcodex-romania`, versiunea 0.2.0.
 - Publicarea este exclusiv manuală prin `.github/workflows/publish-mcp.yml`, doar de pe `main`, cu confirmarea explicită `PUBLISH`.
-- Autentificarea folosește GitHub OIDC și verificarea semnăturii `mcp-publisher`; nu există token permanent sau secret de Registry.
+- Autentificarea folosește GitHub OIDC și verificarea semnăturii `mcp-publisher`; nu există token permanent sau secret de Registry. Publisher-ul este fixat la v1.8.42, verificat cu cosign, iar `server.json` este validat înainte de autentificare.
 - Workflow-ul nu rulează la push sau pull request și nu face deploy în Cloudflare.
 - Registry-ul MCP este încă în preview. Metadata este pregătită, dar nu a fost publicată. Publicarea va necesita declanșarea manuală separată după deploy și recepția QA.
 
