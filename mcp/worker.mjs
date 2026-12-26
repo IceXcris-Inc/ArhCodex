@@ -21,7 +21,12 @@ export const TOOLS = [
  tool("get_figure","Consultă planșe","Listează planșele aprobate din catalog pentru un document sau returnează URL-ul public și hashul planșei alese. Nu interpretează cotele și nu livrează octeți de imagine.",{id:str(80,"Indicativul exact"),filename:str(160,"Numele exact al planșei, opțional"),offset:int(0,10000,"Offset de paginare"),limit:int(1,30,"Număr maxim de planșe, implicit 20")},["id"]),
  tool("get_document_status","Verifică ediția și statutul documentat","Returnează ediția, statutul documentat și data verificării din catalog. Nu verifică în timp real legislația și nu garantează aplicabilitatea.",{id:str(80,"Indicativul exact")},["id"])
 ];
-const json=(obj,status=200)=>Response.json(obj,{status,headers:{"Cache-Control":"no-store","X-Content-Type-Options":"nosniff"}});
+const CORS_HEADERS = {
+ "Access-Control-Allow-Origin":"*",
+ "Access-Control-Allow-Methods":"POST, OPTIONS",
+ "Access-Control-Allow-Headers":"Content-Type, Accept, MCP-Protocol-Version, Mcp-Method, Mcp-Name"
+};
+const json=(obj,status=200)=>Response.json(obj,{status,headers:{...CORS_HEADERS,"Cache-Control":"no-store","X-Content-Type-Options":"nosniff"}});
 const err=(id,code,message,status=200,data)=>json({jsonrpc:"2.0",id,error:{code,message,...(data===undefined?{}:{data})}},status);
 const ok=(id,result)=>json({jsonrpc:"2.0",id,result});
 const output=(value)=>({content:[{type:"text",text:JSON.stringify(value)}]});
@@ -111,7 +116,8 @@ async function catalog(){
  return {docs,catalog_sha256:await digest(raw)};
 }
 const meta=d=>({id:d.id,title:d.title,category:d.category,domain:d.domain,edition:d.edition,legal_status:d.legal_status,legal_checked_at:d.legal_checked_at,source_url:d.source_url,url:BASE+d.path,sha256:d.sha256,integrity:d.integrity});
-const assets=d=>(Array.isArray(d.assets)?d.assets:[]).filter(a=>a&&typeof a.rights_evidence==="string"&&/aprobat[ăa] de proprietar/i.test(a.rights_evidence)&&typeof a.path==="string"&&a.path.startsWith("documents/"+d.id+"/")&&/^[A-Za-z0-9_.-]+\.(png|jpe?g)$/i.test(a.path.split("/").pop())&&a.path.split("/").length===3&&SHA.test(a.sha256)).map(a=>({filename:a.path.split("/").pop(),url:BASE+a.path,sha256:a.sha256}));
+const approvedAssetEvidence=evidence=>typeof evidence==="string"&&/(?:distribuire|publicare)[\s\S]{0,160}aprobat[ăa] de proprietar/i.test(evidence)&&!/(?:aprobare[^.]{0,120}încă necesar[ăa]|distribuirea[^.]{0,160}rămâne supus[ăa] revizuirii și aprobării|pending approval)/i.test(evidence);
+const assets=d=>(Array.isArray(d.assets)?d.assets:[]).filter(a=>a&&approvedAssetEvidence(a.rights_evidence)&&typeof a.path==="string"&&a.path.startsWith("documents/"+d.id+"/")&&/^[A-Za-z0-9_.-]+\.(png|jpe?g)$/i.test(a.path.split("/").pop())&&a.path.split("/").length===3&&SHA.test(a.sha256)).map(a=>({filename:a.path.split("/").pop(),url:BASE+a.path,sha256:a.sha256}));
 function startSafe(t,n){return n>0&&n<t.length&&/[\uDC00-\uDFFF]/.test(t[n])?n-1:n;}
 function endSafe(t,n){return n>0&&n<t.length&&/[\uDC00-\uDFFF]/.test(t[n])?n-1:n;}
 async function call(name,a){
@@ -156,10 +162,9 @@ export default {async fetch(request,env={}){
  }
  if(u.pathname==="/health"&&request.method==="GET")return json({service:"ArhCodex MCP",version:SERVER_INFO.version,mode:"read-only",protocols:VERSIONS});
  if(u.pathname!=="/mcp")return new Response("Not found",{status:404});
- const origin=request.headers.get("origin");
- if(origin&&![u.origin,"https://chatgpt.com","https://chat.openai.com"].includes(origin))return new Response("Forbidden origin",{status:403});
- if(request.method!=="POST")return new Response(null,{status:405,headers:{Allow:"POST"}});
- if(!request.headers.get("content-type")?.toLowerCase().startsWith("application/json"))return new Response("JSON required",{status:415});
+ if(request.method==="OPTIONS")return new Response(null,{status:204,headers:{...CORS_HEADERS,"Access-Control-Max-Age":"86400",Allow:"POST, OPTIONS"}});
+ if(request.method!=="POST")return new Response(null,{status:405,headers:{...CORS_HEADERS,Allow:"POST, OPTIONS"}});
+ if(!request.headers.get("content-type")?.toLowerCase().startsWith("application/json"))return new Response("JSON required",{status:415,headers:CORS_HEADERS});
  let m;
  try{m=JSON.parse(decode(await bounded(request,16384)));}catch{return err(null,-32700,"Invalid or oversized JSON",400);}
  if(!m||typeof m!=="object"||Array.isArray(m)||m.jsonrpc!=="2.0"||typeof m.method!=="string")return err(null,-32600,"Invalid request",400);
