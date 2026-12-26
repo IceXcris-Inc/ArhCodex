@@ -45,6 +45,10 @@ jobs:
           test "$(jq -r '.version' server.json)" = "$PUBLISH_VERSION"
           test "$(jq -r '.name' server.json)" = "io.github.icexcris-inc/arhcodex-romania"
           test "$(jq -r '.remotes[0].url' server.json)" = "https://arhcodex-mcp.xcris22.workers.dev/mcp"
+          curl -fsS https://arhcodex-mcp.xcris22.workers.dev/health -o /tmp/arhcodex-health.json
+          test "$(jq -r '.version' /tmp/arhcodex-health.json)" = "$PUBLISH_VERSION"
+          test "$(jq -r '.mode' /tmp/arhcodex-health.json)" = "read-only"
+          jq -e '.protocols | index("2026-07-28") != null' /tmp/arhcodex-health.json >/dev/null
 
       - name: Install cosign
         uses: sigstore/cosign-installer@6f9f17788090df1f26e669e9d70d6ae9567deba6

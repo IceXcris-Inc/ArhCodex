@@ -174,6 +174,8 @@ test("Registry metadata is valid and publication is manual OIDC-only",async()=>{
  const server=JSON.parse(await readFile(new URL("../server.json",import.meta.url),"utf8"));
  assert.equal(server.name,"io.github.icexcris-inc/arhcodex-romania");
  assert.equal(server.version,"0.2.0");
+ assert.equal(server.$schema,"https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json");
+ assert.equal(server.websiteUrl,"https://icexcris-inc.github.io/ArhCodex/");
  assert.ok(server.description.length<=100);
  assert.equal(server.repository.source,"github");
  assert.equal(server.repository.url,"https://github.com/IceXcris-Inc/ArhCodex");
@@ -185,6 +187,8 @@ test("Registry metadata is valid and publication is manual OIDC-only",async()=>{
  assert.match(workflow,/github-oidc/);
  assert.match(workflow,/id-token:\s*write/);
  assert.match(workflow,/mcp-publisher publish/);
+ assert.match(workflow,/arhcodex-mcp\\.xcris22\\.workers\\.dev\\/health/);
+ assert.match(workflow,/PUBLISH_VERSION/);
  assert.doesNotMatch(workflow,/(?:^|\n)\s*(?:push|pull_request):/);
  assert.doesNotMatch(workflow,/MCP_PUBLISHER_TOKEN|REGISTRY_TOKEN/);
 });
