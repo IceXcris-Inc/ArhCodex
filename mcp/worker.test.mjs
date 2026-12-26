@@ -19,6 +19,7 @@ globalThis.fetch=async (url,options)=>{
 };
 const req=async(method,params={},headers={})=>worker.fetch(new Request("https://example.workers.dev/mcp",{method:"POST",headers:{"Content-Type":"application/json","Accept":"application/json, text/event-stream",...headers},body:JSON.stringify({jsonrpc:"2.0",id:1,method,params})}));
 const MODERN_VERSION="2026-07-28";
+const hasApprovedAssetEvidence=e=>typeof e==="string"&&/(?:distribuire|publicare)[\s\S]{0,160}aprobat[ăa] de proprietar/i.test(e)&&!/(?:aprobare[^.]{0,120}încă necesar[ăa]|distribuirea[^.]{0,160}rămâne supus[ăa] revizuirii și aprobării|pending approval)/i.test(e);
 const modernMeta=(version=MODERN_VERSION)=>({"io.modelcontextprotocol/protocolVersion":version,"io.modelcontextprotocol/clientCapabilities":{},"io.modelcontextprotocol/clientInfo":{name:"ArhCodex test",version:"1.0.0"}});
 const reqModern=(method,params={},headers={})=>{
  const meta=params._meta??modernMeta();
@@ -98,11 +99,12 @@ test("literal search and continuation",async()=>{const id="NP-051-2012";const a=
 test("figure links require explicit owner approval per asset",async()=>{
  const copy=structuredClone(catalog);
  const d=copy.documents.find(x=>x.id==="NP-051-2012");
- const source=d.assets.slice(0,3);
+ const source=d.assets.slice(0,4);
  d.assets=[
   {...source[0],rights_evidence:"Publicare aprobată de proprietar la 26.12.2026."},
   {...source[1],rights_evidence:"Distribuirea pachetului exact rămâne supusă revizuirii și aprobării."},
-  {...source[2],rights_evidence:undefined}
+  {...source[2],rights_evidence:undefined},
+  {...source[3],rights_evidence:"Aprobare exactă de distribuire încă necesară. Distribuirea exactă aprobată de proprietar la 13.12.2026."}
  ];
  alterCatalog=copy;
  try{
@@ -111,9 +113,10 @@ test("figure links require explicit owner approval per asset",async()=>{
   assert.equal(r.figures[0].filename,source[0].path.split("/").pop());
   await rejects("get_figure",{id:d.id,filename:source[1].path.split("/").pop()});
   await rejects("get_figure",{id:d.id,filename:source[2].path.split("/").pop()});
+  await rejects("get_figure",{id:d.id,filename:source[3].path.split("/").pop()});
  }finally{alterCatalog=null;}
 });
-test("only owner-approved figures are listed, paginated and linked exactly",async()=>{let n=0;for(const d of catalog.documents){const approved=(d.assets??[]).filter(a=>typeof a.rights_evidence==="string"&&/aprobat[ăa] de proprietar/i.test(a.rights_evidence));const x=await call("get_figure",{id:d.id});n+=x.total;assert.equal(x.total,approved.length,d.id);if(x.figures.length){const a=x.figures[0];assert.ok(/aprobat[ăa] de proprietar/i.test(approved[0].rights_evidence));const r=await call("get_figure",{id:d.id,filename:a.filename});assert.deepEqual(r.figure,a);assert.equal(createHash("sha256").update(await readFile(new URL(a.url.slice(base.length),root))).digest("hex"),a.sha256);}}assert.equal(n,catalog.documents.reduce((n,d)=>n+(d.assets??[]).filter(a=>typeof a.rights_evidence==="string"&&/aprobat[ăa] de proprietar/i.test(a.rights_evidence)).length,0));});
+test("only non-conflicting owner-approved figures are listed, paginated and linked exactly",async()=>{let n=0;for(const d of catalog.documents){const approved=(d.assets??[]).filter(a=>hasApprovedAssetEvidence(a.rights_evidence));const x=await call("get_figure",{id:d.id});n+=x.total;assert.equal(x.total,approved.length,d.id);if(x.figures.length){const a=x.figures[0];assert.ok(hasApprovedAssetEvidence(approved[0].rights_evidence));const r=await call("get_figure",{id:d.id,filename:a.filename});assert.deepEqual(r.figure,a);assert.equal(createHash("sha256").update(await readFile(new URL(a.url.slice(base.length),root))).digest("hex"),a.sha256);}}assert.equal(n,catalog.documents.reduce((n,d)=>n+(d.assets??[]).filter(a=>hasApprovedAssetEvidence(a.rights_evidence)).length,0));});
 test("status preserves edition and check date",async()=>{for(const d of catalog.documents){const r=await call("get_document_status",{id:d.id});assert.equal(r.document.legal_status,d.legal_status);assert.equal(r.document.legal_checked_at,d.legal_checked_at);}});
 test("reject unknown ids, traversal, extra parameters, invalid numbers and arbitrary URL",async()=>{for(const a of [{id:"../private"},{id:"NP-999-9999"},{id:"NP-051-2012",url:"http://169.254.169.254"},{id:"NP-051-2012",max_chars:999999},{id:"NP-051-2012",offset:-1}])await rejects("read_document",a);await rejects("get_figure",{id:"NP-051-2012",filename:"../secret"});});
 test("mismatch fails closed",async()=>{tamper=true;try{await rejects("read_document",{id:"NP-051-2012"});}finally{tamper=false;}});
@@ -133,9 +136,9 @@ test("public MCP endpoint supports browser CORS preflight and cross-origin clien
  assert.equal(response.status,200);
  assert.equal(response.headers.get("Access-Control-Allow-Origin"),"*");
 });
-test("origin, unsupported version, wrong methods, invalid requests",async()=>{assert.equal((await req("tools/list",{},{"Origin":"https://evil.example"})).status,403);assert.equal((await req("tools/list",{},{"MCP-Protocol-Version":"2099-01-01"})).status,400);assert.equal((await worker.fetch(new Request("https://example.workers.dev/mcp"))).status,405);assert.equal((await worker.fetch(new Request("https://example.workers.dev/private"))).status,404);assert.equal((await req("tools/call",{name:"deploy",arguments:{}})).status,200);assert.equal((await worker.fetch(new Request("https://example.workers.dev/mcp",{method:"POST",headers:{"Content-Type":"application/json"},body:"x".repeat(17000)}))).status,400);});
+test("origin, unsupported version, wrong methods, invalid requests",async()=>{const external=await req("tools/list",{},{"Origin":"https://evil.example"});assert.equal(external.status,200);assert.equal(external.headers.get("Access-Control-Allow-Origin"),"*");assert.equal((await req("tools/list",{},{"MCP-Protocol-Version":"2099-01-01"})).status,400);assert.equal((await worker.fetch(new Request("https://example.workers.dev/mcp"))).status,405);assert.equal((await worker.fetch(new Request("https://example.workers.dev/private"))).status,404);assert.equal((await req("tools/call",{name:"deploy",arguments:{}})).status,200);assert.equal((await worker.fetch(new Request("https://example.workers.dev/mcp",{method:"POST",headers:{"Content-Type":"application/json"},body:"x".repeat(17000)}))).status,400);});
 test("notification accepted, ping supported",async()=>{const r=await worker.fetch(new Request("https://example.workers.dev/mcp",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({jsonrpc:"2.0",method:"notifications/initialized"})}));assert.equal(r.status,202);assert.deepEqual((await (await req("ping")).json()).result,{});});
-test("live public GitHub Pages catalog and all documents (opt-in)",{skip:process.env.LIVE!=="1"},async()=>{globalThis.fetch=originalFetch;try{const x=await call("search_documents",{});assert.equal(x.total,catalog.documents.length);for(const d of x.documents){const a=await call("read_document",{id:d.id,max_chars:500});assert.equal(a.text.length,500);}const approvedDoc=catalog.documents.find(d=>(d.assets??[]).some(a=>typeof a.rights_evidence==="string"&&/aprobat[ăa] de proprietar/i.test(a.rights_evidence)));assert.ok(approvedDoc);const f=await call("get_figure",{id:approvedDoc.id,limit:1});assert.equal(f.total,approvedDoc.assets.filter(a=>/aprobat[ăa] de proprietar/i.test(a.rights_evidence??"")).length);const r=await originalFetch(f.figures[0].url);assert.equal(r.status,200);assert.equal(createHash("sha256").update(Buffer.from(await r.arrayBuffer())).digest("hex"),f.figures[0].sha256);}finally{globalThis.fetch=originalFetch;}});
+test("live public GitHub Pages catalog and all documents (opt-in)",{skip:process.env.LIVE!=="1"},async()=>{globalThis.fetch=originalFetch;try{const x=await call("search_documents",{});assert.equal(x.total,catalog.documents.length);for(const d of x.documents){const a=await call("read_document",{id:d.id,max_chars:500});assert.equal(a.text.length,500);}const approvedDoc=catalog.documents.find(d=>(d.assets??[]).some(a=>hasApprovedAssetEvidence(a.rights_evidence)));assert.ok(approvedDoc);const f=await call("get_figure",{id:approvedDoc.id,limit:1});assert.equal(f.total,approvedDoc.assets.filter(a=>hasApprovedAssetEvidence(a.rights_evidence)).length);const r=await originalFetch(f.figures[0].url);assert.equal(r.status,200);assert.equal(createHash("sha256").update(Buffer.from(await r.arrayBuffer())).digest("hex"),f.figures[0].sha256);}finally{globalThis.fetch=originalFetch;}});
 
 test("domain challenge returns exact configured value only",async()=>{const r=new Request("https://example.workers.dev/.well-known/openai-apps-challenge");assert.equal((await worker.fetch(r)).status,404);const value="fixture-verification-only";const res=await worker.fetch(r,{OPENAI_DOMAIN_CHALLENGE:value});assert.equal(await res.text(),value);assert.equal((await worker.fetch(r,{OPENAI_DOMAIN_CHALLENGE:"a\nb"})).status,404);});
 
