@@ -4,8 +4,7 @@ Serviciu MCP public activ, Cloudflare Worker stateless, fără dependențe npm, 
 baze de date, secrete, acces privat ori operațiuni de scriere.
 Transport Streamable HTTP JSON-RPC la /mcp. Protocolul modern 2026-07-28 folosește `server/discover`, metadate per-request și headerele obligatorii `MCP-Protocol-Version`, `Mcp-Method` și `Mcp-Name` pentru apelurile de instrumente. Nu folosește handshake `initialize`, `ping` sau notificări client. Sunt păstrate compatibil versiunile legacy 2025-11-25, 2025-06-18 și 2025-03-26, inclusiv handshake-ul lor `initialize` și `ping`. Versiunea Worker: 0.2.0. Cele patru instrumente au fost testate prin ChatGPT și, pentru ArhCodex 3.0.7, prin Claude Code cu MCP configurat explicit. Aceste teste nu certifică toate versiunile clienților sau conectarea automată din director.
 Implementarea minimală evită o infrastructură suplimentară; nu pretinde
-conformitate cu extensii MCP neimplementate. Endpointul public acceptă CORS fără credențiale
-pentru clienți browser-based; preflight-ul `OPTIONS` permite exclusiv `POST` și headerele MCP necesare.
+conformitate cu extensii MCP neimplementate. Endpointul public acceptă origini HTTPS canonice și HTTP doar pentru loopback local; respinge originile opace, malformate sau nesigure. CORS nu permite credențiale, cookies sau Authorization. Preflight-ul `OPTIONS` permite exclusiv `POST` și headerele MCP necesare.
 
 ## Instrumente
 - search_documents: metadate din catalog, paginare și căutare fără diacritice.

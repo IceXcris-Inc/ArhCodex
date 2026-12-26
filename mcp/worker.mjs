@@ -26,6 +26,14 @@ const CORS_HEADERS = {
  "Access-Control-Allow-Methods":"POST, OPTIONS",
  "Access-Control-Allow-Headers":"Content-Type, Accept, MCP-Protocol-Version, Mcp-Method, Mcp-Name"
 };
+const ALLOWED_CORS_HEADERS = new Set(["accept","content-type","mcp-protocol-version","mcp-method","mcp-name"]);
+const validOrigin = value => {
+ try {
+  const u=new URL(value);
+  const loopback=u.protocol==="http:"&&["localhost","127.0.0.1","[::1]"].includes(u.hostname);
+  return u.origin===value&&(u.protocol==="https:"||loopback);
+ }catch{return false;}
+};
 const json=(obj,status=200)=>Response.json(obj,{status,headers:{...CORS_HEADERS,"Cache-Control":"no-store","X-Content-Type-Options":"nosniff"}});
 const err=(id,code,message,status=200,data)=>json({jsonrpc:"2.0",id,error:{code,message,...(data===undefined?{}:{data})}},status);
 const ok=(id,result)=>json({jsonrpc:"2.0",id,result});
@@ -162,7 +170,14 @@ export default {async fetch(request,env={}){
  }
  if(u.pathname==="/health"&&request.method==="GET")return json({service:"ArhCodex MCP",version:SERVER_INFO.version,mode:"read-only",protocols:VERSIONS});
  if(u.pathname!=="/mcp")return new Response("Not found",{status:404});
- if(request.method==="OPTIONS")return new Response(null,{status:204,headers:{...CORS_HEADERS,"Access-Control-Max-Age":"86400",Allow:"POST, OPTIONS"}});
+ const origin=request.headers.get("origin");
+ if(origin&&!validOrigin(origin))return new Response("Forbidden origin",{status:403});
+ if(request.method==="OPTIONS"){
+  if(!origin||request.headers.get("access-control-request-method")?.toUpperCase()!=="POST")return new Response("Forbidden preflight",{status:403});
+  const requested=(request.headers.get("access-control-request-headers")??"").split(",").map(x=>x.trim().toLowerCase()).filter(Boolean);
+  if(requested.some(x=>!ALLOWED_CORS_HEADERS.has(x)))return new Response("Forbidden preflight headers",{status:403});
+  return new Response(null,{status:204,headers:{...CORS_HEADERS,"Access-Control-Max-Age":"86400",Allow:"POST, OPTIONS"}});
+ }
  if(request.method!=="POST")return new Response(null,{status:405,headers:{...CORS_HEADERS,Allow:"POST, OPTIONS"}});
  if(!request.headers.get("content-type")?.toLowerCase().startsWith("application/json"))return new Response("JSON required",{status:415,headers:CORS_HEADERS});
  let m;

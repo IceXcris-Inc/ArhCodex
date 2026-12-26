@@ -146,6 +146,16 @@ test("public MCP endpoint supports browser CORS preflight and cross-origin clien
  const response=await req("tools/list",{},{Origin:origin});
  assert.equal(response.status,200);
  assert.equal(response.headers.get("Access-Control-Allow-Origin"),"*");
+ const opaque=await req("tools/list",{},{Origin:"null"});
+ assert.equal(opaque.status,403);
+ const insecure=await req("tools/list",{},{Origin:"http://evil.example"});
+ assert.equal(insecure.status,403);
+ const deniedHeader=await worker.fetch(new Request("https://example.workers.dev/mcp",{method:"OPTIONS",headers:{
+  Origin:origin,
+  "Access-Control-Request-Method":"POST",
+  "Access-Control-Request-Headers":"authorization"
+ }}));
+ assert.equal(deniedHeader.status,403);
 });
 test("origin, unsupported version, wrong methods, invalid requests",async()=>{const external=await req("tools/list",{},{"Origin":"https://evil.example"});assert.equal(external.status,200);assert.equal(external.headers.get("Access-Control-Allow-Origin"),"*");assert.equal((await req("tools/list",{},{"MCP-Protocol-Version":"2099-01-01"})).status,400);assert.equal((await worker.fetch(new Request("https://example.workers.dev/mcp"))).status,405);assert.equal((await worker.fetch(new Request("https://example.workers.dev/private"))).status,404);assert.equal((await req("tools/call",{name:"deploy",arguments:{}})).status,200);assert.equal((await worker.fetch(new Request("https://example.workers.dev/mcp",{method:"POST",headers:{"Content-Type":"application/json"},body:"x".repeat(17000)}))).status,400);});
 test("notification accepted, ping supported",async()=>{const r=await worker.fetch(new Request("https://example.workers.dev/mcp",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({jsonrpc:"2.0",method:"notifications/initialized"})}));assert.equal(r.status,202);assert.equal(r.headers.get("Access-Control-Allow-Origin"),"*");assert.deepEqual((await (await req("ping")).json()).result,{});});
