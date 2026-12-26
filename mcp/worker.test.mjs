@@ -118,6 +118,21 @@ test("status preserves edition and check date",async()=>{for(const d of catalog.
 test("reject unknown ids, traversal, extra parameters, invalid numbers and arbitrary URL",async()=>{for(const a of [{id:"../private"},{id:"NP-999-9999"},{id:"NP-051-2012",url:"http://169.254.169.254"},{id:"NP-051-2012",max_chars:999999},{id:"NP-051-2012",offset:-1}])await rejects("read_document",a);await rejects("get_figure",{id:"NP-051-2012",filename:"../secret"});});
 test("mismatch fails closed",async()=>{tamper=true;try{await rejects("read_document",{id:"NP-051-2012"});}finally{tamper=false;}});
 test("unapproved and malformed entries are excluded",async()=>{const copy=structuredClone(catalog);copy.documents[0].redistribution="pending";copy.documents[1].path="../private.md";alterCatalog=copy;try{const r=await call("search_documents",{});assert.equal(r.total,catalog.documents.length-2);await rejects("read_document",{id:copy.documents[0].id});}finally{alterCatalog=null;}});
+test("public MCP endpoint supports browser CORS preflight and cross-origin clients",async()=>{
+ const origin="https://external-mcp-client.example";
+ const preflight=await worker.fetch(new Request("https://example.workers.dev/mcp",{method:"OPTIONS",headers:{
+  Origin:origin,
+  "Access-Control-Request-Method":"POST",
+  "Access-Control-Request-Headers":"content-type,mcp-protocol-version,mcp-method,mcp-name"
+ }}));
+ assert.equal(preflight.status,204);
+ assert.equal(preflight.headers.get("Access-Control-Allow-Origin"),"*");
+ assert.match(preflight.headers.get("Access-Control-Allow-Methods")??"",/POST/);
+ for(const name of ["content-type","mcp-protocol-version","mcp-method","mcp-name"])assert.match((preflight.headers.get("Access-Control-Allow-Headers")??"").toLowerCase(),new RegExp(name));
+ const response=await req("tools/list",{},{Origin:origin});
+ assert.equal(response.status,200);
+ assert.equal(response.headers.get("Access-Control-Allow-Origin"),"*");
+});
 test("origin, unsupported version, wrong methods, invalid requests",async()=>{assert.equal((await req("tools/list",{},{"Origin":"https://evil.example"})).status,403);assert.equal((await req("tools/list",{},{"MCP-Protocol-Version":"2099-01-01"})).status,400);assert.equal((await worker.fetch(new Request("https://example.workers.dev/mcp"))).status,405);assert.equal((await worker.fetch(new Request("https://example.workers.dev/private"))).status,404);assert.equal((await req("tools/call",{name:"deploy",arguments:{}})).status,200);assert.equal((await worker.fetch(new Request("https://example.workers.dev/mcp",{method:"POST",headers:{"Content-Type":"application/json"},body:"x".repeat(17000)}))).status,400);});
 test("notification accepted, ping supported",async()=>{const r=await worker.fetch(new Request("https://example.workers.dev/mcp",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({jsonrpc:"2.0",method:"notifications/initialized"})}));assert.equal(r.status,202);assert.deepEqual((await (await req("ping")).json()).result,{});});
 test("live public GitHub Pages catalog and all documents (opt-in)",{skip:process.env.LIVE!=="1"},async()=>{globalThis.fetch=originalFetch;try{const x=await call("search_documents",{});assert.equal(x.total,catalog.documents.length);for(const d of x.documents){const a=await call("read_document",{id:d.id,max_chars:500});assert.equal(a.text.length,500);}const approvedDoc=catalog.documents.find(d=>(d.assets??[]).some(a=>typeof a.rights_evidence==="string"&&/aprobat[ăa] de proprietar/i.test(a.rights_evidence)));assert.ok(approvedDoc);const f=await call("get_figure",{id:approvedDoc.id,limit:1});assert.equal(f.total,approvedDoc.assets.filter(a=>/aprobat[ăa] de proprietar/i.test(a.rights_evidence??"")).length);const r=await originalFetch(f.figures[0].url);assert.equal(r.status,200);assert.equal(createHash("sha256").update(Buffer.from(await r.arrayBuffer())).digest("hex"),f.figures[0].sha256);}finally{globalThis.fetch=originalFetch;}});
