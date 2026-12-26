@@ -37,7 +37,7 @@ test("modern server/discover advertises protocol versions and capabilities",asyn
  assert.deepEqual(x.supportedVersions,["2026-07-28","2025-11-25","2025-06-18","2025-03-26"]);
  assert.deepEqual(x.capabilities,{tools:{listChanged:false}});
  assert.equal(x._meta["io.modelcontextprotocol/serverInfo"].name,"arhcodex-mcp");
- assert.equal(x._meta["io.modelcontextprotocol/serverInfo"].version,"0.1.0");
+ assert.equal(x._meta["io.modelcontextprotocol/serverInfo"].version,"0.2.0");
  assert.equal(x.ttlMs,3600000);
  assert.equal(x.cacheScope,"public");
 });
@@ -50,7 +50,7 @@ test("modern tools/list and tools/call include result metadata",async()=>{
  assert.equal(list.result._meta["io.modelcontextprotocol/serverInfo"].name,"arhcodex-mcp");
  const call=await (await reqModern("tools/call",{name:"search_documents",arguments:{query:"NP 051 2012"}})).json();
  assert.equal(call.result.resultType,"complete");
- assert.equal(call.result._meta["io.modelcontextprotocol/serverInfo"].version,"0.1.0");
+ assert.equal(call.result._meta["io.modelcontextprotocol/serverInfo"].version,"0.2.0");
  assert.ok(call.result.content[0].text.includes("NP-051-2012"));
 });
 test("modern HTTP metadata headers are mandatory and match the request body",async()=>{
@@ -82,9 +82,10 @@ test("modern requests reject unsupported versions and missing required metadata"
 test("modern protocol does not accept initialize, ping or client notifications",async()=>{
  for(const method of ["initialize","ping"]){const r=await reqModern(method);assert.equal(r.status,404);assert.equal((await r.json()).error.code,-32601);}
  const meta=modernMeta();
- const r=await worker.fetch(new Request("https://example.workers.dev/mcp",{method:"POST",headers:{"Content-Type":"application/json","MCP-Protocol-Version":MODERN_VERSION},body:JSON.stringify({jsonrpc:"2.0",method:"notifications/initialized",params:{_meta:meta}})}));
+ const r=await worker.fetch(new Request("https://example.workers.dev/mcp",{method:"POST",headers:{"Content-Type":"application/json","MCP-Protocol-Version":MODERN_VERSION,"Mcp-Method":"notifications/initialized"},body:JSON.stringify({jsonrpc:"2.0",method:"notifications/initialized",params:{_meta:meta}})}));
  assert.equal(r.status,400);
 });
+test("legacy MCP protocol headers remain supported",async()=>{for(const version of ["2025-11-25","2025-06-18","2025-03-26"]){const r=await req("tools/list",{},{ "MCP-Protocol-Version":version});assert.equal(r.status,200,version);assert.equal((await r.json()).result.tools.length,4);}});
 test("MCP initialize negotiates version",async()=>{const r=await (await req("initialize",{protocolVersion:"2025-11-25"})).json();assert.equal(r.result.protocolVersion,"2025-11-25");assert.deepEqual(r.result.capabilities,{tools:{listChanged:false}});});
 test("MCP lists only four read-only tools without origin fetch",async()=>{calls=[];const r=await (await req("tools/list")).json();assert.equal(r.result.tools.length,4);for(const t of r.result.tools){assert.equal(t.annotations.readOnlyHint,true);assert.equal(t.annotations.destructiveHint,false);assert.equal(t.inputSchema.additionalProperties,false);}assert.equal(calls.length,0);});
 test("catalog contains every approved document, with pagination",async()=>{const r=await call("search_documents",{});assert.equal(r.total,catalog.documents.length);const p=await call("search_documents",{limit:2});assert.equal(p.next_offset,2);assert.equal(p.documents.length,2);assert.equal(r.catalog_sha256,createHash("sha256").update(await readFile(new URL("catalog.json",root))).digest("hex"));});

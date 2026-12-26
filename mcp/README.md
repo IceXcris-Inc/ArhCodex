@@ -2,8 +2,7 @@
 
 Serviciu MCP public activ, Cloudflare Worker stateless, fără dependențe npm, fără servicii AI,
 baze de date, secrete, acces privat ori operațiuni de scriere.
-Transport Streamable HTTP JSON-RPC la /mcp, cu handshake pentru reviziile
-2025-03-26, 2025-06-18 și 2025-11-25. Compatibilitatea cu revizia 2026-07-28 rămâne de verificat. Cele patru instrumente au fost testate prin ChatGPT și, pentru ArhCodex 3.0.7, prin Claude Code cu MCP configurat explicit. Aceste teste nu certifică toate versiunile clienților sau conectarea automată din director.
+Transport Streamable HTTP JSON-RPC la /mcp. Protocolul modern 2026-07-28 folosește `server/discover`, metadate per-request și headerele obligatorii `MCP-Protocol-Version`, `Mcp-Method` și `Mcp-Name` pentru apelurile de instrumente. Nu folosește handshake `initialize`, `ping` sau notificări client. Sunt păstrate compatibil versiunile legacy 2025-11-25, 2025-06-18 și 2025-03-26, inclusiv handshake-ul lor `initialize` și `ping`. Versiunea Worker: 0.2.0. Cele patru instrumente au fost testate prin ChatGPT și, pentru ArhCodex 3.0.7, prin Claude Code cu MCP configurat explicit. Aceste teste nu certifică toate versiunile clienților sau conectarea automată din director.
 Implementarea minimală evită o infrastructură suplimentară; nu pretinde
 conformitate cu extensii MCP neimplementate.
 
@@ -11,8 +10,7 @@ conformitate cu extensii MCP neimplementate.
 - search_documents: metadate din catalog, paginare și căutare fără diacritice.
 - read_document: text original exact, SHA-256 înainte de returnare, offset UTF-16,
   expresie literală opțională, limită 12.000 caractere.
-- get_figure: inventar, URL public și SHA-256 din catalog; nu returnează imaginea
-  binară și nu interpretează desenul.
+- get_figure: inventar, URL public și SHA-256 din catalog; returnează numai planșele cu dovadă explicită de aprobare pentru activul individual. Nu returnează imaginea binară și nu interpretează desenul.
 - get_document_status: ediție, statut documentat, data verificării și sursă.
 
 Exclusiv catalogul și fișierele publice aprobate, servite de GitHub Pages.
@@ -34,15 +32,7 @@ Testarea runtime Workers, consumul CPU în limita Free, scanarea ChatGPT și
 QA independentă sunt gate-uri distincte.
 
 ## Deploy
-Integrarea Cloudflare API existentă este suficientă pentru upload-ul modulului
-worker.mjs în Worker-ul dedicat arhcodex-mcp, fără token suplimentar.
-Nu se activează workers.dev înaintea confirmării Workers Free, a aprobării
-codului și a politicii de confidențialitate publicate. Nu se modifică DNS,
-abonamente, tokenuri, alte Workers sau draftul Marketplace 2.2.2.
-Verifică hashul modulului încărcat, bindings goale, lipsa rutelor și subdomeniul
-dezactivat. După verificarea Free, probează /health și /mcp de la un client
-anonim, inclusiv toate instrumentele și erorile. Dezactivează subdomeniul
-imediat dacă testele eșuează. Nu activa servicii cu costuri.
+Worker-ul este deja public pe `arhcodex-mcp.xcris22.workers.dev`. Pentru deploy-uri viitoare, folosește integrarea Cloudflare API existentă, fără token suplimentar. Înainte de deploy: confirmă planul Workers Free, aprobarea codului și politica de confidențialitate. Nu modifica DNS, abonamente, tokenuri, alte Workers sau draftul Marketplace 2.2.2. Verifică hashul modulului încărcat, bindings goale și lipsa rutelor suplimentare. După deploy, probează /health și /mcp de la un client anonim, inclusiv toate instrumentele și erorile. Nu activa servicii cu costuri.
 
 ## Verificarea domeniului în portal
 
