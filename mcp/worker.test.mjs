@@ -18,8 +18,73 @@ globalThis.fetch=async (url,options)=>{
  try{return new Response(await readFile(new URL(path,root)));}catch{return new Response("not found",{status:404});}
 };
 const req=async(method,params={},headers={})=>worker.fetch(new Request("https://example.workers.dev/mcp",{method:"POST",headers:{"Content-Type":"application/json","Accept":"application/json, text/event-stream",...headers},body:JSON.stringify({jsonrpc:"2.0",id:1,method,params})}));
+const MODERN_VERSION="2026-07-28";
+const modernMeta=(version=MODERN_VERSION)=>({"io.modelcontextprotocol/protocolVersion":version,"io.modelcontextprotocol/clientCapabilities":{},"io.modelcontextprotocol/clientInfo":{name:"ArhCodex test",version:"1.0.0"}});
+const reqModern=(method,params={},headers={})=>{
+ const meta=params._meta??modernMeta();
+ const h={"Content-Type":"application/json","Accept":"application/json, text/event-stream","MCP-Protocol-Version":meta["io.modelcontextprotocol/protocolVersion"],"Mcp-Method":method};
+ if(method==="tools/call")h["Mcp-Name"]=params.name;
+ for(const [k,v] of Object.entries(headers)){if(v===null)delete h[k];else h[k]=v;}
+ return worker.fetch(new Request("https://example.workers.dev/mcp",{method:"POST",headers:h,body:JSON.stringify({jsonrpc:"2.0",id:1,method,params:{...params,_meta:meta}})}));
+};
 const call=async(name,args)=>{const r=await (await req("tools/call",{name,arguments:args})).json();assert.ok(!r.error,JSON.stringify(r));assert.ok(!r.result.isError,r.result.content[0].text);return JSON.parse(r.result.content[0].text);};
 const rejects=async(name,args)=>{const r=await (await req("tools/call",{name,arguments:args})).json();assert.ok(r.error||r.result.isError,JSON.stringify(r));};
+test("modern server/discover advertises protocol versions and capabilities",async()=>{
+ const r=await reqModern("server/discover");
+ assert.equal(r.status,200);
+ const x=(await r.json()).result;
+ assert.equal(x.resultType,"complete");
+ assert.deepEqual(x.supportedVersions,["2026-07-28","2025-11-25","2025-06-18","2025-03-26"]);
+ assert.deepEqual(x.capabilities,{tools:{listChanged:false}});
+ assert.equal(x._meta["io.modelcontextprotocol/serverInfo"].name,"arhcodex-mcp");
+ assert.equal(x._meta["io.modelcontextprotocol/serverInfo"].version,"0.1.0");
+ assert.equal(x.ttlMs,3600000);
+ assert.equal(x.cacheScope,"public");
+});
+test("modern tools/list and tools/call include result metadata",async()=>{
+ const list=await (await reqModern("tools/list")).json();
+ assert.equal(list.result.resultType,"complete");
+ assert.equal(list.result.tools.length,4);
+ assert.equal(list.result.ttlMs,3600000);
+ assert.equal(list.result.cacheScope,"public");
+ assert.equal(list.result._meta["io.modelcontextprotocol/serverInfo"].name,"arhcodex-mcp");
+ const call=await (await reqModern("tools/call",{name:"search_documents",arguments:{query:"NP 051 2012"}})).json();
+ assert.equal(call.result.resultType,"complete");
+ assert.equal(call.result._meta["io.modelcontextprotocol/serverInfo"].version,"0.1.0");
+ assert.ok(call.result.content[0].text.includes("NP-051-2012"));
+});
+test("modern HTTP metadata headers are mandatory and match the request body",async()=>{
+ const cases=[
+  [await reqModern("tools/list",{},{"Mcp-Method":null}),-32020],
+  [await reqModern("tools/list",{},{"Mcp-Method":"tools/call"}),-32020],
+  [await reqModern("tools/call",{name:"search_documents",arguments:{}},{"Mcp-Name":null}),-32020],
+  [await reqModern("tools/call",{name:"search_documents",arguments:{}},{"Mcp-Name":"read_document"}),-32020],
+  [await reqModern("tools/list",{},{"MCP-Protocol-Version":"2025-11-25"}),-32020]
+ ];
+ for(const [response,code] of cases){assert.equal(response.status,400);assert.equal((await response.json()).error.code,code);}
+ const encoded=await (await reqModern("tools/call",{name:"search_documents",arguments:{}},{"Mcp-Name":"=?base64?c2VhcmNoX2RvY3VtZW50cw==?="})).json();
+ assert.ok(encoded.result.content[0].text.includes("catalog_sha256"));
+});
+test("modern requests reject unsupported versions and missing required metadata",async()=>{
+ const meta=modernMeta("2027-01-01");
+ const unsupported=await reqModern("server/discover",{_meta:meta});
+ assert.equal(unsupported.status,400);
+ const u=(await unsupported.json()).error;
+ assert.equal(u.code,-32022);
+ assert.deepEqual(u.data.supported,["2026-07-28","2025-11-25","2025-06-18","2025-03-26"]);
+ const missing=modernMeta();delete missing["io.modelcontextprotocol/clientCapabilities"];
+ const invalid=await reqModern("tools/list",{_meta:missing});
+ assert.equal(invalid.status,400);
+ assert.equal((await invalid.json()).error.code,-32602);
+ const noAccept=await reqModern("tools/list",{},{"Accept":null});
+ assert.equal(noAccept.status,406);
+});
+test("modern protocol does not accept initialize, ping or client notifications",async()=>{
+ for(const method of ["initialize","ping"]){const r=await reqModern(method);assert.equal(r.status,404);assert.equal((await r.json()).error.code,-32601);}
+ const meta=modernMeta();
+ const r=await worker.fetch(new Request("https://example.workers.dev/mcp",{method:"POST",headers:{"Content-Type":"application/json","MCP-Protocol-Version":MODERN_VERSION},body:JSON.stringify({jsonrpc:"2.0",method:"notifications/initialized",params:{_meta:meta}})}));
+ assert.equal(r.status,400);
+});
 test("MCP initialize negotiates version",async()=>{const r=await (await req("initialize",{protocolVersion:"2025-11-25"})).json();assert.equal(r.result.protocolVersion,"2025-11-25");assert.deepEqual(r.result.capabilities,{tools:{listChanged:false}});});
 test("MCP lists only four read-only tools without origin fetch",async()=>{calls=[];const r=await (await req("tools/list")).json();assert.equal(r.result.tools.length,4);for(const t of r.result.tools){assert.equal(t.annotations.readOnlyHint,true);assert.equal(t.annotations.destructiveHint,false);assert.equal(t.inputSchema.additionalProperties,false);}assert.equal(calls.length,0);});
 test("catalog contains every approved document, with pagination",async()=>{const r=await call("search_documents",{});assert.equal(r.total,catalog.documents.length);const p=await call("search_documents",{limit:2});assert.equal(p.next_offset,2);assert.equal(p.documents.length,2);assert.equal(r.catalog_sha256,createHash("sha256").update(await readFile(new URL("catalog.json",root))).digest("hex"));});
