@@ -62,6 +62,8 @@ test("modern HTTP metadata headers are mandatory and match the request body",asy
   [await reqModern("tools/list",{},{"MCP-Protocol-Version":"2025-11-25"}),-32020]
  ];
  for(const [response,code] of cases){assert.equal(response.status,400);assert.equal((await response.json()).error.code,code);}
+ const extraName=await reqModern("tools/list",{},{ "Mcp-Name":"unused"});
+ assert.equal(extraName.status,200);
  const encoded=await (await reqModern("tools/call",{name:"search_documents",arguments:{}},{"Mcp-Name":"=?base64?c2VhcmNoX2RvY3VtZW50cw==?="})).json();
  assert.ok(encoded.result.content[0].text.includes("catalog_sha256"));
 });

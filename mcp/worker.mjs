@@ -39,7 +39,7 @@ const protocolMode=(request,m,id)=>{
  const header=request.headers.get("MCP-Protocol-Version");
  const body=m.params?._meta?.[PROTOCOL_META];
  if(header&&LEGACY_VERSIONS.includes(header)){
-  if(body&&body!==header)return {error:err(id,-32020,"Header mismatch: protocol version does not match request metadata",400)};
+  if(body!==undefined&&body!==header)return {error:err(id,-32020,"Header mismatch: protocol version does not match request metadata",400)};
   return {modern:false};
  }
  if(!header&&!body)return {modern:false};
@@ -59,7 +59,7 @@ const validateModernRequest=(request,m,id)=>{
  else if(m.method==="resources/read")source=m.params?.uri;
  if(["tools/call","prompts/get","resources/read"].includes(m.method)){
   if(typeof source!=="string"||decodeMcpName(request.headers.get("Mcp-Name"))!==source)return err(id,-32020,"Header mismatch: Mcp-Name does not match request name",400);
- }else if(request.headers.has("Mcp-Name"))return err(id,-32020,"Header mismatch: unexpected Mcp-Name header",400);
+ }
  if(m.method==="server/discover"&&Object.keys(m.params??{}).some(k=>k!=="_meta"))return err(id,-32602,"Invalid params for server/discover",400);
  return null;
 };
@@ -151,7 +151,7 @@ export default {async fetch(request,env={}){
  // The domain verification token is intentionally public. No arbitrary env values are exposed.
  if(u.pathname==="/.well-known/openai-apps-challenge"&&request.method==="GET"){
   const token=env.OPENAI_DOMAIN_CHALLENGE;
-  if(typeof token!=="string"||!token.length||token.length>2048||/[\\r\\n]/.test(token))return new Response("Not found",{status:404});
+  if(typeof token!=="string"||!token.length||token.length>2048||/[\r\n]/.test(token))return new Response("Not found",{status:404});
   return new Response(token,{headers:{"Content-Type":"text/plain; charset=utf-8","Cache-Control":"no-store","X-Content-Type-Options":"nosniff"}});
  }
  if(u.pathname==="/health"&&request.method==="GET")return json({service:"ArhCodex MCP",version:SERVER_INFO.version,mode:"read-only",protocols:VERSIONS});
