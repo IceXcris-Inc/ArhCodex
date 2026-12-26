@@ -216,6 +216,8 @@ test("Registry metadata is valid and publication is manual OIDC-only",async()=>{
  assert.match(workflow,/github-oidc/);
  assert.match(workflow,/id-token:\s*write/);
  assert.match(workflow,/mcp-publisher publish/);
+ assert.ok(workflow.includes("      - name: Validate server.json\\n        run: ./mcp-publisher validate\\n\\n      - name: Authenticate with GitHub OIDC".replaceAll("\\n","\n")));
+ assert.doesNotMatch(workflow,/\\\\n\\s+run:/);
  assert.match(workflow,/MCP_PUBLISHER_VERSION:\s*v1\.8\.42/);
  assert.match(workflow,/cosign verify-blob/);
  assert.match(workflow,/release\.yml@refs\/tags\/\$\{MCP_PUBLISHER_VERSION\}/);
