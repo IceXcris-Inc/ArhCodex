@@ -1,6 +1,12 @@
 // ArhCodex public, read-only MCP. No credentials, writes, AI or arbitrary URLs.
 const BASE = "https://icexcris-inc.github.io/ArhCodex/library/";
-const VERSIONS = ["2025-11-25","2025-06-18","2025-03-26"];
+const MODERN_VERSION = "2026-07-28";
+const LEGACY_VERSIONS = ["2025-11-25","2025-06-18","2025-03-26"];
+const VERSIONS = [MODERN_VERSION,...LEGACY_VERSIONS];
+const SERVER_INFO = {name:"arhcodex-mcp",version:"0.2.0"};
+const PROTOCOL_META = "io.modelcontextprotocol/protocolVersion";
+const CLIENT_CAPABILITIES_META = "io.modelcontextprotocol/clientCapabilities";
+const SERVER_INFO_META = "io.modelcontextprotocol/serverInfo";
 const ID = /^[A-Z][A-Z0-9-]{1,79}$/;
 const SHA = /^[a-f0-9]{64}$/;
 const DOCUMENT_MAX_BYTES = 4000000;
@@ -16,10 +22,47 @@ export const TOOLS = [
  tool("get_document_status","Verifică ediția și statutul documentat","Returnează ediția, statutul documentat și data verificării din catalog. Nu verifică în timp real legislația și nu garantează aplicabilitatea.",{id:str(80,"Indicativul exact")},["id"])
 ];
 const json=(obj,status=200)=>Response.json(obj,{status,headers:{"Cache-Control":"no-store","X-Content-Type-Options":"nosniff"}});
-const err=(id,code,message,status=200)=>json({jsonrpc:"2.0",id,error:{code,message}},status);
+const err=(id,code,message,status=200,data)=>json({jsonrpc:"2.0",id,error:{code,message,...(data===undefined?{}:{data})}},status);
 const ok=(id,result)=>json({jsonrpc:"2.0",id,result});
 const output=(value)=>({content:[{type:"text",text:JSON.stringify(value)}]});
 const problem=(message)=>({content:[{type:"text",text:message}],isError:true});
+const modernResult=result=>({...result,resultType:"complete",_meta:{[SERVER_INFO_META]:SERVER_INFO}});
+const cacheableResult=result=>({...modernResult(result),ttlMs:3600000,cacheScope:"public"});
+const decodeMcpName=value=>{
+ if(typeof value!=="string")return null;
+ if(!value.startsWith("=?base64?")||!value.endsWith("?="))return value;
+ const encoded=value.slice(9,-2);
+ if(!encoded||!/^(?:[A-Za-z0-9+/]{4})*(?:[A-Za-z0-9+/]{2}==|[A-Za-z0-9+/]{3}=)?$/.test(encoded))return null;
+ try{return new TextDecoder("utf-8",{fatal:true}).decode(Uint8Array.from(atob(encoded),c=>c.charCodeAt(0)));}catch{return null;}
+};
+const protocolMode=(request,m,id)=>{
+ const header=request.headers.get("MCP-Protocol-Version");
+ const body=m.params?._meta?.[PROTOCOL_META];
+ if(header&&LEGACY_VERSIONS.includes(header)){
+  if(body&&body!==header)return {error:err(id,-32020,"Header mismatch: protocol version does not match request metadata",400)};
+  return {modern:false};
+ }
+ if(!header&&!body)return {modern:false};
+ if(!header||!body||header!==body)return {error:err(id,-32020,"Header mismatch: MCP-Protocol-Version does not match request metadata",400)};
+ if(!VERSIONS.includes(header))return {error:err(id,-32022,"Unsupported protocol version",400,{supported:VERSIONS,requested:header})};
+ return {modern:header===MODERN_VERSION};
+};
+const validateModernRequest=(request,m,id)=>{
+ const meta=m.params?._meta;
+ const caps=meta?.[CLIENT_CAPABILITIES_META];
+ if(!meta||typeof meta!=="object"||Array.isArray(meta)||!caps||typeof caps!=="object"||Array.isArray(caps))return err(id,-32602,"Invalid request metadata: clientCapabilities must be an object",400);
+ const accepted=(request.headers.get("Accept")??"").split(",").map(x=>x.split(";")[0].trim().toLowerCase());
+ if(!accepted.includes("application/json")||!accepted.includes("text/event-stream"))return new Response("Not Acceptable",{status:406});
+ if(request.headers.get("Mcp-Method")!==m.method)return err(id,-32020,"Header mismatch: Mcp-Method does not match request method",400);
+ let source;
+ if(m.method==="tools/call"||m.method==="prompts/get")source=m.params?.name;
+ else if(m.method==="resources/read")source=m.params?.uri;
+ if(["tools/call","prompts/get","resources/read"].includes(m.method)){
+  if(typeof source!=="string"||decodeMcpName(request.headers.get("Mcp-Name"))!==source)return err(id,-32020,"Header mismatch: Mcp-Name does not match request name",400);
+ }else if(request.headers.has("Mcp-Name"))return err(id,-32020,"Header mismatch: unexpected Mcp-Name header",400);
+ if(m.method==="server/discover"&&Object.keys(m.params??{}).some(k=>k!=="_meta"))return err(id,-32602,"Invalid params for server/discover",400);
+ return null;
+};
 const normalize=(s)=>s.normalize("NFD").replace(/\p{M}/gu,"").toLowerCase().replace(/[-/]/g," ").replace(/\s+/g," ").trim();
 // Same rules as actQuery in assets/site.js; this module is deployed alone.
 const actQuery=(s)=>s.replace(/\blegea?(?: nr\.?)?(?= \d)/g,"lege").replace(/\bhotararea?(?: guvernului)?(?: nr\.?)?(?= \d)/g,"hg").replace(/\b([a-z]{1,3})(?=\d)/g,"$1 ");
@@ -108,26 +151,45 @@ export default {async fetch(request,env={}){
  // The domain verification token is intentionally public. No arbitrary env values are exposed.
  if(u.pathname==="/.well-known/openai-apps-challenge"&&request.method==="GET"){
   const token=env.OPENAI_DOMAIN_CHALLENGE;
-  if(typeof token!=="string"||!token.length||token.length>2048||/[\r\n]/.test(token))return new Response("Not found",{status:404});
+  if(typeof token!=="string"||!token.length||token.length>2048||/[\\r\\n]/.test(token))return new Response("Not found",{status:404});
   return new Response(token,{headers:{"Content-Type":"text/plain; charset=utf-8","Cache-Control":"no-store","X-Content-Type-Options":"nosniff"}});
  }
- if(u.pathname==="/health"&&request.method==="GET")return json({service:"ArhCodex MCP",version:"0.1.0",mode:"read-only",protocols:VERSIONS});
+ if(u.pathname==="/health"&&request.method==="GET")return json({service:"ArhCodex MCP",version:SERVER_INFO.version,mode:"read-only",protocols:VERSIONS});
  if(u.pathname!=="/mcp")return new Response("Not found",{status:404});
  const origin=request.headers.get("origin");
  if(origin&&![u.origin,"https://chatgpt.com","https://chat.openai.com"].includes(origin))return new Response("Forbidden origin",{status:403});
  if(request.method!=="POST")return new Response(null,{status:405,headers:{Allow:"POST"}});
  if(!request.headers.get("content-type")?.toLowerCase().startsWith("application/json"))return new Response("JSON required",{status:415});
- const protocol=request.headers.get("MCP-Protocol-Version");
- if(protocol&&!VERSIONS.includes(protocol))return err(null,-32022,"Unsupported protocol version",400);
  let m;
  try{m=JSON.parse(decode(await bounded(request,16384)));}catch{return err(null,-32700,"Invalid or oversized JSON",400);}
  if(!m||typeof m!=="object"||Array.isArray(m)||m.jsonrpc!=="2.0"||typeof m.method!=="string")return err(null,-32600,"Invalid request",400);
  const hasId=Object.hasOwn(m,"id"),id=m.id??null;
  if(hasId&&typeof id!=="string"&&typeof id!=="number")return err(null,-32600,"Invalid request id",400);
- if(!hasId){if(m.method.startsWith("notifications/"))return new Response(null,{status:202});return err(null,-32600,"Request id required",400);}
+ const mode=protocolMode(request,m,id);
+ if(mode.error)return mode.error;
+ const modern=mode.modern;
+ if(!hasId){
+  if(modern)return err(null,-32600,"Client notifications are not supported over Streamable HTTP",400);
+  if(m.method.startsWith("notifications/"))return new Response(null,{status:202});
+  return err(null,-32600,"Request id required",400);
+ }
+ if(modern){
+  const invalid=validateModernRequest(request,m,id);
+  if(invalid)return invalid;
+  if(m.method==="server/discover")return ok(id,cacheableResult({supportedVersions:VERSIONS,capabilities:{tools:{listChanged:false}},instructions:"Corpus public aprobat. Citează sursa, ediția și data verificării. Nu presupune statut juridic actual. Nu căuta în afara corpusului."}));
+  if(m.method==="tools/list")return ok(id,cacheableResult({tools:TOOLS}));
+  if(m.method==="tools/call"){
+   const t=TOOLS.find(x=>x.name===m.params?.name),a=m.params?.arguments??{};
+   if(!t)return err(id,-32602,"Unknown tool");
+   if(!validArgs(t.inputSchema,a))return err(id,-32602,"Invalid arguments");
+   try{return ok(id,modernResult(output(await call(t.name,a))));}
+   catch(e){return ok(id,modernResult(problem(e instanceof Error&&/^(Indicativ|Planșă|Hash|Offset|Catalog|Biblioteca|Dimensiune|Sursă)/.test(e.message)?e.message:"Biblioteca publică este temporar indisponibilă.")));}
+  }
+  return err(id,-32601,"Method not found",404);
+ }
  if(m.method==="initialize"){
   const proposed=m.params?.protocolVersion;
-  return ok(id,{protocolVersion:VERSIONS.includes(proposed)?proposed:VERSIONS[0],capabilities:{tools:{listChanged:false}},serverInfo:{name:"arhcodex-mcp",version:"0.1.0"},instructions:"Corpus public aprobat. Citează sursa, ediția și data verificării. Nu presupune statut juridic actual. Nu căuta în afara corpusului."});
+  return ok(id,{protocolVersion:LEGACY_VERSIONS.includes(proposed)?proposed:LEGACY_VERSIONS[0],capabilities:{tools:{listChanged:false}},serverInfo:SERVER_INFO,instructions:"Corpus public aprobat. Citează sursa, ediția și data verificării. Nu presupune statut juridic actual. Nu căuta în afara corpusului."});
  }
  if(m.method==="ping")return ok(id,{});
  if(m.method==="tools/list")return ok(id,{tools:TOOLS});
