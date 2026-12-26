@@ -2,17 +2,15 @@
 
 Serviciu MCP public activ, Cloudflare Worker stateless, fără dependențe npm, fără servicii AI,
 baze de date, secrete, acces privat ori operațiuni de scriere.
-Transport Streamable HTTP JSON-RPC la /mcp, cu handshake pentru reviziile
-2025-03-26, 2025-06-18 și 2025-11-25. Compatibilitatea cu revizia 2026-07-28 rămâne de verificat. Cele patru instrumente au fost testate prin ChatGPT și, pentru ArhCodex 3.0.7, prin Claude Code cu MCP configurat explicit. Aceste teste nu certifică toate versiunile clienților sau conectarea automată din director.
+Transport Streamable HTTP JSON-RPC la /mcp. Protocolul modern 2026-07-28 folosește `server/discover`, metadate per-request și headerele obligatorii `MCP-Protocol-Version`, `Mcp-Method` și `Mcp-Name` pentru apelurile de instrumente. Nu folosește handshake `initialize`, `ping` sau notificări client. Sunt păstrate compatibil versiunile legacy 2025-11-25, 2025-06-18 și 2025-03-26, inclusiv handshake-ul lor `initialize` și `ping`. Versiunea Worker: 0.2.0. Cele patru instrumente au fost testate prin ChatGPT și, pentru ArhCodex 3.0.7, prin Claude Code cu MCP configurat explicit. Aceste teste nu certifică toate versiunile clienților sau conectarea automată din director.
 Implementarea minimală evită o infrastructură suplimentară; nu pretinde
-conformitate cu extensii MCP neimplementate.
+conformitate cu extensii MCP neimplementate. Endpointul public acceptă origini HTTPS canonice și HTTP doar pentru loopback local; respinge originile opace, malformate sau nesigure. CORS nu permite credențiale, cookies sau Authorization. Preflight-ul `OPTIONS` permite exclusiv `POST` și headerele MCP necesare.
 
 ## Instrumente
 - search_documents: metadate din catalog, paginare și căutare fără diacritice.
 - read_document: text original exact, SHA-256 înainte de returnare, offset UTF-16,
   expresie literală opțională, limită 12.000 caractere.
-- get_figure: inventar, URL public și SHA-256 din catalog; nu returnează imaginea
-  binară și nu interpretează desenul.
+- get_figure: inventar, URL public și SHA-256 din catalog; returnează numai planșele cu dovadă explicită, necontradictorie, de aprobare pentru activul individual. Dovezile mixte sau în așteptare sunt excluse. Nu returnează imaginea binară și nu interpretează desenul.
 - get_document_status: ediție, statut documentat, data verificării și sursă.
 
 Exclusiv catalogul și fișierele publice aprobate, servite de GitHub Pages.
@@ -34,15 +32,7 @@ Testarea runtime Workers, consumul CPU în limita Free, scanarea ChatGPT și
 QA independentă sunt gate-uri distincte.
 
 ## Deploy
-Integrarea Cloudflare API existentă este suficientă pentru upload-ul modulului
-worker.mjs în Worker-ul dedicat arhcodex-mcp, fără token suplimentar.
-Nu se activează workers.dev înaintea confirmării Workers Free, a aprobării
-codului și a politicii de confidențialitate publicate. Nu se modifică DNS,
-abonamente, tokenuri, alte Workers sau draftul Marketplace 2.2.2.
-Verifică hashul modulului încărcat, bindings goale, lipsa rutelor și subdomeniul
-dezactivat. După verificarea Free, probează /health și /mcp de la un client
-anonim, inclusiv toate instrumentele și erorile. Dezactivează subdomeniul
-imediat dacă testele eșuează. Nu activa servicii cu costuri.
+Worker-ul este deja public pe `arhcodex-mcp.xcris22.workers.dev`. Pentru deploy-uri viitoare, folosește integrarea Cloudflare API existentă, fără token suplimentar. Înainte de deploy: confirmă planul Workers Free, aprobarea codului și politica de confidențialitate. Nu modifica DNS, abonamente, tokenuri, alte Workers sau draftul Marketplace 2.2.2. Verifică hashul modulului încărcat, bindings goale și lipsa rutelor suplimentare. După deploy, probează /health și /mcp de la un client anonim, inclusiv toate instrumentele și erorile. Nu activa servicii cu costuri.
 
 ## Verificarea domeniului în portal
 
@@ -50,3 +40,17 @@ Dacă portalul solicită un challenge, configurează exclusiv valoarea exactă a
 de portal în binding-ul plain_text OPENAI_DOMAIN_CHALLENGE. Endpointul GET
 /.well-known/openai-apps-challenge returnează exact această valoare fără JSON.
 Fără binding endpointul returnează 404. Nu introduce credențiale în acest câmp.
+
+## MCP Registry
+
+- `server.json` pregătește listarea publică `io.github.icexcris-inc/arhcodex-romania`, versiunea 0.2.0.
+- Publicarea este exclusiv manuală prin `.github/workflows/publish-mcp.yml`, doar de pe `main`, cu confirmarea explicită `PUBLISH`.
+- Autentificarea folosește GitHub OIDC și verificarea semnăturii `mcp-publisher`; nu există token permanent sau secret de Registry. Publisher-ul este fixat la v1.8.42, verificat cu cosign, iar `server.json` este validat înainte de autentificare.
+- Workflow-ul nu rulează la push sau pull request și nu face deploy în Cloudflare.
+- Registry-ul MCP este încă în preview. Metadata este pregătită, dar nu a fost publicată. Publicarea va necesita declanșarea manuală separată după deploy și recepția QA.
+
+## Licență și limitare trafic
+
+Repository-ul nu declară o licență generală pentru codul MCP. Licențele corpusului și ale pluginurilor sunt distincte; această implementare nu acordă implicit drepturi de reutilizare asupra codului sau documentelor.
+
+Nu este activată o limitare per-client. Workers Free aplică o cotă de 100.000 de request-uri pe zi la nivelul planului, nu o cotă echitabilă per utilizator. Nu adăugăm un binding de rate limiting până când costul incremental și cheia de identificare echitabilă sunt confirmate; limitarea nativă Cloudflare este aproximativă per locație, iar IP-urile pot fi partajate de utilizatori legitimi.
