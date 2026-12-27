@@ -340,6 +340,15 @@ class WebBundleSafetyTests(unittest.TestCase):
                 "library/documents/TEST-1.md", "acte/TEST-1/index.html", "sitemap.xml"})
             self.assertNotIn("unregistered.txt", archive.namelist())
 
+    def test_private_working_material_rejected(self):
+        for text in ("ultima_verificare: neverificat", '{"distribution_authorized": false}',
+                     "https://github.com/example/ArhCodex-Admin", "publication-reviews/batch.json"):
+            with self.subTest(text=text):
+                (self.root / "METHODOLOGY.md").write_text("# Page\n" + text + "\n", encoding="utf-8")
+                subprocess.run([sys.executable, str(self.root / "scripts/build_pages.py")], check=True, capture_output=True)
+                self.commit()
+                self.rejected("Private working material")
+
     def test_credential_signature_in_committed_allowed_file_rejected(self):
         # Synthetic strings only; split the prefix to avoid confusing repository scanners.
         for marker in (("gh" + "p_" + "X" * 36).encode(),
