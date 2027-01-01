@@ -45,6 +45,19 @@ to fail closed. Do not silently drop normative text or approved graphics.
 The review portal may impose different limits. A ZIP build or a successful
 private runtime test is not a public review approval.
 
+## Duplicate packaged text
+
+The ChatGPT candidate intentionally ships each approved document twice:
+once as the full text and once as exact chunk fragments for tools with
+small per-file read limits. The duplication is integrity-guarded at build
+time. [docs/duplicate-text-removal.md](docs/duplicate-text-removal.md)
+records the measured package composition, the MCP and offline-fallback
+demonstrations, the package-size and legal-scope gates, the measured
+savings of each removal option and the recommendation to keep both copies
+until a confirmed size budget or an explicit owner decision forces a
+change. Changing the package structure requires the normal candidate QA
+and separate distribution approval.
+
 ## Acceptance before publication
 
 Use [RELEASE-ACCEPTANCE.md](RELEASE-ACCEPTANCE.md) for runtime, editorial and portal gates. Record actual acceptance of the archive size; the build itself is not evidence that the platform accepts it. Developer verification and public directory approval are separate. CI artifacts are temporary; preserve a reviewed release archive only after approval.
