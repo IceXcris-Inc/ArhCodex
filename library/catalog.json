@@ -6018,20 +6018,19 @@
       "assets": []
     },
     {
-      "id": "GP-046-1998",
+      "id": "GP-046-1999",
       "title": "Ghid de proiectare şi execuţie pentru construcţiile aferente căii de rulare a tramvaielor. Satisfacerea exigenţelor de calitate.",
       "category": "Ghiduri",
       "domain": "Transporturi",
-      "edition": "PDF oficial digital nativ (48 pagini, MDLPA / Monitorul Oficial)",
-      "legal_status": "Reproducere din sursă PDF oficială (MDLPA / Monitorul Oficial) cu rol consultativ. Verificați modificările ulterioare.",
+      "edition": "GP 046-99 (aprobat prin O.M.L.P.A.T. nr. 77/N/13.12.1998; listat în MDLPA D26 ca GP 046-1998) | OCR Tesseract ron 220 DPI; cuprinsul (p. 2) și Anexa 1 (p. 31), transcrise manual și verificate vizual; restul anexelor și planșelor rămân OCR automat",
+      "legal_status": "Transcriere din PDF-ul oficial, cu rol consultativ. Cuprinsul din pagina 2 și lista de standarde din pagina 31 au fost confruntate vizual și transcrise manual; fidelitatea celorlalte pagini nu a fost verificată vizual integral. Paginile 34-48 includ formule, tabele și planșe pentru care trebuie consultat PDF-ul oficial. Statutul juridic actual și modificările ulterioare trebuie verificate separat.",
       "legal_checked_at": "2026-12-24",
       "integrity": "complet",
-      "path": "documents/GP-046-1998.md",
-      "sha256": "080b302b50f4060199b4c1afcc62e39e11eb5c39d28673838dfab8f426b12a88",
+      "path": "documents/GP-046-1999.md",
+      "sha256": "ced1a43696acc16d1b4c78a6105efe11b39602e81d9e4b9f3c8a5a9fdbf72b53",
       "source_url": "https://www.mdlpa.ro/userfiles/reglementari/Domeniul_XXVI/26_30_36_GP_046_1999.pdf",
       "redistribution": "approved",
-      "rights_evidence": "Art. 9 lit. b) din Legea 8/1996; reglementare tehnică oficială. Publicare aprobată de proprietar la 23.12.2026 (Admin #49).",
-      "assets": []
+      "rights_evidence": "Art. 9 lit. b) din Legea 8/1996; reglementare tehnică oficială. Publicare aprobată de proprietar la 23.12.2026 (Admin #49)."
     },
     {
       "id": "GP-051-2000",
